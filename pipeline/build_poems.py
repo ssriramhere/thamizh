@@ -23,6 +23,9 @@ from engine.tamil import translit  # noqa: E402
 TEXTS = {
     "kuruntokai": {"title": "Kuṟuntokai", "ta": "குறுந்தொகை", "printed_feet": True},
     "purananuru": {"title": "Puṟanāṉūṟu", "ta": "புறநானூறு", "printed_feet": False},
+    "narrinai": {"title": "Naṟṟiṇai", "ta": "நற்றிணை", "printed_feet": False},
+    "ainkurunuru": {"title": "Aiṅkuṟunūṟu", "ta": "ஐங்குறுநூறு", "printed_feet": False},
+    "akananuru": {"title": "Akanāṉūṟu", "ta": "அகநானூறு", "printed_feet": False},
 }
 # Speakers of the akam poems, as the colophons name them.
 SPEAKERS = {
@@ -91,7 +94,7 @@ def main() -> None:
             if ai:
                 with_ai += 1
                 ai = {k: ai[k] for k in ("lines", "literal", "translation", "modern", "explanation", "model") if k in ai}
-            col = {k: p.get(k) for k in ("tinai", "tinai_ta", "speaker_ta", "turai_ta", "poet_ta", "addressed_ta") if p.get(k)}
+            col = {k: p.get(k) for k in ("tinai", "tinai_ta", "decad", "speaker_ta", "turai_ta", "poet_ta", "addressed_ta") if p.get(k)}
             if p.get("speaker_ta"):
                 col["speaker_en"] = speaker_en(p["speaker_ta"])
             if p.get("poet_ta"):

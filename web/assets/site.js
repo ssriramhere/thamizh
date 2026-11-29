@@ -41,6 +41,8 @@
   footer();
 
   window.Th = {
+    // Recitation audio is kept in a public Google Cloud Storage bucket; the site serves only pages and reels.
+    AUDIO: 'https://storage.googleapis.com/thamizh-ai-audio/audio/',
     esc(s) {
       return String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
     },

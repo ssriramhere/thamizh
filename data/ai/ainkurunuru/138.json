@@ -1,0 +1,198 @@
+{
+ "lines": [
+  {
+   "words": [
+    {
+     "surface": "பண்பு",
+     "parts": [
+      {
+       "text": "பண்பு",
+       "lemma": "பண்பு",
+       "gloss": "good character"
+      }
+     ],
+     "gloss": "good character"
+    },
+    {
+     "surface": "இலை",
+     "parts": [
+      {
+       "text": "இல்",
+       "lemma": "இல்",
+       "gloss": "not"
+      },
+      {
+       "text": "ஐ",
+       "lemma": "ஐ",
+       "gloss": "you"
+      }
+     ],
+     "gloss": "you do not have"
+    },
+    {
+     "surface": "மன்ற",
+     "parts": [
+      {
+       "text": "மன்ற",
+       "lemma": "மன்ற",
+       "gloss": "surely"
+      }
+     ],
+     "gloss": "surely"
+    },
+    {
+     "surface": "பாண",
+     "parts": [
+      {
+       "text": "பாண",
+       "lemma": "பாண",
+       "gloss": "O bard"
+      }
+     ],
+     "gloss": "O bard",
+     "split_unverified": true
+    },
+    {
+     "surface": "இவ்",
+     "parts": [
+      {
+       "text": "இவ்",
+       "lemma": "இவ்",
+       "gloss": "this"
+      }
+     ],
+     "gloss": "this",
+     "split_unverified": true
+    },
+    {
+     "surface": "ஊர்",
+     "parts": [
+      {
+       "text": "ஊர்",
+       "lemma": "ஊர்",
+       "gloss": "town"
+      }
+     ],
+     "gloss": "town"
+    }
+   ]
+  },
+  {
+   "words": [
+    {
+     "surface": "அன்பு",
+     "parts": [
+      {
+       "text": "அன்பு",
+       "lemma": "அன்பு",
+       "gloss": "love"
+      }
+     ],
+     "gloss": "love"
+    },
+    {
+     "surface": "இல",
+     "parts": [
+      {
+       "text": "இல்",
+       "lemma": "இல்",
+       "gloss": "not"
+      },
+      {
+       "text": "அ",
+       "lemma": "அ",
+       "gloss": "plural suffix"
+      }
+     ],
+     "gloss": "devoid of"
+    },
+    {
+     "surface": "கடிய",
+     "parts": [
+      {
+       "text": "கடி",
+       "lemma": "கடி",
+       "gloss": "harsh"
+      },
+      {
+       "text": "அ",
+       "lemma": "அ",
+       "gloss": "plural suffix"
+      }
+     ],
+     "gloss": "harsh words"
+    },
+    {
+     "surface": "கழறி",
+     "parts": [
+      {
+       "text": "கழறி",
+       "lemma": "கழறி",
+       "gloss": "having spoken"
+      }
+     ],
+     "gloss": "having spoken",
+     "split_unverified": true
+    }
+   ]
+  },
+  {
+   "words": [
+    {
+     "surface": "மென்",
+     "parts": [
+      {
+       "text": "மென்",
+       "lemma": "மென்",
+       "gloss": "soft"
+      }
+     ],
+     "gloss": "soft",
+     "split_unverified": true
+    },
+    {
+     "surface": "புலக்",
+     "parts": [
+      {
+       "text": "புலக்",
+       "lemma": "புலக்",
+       "gloss": "land"
+      }
+     ],
+     "gloss": "land",
+     "split_unverified": true
+    },
+    {
+     "surface": "கொண்கனைத்",
+     "parts": [
+      {
+       "text": "கொண்கனைத்",
+       "lemma": "கொண்கனைத்",
+       "gloss": "the lord of the maritime tract"
+      }
+     ],
+     "gloss": "the lord of the maritime tract",
+     "split_unverified": true
+    },
+    {
+     "surface": "தாராதோயே",
+     "parts": [
+      {
+       "text": "தாராதோயே",
+       "lemma": "தாராதோயே",
+       "gloss": "you who did not bring"
+      }
+     ],
+     "gloss": "you who did not bring",
+     "split_unverified": true
+    }
+   ]
+  }
+ ],
+ "literal": "Good character you do not have, surely, O bard, in this town, / love-lacking, harsh words having spoken, / the soft land's lord not having brought!",
+ "translation": "You surely have no good qualities, O bard, in this town! Having spoken harsh words devoid of love, you did not bring back the lord of the soft coastal land.",
+ "modern": "பாணனே! இந்த ஊரில் உனக்கு நல்ல பண்பு என்பது நிச்சயமாக இல்லை. அன்பில்லாத கடுமையான சொற்களைச் சொல்லி எங்களை வருத்திவிட்டு, மென்மையான நெய்தல் நிலத் தலைவனை எங்களிடம் அழைத்து வந்து சேர்க்காதவனாக நீ இருக்கிறாய்.",
+ "explanation": "In this Neytal (coastal) poem, the heroine (Thalaivi) mockingly addresses the bard (Pāṇan) who has come to mediate on behalf of the hero. Unbeknownst to the bard, the hero has already entered the house and reunited with her. The heroine teases the bard, accusing him of lacking any good qualities because he spoke harsh, loveless words instead of actually bringing her lord back to her. The term 'meṉpulam' (soft land) refers to the fertile coastal tract, and 'koṇkaṉ' is the traditional title for the lord of this maritime landscape. Through this playful irony, she highlights the bard's uselessness as a messenger while celebrating her secret reunion with her husband.",
+ "model": "gemini-3.5-flash",
+ "generated": "2026-11-29"
+}

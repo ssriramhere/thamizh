@@ -1,0 +1,201 @@
+{
+ "lines": [
+  {
+   "words": [
+    {
+     "surface": "நன்றே",
+     "parts": [
+      {
+       "text": "நன்று",
+       "lemma": "நன்று",
+       "gloss": "good"
+      },
+      {
+       "text": "ஏ",
+       "lemma": "ஏ",
+       "gloss": "indeed"
+      }
+     ],
+     "gloss": "indeed good"
+    },
+    {
+     "surface": "காதலர்",
+     "parts": [
+      {
+       "text": "காதல்",
+       "lemma": "காதல்",
+       "gloss": "love"
+      },
+      {
+       "text": "அர்",
+       "lemma": "அர்",
+       "gloss": "honorific suffix"
+      }
+     ],
+     "gloss": "lover"
+    },
+    {
+     "surface": "சென்ற",
+     "parts": [
+      {
+       "text": "சென்ற",
+       "lemma": "சென்ற",
+       "gloss": "who went"
+      }
+     ],
+     "gloss": "who went",
+     "split_unverified": true
+    },
+    {
+     "surface": "ஆறே",
+     "parts": [
+      {
+       "text": "ஆறு",
+       "lemma": "ஆறு",
+       "gloss": "path"
+      },
+      {
+       "text": "ஏ",
+       "lemma": "ஏ",
+       "gloss": "indeed"
+      }
+     ],
+     "gloss": "the path indeed"
+    }
+   ]
+  },
+  {
+   "words": [
+    {
+     "surface": "நீர்ப்பட",
+     "parts": [
+      {
+       "text": "நீர்",
+       "lemma": "நீர்",
+       "gloss": "water"
+      },
+      {
+       "text": "பட",
+       "lemma": "படு",
+       "gloss": "to fall"
+      }
+     ],
+     "gloss": "so that water falls"
+    },
+    {
+     "surface": "எழிலி",
+     "parts": [
+      {
+       "text": "எழிலி",
+       "lemma": "எழிலி",
+       "gloss": "cloud"
+      }
+     ],
+     "gloss": "the cloud"
+    },
+    {
+     "surface": "வீசும்",
+     "parts": [
+      {
+       "text": "வீசு",
+       "lemma": "வீசு",
+       "gloss": "pour"
+      },
+      {
+       "text": "உம்",
+       "lemma": "உம்",
+       "gloss": "relative participle suffix"
+      }
+     ],
+     "gloss": "which pours"
+    }
+   ]
+  },
+  {
+   "words": [
+    {
+     "surface": "கார்ப்",
+     "parts": [
+      {
+       "text": "கார்ப்",
+       "lemma": "கார்ப்",
+       "gloss": "rainy season"
+      }
+     ],
+     "gloss": "rainy season",
+     "split_unverified": true
+    },
+    {
+     "surface": "பெயற்கு",
+     "parts": [
+      {
+       "text": "பெயல்",
+       "lemma": "பெயல்",
+       "gloss": "rain"
+      },
+      {
+       "text": "கு",
+       "lemma": "கு",
+       "gloss": "for"
+      }
+     ],
+     "gloss": "for the rain"
+    },
+    {
+     "surface": "எதிரிய",
+     "parts": [
+      {
+       "text": "எதிர்",
+       "lemma": "எதிர்",
+       "gloss": "to welcome"
+      },
+      {
+       "text": "இய",
+       "lemma": "இய",
+       "gloss": "adjectival suffix"
+      }
+     ],
+     "gloss": "which welcomed"
+    },
+    {
+     "surface": "கானமும்",
+     "parts": [
+      {
+       "text": "கானம்",
+       "lemma": "கானம்",
+       "gloss": "forest"
+      },
+      {
+       "text": "உம்",
+       "lemma": "உம்",
+       "gloss": "also"
+      }
+     ],
+     "gloss": "the forest also"
+    },
+    {
+     "surface": "உடைத்தே",
+     "parts": [
+      {
+       "text": "உடைத்து",
+       "lemma": "உடைத்து",
+       "gloss": "it possesses"
+      },
+      {
+       "text": "ஏ",
+       "lemma": "ஏ",
+       "gloss": "indeed"
+      }
+     ],
+     "gloss": "it possesses indeed"
+    }
+   ]
+  }
+ ],
+ "literal": "Good indeed is the path that the lover went! / Pours water, the cloud, / and it possesses indeed the forest that welcomed the rainy season's shower.",
+ "translation": "Good indeed is the path your lover has taken! For it has the forest that has bloomed in response to the rainy season's showers, poured down by the water-bearing clouds.",
+ "modern": "தலைவர் சென்ற வழி மிகவும் நல்லதே. நீர் பொழியுமாறு மேகம் வீசுகின்ற கார்ப்பருவத்து மழையை ஏற்று மலர்ந்த காட்டை அவ்வழி தன்பால் கொண்டிருக்கிறது.",
+ "explanation": "The companion (tōḻi) is speaking to the heroine (talaivi) to comfort her during her separation. The heroine is distressed, fearing that the path her lover took is dry, hot, and difficult to traverse. The companion reassures her that the harsh summer has ended and the rainy season has begun. She points out that the clouds are now pouring rain, and the forest along his path has bloomed beautifully in response to the showers. This poem belongs to the Mullai tiṇai (forest landscape), which is associated with the rainy season and the theme of patient waiting. Key words include 'naṉṟu' (good), 'eḻili' (cloud), and 'kāṉam' (forest).",
+ "model": "gemini-3.5-flash",
+ "generated": "2026-11-29"
+}

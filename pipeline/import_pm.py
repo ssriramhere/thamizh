@@ -2,7 +2,7 @@
 
     python pipeline/import_pm.py SRC_DIR
 
-Reads pm0110.html (Kuṟuntokai) and pm0057.html (Puṟanāṉūṟu) and writes
+Reads pm0110.html (Kuṟuntokai), pm0057.html (Puṟanāṉūṟu) and pm0296.html (Naṟṟiṇai) and writes
 data/build/<text>.json: one record per poem with its number, lines, tiṇai,
 tuṟai or speaker, poet, and (Puṟanāṉūṟu) the person addressed. The modern
 titles of the Puṟanāṉūṟu poems and the editor's notes are dropped, and so is
@@ -121,6 +121,54 @@ def purananuru(t: str) -> list[dict]:
     return poems
 
 
+NARR_KUTRU = re.compile(r"தலைமகன்|தலைமகள்|தலைமக|தலைவன்|தலைவி|தோழி|செவிலி|நற்றாய்|பரத்தை|பாங்க|பாண|கண்டோர்|சொல்லிய|"
+                        r"கூறிய|கடாயது|வினை|பொருள்வயின்|வரைவு|செறிப்பு|போக்கு|சிறைப்புற|மனை|கிழத்தி|அறத்தொடு|ஆற்றா|வாயில்|"
+                        r"என்பது|நெஞ்சிற்கு|இடைச்சுர|பிரிவு|பிரிந்த|குறி|மலிந்தது|ஆம்$|உரைத்தது|இயது$|யது$")
+AKAVAL_END = re.compile(r"(ே|ோ|ீ|ாய்|ை|ென்|ஏ|ஓ|ஈ|ஐ)$")
+
+
+def narr_line(r: str) -> str:
+    """A Naṟṟiṇai line: drop the margin's line number and repair the etext's ௌ for ெளி."""
+    r = re.sub(r"\s+\d{1,2}\s*$", "", r).replace("ௌ¢", "ெளி")
+    r = re.sub(r"தௌ\s*ளி", "தெள்ளி", r)                                  # தௌளிதின் = தெள்ளிதின்
+    r = re.sub(r"ௌ\s+(?=[க-ஹ]்)", "ெளி", r)              # தௌ ர்ப்ப = தெளிர்ப்ப
+    r = re.sub(r"தௌ\s+(?=(?:தல்|வே)(?:\s|$))", "தெளி", r)               # தௌ தல் = தெளிதல்
+    r = re.sub(r"தௌ(?=[\sவ]|$)", "தெளி", r)                         # தௌ மணி = தெளி மணி
+    return bare(r)
+
+
+def narrinai(t: str) -> list[dict]:
+    """Each poem is headed "n tiṇai - poet"; after the poem comes its kūṟṟu (who speaks, and when),
+    with no break between them. The poem ends on an āciriyappā ending (ஏ, ஓ ...) at line 8 to 13,
+    preferring the place where the next line reads as kūṟṟu."""
+    body = t[t.find("\nநூல்\n"):t.find("நற்றிணை முற்றும்")]
+    heads = list(re.finditer(r"\n[ \t]*(\d{1,3})[ \t]*[.\-]?[ \t]*(குறிஞ்சி|முல்லை|மருதம்|நெய்தல்|பாலை)[ \t]*(\(\?\))?"
+                             r"[ \t]*(?:-[ \t]*([^\n]*))?", body))
+    poems = []
+    for i, m in enumerate(heads):
+        blk = body[m.end(): heads[i + 1].start() if i + 1 < len(heads) else len(body)]
+        if "\n234" in blk:                       # 234 is lost; the etext offers guesses after 233
+            blk = blk[:blk.find("\n234")]
+        rows = [r.strip() for r in blk.split("\n") if r.strip()]
+        poet = m.group(4).strip().rstrip(".") if m.group(4) and m.group(4).strip() else None
+        if rows and rows[0].startswith("="):
+            poet = rows.pop(0).lstrip("= ").strip()
+        ends = [j for j in range(len(rows)) if AKAVAL_END.search(narr_line(rows[j]))]
+        good = [j for j in ends if 7 <= j <= 12 and (j == len(rows) - 1 or NARR_KUTRU.search(rows[j + 1]))]
+        end = good[0] if good else ([j for j in ends if 7 <= j <= 12] or [len(rows) - 1])[-1]
+        rec = {"n": int(m.group(1)), "tinai": TINAI[m.group(2)], "tinai_ta": m.group(2),
+               "lines": [narr_line(r) for r in rows[:end + 1] if narr_line(r)]}
+        kutru = " ".join(rows[end + 1:]).strip()
+        if kutru:
+            rec["speaker_ta"] = kutru
+        if poet and poet not in ("(?)", "?"):
+            rec["poet_ta"] = poet
+        if m.group(3):
+            rec["tinai_doubt"] = True
+        poems.append(rec)
+    return poems
+
+
 def main() -> None:
     src = Path(sys.argv[1])
     out = ROOT / "data/build"
@@ -128,7 +176,8 @@ def main() -> None:
     hdr = ROOT / "data/sources/projectmadurai"
     hdr.mkdir(parents=True, exist_ok=True)
     for code, name, fn, start in [("pm0110", "kuruntokai", kuruntokai, "\nகுறுந்தொகை\n(எட்டுத்தொகை"),
-                                  ("pm0057", "purananuru", purananuru, "\n   புறநானூறு\n")]:
+                                  ("pm0057", "purananuru", purananuru, "\n   புறநானூறு\n"),
+                                  ("pm0296", "narrinai", narrinai, "\nநற்றிணை\n\nஇத்தொகை")]:
         t = text_of(src / f"{code}.html")
         (hdr / f"{code}-header.txt").write_text(header(t, start), encoding="utf-8")
         poems = fn(t)

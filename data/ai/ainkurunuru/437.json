@@ -1,0 +1,200 @@
+{
+ "lines": [
+  {
+   "words": [
+    {
+     "surface": "நன்றே",
+     "parts": [
+      {
+       "text": "நன்று",
+       "lemma": "நன்று",
+       "gloss": "good"
+      },
+      {
+       "text": "ஏ",
+       "lemma": "ஏ",
+       "gloss": "emphatic particle"
+      }
+     ],
+     "gloss": "indeed it is good"
+    },
+    {
+     "surface": "காதலர்",
+     "parts": [
+      {
+       "text": "காதல்",
+       "lemma": "காதல்",
+       "gloss": "love"
+      },
+      {
+       "text": "அர்",
+       "lemma": "அர்",
+       "gloss": "honorific plural suffix"
+      }
+     ],
+     "gloss": "the lover"
+    },
+    {
+     "surface": "சென்ற",
+     "parts": [
+      {
+       "text": "சென்ற",
+       "lemma": "சென்ற",
+       "gloss": "that went"
+      }
+     ],
+     "gloss": "that went",
+     "split_unverified": true
+    },
+    {
+     "surface": "ஆறே",
+     "parts": [
+      {
+       "text": "ஆறு",
+       "lemma": "ஆறு",
+       "gloss": "path"
+      },
+      {
+       "text": "ஏ",
+       "lemma": "ஏ",
+       "gloss": "emphatic particle"
+      }
+     ],
+     "gloss": "the path indeed"
+    }
+   ]
+  },
+  {
+   "words": [
+    {
+     "surface": "ஆலி",
+     "parts": [
+      {
+       "text": "ஆலி",
+       "lemma": "ஆலி",
+       "gloss": "hailstone"
+      }
+     ],
+     "gloss": "hailstone"
+    },
+    {
+     "surface": "தண்",
+     "parts": [
+      {
+       "text": "தண்",
+       "lemma": "தண்",
+       "gloss": "cool"
+      }
+     ],
+     "gloss": "cool"
+    },
+    {
+     "surface": "மழை",
+     "parts": [
+      {
+       "text": "மழை",
+       "lemma": "மழை",
+       "gloss": "rain"
+      }
+     ],
+     "gloss": "rain"
+    },
+    {
+     "surface": "தலைஇய",
+     "parts": [
+      {
+       "text": "தலைஇ",
+       "lemma": "தலைஇய",
+       "gloss": "poured"
+      },
+      {
+       "text": "அ",
+       "lemma": "அ",
+       "gloss": "adjectival suffix"
+      }
+     ],
+     "gloss": "having showered"
+    }
+   ]
+  },
+  {
+   "words": [
+    {
+     "surface": "வாலிய",
+     "parts": [
+      {
+       "text": "வாலிய",
+       "lemma": "வாலிய",
+       "gloss": "pure white"
+      }
+     ],
+     "gloss": "pure white"
+    },
+    {
+     "surface": "மலர்ந்த",
+     "parts": [
+      {
+       "text": "மலர்",
+       "lemma": "மலர்",
+       "gloss": "blossom"
+      },
+      {
+       "text": "ந்",
+       "lemma": "த்",
+       "gloss": "euphonic glide"
+      },
+      {
+       "text": "த்",
+       "lemma": "த்",
+       "gloss": "past tense marker"
+      },
+      {
+       "text": "அ",
+       "lemma": "அ",
+       "gloss": "adjectival participle suffix"
+      }
+     ],
+     "gloss": "blossomed"
+    },
+    {
+     "surface": "முல்லையும்",
+     "parts": [
+      {
+       "text": "முல்லை",
+       "lemma": "முல்லை",
+       "gloss": "jasmine"
+      },
+      {
+       "text": "உம்",
+       "lemma": "உம்",
+       "gloss": "also"
+      }
+     ],
+     "gloss": "also the jasmine"
+    },
+    {
+     "surface": "உடைத்தே",
+     "parts": [
+      {
+       "text": "உடைத்து",
+       "lemma": "உடைத்து",
+       "gloss": "it possesses"
+      },
+      {
+       "text": "ஏ",
+       "lemma": "ஏ",
+       "gloss": "emphatic particle"
+      }
+     ],
+     "gloss": "it possesses indeed"
+    }
+   ]
+  }
+ ],
+ "literal": "Indeed good is the path the lover went / where cool rain with hailstones showered / and which indeed possesses pure white blossomed jasmine",
+ "translation": "Indeed, the path our lover went is good! For, showered by cool rain with hailstones, it now possesses pure white blossomed jasmine.",
+ "modern": "காதலர் சென்ற வழி மிகவும் நல்லது. ஏனெனில், ஆலங்கட்டியுடன் கூடிய குளிர்ந்த மழை பொழிந்ததால், தூய்மையான வெண்மையான மலர்ந்த முல்லை மலர்களையும் அது பெற்றுள்ளது.",
+ "explanation": "The companion (tōḻi) speaks to the heroine (talaivi) who is deeply distressed, worrying that the path her lover took is harsh and difficult to traverse. The companion consoles her by pointing out that the summer heat has ended and the rainy season has begun. She explains that the cool rain, accompanied by hailstones, has showered upon the path, causing the pure white jasmine flowers to bloom beautifully. This imagery belongs to the Mullai (forest) landscape, which is associated with the rainy season and the patient waiting of the heroine. By describing the path as cool and filled with fragrant jasmine, the companion reassures the heroine that her lover's journey is pleasant and that his return is imminent. Key words include 'māḻai' (rain), 'mullai' (jasmine), and 'naṉṟu' (good).",
+ "model": "gemini-3.5-flash",
+ "generated": "2026-11-29"
+}
