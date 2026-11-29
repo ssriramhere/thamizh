@@ -107,11 +107,12 @@
       (p.timing ? '<div id="listen"></div>' : '') +
       (p.sync ? '<div class="nowword" id="nowword" aria-live="off"><span class="muted">Press play: each word\'s meaning shows here as it is read.</span></div>' : '') +
       '<p style="color:#BDBDB8;font-style:italic;font-size:15px">' + p.tr.map(esc).join('<br>') + '</p>' +
-      (ai.translation ? '<p class="meaning" style="font-size:20px;font-weight:500">' + esc(ai.translation) + '</p><p class="small" style="color:var(--gold)">AI translation</p>'
+      (ai.translation ? '<p class="meaning" style="font-size:20px;font-weight:500">' + esc(ai.translation) + '</p><div class="approvebar" id="approve"></div>'
         : '<p class="pending">The AI translation is being prepared.</p>') + '</section>' +
       '<div role="tablist" class="tabs" aria-label="More on this poem">' +
       ['Words', 'Meter · āciriyappā', 'In today\'s Tamil', 'Explanation'].map((l, i) => '<button type="button" role="tab" id="tab' + i + '" aria-controls="pane' + i + '" aria-selected="' + (i === 0) + '">' + l + '</button>').join('') + '</div>' +
       '<div class="layer">' + [words(p), meter(p), modern(p), explain(p)].map((h, i) => '<div role="tabpanel" id="pane' + i + '" aria-labelledby="tab' + i + '"' + (i ? ' hidden' : '') + '>' + h + '</div>').join('') + '</div>';
+    if (ai.translation) Th.approve(document.getElementById('approve'), slug + '-' + n);
     document.querySelector('.tabs').addEventListener('click', (e) => {
       const b = e.target.closest('[role=tab]');
       if (!b) return;

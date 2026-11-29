@@ -302,9 +302,10 @@
       (rvt
         ? '<p class="meaning">' + esc(rvt.t) + '</p><p class="small" style="color:var(--gold);margin-top:8px">Reviewed translation, suggested by ' + esc(rvt.by) + '</p>'
         : ai.translation
-          ? '<p class="meaning">' + esc(ai.translation) + '</p><p class="small" style="color:var(--gold);margin-top:8px">AI translation</p>'
+          ? '<p class="meaning">' + esc(ai.translation) + '</p><div class="approvebar" id="approve"></div>'
           : pending('The AI translation is being prepared.')) +
       ((rvt || ai.translation) ? '<button type="button" class="linkbtn" id="tbtn">Suggest a better translation</button><div id="tform"></div>' : '');
+    if (!rvt && ai.translation) Th.approve(document.getElementById('approve'), 'kural-' + k.n);
     const recited = document.getElementById('recited');
     const now = document.getElementById('nowword');
     let last = -2;

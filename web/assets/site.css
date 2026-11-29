@@ -374,3 +374,10 @@ section.block { padding-top: 56px; padding-bottom: 56px; }
 .reelbtns { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 4px; }
 .reelbtns .btn { display: inline-flex; gap: 8px; align-items: center; }
 @media (max-width: 600px) { .reelbox { grid-template-columns: 1fr; } .reelbox video { max-width: 260px; margin: 0 auto; } }
+
+.approvebar { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-top: 8px; }
+.approve { display: inline-flex; align-items: center; gap: 7px; font: inherit; font-size: 14px; font-weight: 600; padding: 5px 14px; border-radius: 999px; cursor: pointer; border: 1.5px solid currentColor; background: none; color: #1F5F8B; }
+.layer.dark .approve { color: #F4F1EA; }
+.approve.on, .layer.dark .approve.on { background: #2E6B3A; border-color: #2E6B3A; color: #fff; }
+.approve:disabled { cursor: default; opacity: 1; }
+.approve:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
