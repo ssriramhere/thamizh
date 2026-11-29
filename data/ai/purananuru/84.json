@@ -3,7 +3,7 @@
   {
    "words": [
     {
-     "surface": "என்ஜ",
+     "surface": "என்ஐ",
      "parts": [
       {
        "text": "என்",
@@ -11,9 +11,9 @@
        "gloss": "my"
       },
       {
-       "text": "ஜ",
+       "text": "ஐ",
        "lemma": "ஐ",
-       "gloss": "lord / hero"
+       "gloss": "lord"
       }
      ],
      "gloss": "my lord"
@@ -24,55 +24,48 @@
       {
        "text": "புற்கை",
        "lemma": "புற்கை",
-       "gloss": "poor gruel"
+       "gloss": "gruel"
       }
      ],
-     "gloss": "poor gruel"
+     "gloss": "gruel"
     },
     {
      "surface": "உண்டும்",
      "parts": [
       {
-       "text": "உண்",
+       "text": "உண்டும்",
        "lemma": "உண்",
-       "gloss": "to eat"
-      },
-      {
-       "text": "து",
-       "lemma": "து",
-       "gloss": "past tense suffix"
-      },
-      {
-       "text": "உம்",
-       "lemma": "உம்",
-       "gloss": "even / also"
+       "gloss": "even though eating"
       }
      ],
-     "gloss": "even eating"
+     "gloss": "even though eating"
     },
     {
      "surface": "பெருந்தோள்",
      "parts": [
       {
-       "text": "பெருந்தோள்",
-       "lemma": "பெருந்தோள்",
-       "gloss": "great shoulders"
+       "text": "பெருமை",
+       "lemma": "பெருமை",
+       "gloss": "great"
+      },
+      {
+       "text": "தோள்",
+       "lemma": "தோள்",
+       "gloss": "shoulders"
       }
      ],
-     "gloss": "great shoulders",
-     "split_unverified": true
+     "gloss": "great shoulders"
     },
     {
      "surface": "அன்னே",
      "parts": [
       {
        "text": "அன்னே",
-       "lemma": "அன்னே",
-       "gloss": "O mother"
+       "lemma": "அன்னன்",
+       "gloss": "like-he-indeed"
       }
      ],
-     "gloss": "O mother",
-     "split_unverified": true
+     "gloss": "he is like indeed"
     }
    ]
   },
@@ -105,34 +98,24 @@
       {
        "text": "சிறை",
        "lemma": "சிறை",
-       "gloss": "suburb / outskirts"
+       "gloss": "fence/gate"
       }
      ],
-     "gloss": "outer suburbs"
+     "gloss": "outside the gate"
     },
     {
      "surface": "இருந்தும்",
      "parts": [
       {
-       "text": "இரு",
+       "text": "இருந்தும்",
        "lemma": "இரு",
-       "gloss": "to remain"
-      },
-      {
-       "text": "ந்து",
-       "lemma": "ந்து",
-       "gloss": "having"
-      },
-      {
-       "text": "உம்",
-       "lemma": "உம்",
-       "gloss": "even"
+       "gloss": "even though being"
       }
      ],
-     "gloss": "even remaining"
+     "gloss": "even though being"
     },
     {
-     "surface": "பொன்னன்னம்",
+     "surface": "பொன்னன்னம்மே",
      "parts": [
       {
        "text": "பொன்",
@@ -140,28 +123,17 @@
        "gloss": "gold"
       },
       {
-       "text": "அன்ன",
-       "lemma": "அன்ன",
-       "gloss": "like"
+       "text": "அன்னம்",
+       "lemma": "அன்னம்",
+       "gloss": "like-we"
       },
-      {
-       "text": "அம்",
-       "lemma": "அம்",
-       "gloss": "beauty"
-      }
-     ],
-     "gloss": "golden beauty"
-    },
-    {
-     "surface": "ஏ",
-     "parts": [
       {
        "text": "ஏ",
        "lemma": "ஏ",
-       "gloss": "vocative particle"
+       "gloss": "indeed"
       }
      ],
-     "gloss": "O mother"
+     "gloss": "are like gold indeed"
     }
    ]
   },
@@ -172,61 +144,63 @@
      "parts": [
       {
        "text": "போறெதிர்ந்து",
-       "lemma": "போரெதிர்",
-       "gloss": "having opposed in battle"
+       "lemma": "போறெதிர்ந்து",
+       "gloss": ""
       }
      ],
-     "gloss": "having opposed in battle"
+     "gloss": "",
+     "split_unverified": true
     },
     {
-     "surface": "என்னை",
+     "surface": "என்",
      "parts": [
       {
        "text": "என்",
        "lemma": "என்",
-       "gloss": "my"
-      },
+       "gloss": ""
+      }
+     ],
+     "gloss": "",
+     "split_unverified": true
+    },
+    {
+     "surface": "ஐ",
+     "parts": [
       {
        "text": "ஐ",
        "lemma": "ஐ",
-       "gloss": "lord"
+       "gloss": ""
       }
      ],
-     "gloss": "my lord"
+     "gloss": "",
+     "split_unverified": true
     },
     {
      "surface": "போர்க்களம்",
      "parts": [
       {
-       "text": "போர்",
-       "lemma": "போர்",
-       "gloss": "battle"
-      },
-      {
-       "text": "களம்",
-       "lemma": "களம்",
-       "gloss": "field"
+       "text": "போர்க்களம்",
+       "lemma": "போர்க்களம்",
+       "gloss": ""
       }
      ],
-     "gloss": "battlefield"
+     "gloss": "",
+     "split_unverified": true
     },
     {
      "surface": "புகினே",
      "parts": [
       {
-       "text": "புகின்",
-       "lemma": "புகு",
-       "gloss": "if he enters"
-      },
-      {
-       "text": "ஏ",
-       "lemma": "ஏ",
-       "gloss": "emphasis"
+       "text": "புகினே",
+       "lemma": "புகினே",
+       "gloss": ""
       }
      ],
-     "gloss": "if he enters indeed"
+     "gloss": "",
+     "split_unverified": true
     }
-   ]
+   ],
+   "as_printed": true
   },
   {
    "words": [
@@ -236,31 +210,26 @@
       {
        "text": "கல்",
        "lemma": "கல்",
-       "gloss": "bustling sound"
+       "gloss": "sound of bustle"
       },
       {
        "text": "என்",
        "lemma": "என்",
-       "gloss": "making"
+       "gloss": "saying/making"
       }
      ],
-     "gloss": "making a bustling sound"
+     "gloss": "bustling"
     },
     {
      "surface": "பேரூர்",
      "parts": [
       {
-       "text": "பேர்",
-       "lemma": "பேர்",
-       "gloss": "great"
-      },
-      {
-       "text": "ஊர்",
-       "lemma": "ஊர்",
-       "gloss": "town"
+       "text": "பேரூர்",
+       "lemma": "பேரூர்",
+       "gloss": "big town"
       }
      ],
-     "gloss": "great town"
+     "gloss": "big town"
     },
     {
      "surface": "விழவுடை",
@@ -299,10 +268,10 @@
       {
        "text": "ஏமுற்று",
        "lemma": "ஏமுறு",
-       "gloss": "having been bewildered / excited"
+       "gloss": "having been bewildered"
       }
      ],
-     "gloss": "having been bewildered / excited"
+     "gloss": "having been bewildered"
     },
     {
      "surface": "கழிந்த",
@@ -310,10 +279,10 @@
       {
        "text": "கழிந்த",
        "lemma": "கழி",
-       "gloss": "that passed / perished"
+       "gloss": "passed"
       }
      ],
-     "gloss": "that passed / perished"
+     "gloss": "who passed by"
     },
     {
      "surface": "மள்ளர்க்கு",
@@ -341,10 +310,10 @@
       {
        "text": "உமணர்",
        "lemma": "உமணர்",
-       "gloss": "salt-merchants"
+       "gloss": "salt merchants"
       }
      ],
-     "gloss": "salt-merchants"
+     "gloss": "salt merchants"
     },
     {
      "surface": "வெரூஉம்",
@@ -363,39 +332,34 @@
       {
        "text": "துறை",
        "lemma": "துறை",
-       "gloss": "ghat / shore"
+       "gloss": "ghat/port"
       },
       {
        "text": "அன்",
        "lemma": "அன்",
-       "gloss": "he"
+       "gloss": "male suffix"
       }
      ],
-     "gloss": "he of the shore / ghat"
+     "gloss": "lord of the ghat"
     },
     {
      "surface": "அன்னே",
      "parts": [
       {
-       "text": "அன்ன",
-       "lemma": "அன்ன",
-       "gloss": "like"
-      },
-      {
-       "text": "ஏ",
-       "lemma": "ஏ",
-       "gloss": "indeed"
+       "text": "அன்னே",
+       "lemma": "அன்னன்",
+       "gloss": "like-he-indeed"
       }
      ],
-     "gloss": "is like indeed"
+     "gloss": "he is like indeed"
     }
    ]
   }
  ],
- "literal": "My lord, even eating poor gruel, is one of great shoulders, O mother! / We indeed, even remaining in the outer suburbs, are like golden beauty, O mother! / If my lord, opposing in battle, enters the battlefield, / in that place of the great town having festivals making a bustling sound, / to the warriors who are bewildered and perished, / he is like the lord of the ghat which the salt-merchants fear!",
- "translation": "My lord, even when eating poor gruel, has great shoulders, O mother! We, even while living in the outer suburbs, are like gold, O mother! If my lord, opposing in battle, enters the battlefield, to the warriors who wander in bewilderment in the festive areas of the bustling great town, he is like the lord of a dangerous river-crossing that makes even the salt-merchants tremble with fear!",
- "modern": "என் தலைவன் எளிய கஞ்சியை உணவாகக் குடித்தாலும் பெரிய தோள்களை உடையவன், தாயே! நாம் ஊருக்குப் புறம்பே வசித்தாலும் பொன்னைப் போன்றவர்கள், தாயே! என் தலைவன் போரை எதிர்த்துப் போர்க்களத்தில் புகுந்தால், ஆரவாரமுடைய பெரிய ஊரின் திருவிழா நடக்கும் இடங்களில் மயங்கித் திரியும் வீரர்களுக்கு, உப்பு வணிகர்கள் அஞ்சும் ஆற்றின் துறையைப் போன்றவன் ஆவான்.",
- "explanation": "This poem is spoken by a young woman to her mother, expressing her deep love and admiration for the Chola king Porvaiko Perunarkilli. She describes how her lord, despite eating simple gruel, possesses magnificent, strong shoulders, while she and her companions remain beautiful like gold even in the outskirts of the town. When he enters the battlefield, he strikes terror into the hearts of opposing warriors, just like a treacherous river-crossing that terrifies salt-merchants who travel with heavy carts. The imagery of the salt-merchants fearing the dangerous ghat perfectly conveys the overwhelming power and formidable nature of the hero in battle. Key words include 'புற்கை' (poor gruel), 'மள்ளர்' (warriors), and 'துறையன்' (lord of the ghat).",
+ "literal": "My lord, even though eating poor gruel, has great shoulders indeed! / We, even though being outside the gate, are like gold indeed! / If my lord, opposing battle, enters the battlefield, / in that place of the bustling big town having festivals, / to the warriors who passed by being bewildered, / he is like the ghat feared by the salt merchants!",
+ "translation": "My lord, though he eats only simple gruel, has mighty shoulders. And we, though we wait outside his gates, are as precious as gold. If my lord, facing war, enters the battlefield, he is like a dangerous river-crossing feared by salt-merchants, bringing terror and bewilderment to the warriors who dare to cross him in that bustling, festive town.",
+ "modern": "என் தலைவன் எளிய கஞ்சியை உண்டாலும் பெரிய தோள்களை உடையவன். நாம் அவனுடைய கோட்டைக்கு வெளியே இருந்தாலும் பொன்னைப் போன்றவர்கள். என் தலைவன் போரை எதிர்கொண்டு போர்க்களத்தில் புகுந்தால், ஆரவாரமுடைய பெரிய ஊரின் திருவிழாக் களத்தில் மயங்கித் திரியும் வீரர்களுக்கு, உப்பு வணிகர்கள் அஞ்சும் ஆற்றின் துறையைப் போன்றவன் ஆவான்.",
+ "explanation": "This poem is set in the Kaikkiḷai tiṇai (one-sided love) and is spoken by Nakkaṇṇaiyār, expressing her deep, unrequited love and admiration for the Chola king Pōrvaikkōp Perunaṟkiḷḷi. She praises his physical strength and simple lifestyle, noting that even simple gruel sustains his mighty shoulders. She values her own position of waiting outside his gates, comparing herself and her companions to precious gold just to be near him. The central metaphor compares the king on the battlefield to a treacherous river-crossing (tuṟai) that salt-merchants (umaṇar) fear to cross. Just as the heavy salt carts dread the deep, muddy waters, opposing warriors are bewildered and terrified when they encounter the king in battle.",
  "model": "gemini-3.5-flash",
- "generated": "2026-11-27"
+ "generated": "2026-11-29"
 }
