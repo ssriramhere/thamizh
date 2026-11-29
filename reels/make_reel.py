@@ -28,6 +28,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 WEB = ROOT / "web"
 RATE = 24000
+AUDIO = "https://storage.googleapis.com/thamizh-ai-audio/audio/"
 CAP = 8   # reels show at most this many lines; the site keeps the full poem
 VOICES = {"male": "Orus", "female": "Aoede"}
 TITLES = {"kural": "Tirukkuṟaḷ", "kuruntokai": "Kuṟuntokai", "purananuru": "Puṟanāṉūṟu"}
@@ -64,9 +65,11 @@ def words_for_prompt(v: dict) -> str:
     return "; ".join(out)
 
 
-def cap(v: dict) -> dict:
-    """Keep the first CAP lines of a long poem, with the timings and glosses for their words."""
-    if len(v["lines"]) <= CAP:
+def cap(v: dict, full: bool = False) -> dict:
+    """Keep the first CAP lines of a long poem, with the timings and glosses for their words.
+    full=True ("full": true in data/reels/<text>-<n>.json) keeps the whole poem, for a poem
+    whose point comes after line CAP."""
+    if full or len(v["lines"]) <= CAP:
         return v
     k = sum(1 for l in v["lines"][:CAP] for w in l.split() if w != "…")
     v = dict(v, lines=v["lines"][:CAP], tr=v["tr"][:CAP], sync=v["sync"][:k],
@@ -141,6 +144,19 @@ def load_mp3(path: Path) -> np.ndarray:
     return np.frombuffer(raw, dtype=np.int16).astype(np.float32) / 32768
 
 
+def recitation(text: str, voice: str, n: int) -> Path:
+    """The recitation mp3: a local copy if there is one, else fetched from the public audio bucket."""
+    p = WEB / f"audio/{text}/{voice}/{n}.mp3"
+    if p.exists():
+        return p
+    p = HERE / f".cache/{text}-{voice}-{n}.mp3"
+    if not p.exists():
+        import urllib.request
+        p.parent.mkdir(exist_ok=True)
+        urllib.request.urlretrieve(f"{AUDIO}{text}/{voice}/{n}.mp3", p)
+    return p
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("text", choices=sorted(TITLES))
@@ -148,7 +164,8 @@ def main() -> None:
     ap.add_argument("--voice", default="male", choices=sorted(VOICES))
     ap.add_argument("--dry", action="store_true", help="write data.js and sound only")
     a = ap.parse_args()
-    v = cap(verse(a.text, a.n))
+    xf = ROOT / f"data/reels/{a.text}-{a.n}.json"
+    v = cap(verse(a.text, a.n), full=xf.exists() and json.loads(xf.read_text()).get("full", False))
     x = extras(a.text, a.n, v)
     if v.get("cut"):
         v["translation"] = x["excerpt"]
@@ -165,7 +182,7 @@ def main() -> None:
                                    trim(say(client, tts, "தமிழ்", a.voice, "ta-IN")), gap,
                                    trim(say(client, tts, "dot A I.", a.voice))])
     dur = {k: len(s) / RATE for k, s in audio.items()}
-    rec = load_mp3(WEB / f"audio/{a.text}/{a.voice}/{a.n}.mp3")
+    rec = load_mp3(recitation(a.text, a.voice, a.n))
     if v.get("cut"):   # stop just before the next line starts, with a short fade
         rec = rec[:int((v["cut"][a.voice] - 0.08) * RATE)].copy()
         f = int(0.25 * RATE)
