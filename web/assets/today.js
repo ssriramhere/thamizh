@@ -20,7 +20,7 @@
       const k = ch.kurals.find((x) => x.n === n);
       const chap = idx.books.flatMap((b) => b.chapters).find((c) => c.n === idx.chapter_of[n]);
       return { id, n, lines: k.lines, tr: k.tr, translation: k.ai && k.ai.translation, feet: k.scan.lines[0],
-        where: 'Tirukkuṟaḷ ' + n + (chap ? ' · ' + cap(chap.tr) : ''), href: '/kural?n=' + n, timing: k.timing, sync: k.sync, audio: !!k.timing, base: '/audio/kural/' };
+        where: 'Tirukkuṟaḷ ' + n + (chap ? ' · ' + cap(chap.tr) : ''), href: '/kural?n=' + n, timing: k.timing, sync: k.sync, audio: !!k.timing, base: Th.AUDIO + 'kural/' };
     }
     const idx = await Th.json('/data/' + id + '/index.json');
     const ready = idx.poems.filter((p) => p.ai);
@@ -31,7 +31,7 @@
       feet: (p.scan.lines[0] || []).map((f) => ({ tr: f.tr, foot: f.foot })),
       where: TEXTS.find((t) => t.id === id).title + ' ' + p.n + (c.poet_tr ? ' · ' + c.poet_tr : ''),
       label: TINAI[c.tinai] || (c.tinai ? cap(c.tinai) : ''), href: '/poem?t=' + id + '&n=' + p.n,
-      timing: p.timing, sync: p.sync, audio: !!p.timing, base: '/audio/' + id + '/' };
+      timing: p.timing, sync: p.sync, audio: !!p.timing, base: Th.AUDIO + id + '/' };
   }
 
   function card(v, compact) {

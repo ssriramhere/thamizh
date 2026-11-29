@@ -33,7 +33,7 @@ sys.path.insert(0, str(ROOT))
 
 from engine.yappu import rejoin  # noqa: E402
 
-TITLES = {"kuruntokai": "Kuṟuntokai", "purananuru": "Puṟanāṉūṟu"}
+TITLES = {"kuruntokai": "Kuṟuntokai", "purananuru": "Puṟanāṉūṟu", "narrinai": "Naṟṟiṇai", "ainkurunuru": "Aiṅkuṟunūṟu", "akananuru": "Akanāṉūṟu"}
 GAP = "…"
 
 WORD = {

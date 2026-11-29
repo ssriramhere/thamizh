@@ -2,7 +2,7 @@
 (function () {
   const VOICES = [['male', '♂ Male'], ['female', '♀ Female']];
   const voice = () => (Th.store.get('th.voice', 'male') === 'female' ? 'female' : 'male');
-  const url = (n, v, base) => (base || '/audio/kural/') + (v || voice()) + '/' + n + '.mp3';
+  const url = (n, v, base) => (base || Th.AUDIO + 'kural/') + (v || voice()) + '/' + n + '.mp3';
   const PLAY = '<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M7 5l12 7-12 7z"/></svg>';
   const PAUSE = '<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>';
   const mmss = (s) => (isFinite(s) ? Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0') : '0:00');

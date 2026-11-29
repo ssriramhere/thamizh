@@ -15,6 +15,12 @@
   const TEXTS = {
     kuruntokai: { title: 'Kuṟuntokai', ta: 'குறுந்தொகை', kind: 'akam',
       about: 'Short poems of love, four to eight lines each. Every poem is set in one of five landscapes, its tiṇai, and the colophon says who is speaking.' },
+    narrinai: { title: 'Naṟṟiṇai', ta: 'நற்றிணை', kind: 'akam',
+      about: 'Poems of love, eight to thirteen lines each, between Kuṟuntokai\'s short poems and Akanāṉūṟu\'s long ones. Each has its tiṇai and a note on who is speaking and when. The tiṇai labels were added by the anthology\'s editors.' },
+    ainkurunuru: { title: 'Aiṅkuṟunūṟu', ta: 'ஐங்குறுநூறு', kind: 'akam',
+      about: 'Five hundred very short love poems, three to six lines each, in five hundreds, one for each tiṇai and each by one poet, and in tens, each ten with its own title. Two poems are lost.' },
+    akananuru: { title: 'Akanāṉūṟu', ta: 'அகநானூறு', kind: 'akam',
+      about: 'The long love poems, thirteen to thirty-one lines each. The numbering sets the tiṇai: odd numbers are pālai, numbers ending in 2 and 8 kuṟiñci, 4 mullai, 6 marutam and 0 neytal. Each has its speaker and poet.' },
     purananuru: { title: 'Puṟanāṉūṟu', ta: 'புறநானூறு', kind: 'puram',
       about: 'Four hundred poems of the outer world: kings and patrons, war and its cost, giving, grief and conduct. The colophon gives each poem its tiṇai and its theme (tuṟai).' },
   };
@@ -22,11 +28,14 @@
   // Credit as Project Madurai asks; the full header pages are on /sources.
   const CREDIT = {
     kuruntokai: 'Tamil text: Project Madurai etext of Kuṟuntokai (pm0110). Etext preparation: Dr. K. Kalyanasundaram, Lausanne, Switzerland. Proofreading: Ms. Sarala Sandirasegarane, Kanpur, India. © Project Madurai.',
+    narrinai: 'Tamil text: Project Madurai etext of Naṟṟiṇai (pm0296). Etext, notes and proofreading: N. D. LogaSundaram and Ms. Selvanayagi, Chennai. Bare etext: Dr. K. Kalyanasundaram, Lausanne, Switzerland. © Project Madurai.',
+    ainkurunuru: 'Tamil text: Tamil Virtual Academy (tamilvu.org) digital library, Aiṅkuṟunūṟu.',
+    akananuru: 'Tamil text: Tamil Virtual Academy (tamilvu.org) digital library, Akanāṉūṟu.',
     purananuru: 'Tamil text: Project Madurai etext of Puṟanāṉūṟu (pm0057). Etext preparation: staff and students of K.A.P. Viswanatham Higher Secondary School, Tiruchirappalli. Web version: Dr. K. Kalyanasundaram. © Project Madurai.',
   };
   const credit = (slug, p) => (p && p.source)
     ? '<p class="pm-credit">' + Th.esc(p.source.note) + ' <a href="/sources#' + p.source.code + '">Full credits</a></p>'
-    : '<p class="pm-credit">' + CREDIT[slug] + ' <a href="/sources#' + (slug === 'kuruntokai' ? 'pm0110' : 'pm0057') + '">Full credits</a></p>';
+    : '<p class="pm-credit">' + CREDIT[slug] + ' <a href="/sources#' + ({ kuruntokai: 'pm0110', purananuru: 'pm0057', narrinai: 'pm0296', ainkurunuru: 'tvu', akananuru: 'tvu' })[slug] + '">Full credits</a></p>';
   const esc = (s) => Th.esc(s == null ? '' : String(s));
 
   function chip(id, taName) {
@@ -120,7 +129,7 @@
         last = cur;
         const g = cur >= 0 && p.sync ? p.sync[cur] : null;
         if (g && g.length) now.innerHTML = g.map((x) => '<span class="nw"><b lang="ta">' + esc(x[0]) + '</b> ' + esc(x[1] || '') + '</span>').join('');
-      }, '/audio/' + slug + '/');
+      }, Th.AUDIO + slug + '/');
     }
   }
 
@@ -141,7 +150,7 @@
       '<ul class="checks">' + s.checks.map((c) => '<li><span aria-hidden="true">' + (c.ok ? '✓' : '·') + '</span> <b>' + esc(c.name) + ':</b> ' + esc(c.detail) + '</li>').join('') + '</ul>' +
       '<div style="display:flex;flex-direction:column;gap:8px;margin-top:10px">' + s.lines.map((ln, i) => '<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:baseline"><span class="small muted" style="width:52px">Line ' + (i + 1) + '</span>' +
         ln.map((f) => '<span class="foot"><span lang="ta">' + esc(f.text) + '</span><span class="small muted">' + esc(f.foot) + '</span></span>').join('') + '</div>').join('') + '</div>' +
-      (p.text === 'purananuru' ? '<p class="small muted" style="margin-top:12px">This text is printed word by word, so the division into feet is the scanner\'s best fit.</p>' : '');
+      (p.text !== 'kuruntokai' ? '<p class="small muted" style="margin-top:12px">This text is printed word by word, so the division into feet is the scanner\'s best fit.</p>' : '');
   }
 
   const modern = (p) => (p.ai && p.ai.modern ? '<p lang="ta" style="font-family:var(--ta-ui);font-size:19px;line-height:1.7">' + esc(p.ai.modern) + '</p><p class="small muted">AI rendering in today\'s Tamil</p>'
@@ -154,6 +163,7 @@
     if (c.speaker_ta) rows.push(['Who speaks', (c.speaker_en ? esc(c.speaker_en[0].toUpperCase() + c.speaker_en.slice(1)) + '<br>' : '') + '<span lang="ta" class="small">' + esc(c.speaker_ta) + '</span>']);
     if (c.turai_ta) rows.push(['Theme (tuṟai)', '<span lang="ta">' + esc(c.turai_ta) + '</span>']);
     if (c.addressed_ta) rows.push(['Addressed to', '<span lang="ta">' + esc(c.addressed_ta) + '</span>']);
+    if (c.decad) rows.push(['Group of ten', '<span lang="ta">' + esc(c.decad) + '</span>']);
     if (c.poet_ta) rows.push(['Poet', esc(c.poet_tr) + '<br><span lang="ta" class="small">' + esc(c.poet_ta) + '</span>']);
     return '<section class="card tinai-card"' + (t ? ' style="border-top:6px solid ' + t.color + '"' : '') + '>' +
       '<p class="eyebrow">Tiṇai</p><p lang="ta" style="font-size:28px;font-weight:700;' + (t ? 'color:' + t.color : '') + '">' + esc(c.tinai_ta || '—') + '</p>' +

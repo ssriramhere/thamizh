@@ -1,0 +1,202 @@
+{
+ "lines": [
+  {
+   "words": [
+    {
+     "surface": "அவரோ",
+     "parts": [
+      {
+       "text": "அவர்",
+       "lemma": "அவர்",
+       "gloss": "he (respectful)"
+      },
+      {
+       "text": "ஓ",
+       "lemma": "ஓ",
+       "gloss": "clitic of lament/emphasis"
+      }
+     ],
+     "gloss": "he indeed"
+    },
+    {
+     "surface": "வாரார்",
+     "parts": [
+      {
+       "text": "வாரார்",
+       "lemma": "வரு",
+       "gloss": "does not come (he)"
+      }
+     ],
+     "gloss": "has not returned"
+    },
+    {
+     "surface": "தான்",
+     "parts": [
+      {
+       "text": "தான்",
+       "lemma": "தான்",
+       "gloss": "itself"
+      }
+     ],
+     "gloss": "itself"
+    },
+    {
+     "surface": "வந்தன்றே",
+     "parts": [
+      {
+       "text": "வந்து",
+       "lemma": "வரு",
+       "gloss": "having come"
+      },
+      {
+       "text": "அன்று",
+       "lemma": "அன்று",
+       "gloss": "it (neuter singular past suffix)"
+      },
+      {
+       "text": "ஏ",
+       "lemma": "ஏ",
+       "gloss": "clitic of emphasis"
+      }
+     ],
+     "gloss": "has indeed arrived"
+    }
+   ]
+  },
+  {
+   "words": [
+    {
+     "surface": "வேம்பின்",
+     "parts": [
+      {
+       "text": "வேம்பு",
+       "lemma": "வேம்பு",
+       "gloss": "neem tree"
+      },
+      {
+       "text": "இன்",
+       "lemma": "இன்",
+       "gloss": "genitive/oblique suffix"
+      }
+     ],
+     "gloss": "of the neem tree"
+    },
+    {
+     "surface": "ஒண்",
+     "parts": [
+      {
+       "text": "ஒண்",
+       "lemma": "ஒண்",
+       "gloss": "bright"
+      }
+     ],
+     "gloss": "bright",
+     "split_unverified": true
+    },
+    {
+     "surface": "பூ",
+     "parts": [
+      {
+       "text": "பூ",
+       "lemma": "பூ",
+       "gloss": "flower"
+      }
+     ],
+     "gloss": "flower"
+    },
+    {
+     "surface": "உறைப்ப",
+     "parts": [
+      {
+       "text": "உறைப்ப",
+       "lemma": "உறை",
+       "gloss": "to drip/fall"
+      }
+     ],
+     "gloss": "to fall"
+    }
+   ]
+  },
+  {
+   "words": [
+    {
+     "surface": "தேம்",
+     "parts": [
+      {
+       "text": "தேம்",
+       "lemma": "தேம்",
+       "gloss": "sweetness/honey"
+      }
+     ],
+     "gloss": "sweet"
+    },
+    {
+     "surface": "படு",
+     "parts": [
+      {
+       "text": "படு",
+       "lemma": "படு",
+       "gloss": "possessing/producing"
+      }
+     ],
+     "gloss": "possessing"
+    },
+    {
+     "surface": "கிளவி",
+     "parts": [
+      {
+       "text": "கிளவி",
+       "lemma": "கிளவி",
+       "gloss": "words/speech"
+      }
+     ],
+     "gloss": "words"
+    },
+    {
+     "surface": "அவர்",
+     "parts": [
+      {
+       "text": "அவர்",
+       "lemma": "avar",
+       "gloss": "he (respectful)"
+      }
+     ],
+     "gloss": "he"
+    },
+    {
+     "surface": "தெளிக்கும்",
+     "parts": [
+      {
+       "text": "தெளிக்கும்",
+       "lemma": "தெளி",
+       "gloss": "making clear/reassuring"
+      }
+     ],
+     "gloss": "reassuring"
+    },
+    {
+     "surface": "பொழுதே",
+     "parts": [
+      {
+       "text": "பொழுது",
+       "lemma": "பொழுது",
+       "gloss": "time/season"
+      },
+      {
+       "text": "ஏ",
+       "lemma": "ஏ",
+       "gloss": "clitic of emphasis"
+      }
+     ],
+     "gloss": "the very season"
+    }
+   ]
+  }
+ ],
+ "literal": "He indeed has not returned, but itself has arrived / as the bright flowers of the neem tree fall / the very season he reassured me of with sweet words.",
+ "translation": "He indeed has not returned, but the season itself has arrived—when the bright flowers of the neem tree fall—the very time he promised me with sweet words.",
+ "modern": "அவர் இன்னும் வரவில்லை, ஆனால் வேப்ப மரத்தின் பிரகாசமான பூக்கள் உதிரும் அந்தப் பருவம் வந்துவிட்டது. இனிமையான வார்த்தைகளால் அவர் எனக்கு உறுதியளித்த காலம் இதுவே.",
+ "explanation": "This poem is spoken by the heroine to her companion when the season designated by the hero for his return arrives, but he is still absent. The setting belongs to the Pālai (separation) landscape, where the onset of the hot season is marked by the shedding of neem flowers. The hero had departed on a journey, comforting her with sweet, reassuring words and promising to return by this specific time. Now, as the bright neem flowers begin to fall, the season has faithfully kept its word and arrived, yet the hero has not. The contrast between the timely arrival of nature's season and the untimely delay of the lover heightens her grief. Key words include 'vārār' (has not returned) and 'teḷikkum poḻutu' (the promised time of reassurance).",
+ "model": "gemini-3.5-flash",
+ "generated": "2026-11-29"
+}

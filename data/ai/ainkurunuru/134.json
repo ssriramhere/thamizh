@@ -1,0 +1,197 @@
+{
+ "lines": [
+  {
+   "words": [
+    {
+     "surface": "காண்மதி",
+     "parts": [
+      {
+       "text": "காண்",
+       "lemma": "காண்",
+       "gloss": "see"
+      },
+      {
+       "text": "மதி",
+       "lemma": "மதி",
+       "gloss": "particle of imperative address"
+      }
+     ],
+     "gloss": "look!"
+    },
+    {
+     "surface": "பாண",
+     "parts": [
+      {
+       "text": "பாண",
+       "lemma": "பாணன்",
+       "gloss": "O bard"
+      }
+     ],
+     "gloss": "O bard!"
+    },
+    {
+     "surface": "இரும்",
+     "parts": [
+      {
+       "text": "இரும்",
+       "lemma": "இரும்",
+       "gloss": "dark/large"
+      }
+     ],
+     "gloss": "dark"
+    },
+    {
+     "surface": "கழி",
+     "parts": [
+      {
+       "text": "கழி",
+       "lemma": "கழி",
+       "gloss": "backwater"
+      }
+     ],
+     "gloss": "backwater"
+    },
+    {
+     "surface": "…",
+     "parts": [
+      {
+       "text": "…",
+       "lemma": "…",
+       "gloss": "…"
+      }
+     ],
+     "gloss": "…"
+    }
+   ]
+  },
+  {
+   "words": [
+    {
+     "surface": "பாய்பரி",
+     "parts": [
+      {
+       "text": "பாய்",
+       "lemma": "பாய்தல்",
+       "gloss": "leap/gallop"
+      },
+      {
+       "text": "பரி",
+       "lemma": "பரி",
+       "gloss": "horse"
+      }
+     ],
+     "gloss": "galloping horse"
+    },
+    {
+     "surface": "நெடும்",
+     "parts": [
+      {
+       "text": "நெடும்",
+       "lemma": "நெடுமை",
+       "gloss": "tall/long"
+      }
+     ],
+     "gloss": "tall"
+    },
+    {
+     "surface": "தேர்",
+     "parts": [
+      {
+       "text": "தேர்",
+       "lemma": "தேர்",
+       "gloss": "chariot"
+      }
+     ],
+     "gloss": "chariot"
+    },
+    {
+     "surface": "கொண்கனொடு",
+     "parts": [
+      {
+       "text": "கொண்கன்",
+       "lemma": "கொண்கன்",
+       "gloss": "lord of maritime tract"
+      },
+      {
+       "text": "ஒடு",
+       "lemma": "ஒடு",
+       "gloss": "with"
+      }
+     ],
+     "gloss": "with the lord of the maritime tract"
+    }
+   ]
+  },
+  {
+   "words": [
+    {
+     "surface": "தான்",
+     "parts": [
+      {
+       "text": "தான்",
+       "lemma": "தான்",
+       "gloss": "indeed/itself"
+      }
+     ],
+     "gloss": "indeed"
+    },
+    {
+     "surface": "வந்தன்று",
+     "parts": [
+      {
+       "text": "வந்தன்று",
+       "lemma": "வந்தன்று",
+       "gloss": "has returned"
+      }
+     ],
+     "gloss": "has returned",
+     "split_unverified": true
+    },
+    {
+     "surface": "என்",
+     "parts": [
+      {
+       "text": "என்",
+       "lemma": "என்",
+       "gloss": "my"
+      }
+     ],
+     "gloss": "my"
+    },
+    {
+     "surface": "மாமை",
+     "parts": [
+      {
+       "text": "மாமை",
+       "lemma": "மாமை",
+       "gloss": "dark/mango-sprout complexion"
+      }
+     ],
+     "gloss": "dark-complexioned"
+    },
+    {
+     "surface": "கவினே",
+     "parts": [
+      {
+       "text": "கவின்",
+       "lemma": "கவின்",
+       "gloss": "beauty"
+      },
+      {
+       "text": "ஏ",
+       "lemma": "ஏ",
+       "gloss": "emphasis"
+      }
+     ],
+     "gloss": "beauty indeed"
+    }
+   ]
+  }
+ ],
+ "literal": "Look, O bard, at the dark backwater ... / with the lord of the tall chariot drawn by galloping horses, / indeed has returned my dark-complexioned beauty!",
+ "translation": "Look, O bard! Along with the lord of the maritime tract, who drives a tall chariot drawn by galloping horses past the dark backwaters, my dark, beautiful complexion has returned!",
+ "modern": "பாணனே, பார்! பாய்கின்ற குதிரைகளைக் கொண்ட நெடிய தேரையுடைய நெய்தல் நிலத் தலைவனுடன், கரிய கழிகளைக் கடந்து, என்னுடைய மாமை நிறத்து அழகு மீண்டும் வந்துவிட்டது.",
+ "explanation": "This poem is set in the Neytal (maritime) landscape, where the theme of waiting and the return of the hero is central. The speaker is the heroine, addressing the bard (pāṇan) who had previously avoided her or looked down upon her when her beauty faded due to the pain of separation. Now that the hero has returned in his tall chariot, her distress has vanished, and her natural, beautiful dark complexion (māmai) has instantly returned. She proudly tells the bard to witness this transformation, showing that her beauty is entirely dependent on her lover's presence. The mention of the 'dark backwaters' and the 'galloping horses' vividly evokes the coastal landscape of Neytal, symbolizing the swiftness of the hero's return that restored her life and beauty.",
+ "model": "gemini-3.5-flash",
+ "generated": "2026-11-29"
+}

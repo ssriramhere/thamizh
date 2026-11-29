@@ -1,0 +1,214 @@
+{
+ "lines": [
+  {
+   "words": [
+    {
+     "surface": "நன்றே",
+     "parts": [
+      {
+       "text": "நன்று",
+       "lemma": "நன்று",
+       "gloss": "good-it"
+      },
+      {
+       "text": "ஏ",
+       "lemma": "ஏ",
+       "gloss": "indeed"
+      }
+     ],
+     "gloss": "it is good indeed"
+    },
+    {
+     "surface": "காதலர்",
+     "parts": [
+      {
+       "text": "காதல்",
+       "lemma": "காதல்",
+       "gloss": "love"
+      },
+      {
+       "text": "அர்",
+       "lemma": "அர்",
+       "gloss": "he (honorific)"
+      }
+     ],
+     "gloss": "the lover"
+    },
+    {
+     "surface": "சென்ற",
+     "parts": [
+      {
+       "text": "சென்ற",
+       "lemma": "சென்ற",
+       "gloss": "which was traversed"
+      }
+     ],
+     "gloss": "which was traversed",
+     "split_unverified": true
+    },
+    {
+     "surface": "ஆறே",
+     "parts": [
+      {
+       "text": "ஆறு",
+       "lemma": "ஆறு",
+       "gloss": "path"
+      },
+      {
+       "text": "ஏ",
+       "lemma": "ஏ",
+       "gloss": "indeed"
+      }
+     ],
+     "gloss": "the path indeed"
+    }
+   ]
+  },
+  {
+   "words": [
+    {
+     "surface": "அணி",
+     "parts": [
+      {
+       "text": "அணி",
+       "lemma": "அணி",
+       "gloss": "beauty"
+      }
+     ],
+     "gloss": "beautiful"
+    },
+    {
+     "surface": "நிற",
+     "parts": [
+      {
+       "text": "நிற",
+       "lemma": "நிற",
+       "gloss": "colored"
+      }
+     ],
+     "gloss": "colored",
+     "split_unverified": true
+    },
+    {
+     "surface": "இரும்",
+     "parts": [
+      {
+       "text": "இரும்",
+       "lemma": "இரும்",
+       "gloss": "dark"
+      }
+     ],
+     "gloss": "dark"
+    },
+    {
+     "surface": "பொறை",
+     "parts": [
+      {
+       "text": "பொறை",
+       "lemma": "பொறை",
+       "gloss": "hill"
+      }
+     ],
+     "gloss": "hill"
+    },
+    {
+     "surface": "மீமிசை",
+     "parts": [
+      {
+       "text": "மீ",
+       "lemma": "மீ",
+       "gloss": "upon"
+      },
+      {
+       "text": "மிசை",
+       "lemma": "மிசை",
+       "gloss": "top"
+      }
+     ],
+     "gloss": "on the very top"
+    }
+   ]
+  },
+  {
+   "words": [
+    {
+     "surface": "மணி",
+     "parts": [
+      {
+       "text": "மணி",
+       "lemma": "மணி",
+       "gloss": "sapphire"
+      }
+     ],
+     "gloss": "sapphire-blue"
+    },
+    {
+     "surface": "நிற",
+     "parts": [
+      {
+       "text": "நிற",
+       "lemma": "நிற",
+       "gloss": "colored"
+      }
+     ],
+     "gloss": "colored",
+     "split_unverified": true
+    },
+    {
+     "surface": "உருவின",
+     "parts": [
+      {
+       "text": "உரு",
+       "lemma": "உரு",
+       "gloss": "form"
+      },
+      {
+       "text": "இன",
+       "lemma": "அன்",
+       "gloss": "having"
+      }
+     ],
+     "gloss": "having the form of"
+    },
+    {
+     "surface": "தோகையும்",
+     "parts": [
+      {
+       "text": "தோகை",
+       "lemma": "தோகை",
+       "gloss": "peacock"
+      },
+      {
+       "text": "உம்",
+       "lemma": "உம்",
+       "gloss": "also"
+      }
+     ],
+     "gloss": "peacocks too"
+    },
+    {
+     "surface": "உடைத்தே",
+     "parts": [
+      {
+       "text": "உடைத்து",
+       "lemma": "உடைத்து",
+       "gloss": "it possesses"
+      },
+      {
+       "text": "ஏ",
+       "lemma": "ஏ",
+       "gloss": "indeed"
+      }
+     ],
+     "gloss": "it possesses indeed"
+    }
+   ]
+  }
+ ],
+ "literal": "Good indeed is the path traversed by the lover! / Upon the beautiful, dark-colored hill, / it possesses peacocks with sapphire-colored forms too.",
+ "translation": "Good indeed is the path your lover has taken! For, high upon that beautiful, dark-hued hill, it also abounds with peacocks of sapphire-blue form.",
+ "modern": "காதலர் சென்ற வழி மிகவும் நல்லது. அழகிய நிறமுடைய கரிய மலையின் உச்சி மேலே, நீல மணி போன்ற நிறமும் வடிவமும் கொண்ட மயில்களையும் அது பெற்றுள்ளது.",
+ "explanation": "The companion speaks to the heroine to comfort her when she is distressed about the difficulties of the path her lover has taken. The heroine fears that the journey through the dry forest is too harsh, but the companion reassures her that the summer heat has passed and the rainy season has begun. She describes the path not as a barren wasteland, but as a beautiful, dark hill where sapphire-colored peacocks dance. This imagery belongs to the mullai (forest) landscape, where the arrival of rains brings life, beauty, and the promise of the lover's return. The key words are 'நன்றே' (good indeed) and 'தோகையும் உடைத்தே' (possesses peacocks too), which transform the heroine's fear of a harsh journey into a vision of a lush, welcoming landscape.",
+ "model": "gemini-3.5-flash",
+ "generated": "2026-11-29"
+}

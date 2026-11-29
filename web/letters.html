@@ -111,7 +111,7 @@
   let lastBtn = null;
   const say = (file, btn) => {
     if (lastBtn) lastBtn.classList.remove('playing');
-    player.src = '/audio/letters/' + file + '-' + ThListen.voice() + '.mp3';
+    player.src = Th.AUDIO + 'letters/' + file + '-' + ThListen.voice() + '.mp3';
     player.play();
     if (btn) { btn.classList.add('playing'); lastBtn = btn; player.onended = () => btn.classList.remove('playing'); }
   };
