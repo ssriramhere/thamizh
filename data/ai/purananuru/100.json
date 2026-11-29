@@ -7,72 +7,64 @@
      "parts": [
       {
        "text": "கை",
-       "lemma": "கை",
+       "lemma": "kai",
        "gloss": "hand"
       },
       {
        "text": "அது",
-       "lemma": "அது",
-       "gloss": "it/of"
+       "lemma": "atu",
+       "gloss": "it/locative suffix"
       }
      ],
-     "gloss": "that of the hand"
+     "gloss": "in his hand"
     },
     {
      "surface": "வேலே",
      "parts": [
       {
        "text": "வேல்",
-       "lemma": "வேல்",
+       "lemma": "vēl",
        "gloss": "spear"
       },
       {
        "text": "ஏ",
-       "lemma": "ஏ",
+       "lemma": "ē",
        "gloss": "emphasis"
       }
      ],
-     "gloss": "the spear indeed"
+     "gloss": "is the spear indeed"
     },
     {
      "surface": "காலன",
      "parts": [
       {
        "text": "கால்",
-       "lemma": "கால்",
-       "gloss": "foot"
+       "lemma": "kāl",
+       "gloss": "leg/foot"
       },
       {
        "text": "அன",
-       "lemma": "அன",
-       "gloss": "those of"
+       "lemma": "aṉa",
+       "gloss": "they/pronominal suffix"
       }
      ],
-     "gloss": "those of the feet"
+     "gloss": "on his feet"
     },
     {
-     "surface": "பு",
+     "surface": "புனைகழல்",
      "parts": [
       {
-       "text": "பு",
-       "lemma": "பு",
-       "gloss": "adorned"
-      }
-     ],
-     "gloss": "adorned",
-     "split_unverified": true
-    },
-    {
-     "surface": "ழல்",
-     "parts": [
+       "text": "புனை",
+       "lemma": "puṉai",
+       "gloss": "adorn/decorate"
+      },
       {
-       "text": "ழல்",
-       "lemma": "ழல்",
-       "gloss": "heroic anklet"
+       "text": "கழல்",
+       "lemma": "kaḻal",
+       "gloss": "warrior anklet"
       }
      ],
-     "gloss": "heroic anklet",
-     "split_unverified": true
+     "gloss": "adorned warrior anklets"
     }
    ]
   },
@@ -83,32 +75,32 @@
      "parts": [
       {
        "text": "மெய்",
-       "lemma": "மெய்",
+       "lemma": "mey",
        "gloss": "body"
       },
       {
        "text": "அது",
-       "lemma": "அது",
-       "gloss": "it/of"
+       "lemma": "atu",
+       "gloss": "it/locative suffix"
       }
      ],
-     "gloss": "that of the body"
+     "gloss": "on his body"
     },
     {
      "surface": "வியரே",
      "parts": [
       {
        "text": "வியர்",
-       "lemma": "வியர்",
+       "lemma": "viyar",
        "gloss": "sweat"
       },
       {
        "text": "ஏ",
-       "lemma": "ஏ",
+       "lemma": "ē",
        "gloss": "emphasis"
       }
      ],
-     "gloss": "sweat indeed"
+     "gloss": "is sweat indeed"
     },
     {
      "surface": "மிடற்றது",
@@ -116,10 +108,10 @@
       {
        "text": "மிடற்றது",
        "lemma": "மிடற்றது",
-       "gloss": "that of the throat"
+       "gloss": "on his throat"
       }
      ],
-     "gloss": "that of the throat",
+     "gloss": "on his throat",
      "split_unverified": true
     },
     {
@@ -127,27 +119,135 @@
      "parts": [
       {
        "text": "பசுமை",
-       "lemma": "பசுமை",
-       "gloss": "fresh"
+       "lemma": "pacumai",
+       "gloss": "fresh/green"
       },
       {
        "text": "புண்",
-       "lemma": "புண்",
+       "lemma": "puṇ",
        "gloss": "wound"
       }
      ],
      "gloss": "fresh wound"
-    },
+    }
+   ]
+  },
+  {
+   "words": [
     {
-     "surface": "னக",
+     "surface": "வட்கர்",
      "parts": [
       {
-       "text": "னக",
-       "lemma": "னக",
-       "gloss": "as"
+       "text": "வட்கு",
+       "lemma": "vaṭku",
+       "gloss": "be ashamed/fear"
+      },
+      {
+       "text": "அர்",
+       "lemma": "ar",
+       "gloss": "they/those who"
       }
      ],
-     "gloss": "as",
+     "gloss": "those who retreated in fear"
+    },
+    {
+     "surface": "போகிய",
+     "parts": [
+      {
+       "text": "போ",
+       "lemma": "pō",
+       "gloss": "go"
+      },
+      {
+       "text": "கிய",
+       "lemma": "kiya",
+       "gloss": "past relative participle suffix"
+      }
+     ],
+     "gloss": "who went away"
+    },
+    {
+     "surface": "வளர்",
+     "parts": [
+      {
+       "text": "வளர்",
+       "lemma": "vaḻar",
+       "gloss": "grow"
+      }
+     ],
+     "gloss": "growing"
+    },
+    {
+     "surface": "இளம்",
+     "parts": [
+      {
+       "text": "இளம்",
+       "lemma": "இளம்",
+       "gloss": "young"
+      }
+     ],
+     "gloss": "young",
+     "split_unverified": true
+    },
+    {
+     "surface": "போந்தை",
+     "parts": [
+      {
+       "text": "போந்தை",
+       "lemma": "pōntai",
+       "gloss": "palmyra tree"
+      }
+     ],
+     "gloss": "palmyra"
+    }
+   ]
+  },
+  {
+   "words": [
+    {
+     "surface": "உச்சி",
+     "parts": [
+      {
+       "text": "உச்சி",
+       "lemma": "ucci",
+       "gloss": "crown of head"
+      }
+     ],
+     "gloss": "crown of head"
+    },
+    {
+     "surface": "கொண்ட",
+     "parts": [
+      {
+       "text": "கொண்ட",
+       "lemma": "கொண்ட",
+       "gloss": "having"
+      }
+     ],
+     "gloss": "having",
+     "split_unverified": true
+    },
+    {
+     "surface": "ஊசி",
+     "parts": [
+      {
+       "text": "ஊசி",
+       "lemma": "ūci",
+       "gloss": "sharp/needle-like"
+      }
+     ],
+     "gloss": "sharp"
+    },
+    {
+     "surface": "வெண்டோடு",
+     "parts": [
+      {
+       "text": "வெண்டோடு",
+       "lemma": "வெண்டோடு",
+       "gloss": "white leaf-buds"
+      }
+     ],
+     "gloss": "white leaf-buds",
      "split_unverified": true
     }
    ]
@@ -159,52 +259,62 @@
      "parts": [
       {
        "text": "வெட்சி",
-       "lemma": "வெட்சி",
+       "lemma": "veṭci",
        "gloss": "scarlet ixora flower"
       }
      ],
-     "gloss": "veṭci flower"
+     "gloss": "scarlet ixora"
     },
     {
-     "surface": "மாமலர்",
+     "surface": "மா",
      "parts": [
       {
        "text": "மா",
-       "lemma": "மா",
-       "gloss": "great"
-      },
+       "lemma": "mā",
+       "gloss": "great/dark"
+      }
+     ],
+     "gloss": "great"
+    },
+    {
+     "surface": "மலர்",
+     "parts": [
       {
        "text": "மலர்",
-       "lemma": "மலர்",
+       "lemma": "malar",
        "gloss": "flower"
       }
      ],
-     "gloss": "great flower"
+     "gloss": "flower"
     },
     {
-     "surface": "வேங்கையடு",
+     "surface": "வேங்கையொடு",
      "parts": [
       {
-       "text": "வேங்கையடு",
-       "lemma": "வேங்கையடு",
-       "gloss": "with vēṅkai flower"
-      }
-     ],
-     "gloss": "with vēṅkai flower",
-     "split_unverified": true
-    },
-    {
-     "surface": "விரைஇச்",
-     "parts": [
-      {
-       "text": "விரைஇ",
-       "lemma": "விரைஇ",
-       "gloss": "having mixed"
+       "text": "வேங்கை",
+       "lemma": "vēṅkai",
+       "gloss": "kino tree/flower"
       },
       {
-       "text": "ச்",
-       "lemma": "ச்",
-       "gloss": "sandhi consonant"
+       "text": "ஒடு",
+       "lemma": "oṭu",
+       "gloss": "with"
+      }
+     ],
+     "gloss": "with kino flowers"
+    },
+    {
+     "surface": "விரைஇ",
+     "parts": [
+      {
+       "text": "விரை",
+       "lemma": "virai",
+       "gloss": "mix/hasten"
+      },
+      {
+       "text": "இ",
+       "lemma": "i",
+       "gloss": "verbal participle suffix (aḻapeṭai)"
       }
      ],
      "gloss": "having mixed"
@@ -218,8 +328,8 @@
      "parts": [
       {
        "text": "சுரி",
-       "lemma": "சுரி",
-       "gloss": "curly"
+       "lemma": "curi",
+       "gloss": "curl/curly"
       }
      ],
      "gloss": "curly"
@@ -241,38 +351,43 @@
      "parts": [
       {
        "text": "பித்தை",
-       "lemma": "பித்தை",
-       "gloss": "hair"
+       "lemma": "pittai",
+       "gloss": "tuft of hair"
       }
      ],
-     "gloss": "tuft of hair"
+     "gloss": "hair"
     },
     {
-     "surface": "பொலியச்",
+     "surface": "பொலிய",
      "parts": [
       {
-       "text": "பொலிய",
-       "lemma": "பொலிய",
-       "gloss": "to shine"
+       "text": "பொலி",
+       "lemma": "poli",
+       "gloss": "shine/flourish"
       },
       {
-       "text": "ச்",
-       "lemma": "ச்",
-       "gloss": "sandhi consonant"
+       "text": "அ",
+       "lemma": "a",
+       "gloss": "infinitive suffix"
       }
      ],
-     "gloss": "to shine"
+     "gloss": "to shine beautifully"
     },
     {
      "surface": "சூடி",
      "parts": [
       {
-       "text": "சூடி",
-       "lemma": "சூடி",
-       "gloss": "having worn"
+       "text": "சூடு",
+       "lemma": "cūṭu",
+       "gloss": "wear/adorn"
+      },
+      {
+       "text": "இ",
+       "lemma": "i",
+       "gloss": "verbal participle suffix"
       }
      ],
-     "gloss": "having worn"
+     "gloss": "wearing"
     }
    ]
   },
@@ -283,8 +398,8 @@
      "parts": [
       {
        "text": "வரி",
-       "lemma": "வரி",
-       "gloss": "striped"
+       "lemma": "vari",
+       "gloss": "stripe/lines"
       }
      ],
      "gloss": "striped"
@@ -294,42 +409,68 @@
      "parts": [
       {
        "text": "வயம்",
-       "lemma": "வயம்",
-       "gloss": "strength"
+       "lemma": "vayam",
+       "gloss": "strength/tiger"
       }
      ],
-     "gloss": "strong tiger"
+     "gloss": "tiger"
     },
     {
      "surface": "பொருத",
      "parts": [
       {
-       "text": "பொருத",
-       "lemma": "பொருத",
-       "gloss": "that fought"
+       "text": "பொரு",
+       "lemma": "poru",
+       "gloss": "fight"
+      },
+      {
+       "text": "த்",
+       "lemma": "t",
+       "gloss": "past tense marker"
+      },
+      {
+       "text": "அ",
+       "lemma": "a",
+       "gloss": "adjectival participle suffix"
       }
      ],
      "gloss": "that fought"
     },
     {
-     "surface": "வயக்களிறு",
+     "surface": "வய",
      "parts": [
       {
-       "text": "வயக்களிறு",
-       "lemma": "வயக்களிறு",
-       "gloss": "strong male elephant"
+       "text": "வய",
+       "lemma": "வய",
+       "gloss": "strong"
       }
      ],
-     "gloss": "strong male elephant",
+     "gloss": "strong",
      "split_unverified": true
+    },
+    {
+     "surface": "களிறு",
+     "parts": [
+      {
+       "text": "களிறு",
+       "lemma": "kaḷiṟu",
+       "gloss": "male elephant"
+      }
+     ],
+     "gloss": "male elephant"
     },
     {
      "surface": "போல",
      "parts": [
       {
-       "text": "போல",
-       "lemma": "போல",
-       "gloss": "like"
+       "text": "போல்",
+       "lemma": "pōl",
+       "gloss": "resemble"
+      },
+      {
+       "text": "அ",
+       "lemma": "a",
+       "gloss": "infinitive suffix"
       }
      ],
      "gloss": "like"
@@ -343,8 +484,8 @@
      "parts": [
       {
        "text": "இன்னும்",
-       "lemma": "இன்னும்",
-       "gloss": "still"
+       "lemma": "iṉṉum",
+       "gloss": "still/yet"
       }
      ],
      "gloss": "still"
@@ -353,9 +494,14 @@
      "surface": "மாறாது",
      "parts": [
       {
-       "text": "மாறாது",
-       "lemma": "மாறாது",
-       "gloss": "does not subside"
+       "text": "மாறு",
+       "lemma": "māṟu",
+       "gloss": "change/subside"
+      },
+      {
+       "text": "ஆது",
+       "lemma": "ātu",
+       "gloss": "without/not"
       }
      ],
      "gloss": "does not subside"
@@ -365,27 +511,27 @@
      "parts": [
       {
        "text": "சினன்",
-       "lemma": "சினம்",
+       "lemma": "ciṉaṉ",
        "gloss": "anger"
       },
       {
        "text": "ஏ",
-       "lemma": "ஏ",
+       "lemma": "ē",
        "gloss": "emphasis"
       }
      ],
-     "gloss": "anger indeed"
+     "gloss": "his anger indeed"
     },
     {
      "surface": "அன்னோ",
      "parts": [
       {
        "text": "அன்னோ",
-       "lemma": "அன்னோ",
-       "gloss": "alas"
+       "lemma": "aṉṉō",
+       "gloss": "alas/expression of wonder"
       }
      ],
-     "gloss": "alas"
+     "gloss": "alas!"
     }
    ]
   },
@@ -400,52 +546,61 @@
        "gloss": "they survived"
       }
      ],
-     "gloss": "they survived"
+     "gloss": "they survived",
+     "split_unverified": true
     },
     {
      "surface": "அல்லர்",
      "parts": [
       {
-       "text": "அல்லர்",
-       "lemma": "அல்லர்",
-       "gloss": "they are not"
+       "text": "அல்",
+       "lemma": "al",
+       "gloss": "not"
+      },
+      {
+       "text": "அர்",
+       "lemma": "ar",
+       "gloss": "third person plural suffix"
       }
      ],
-     "gloss": "they are not"
+     "gloss": "not"
     },
     {
-     "surface": "இவண்",
+     "surface": "இவன்",
      "parts": [
       {
-       "text": "இவண்",
-       "lemma": "இவண்",
-       "gloss": "here"
+       "text": "இவன்",
+       "lemma": "ivaṉ",
+       "gloss": "this man"
       }
      ],
-     "gloss": "here"
+     "gloss": "him"
     },
     {
-     "surface": "உடற்றி",
+     "surface": "உடற்றியோரே",
      "parts": [
       {
-       "text": "உடற்றி",
-       "lemma": "உடற்றி",
-       "gloss": "having provoked"
-      }
-     ],
-     "gloss": "having provoked"
-    },
-    {
-     "surface": "யோரே",
-     "parts": [
+       "text": "உடற்று",
+       "lemma": "uṭaṟṟu",
+       "gloss": "anger/provoke"
+      },
       {
-       "text": "யோரே",
-       "lemma": "யோரே",
+       "text": "இ",
+       "lemma": "i",
+       "gloss": "past tense marker"
+      },
+      {
+       "text": "ஓர்",
+       "lemma": "ōr",
        "gloss": "those who"
+      },
+      {
+       "text": "ஏ",
+       "lemma": "ē",
+       "gloss": "emphasis"
       }
      ],
-     "gloss": "those who",
-     "split_unverified": true
+     "gloss": "those who provoked indeed"
     }
    ]
   },
@@ -455,9 +610,14 @@
      "surface": "செறுவர்",
      "parts": [
       {
-       "text": "செறுவர்",
-       "lemma": "செறுவர்",
-       "gloss": "enemies"
+       "text": "செறு",
+       "lemma": "ceṟu",
+       "gloss": "fight/hate"
+      },
+      {
+       "text": "அர்",
+       "lemma": "ar",
+       "gloss": "enemies/foes"
       }
      ],
      "gloss": "enemies"
@@ -466,34 +626,34 @@
      "surface": "நோக்கிய",
      "parts": [
       {
-       "text": "நோக்கிய",
-       "lemma": "நோக்கிய",
-       "gloss": "that looked at"
+       "text": "நோக்கு",
+       "lemma": "nōkku",
+       "gloss": "look at"
+      },
+      {
+       "text": "இ",
+       "lemma": "i",
+       "gloss": "past tense marker"
+      },
+      {
+       "text": "அ",
+       "lemma": "a",
+       "gloss": "adjectival participle suffix"
       }
      ],
      "gloss": "that looked at"
     },
     {
-     "surface": "கண்",
+     "surface": "கண்டன்",
      "parts": [
       {
-       "text": "கண்",
-       "lemma": "கண்",
-       "gloss": "eye"
+       "text": "கண்டன்",
+       "lemma": "கண்டன்",
+       "gloss": "he who has a gaze"
       }
      ],
-     "gloss": "eye"
-    },
-    {
-     "surface": "தன்",
-     "parts": [
-      {
-       "text": "தன்",
-       "lemma": "தன்",
-       "gloss": "his"
-      }
-     ],
-     "gloss": "his"
+     "gloss": "he who has a gaze",
+     "split_unverified": true
     }
    ]
   },
@@ -504,67 +664,77 @@
      "parts": [
       {
        "text": "சிறுவன்",
-       "lemma": "சிறுவன்",
-       "gloss": "little son"
+       "lemma": "ciṟuvaṉ",
+       "gloss": "little boy/son"
       },
       {
        "text": "ஐ",
-       "lemma": "ஐ",
-       "gloss": "accusative suffix"
+       "lemma": "ai",
+       "gloss": "accusative case marker"
       }
      ],
-     "gloss": "little son"
+     "gloss": "his little son"
     },
     {
-     "surface": "நோக்கியுஞ்",
+     "surface": "நோக்கியும்",
      "parts": [
       {
-       "text": "நோக்கியும்",
-       "lemma": "நோக்கு",
-       "gloss": "even having looked at"
+       "text": "நோக்கு",
+       "lemma": "nōkku",
+       "gloss": "look at"
       },
       {
-       "text": "ஞ்",
-       "lemma": "ஞ்",
-       "gloss": "sandhi consonant"
+       "text": "இ",
+       "lemma": "i",
+       "gloss": "past tense marker"
+      },
+      {
+       "text": "உம்",
+       "lemma": "um",
+       "gloss": "even/also"
       }
      ],
-     "gloss": "even having looked at"
+     "gloss": "even looking at"
     },
     {
      "surface": "சிவப்பு",
      "parts": [
       {
        "text": "சிவப்பு",
-       "lemma": "சிவப்பு",
-       "gloss": "redness"
+       "lemma": "civappu",
+       "gloss": "redness/anger"
       }
      ],
-     "gloss": "redness"
+     "gloss": "redness of anger"
     },
     {
      "surface": "ஆனாவே",
      "parts": [
       {
-       "text": "ஆனா",
-       "lemma": "ஆனா",
-       "gloss": "does not end"
+       "text": "ஆனு",
+       "lemma": "āṉu",
+       "gloss": "cease/subside"
+      },
+      {
+       "text": "ஆ",
+       "lemma": "ā",
+       "gloss": "negative suffix"
       },
       {
        "text": "ஏ",
-       "lemma": "ஏ",
+       "lemma": "ē",
        "gloss": "emphasis"
       }
      ],
-     "gloss": "does not end"
+     "gloss": "does not cease indeed"
     }
    ]
   }
  ],
- "literal": "In his hand is the spear, on his feet are the adorned heroic anklets / on his body is sweat, on his throat is a fresh wound / having mixed the great flowers of veṭci and vēṅkai / and worn them beautifully on his curly dark hair / like a strong male elephant that fought a striped tiger / his anger has still not subsided, alas! / They did not survive, those who provoked him here / His eyes that glared at the enemies / even when looking at his own little son, their redness does not fade!",
- "translation": "In his hand is the spear, on his feet are the adorned heroic anklets. His body is covered in sweat, and on his throat is a fresh wound. Having mixed the great flowers of veṭci and vēṅkai, he wears them beautifully on his curly dark hair. Like a strong male elephant that has fought a striped tiger, his anger has still not subsided, alas! Those who provoked him here have not survived. His eyes, which glared at his enemies, still do not lose their redness even when he looks at his own little son!",
- "modern": "அவனுடைய கையில் வேல் இருக்கிறது; கால்களில் அணிந்த வீரக்கழல் இருக்கிறது. உடம்பில் வியர்வை வழிகிறது; கழுத்தில் புதிய காயம் இருக்கிறது. வெட்சி மலர்களையும் பெரிய வேங்கை மலர்களையும் கலந்து, தன் சுருண்ட கரிய தலைமுடியில் அழகாகச் சூடியிருக்கிறான். வரிகளையுடைய புலியோடு போரிட்ட வலிமையான ஆண் யானையைப் போல, அவனுடைய சினம் இன்னும் தணியவில்லை, அந்தோ! அவனிடம் இங்குப் பகைமை பாராட்டியவர்கள் உயிர் பிழைக்கவில்லை. பகைவர்களைக் கோபத்துடன் நோக்கிய அவனுடைய கண்கள், தன் சிறு மகனைப் பார்க்கும்போதும் இன்னும் சிவப்புக் குறையாமல் இருக்கின்றனவே!",
- "explanation": "This poem is composed by the famous poet Avvaiyar in praise of the chieftain Adhiyaman Neduman Anchi, belonging to the Puram theme of Vagai (victory). The poet describes the fierce warrior-king returning from the battlefield, still filled with intense battle-rage. He is adorned with mixed veṭci and vēṅkai flowers on his dark curly hair, and bears a fresh wound on his throat, resembling a victorious war elephant that has just fought a tiger. The poet marvels at how his eyes, which glared red with fury at his enemies, still retain their terrifying redness even when he looks tenderly at his own little son. Key words like 'சினனே' (anger) and 'சிவப்பு ஆனாவே' (redness does not fade) highlight the enduring intensity of his martial spirit.",
+ "literal": "In his hand is the spear, on his feet are the adorned warrior anklets / On his body is sweat, on his throat is a fresh wound / Those who retreated in fear, young growing palmyra / on the crown of their heads, sharp white leaf-buds / with scarlet ixora flowers and kino flowers mixed / on his curly dark hair beautifully wearing / like a strong male elephant that fought a striped tiger / still does not subside his anger, alas! / They did not survive, those who provoked him / He who has a gaze that looked at his enemies / even when looking at his little son, his redness of anger does not cease!",
+ "translation": "In his hand is the spear, on his feet are the crafted warrior anklets. His body is covered in sweat, and on his neck is a fresh wound. Wearing beautifully on his curly dark hair the sharp white leaf-buds of the young growing palmyra of the enemies who fled in fear, mixed with scarlet ixora and golden kino flowers, he resembles a mighty male elephant that has fought a striped tiger. Alas, his anger has still not subsided! Those who provoked him did not survive. He who looked at his enemies with a fierce gaze, even when looking at his little son, his angry red eyes do not soften!",
+ "modern": "அதியமானின் கையில் வேல் இருக்கிறது; கால்களில் வீரக்கழல் அணிந்திருக்கிறான். அவனது உடம்பில் வியர்வை வழிகிறது; கழுத்தில் புதிய காயம் காணப்படுகிறது. அஞ்சி ஓடிய பகைவர்களின் இளமையான பனைமரத்தின் கூர்மையான வெண்மையான குருத்தோலைகளை, வெட்சி மலர்களுடனும் வேங்கை மலர்களுடனும் கலந்து, தன் சுருண்ட கரிய கூந்தலில் அழகாகச் சூடியிருக்கிறான். வரிகளையுடைய புலியோடு போரிட்ட வலிமையான ஆண் யானையைப் போல, அவனது சினம் இன்னும் தணியவில்லை, அந்தோ! அவனோடு போரிட்டு அவனைச் சினமூட்டிய பகைவர்கள் யாரும் உயிர் பிழைக்கவில்லை. பகைவர்களைக் கோபத்தோடு நோக்கிய அவனது கண்கள், தன் சிறு மகனைப் பார்க்கும் போதும் இன்னும் சிவந்த நிலையிலேயே இருக்கின்றன; அவனது கோபம் இன்னும் தணியவில்லை!",
+ "explanation": "The poet Avvaiyār is praising the heroic king Atiyamāṉ Neṭumāṉ Añci after a fierce battle. She describes Atiyamāṉ's appearance fresh from the battlefield—sweaty, wounded, and still burning with rage. He wears a wreath made of the palmyra leaves of his defeated enemies (the Cēras, whose emblem is the palmyra), mixed with victory flowers like ixora (veṭci) and kino (vēṅkai). The comparison to a battle-scarred elephant that has just fought a tiger highlights his raw power and unstoppable fury. The key words are 'சினனே' (anger), 'சிவப்பானாவே' (does not cease to be red), and 'உடற்றியோரே' (those who provoked him), which emphasize that his battle-fury is so intense that it does not immediately cool down even when he looks at his own child.",
  "model": "gemini-3.5-flash",
- "generated": "2026-11-26"
+ "generated": "2026-11-29"
 }
