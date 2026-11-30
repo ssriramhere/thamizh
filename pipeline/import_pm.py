@@ -291,7 +291,8 @@ PATT_KINGS = {"இமையவரம்பன் நெடுஞ்சேரல�
 
 def _ri(t: str) -> str:
     return (t.replace("஡஢", "ரி").replace("ோ஢", "ேரி").replace("ொ஢", "ெரி")
-             .replace("ா஢", "ரி").replace("஡ண", "ரீ"))
+             .replace("ா஢", "ரி").replace("஡ண", "ரீ")
+             .replace("ோணஇ", "ேரீஇ").replace("ொணஇ", "ெரீஇ").replace("ாணஇ", "ரீஇ"))   # ரீ written ாண, before the இ of ரீஇ
 
 
 def _unparen(line: str) -> str:

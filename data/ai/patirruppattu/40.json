@@ -3,38 +3,31 @@
   {
    "words": [
     {
-     "surface": "போர்",
+     "surface": "போர்நிழல்",
      "parts": [
       {
        "text": "போர்",
        "lemma": "போர்",
-       "gloss": "war"
-      }
-     ],
-     "gloss": "war"
-    },
-    {
-     "surface": "நிழல்",
-     "parts": [
+       "gloss": "battle"
+      },
       {
        "text": "நிழல்",
        "lemma": "நிழல்",
-       "gloss": "protection"
+       "gloss": "shade"
       }
      ],
-     "gloss": "protection"
+     "gloss": "battle-shade"
     },
     {
      "surface": "புகன்ற",
      "parts": [
       {
        "text": "புகன்ற",
-       "lemma": "புகன்ற",
+       "lemma": "புகல்",
        "gloss": "desired"
       }
      ],
-     "gloss": "desired",
-     "split_unverified": true
+     "gloss": "desired"
     },
     {
      "surface": "சுற்றமொடு",
@@ -53,27 +46,20 @@
      "gloss": "with the retinue"
     },
     {
-     "surface": "ஊர்",
+     "surface": "ஊர்முகத்து",
      "parts": [
       {
        "text": "ஊர்",
        "lemma": "ஊர்",
-       "gloss": "village"
-      }
-     ],
-     "gloss": "village"
-    },
-    {
-     "surface": "முகத்து",
-     "parts": [
+       "gloss": "town"
+      },
       {
        "text": "முகத்து",
-       "lemma": "முகத்து",
-       "gloss": "at the front"
+       "lemma": "முகம்",
+       "gloss": "entrance"
       }
      ],
-     "gloss": "at the front",
-     "split_unverified": true
+     "gloss": "at the entrance of the town"
     }
    ]
   },
@@ -88,8 +74,7 @@
        "gloss": "may it not perish"
       }
      ],
-     "gloss": "may it not perish",
-     "split_unverified": true
+     "gloss": "may it not perish"
     },
     {
      "surface": "பெரும",
@@ -97,10 +82,10 @@
       {
        "text": "பெரும",
        "lemma": "பெருமன்",
-       "gloss": "O lord"
+       "gloss": "O Lord"
       }
      ],
-     "gloss": "O lord"
+     "gloss": "O Lord"
     },
     {
      "surface": "நின்",
@@ -129,107 +114,73 @@
   {
    "words": [
     {
-     "surface": "இன்",
+     "surface": "இன்இசை",
      "parts": [
       {
-       "text": "இன்",
-       "lemma": "இன்",
-       "gloss": "sweet"
+       "text": "இன்இசை",
+       "lemma": "இன்இசை",
+       "gloss": "sweet sound"
       }
      ],
-     "gloss": "sweet",
-     "split_unverified": true
+     "gloss": "sweet sound"
     },
     {
-     "surface": "இசை",
-     "parts": [
-      {
-       "text": "இசை",
-       "lemma": "இசை",
-       "gloss": "sound"
-      }
-     ],
-     "gloss": "sound"
-    },
-    {
-     "surface": "இமிழ்",
+     "surface": "இமிழ்முரசு",
      "parts": [
       {
        "text": "இமிழ்",
        "lemma": "இமிழ்",
-       "gloss": "roar"
-      }
-     ],
-     "gloss": "roaring"
-    },
-    {
-     "surface": "முரசு",
-     "parts": [
+       "gloss": "sounding"
+      },
       {
        "text": "முரசு",
        "lemma": "முரசு",
        "gloss": "drum"
       }
      ],
-     "gloss": "drum"
+     "gloss": "sounding drum"
     },
     {
      "surface": "இயம்ப",
      "parts": [
       {
-       "text": "இயம்பு",
+       "text": "இயம்ப",
        "lemma": "இயம்பு",
-       "gloss": "sound"
-      },
-      {
-       "text": "அ",
-       "lemma": "அ",
-       "gloss": "infinitive suffix"
+       "gloss": "to sound"
       }
      ],
      "gloss": "to sound"
     },
     {
-     "surface": "கடிப்பிகூஉ",
+     "surface": "கடிப்பிகூஉப்",
      "parts": [
       {
-       "text": "கடிப்பி",
-       "lemma": "கடிப்பி",
-       "gloss": "drumstick"
-      },
-      {
-       "text": "கூஉ",
-       "lemma": "கூஉ",
-       "gloss": "sound/calling out"
+       "text": "கடிப்பிகூஉப்",
+       "lemma": "கடிப்பிகூஉப்",
+       "gloss": "having beaten and roared"
       }
      ],
-     "gloss": "beating with drumstick"
+     "gloss": "having beaten and roared"
     }
    ]
   },
   {
    "words": [
     {
-     "surface": "புண்",
+     "surface": "புண்டோள்",
      "parts": [
       {
        "text": "புண்",
        "lemma": "புண்",
        "gloss": "wound"
-      }
-     ],
-     "gloss": "wounded"
-    },
-    {
-     "surface": "தோள்",
-     "parts": [
+      },
       {
        "text": "தோள்",
        "lemma": "தோள்",
        "gloss": "shoulder"
       }
      ],
-     "gloss": "shoulder"
+     "gloss": "wounded shoulders"
     },
     {
      "surface": "ஆடவர்",
@@ -243,43 +194,31 @@
      "gloss": "warriors"
     },
     {
-     "surface": "போர்",
+     "surface": "போர்முகத்து",
      "parts": [
       {
        "text": "போர்",
        "lemma": "போர்",
-       "gloss": "war"
-      }
-     ],
-     "gloss": "war"
-    },
-    {
-     "surface": "முகத்து",
-     "parts": [
+       "gloss": "battle"
+      },
       {
        "text": "முகத்து",
-       "lemma": "முகத்து",
-       "gloss": "in the front of"
+       "lemma": "முகம்",
+       "gloss": "front/field"
       }
      ],
-     "gloss": "in the front of",
-     "split_unverified": true
+     "gloss": "on the battlefield"
     },
     {
      "surface": "இறுப்ப",
      "parts": [
       {
-       "text": "இறு",
+       "text": "இறுப்ப",
        "lemma": "இறு",
-       "gloss": "stay"
-      },
-      {
-       "text": "ப்ப",
-       "lemma": "ப்ப",
-       "gloss": "infinitive suffix"
+       "gloss": "to camp"
       }
      ],
-     "gloss": "to stay"
+     "gloss": "to camp"
     }
    ]
   },
@@ -289,14 +228,9 @@
      "surface": "காய்த்த",
      "parts": [
       {
-       "text": "காய்",
+       "text": "காய்த்த",
        "lemma": "காய்",
-       "gloss": "bear fruit"
-      },
-      {
-       "text": "த்த",
-       "lemma": "த்த",
-       "gloss": "past relative participle suffix"
+       "gloss": "matured"
       }
      ],
      "gloss": "matured"
@@ -307,54 +241,42 @@
       {
        "text": "கரந்தை",
        "lemma": "கரந்தை",
-       "gloss": "basil plant"
+       "gloss": "karanthai plant"
       }
      ],
-     "gloss": "basil plant"
+     "gloss": "karanthai plant"
     },
     {
-     "surface": "மா",
+     "surface": "மாக்கொடி",
      "parts": [
       {
        "text": "மா",
        "lemma": "மா",
        "gloss": "dark/great"
-      }
-     ],
-     "gloss": "dark"
-    },
-    {
-     "surface": "கொடி",
-     "parts": [
+      },
       {
        "text": "கொடி",
        "lemma": "கொடி",
        "gloss": "creeper"
       }
      ],
-     "gloss": "creeper"
+     "gloss": "dark creepers"
     },
     {
-     "surface": "விளை",
+     "surface": "விளைவயல்",
      "parts": [
       {
        "text": "விளை",
        "lemma": "விளை",
-       "gloss": "mature/grow"
-      }
-     ],
-     "gloss": "fertile"
-    },
-    {
-     "surface": "வயல்",
-     "parts": [
+       "gloss": "fertile"
+      },
       {
        "text": "வயல்",
        "lemma": "வயல்",
        "gloss": "field"
       }
      ],
-     "gloss": "field"
+     "gloss": "fertile fields"
     }
    ]
   },
@@ -365,12 +287,11 @@
      "parts": [
       {
        "text": "வந்து",
-       "lemma": "வந்து",
+       "lemma": "வா",
        "gloss": "having come"
       }
      ],
-     "gloss": "having come",
-     "split_unverified": true
+     "gloss": "having come"
     },
     {
      "surface": "இறை",
@@ -378,22 +299,21 @@
       {
        "text": "இறை",
        "lemma": "இறை",
-       "gloss": "stay/abide"
+       "gloss": "stay/camp"
       }
      ],
-     "gloss": "stay"
+     "gloss": "camp"
     },
     {
      "surface": "கொண்டன்று",
      "parts": [
       {
        "text": "கொண்டன்று",
-       "lemma": "கொண்டன்று",
-       "gloss": "took"
+       "lemma": "கொள்",
+       "gloss": "it took"
       }
      ],
-     "gloss": "took",
-     "split_unverified": true
+     "gloss": "it took"
     },
     {
      "surface": "தானை",
@@ -412,7 +332,7 @@
       {
        "text": "அந்தில்",
        "lemma": "அந்தில்",
-       "gloss": "there (particle)"
+       "gloss": "there"
       }
      ],
      "gloss": "there"
@@ -425,17 +345,12 @@
      "surface": "களைநர்",
      "parts": [
       {
-       "text": "களை",
+       "text": "களைநர்",
        "lemma": "களை",
-       "gloss": "remove/protect"
-      },
-      {
-       "text": "நர்",
-       "lemma": "நர்",
-       "gloss": "agent suffix"
+       "gloss": "removers of distress"
       }
      ],
-     "gloss": "protectors"
+     "gloss": "saviours"
     },
     {
      "surface": "யார்",
@@ -474,59 +389,43 @@
      "surface": "என",
      "parts": [
       {
-       "text": "என்",
-       "lemma": "என்",
-       "gloss": "say"
-      },
-      {
-       "text": "அ",
-       "lemma": "அ",
-       "gloss": "infinitive suffix"
+       "text": "என",
+       "lemma": "என",
+       "gloss": "thus"
       }
      ],
-     "gloss": "saying"
+     "gloss": "thus"
     },
     {
      "surface": "பேணி",
      "parts": [
       {
-       "text": "பேண்",
+       "text": "பேணி",
        "lemma": "பேண்",
-       "gloss": "cherish"
-      },
-      {
-       "text": "இ",
-       "lemma": "இ",
-       "gloss": "verbal participle suffix"
+       "gloss": "having thought"
       }
      ],
-     "gloss": "having cherished"
+     "gloss": "having thought"
     }
    ]
   },
   {
    "words": [
     {
-     "surface": "மன்",
+     "surface": "மன்எயில்",
      "parts": [
       {
        "text": "மன்",
        "lemma": "மன்",
-       "gloss": "king/enduring"
-      }
-     ],
-     "gloss": "king's"
-    },
-    {
-     "surface": "எயில்",
-     "parts": [
+       "gloss": "enduring"
+      },
       {
        "text": "எயில்",
        "lemma": "எயில்",
        "gloss": "fortress"
       }
      ],
-     "gloss": "fortress"
+     "gloss": "enduring fortress"
     },
     {
      "surface": "மறவர்",
@@ -540,43 +439,31 @@
      "gloss": "warriors"
     },
     {
-     "surface": "ஒலி",
+     "surface": "ஒலிஅவிந்து",
      "parts": [
       {
        "text": "ஒலி",
        "lemma": "ஒலி",
-       "gloss": "sound/clamour"
-      }
-     ],
-     "gloss": "clamour"
-    },
-    {
-     "surface": "அவிந்து",
-     "parts": [
+       "gloss": "sound"
+      },
       {
        "text": "அவிந்து",
-       "lemma": "அவிந்து",
+       "lemma": "அவி",
        "gloss": "having subsided"
       }
      ],
-     "gloss": "having subsided",
-     "split_unverified": true
+     "gloss": "sound having subsided"
     },
     {
      "surface": "அடங்க",
      "parts": [
       {
-       "text": "அடங்கு",
+       "text": "அடங்க",
        "lemma": "அடங்கு",
-       "gloss": "subside"
-      },
-      {
-       "text": "அ",
-       "lemma": "அ",
-       "gloss": "infinitive suffix"
+       "gloss": "to submit"
       }
      ],
-     "gloss": "to be subdued"
+     "gloss": "to submit"
     }
    ]
   },
@@ -586,14 +473,9 @@
      "surface": "ஒன்னார்",
      "parts": [
       {
-       "text": "ஒன்னு",
-       "lemma": "ஒன்னு",
-       "gloss": "agree"
-      },
-      {
-       "text": "ஆர்",
-       "lemma": "ஆர்",
-       "gloss": "negative personal suffix"
+       "text": "ஒன்னார்",
+       "lemma": "ஒன்னார்",
+       "gloss": "enemies"
       }
      ],
      "gloss": "enemies"
@@ -602,56 +484,39 @@
      "surface": "தேய",
      "parts": [
       {
-       "text": "தேய்",
+       "text": "தேய",
        "lemma": "தேய்",
-       "gloss": "wear out"
-      },
-      {
-       "text": "அ",
-       "lemma": "அ",
-       "gloss": "infinitive suffix"
+       "gloss": "to perish"
       }
      ],
      "gloss": "to perish"
     },
     {
-     "surface": "பூ",
+     "surface": "பூமலைந்து",
      "parts": [
       {
        "text": "பூ",
        "lemma": "பூ",
        "gloss": "flower"
-      }
-     ],
-     "gloss": "flower"
-    },
-    {
-     "surface": "மலைந்து",
-     "parts": [
+      },
       {
        "text": "மலைந்து",
-       "lemma": "மலைந்து",
+       "lemma": "மலை",
        "gloss": "having worn"
       }
      ],
-     "gloss": "having worn",
-     "split_unverified": true
+     "gloss": "having worn flowers"
     },
     {
      "surface": "உரைஇ",
      "parts": [
       {
-       "text": "உரை",
+       "text": "உரைஇ",
        "lemma": "உரை",
-       "gloss": "stay/sound"
-      },
-      {
-       "text": "இ",
-       "lemma": "இ",
-       "gloss": "verbal participle suffix"
+       "gloss": "having boasted"
       }
      ],
-     "gloss": "having stayed"
+     "gloss": "having boasted"
     }
    ]
   },
@@ -661,115 +526,99 @@
      "surface": "வெண்தோடு",
      "parts": [
       {
-       "text": "வெண்தோடு",
-       "lemma": "வெண்தோடு",
-       "gloss": "white banner"
+       "text": "வெண்",
+       "lemma": "வெண்",
+       "gloss": "white"
+      },
+      {
+       "text": "தோடு",
+       "lemma": "தோடு",
+       "gloss": "shields"
       }
      ],
-     "gloss": "white banner",
-     "split_unverified": true
+     "gloss": "white shields"
     },
     {
      "surface": "நிரைஇய",
      "parts": [
       {
-       "text": "நிரை",
+       "text": "நிரைஇய",
        "lemma": "நிரை",
-       "gloss": "arrange"
-      },
-      {
-       "text": "இய",
-       "lemma": "இய",
-       "gloss": "past participle suffix"
+       "gloss": "arranged in rows"
       }
      ],
-     "gloss": "arranged"
+     "gloss": "arranged in rows"
     },
     {
-     "surface": "வேந்து",
+     "surface": "வேந்துஉடை",
      "parts": [
       {
        "text": "வேந்து",
        "lemma": "வேந்து",
        "gloss": "king"
-      }
-     ],
-     "gloss": "king"
-    },
-    {
-     "surface": "உடை",
-     "parts": [
+      },
       {
        "text": "உடை",
        "lemma": "உடை",
-       "gloss": "possess"
+       "gloss": "possessing"
       }
      ],
-     "gloss": "possessing"
+     "gloss": "king-led"
     },
     {
      "surface": "அரும்சமம்",
      "parts": [
       {
-       "text": "அரும்சமம்",
-       "lemma": "அரும்சமம்",
-       "gloss": "difficult battle"
+       "text": "அரும்",
+       "lemma": "அருமை",
+       "gloss": "difficult"
+      },
+      {
+       "text": "சமம்",
+       "lemma": "சமம்",
+       "gloss": "battle"
       }
      ],
-     "gloss": "difficult battle",
-     "split_unverified": true
+     "gloss": "difficult battle"
     }
    ]
   },
   {
    "words": [
     {
-     "surface": "கொன்று",
+     "surface": "கொன்றுபுறம்",
      "parts": [
       {
        "text": "கொன்று",
-       "lemma": "கொன்று",
+       "lemma": "கொல்",
        "gloss": "having killed"
-      }
-     ],
-     "gloss": "having killed",
-     "split_unverified": true
-    },
-    {
-     "surface": "புறம்",
-     "parts": [
+      },
       {
        "text": "புறம்",
        "lemma": "புறம்",
-       "gloss": "back/victory"
+       "gloss": "victory"
       }
      ],
-     "gloss": "victory"
+     "gloss": "having killed and won victory"
     },
     {
      "surface": "பெற்று",
      "parts": [
       {
        "text": "பெற்று",
-       "lemma": "பெற்று",
+       "lemma": "பெறு",
        "gloss": "having obtained"
       }
      ],
-     "gloss": "having obtained",
-     "split_unverified": true
+     "gloss": "having obtained"
     },
     {
      "surface": "மன்பதை",
      "parts": [
       {
-       "text": "மன்",
-       "lemma": "மன்",
-       "gloss": "enduring"
-      },
-      {
-       "text": "பதை",
-       "lemma": "பதை",
-       "gloss": "living beings"
+       "text": "மன்பதை",
+       "lemma": "மன்பதை",
+       "gloss": "subjects"
       }
      ],
      "gloss": "subjects"
@@ -778,14 +627,9 @@
      "surface": "நிரப்பி",
      "parts": [
       {
-       "text": "நிரப்பு",
+       "text": "நிரப்பி",
        "lemma": "நிரப்பு",
-       "gloss": "fill"
-      },
-      {
-       "text": "இ",
-       "lemma": "இ",
-       "gloss": "verbal participle suffix"
+       "gloss": "having satisfied"
       }
      ],
      "gloss": "having satisfied"
@@ -803,59 +647,42 @@
        "gloss": "victory"
       }
      ],
-     "gloss": "victory",
-     "split_unverified": true
+     "gloss": "victory"
     },
     {
      "surface": "ஆடிய",
      "parts": [
       {
-       "text": "ஆடு",
+       "text": "ஆடிய",
        "lemma": "ஆடு",
-       "gloss": "dance"
-      },
-      {
-       "text": "இய",
-       "lemma": "இய",
-       "gloss": "past relative participle suffix"
+       "gloss": "celebrated"
       }
      ],
-     "gloss": "danced"
+     "gloss": "celebrated"
     },
     {
-     "surface": "தொடி",
+     "surface": "தொடித்தோள்",
      "parts": [
       {
        "text": "தொடி",
        "lemma": "தொடி",
        "gloss": "armlet"
-      }
-     ],
-     "gloss": "armlet"
-    },
-    {
-     "surface": "தோள்",
-     "parts": [
+      },
       {
        "text": "தோள்",
        "lemma": "தோள்",
        "gloss": "shoulder"
       }
      ],
-     "gloss": "shoulder"
+     "gloss": "armlet-wearing shoulders"
     },
     {
      "surface": "மீகை",
      "parts": [
       {
-       "text": "மீ",
-       "lemma": "மீ",
-       "gloss": "high"
-      },
-      {
-       "text": "கை",
-       "lemma": "கை",
-       "gloss": "action"
+       "text": "மீகை",
+       "lemma": "மீகை",
+       "gloss": "greatness"
       }
      ],
      "gloss": "greatness"
@@ -865,99 +692,78 @@
   {
    "words": [
     {
-     "surface": "எழு",
+     "surface": "எழுமுடி",
      "parts": [
       {
        "text": "எழு",
        "lemma": "எழு",
-       "gloss": "rising/seven"
-      }
-     ],
-     "gloss": "seven"
-    },
-    {
-     "surface": "முடி",
-     "parts": [
+       "gloss": "seven"
+      },
       {
        "text": "முடி",
        "lemma": "முடி",
-       "gloss": "crown"
+       "gloss": "crowns"
       }
      ],
-     "gloss": "crowns"
+     "gloss": "seven crowns"
     },
     {
      "surface": "கெழீஇய",
      "parts": [
       {
        "text": "கெழீஇய",
-       "lemma": "கெழீஇய",
+       "lemma": "கெழுமு",
        "gloss": "possessed"
       }
      ],
-     "gloss": "possessed",
-     "split_unverified": true
+     "gloss": "possessed"
     },
     {
-     "surface": "திரு",
+     "surface": "திருஞெமர்",
      "parts": [
       {
        "text": "திரு",
        "lemma": "திரு",
-       "gloss": "beauty/wealth"
-      }
-     ],
-     "gloss": "beauty"
-    },
-    {
-     "surface": "ஞெமர்",
-     "parts": [
+       "gloss": "beauty/Lakshmi"
+      },
       {
        "text": "ஞெமர்",
-       "lemma": "ஞெமர்",
-       "gloss": "spread"
+       "lemma": "ஞெமுங்கு",
+       "gloss": "residing"
       }
      ],
-     "gloss": "spread",
-     "split_unverified": true
+     "gloss": "where beauty resides"
     },
     {
      "surface": "அகலத்து",
      "parts": [
       {
        "text": "அகலத்து",
-       "lemma": "அகலத்து",
-       "gloss": "on the chest"
+       "lemma": "அகலம்",
+       "gloss": "chest"
       }
      ],
-     "gloss": "on the chest",
-     "split_unverified": true
+     "gloss": "on the chest"
     }
    ]
   },
   {
    "words": [
     {
-     "surface": "பொன்",
+     "surface": "பொன்அம்",
      "parts": [
       {
        "text": "பொன்",
        "lemma": "பொன்",
        "gloss": "gold"
-      }
-     ],
-     "gloss": "gold"
-    },
-    {
-     "surface": "அம்",
-     "parts": [
+      },
       {
        "text": "அம்",
        "lemma": "அம்",
        "gloss": "beautiful"
       }
      ],
-     "gloss": "beautiful"
+     "gloss": "beautiful golden"
     },
     {
      "surface": "கண்ணி",
@@ -971,26 +777,20 @@
      "gloss": "chaplet"
     },
     {
-     "surface": "பொலம்",
+     "surface": "பொலம்தேர்",
      "parts": [
       {
        "text": "பொலம்",
        "lemma": "பொலம்",
-       "gloss": "gold"
-      }
-     ],
-     "gloss": "golden"
-    },
-    {
-     "surface": "தேர்",
-     "parts": [
+       "gloss": "golden"
+      },
       {
        "text": "தேர்",
        "lemma": "தேர்",
        "gloss": "chariot"
       }
      ],
-     "gloss": "chariot"
+     "gloss": "golden chariot"
     },
     {
      "surface": "நன்னன்",
@@ -1008,26 +808,20 @@
   {
    "words": [
     {
-     "surface": "சுடர்",
+     "surface": "சுடர்வீ",
      "parts": [
       {
        "text": "சுடர்",
        "lemma": "சுடர்",
-       "gloss": "glow"
-      }
-     ],
-     "gloss": "glowing"
-    },
-    {
-     "surface": "வீ",
-     "parts": [
+       "gloss": "glowing"
+      },
       {
        "text": "வீ",
        "lemma": "வீ",
        "gloss": "flower"
       }
      ],
-     "gloss": "flowers"
+     "gloss": "glowing flowers"
     },
     {
      "surface": "வாகை",
@@ -1035,45 +829,34 @@
       {
        "text": "வாகை",
        "lemma": "வாகை",
-       "gloss": "sirissa tree"
+       "gloss": "vakai tree"
       }
      ],
-     "gloss": "sirissa tree"
+     "gloss": "vakai tree"
     },
     {
-     "surface": "கடி",
+     "surface": "கடிமுதல்",
      "parts": [
       {
        "text": "கடி",
        "lemma": "கடி",
-       "gloss": "protected"
-      }
-     ],
-     "gloss": "protected"
-    },
-    {
-     "surface": "முதல்",
-     "parts": [
+       "gloss": "guarded"
+      },
       {
        "text": "முதல்",
        "lemma": "முதல்",
-       "gloss": "trunk"
+       "gloss": "base/trunk"
       }
      ],
-     "gloss": "trunk"
+     "gloss": "guarded trunk"
     },
     {
      "surface": "தடிந்த",
      "parts": [
       {
-       "text": "தடி",
+       "text": "தடிந்த",
        "lemma": "தடி",
-       "gloss": "cut"
-      },
-      {
-       "text": "ந்த",
-       "lemma": "ந்த",
-       "gloss": "past relative participle suffix"
+       "gloss": "cut down"
       }
      ],
      "gloss": "cut down"
@@ -1083,39 +866,28 @@
   {
    "words": [
     {
-     "surface": "தார்",
+     "surface": "தார்மிகு",
      "parts": [
       {
        "text": "தார்",
        "lemma": "தார்",
        "gloss": "garland"
-      }
-     ],
-     "gloss": "garland"
-    },
-    {
-     "surface": "மிகு",
-     "parts": [
+      },
       {
        "text": "மிகு",
        "lemma": "மிகு",
        "gloss": "abundant"
       }
      ],
-     "gloss": "abundant"
+     "gloss": "abundantly garlanded"
     },
     {
      "surface": "மைந்தின்",
      "parts": [
       {
-       "text": "மைந்து",
+       "text": "மைந்தின்",
        "lemma": "மைந்து",
        "gloss": "strength"
-      },
-      {
-       "text": "இன்",
-       "lemma": "இன்",
-       "gloss": "oblique case suffix"
       }
      ],
      "gloss": "of strength"
@@ -1142,10 +914,10 @@
       {
        "text": "சேரல்",
        "lemma": "சேரல்",
-       "gloss": "Chera"
+       "gloss": "Cheral"
       }
      ],
-     "gloss": "Chera king"
+     "gloss": "Cheral"
     }
    ]
   },
@@ -1155,13 +927,17 @@
      "surface": "புன்கால்",
      "parts": [
       {
-       "text": "புன்கால்",
-       "lemma": "புன்கால்",
-       "gloss": "weak-trunked"
+       "text": "புன்",
+       "lemma": "புன்",
+       "gloss": "lowly"
+      },
+      {
+       "text": "கால்",
+       "lemma": "கால்",
+       "gloss": "trunk"
       }
      ],
-     "gloss": "weak-trunked",
-     "split_unverified": true
+     "gloss": "lowly trunk"
     },
     {
      "surface": "உன்னம்",
@@ -1178,65 +954,48 @@
      "surface": "சாய",
      "parts": [
       {
-       "text": "சாய்",
+       "text": "சாய",
        "lemma": "சாய்",
-       "gloss": "bend"
-      },
-      {
-       "text": "அ",
-       "lemma": "அ",
-       "gloss": "infinitive suffix"
+       "gloss": "to wither"
       }
      ],
      "gloss": "to wither"
     },
     {
-     "surface": "தெள்",
+     "surface": "தெள்கண்",
      "parts": [
       {
        "text": "தெள்",
        "lemma": "தெள்",
        "gloss": "clear"
-      }
-     ],
-     "gloss": "clear"
-    },
-    {
-     "surface": "கண்",
-     "parts": [
+      },
       {
        "text": "கண்",
        "lemma": "கண்",
-       "gloss": "place/eye"
+       "gloss": "source"
       }
      ],
-     "gloss": "place"
+     "gloss": "clear source"
     }
    ]
   },
   {
    "words": [
     {
-     "surface": "வறிது",
+     "surface": "வறிதுகூட்டு",
      "parts": [
       {
        "text": "வறிது",
        "lemma": "வறிது",
-       "gloss": "little"
-      }
-     ],
-     "gloss": "little"
-    },
-    {
-     "surface": "கூட்டு",
-     "parts": [
+       "gloss": "a little"
+      },
       {
        "text": "கூட்டு",
        "lemma": "கூட்டு",
-       "gloss": "mix"
+       "gloss": "mixed"
       }
      ],
-     "gloss": "mixed"
+     "gloss": "lightly mixed"
     },
     {
      "surface": "அரியல்",
@@ -1244,34 +1003,30 @@
       {
        "text": "அரியல்",
        "lemma": "அரியல்",
-       "gloss": "filtered liquor"
+       "gloss": "liquor"
       }
      ],
-     "gloss": "filtered liquor"
+     "gloss": "liquor"
     },
     {
-     "surface": "இரவலர்",
+     "surface": "இரவலர்த்",
      "parts": [
       {
-       "text": "இரவலர்",
-       "lemma": "இரவலர்",
+       "text": "இரவலர்த்",
+       "lemma": "இரவலர்த்",
        "gloss": "suppliants"
       }
      ],
-     "gloss": "suppliants"
+     "gloss": "suppliants",
+     "split_unverified": true
     },
     {
      "surface": "தடுப்ப",
      "parts": [
       {
-       "text": "தடுப்பு",
-       "lemma": "தடுப்பு",
-       "gloss": "stop"
-      },
-      {
-       "text": "அ",
-       "lemma": "அ",
-       "gloss": "infinitive suffix"
+       "text": "தடுப்ப",
+       "lemma": "தடு",
+       "gloss": "to detain"
       }
      ],
      "gloss": "to detain"
@@ -1281,116 +1036,86 @@
   {
    "words": [
     {
-     "surface": "தான்",
+     "surface": "தான்தர",
      "parts": [
       {
        "text": "தான்",
        "lemma": "தான்",
-       "gloss": "he"
-      }
-     ],
-     "gloss": "he himself"
-    },
-    {
-     "surface": "தர",
-     "parts": [
+       "gloss": "he himself"
+      },
       {
        "text": "தர",
-       "lemma": "தர",
-       "gloss": "giving"
+       "lemma": "தா",
+       "gloss": "to give"
       }
      ],
-     "gloss": "giving",
-     "split_unverified": true
+     "gloss": "he himself giving"
     },
     {
      "surface": "உண்ட",
      "parts": [
       {
-       "text": "உண்",
+       "text": "உண்ட",
        "lemma": "உண்",
-       "gloss": "drink"
-      },
-      {
-       "text": "த",
-       "lemma": "த",
-       "gloss": "past relative participle suffix"
+       "gloss": "drunk"
       }
      ],
-     "gloss": "drank"
+     "gloss": "drunk"
     },
     {
-     "surface": "நனை",
+     "surface": "நனைநறவு",
      "parts": [
       {
        "text": "நனை",
        "lemma": "நனை",
        "gloss": "bud/honey"
-      }
-     ],
-     "gloss": "honeyed"
-    },
-    {
-     "surface": "நறவு",
-     "parts": [
+      },
       {
        "text": "நறவு",
        "lemma": "நறவு",
        "gloss": "toddy"
       }
      ],
-     "gloss": "toddy"
+     "gloss": "honey-like toddy"
     },
     {
      "surface": "மகிழ்ந்து",
      "parts": [
       {
        "text": "மகிழ்ந்து",
-       "lemma": "மகிழ்ந்து",
+       "lemma": "மகிழ்",
        "gloss": "having rejoiced"
       }
      ],
-     "gloss": "having rejoiced",
-     "split_unverified": true
+     "gloss": "having rejoiced"
     }
    ]
   },
   {
    "words": [
     {
-     "surface": "நீர்",
+     "surface": "நீர்இமிழ்",
      "parts": [
       {
        "text": "நீர்",
        "lemma": "நீர்",
        "gloss": "water"
-      }
-     ],
-     "gloss": "water"
-    },
-    {
-     "surface": "இமிழ்",
-     "parts": [
+      },
       {
        "text": "இமிழ்",
        "lemma": "இமிழ்",
-       "gloss": "roar"
+       "gloss": "sounding"
       }
      ],
-     "gloss": "roaring"
+     "gloss": "water-sounding"
     },
     {
      "surface": "சிலம்பின்",
      "parts": [
       {
-       "text": "சிலம்பு",
+       "text": "சிலம்பின்",
        "lemma": "சிலம்பு",
        "gloss": "mountain side"
-      },
-      {
-       "text": "இன்",
-       "lemma": "இன்",
-       "gloss": "oblique case suffix"
       }
      ],
      "gloss": "of the mountain side"
@@ -1399,75 +1124,69 @@
      "surface": "நேரியோனே",
      "parts": [
       {
-       "text": "நேரி",
-       "lemma": "நேரி",
-       "gloss": "Neri mountain"
-      },
-      {
-       "text": "ஓன்",
-       "lemma": "ஓன்",
-       "gloss": "he of"
+       "text": "நேரியோன்",
+       "lemma": "நேரியோன்",
+       "gloss": "lord of Neri mountain"
       },
       {
        "text": "ஏ",
        "lemma": "ஏ",
-       "gloss": "emphasis"
+       "gloss": "indeed"
       }
      ],
-     "gloss": "O lord of Neri mountain"
+     "gloss": "lord of Neri mountain indeed"
     }
    ]
   },
   {
    "words": [
     {
-     "surface": "செல்லாய்",
+     "surface": "செல்லாயோ",
      "parts": [
       {
        "text": "செல்",
        "lemma": "செல்",
-       "gloss": "go"
+       "gloss": "to go"
       },
       {
-       "text": "ஆய்",
-       "lemma": "ஆய்",
-       "gloss": "negative interrogative suffix"
+       "text": "ஆ",
+       "lemma": "ஆ",
+       "gloss": "not"
+      },
+      {
+       "text": "ஓ",
+       "lemma": "ஓ",
+       "gloss": "question particle"
       }
      ],
-     "gloss": "will you not go"
+     "gloss": "will you not go?"
     },
     {
-     "surface": "ஓதில்",
+     "surface": "தில்",
      "parts": [
       {
-       "text": "ஓதில்",
-       "lemma": "ஓதில்",
-       "gloss": "particle of address"
+       "text": "தில்",
+       "lemma": "தில்",
+       "gloss": "indeed"
       }
      ],
      "gloss": "indeed"
     },
     {
-     "surface": "சில்",
+     "surface": "சில்வளை",
      "parts": [
       {
        "text": "சில்",
        "lemma": "சில்",
        "gloss": "few"
-      }
-     ],
-     "gloss": "few"
-    },
-    {
-     "surface": "வளை",
-     "parts": [
+      },
       {
        "text": "வளை",
        "lemma": "வளை",
        "gloss": "bangles"
       }
      ],
-     "gloss": "bangles"
+     "gloss": "few bangles"
     },
     {
      "surface": "விறலி",
@@ -1475,10 +1194,10 @@
       {
        "text": "விறலி",
        "lemma": "விறலி",
-       "gloss": "female dancer"
+       "gloss": "dancer"
       }
      ],
-     "gloss": "O female dancer"
+     "gloss": "dancer"
     }
    ]
   },
@@ -1488,14 +1207,9 @@
      "surface": "மலர்ந்த",
      "parts": [
       {
-       "text": "மலர்",
+       "text": "மலர்ந்த",
        "lemma": "மலர்",
-       "gloss": "blossom"
-      },
-      {
-       "text": "ந்த",
-       "lemma": "ந்த",
-       "gloss": "past relative participle suffix"
+       "gloss": "blossomed"
       }
      ],
      "gloss": "blossomed"
@@ -1506,7 +1220,7 @@
       {
        "text": "வேங்கை",
        "lemma": "வேங்கை",
-       "gloss": "kino tree"
+       "gloss": "vengai tree"
       },
       {
        "text": "இன்",
@@ -1514,67 +1228,54 @@
        "gloss": "like"
       }
      ],
-     "gloss": "like kino flowers"
+     "gloss": "like the vengai flower"
     },
     {
-     "surface": "வயங்கு",
+     "surface": "வயங்கிழை",
      "parts": [
       {
        "text": "வயங்கு",
        "lemma": "வயங்கு",
-       "gloss": "shine"
-      }
-     ],
-     "gloss": "shining"
-    },
-    {
-     "surface": "இழை",
-     "parts": [
+       "gloss": "shining"
+      },
       {
        "text": "இழை",
        "lemma": "இழை",
-       "gloss": "jewel"
+       "gloss": "jewels"
       }
      ],
-     "gloss": "jewels"
+     "gloss": "shining jewels"
     },
     {
      "surface": "அணிந்து",
      "parts": [
       {
        "text": "அணிந்து",
-       "lemma": "அணிந்து",
+       "lemma": "அணி",
        "gloss": "having worn"
       }
      ],
-     "gloss": "having worn",
-     "split_unverified": true
+     "gloss": "having worn"
     }
    ]
   },
   {
    "words": [
     {
-     "surface": "மெல்",
+     "surface": "மெல்இயல்",
      "parts": [
       {
        "text": "மெல்",
        "lemma": "மெல்",
        "gloss": "soft"
-      }
-     ],
-     "gloss": "soft"
-    },
-    {
-     "surface": "இயல்",
-     "parts": [
+      },
       {
        "text": "இயல்",
        "lemma": "இயல்",
        "gloss": "nature"
       }
      ],
-     "gloss": "natured"
+     "gloss": "soft-natured"
     },
     {
      "surface": "மகளிர்",
@@ -1588,39 +1289,28 @@
      "gloss": "women"
     },
     {
-     "surface": "எழில்",
+     "surface": "எழில்நலம்",
      "parts": [
       {
        "text": "எழில்",
        "lemma": "எழில்",
        "gloss": "beauty"
-      }
-     ],
-     "gloss": "beauty"
-    },
-    {
-     "surface": "நலம்",
-     "parts": [
+      },
       {
        "text": "நலம்",
        "lemma": "நலம்",
        "gloss": "grace"
       }
      ],
-     "gloss": "grace"
+     "gloss": "beautiful grace"
     },
     {
      "surface": "சிறப்ப",
      "parts": [
       {
-       "text": "சிறப்பு",
+       "text": "சிறப்ப",
        "lemma": "சிறப்பு",
-       "gloss": "excel"
-      },
-      {
-       "text": "அ",
-       "lemma": "அ",
-       "gloss": "infinitive suffix"
+       "gloss": "to excel"
       }
      ],
      "gloss": "to excel"
@@ -1641,40 +1331,28 @@
      "gloss": "bards"
     },
     {
-     "surface": "பைம்",
+     "surface": "பைம்பூ",
      "parts": [
       {
        "text": "பைம்",
-       "lemma": "பைம்",
-       "gloss": "fresh"
-      }
-     ],
-     "gloss": "fresh",
-     "split_unverified": true
-    },
-    {
-     "surface": "பூ",
-     "parts": [
+       "lemma": "பசுமை",
+       "gloss": "fresh/golden"
+      },
       {
        "text": "பூ",
        "lemma": "பூ",
        "gloss": "flower"
       }
      ],
-     "gloss": "flowers"
+     "gloss": "fresh golden flowers"
     },
     {
      "surface": "மலைய",
      "parts": [
       {
-       "text": "மலை",
+       "text": "மலைய",
        "lemma": "மலை",
-       "gloss": "wear"
-      },
-      {
-       "text": "அ",
-       "lemma": "அ",
-       "gloss": "infinitive suffix"
+       "gloss": "to wear"
       }
      ],
      "gloss": "to wear"
@@ -1695,139 +1373,113 @@
   {
    "words": [
     {
-     "surface": "இன்",
+     "surface": "இன்களி",
      "parts": [
       {
        "text": "இன்",
-       "lemma": "இன்",
+       "lemma": "இனிமை",
        "gloss": "sweet"
-      }
-     ],
-     "gloss": "sweet",
-     "split_unverified": true
-    },
-    {
-     "surface": "களி",
-     "parts": [
+      },
       {
        "text": "களி",
        "lemma": "களி",
        "gloss": "joy"
       }
      ],
-     "gloss": "joy"
+     "gloss": "sweet joy"
     },
     {
      "surface": "வழாஅ",
      "parts": [
       {
        "text": "வழாஅ",
-       "lemma": "வழாஅ",
-       "gloss": "unceasing"
+       "lemma": "வழுவு",
+       "gloss": "without failing"
       }
      ],
-     "gloss": "unceasing"
+     "gloss": "without failing"
     },
     {
      "surface": "மென்சொல்",
      "parts": [
       {
-       "text": "மென்சொல்",
-       "lemma": "மென்சொல்",
-       "gloss": "soft words"
+       "text": "மென்",
+       "lemma": "மென்மை",
+       "gloss": "soft"
+      },
+      {
+       "text": "சொல்",
+       "lemma": "சொல்",
+       "gloss": "words"
       }
      ],
-     "gloss": "soft words",
-     "split_unverified": true
+     "gloss": "soft words"
     },
     {
      "surface": "அமர்ந்து",
      "parts": [
       {
        "text": "அமர்ந்து",
-       "lemma": "அமர்ந்து",
+       "lemma": "அமர்",
        "gloss": "having desired"
       }
      ],
-     "gloss": "having desired",
-     "split_unverified": true
+     "gloss": "having desired"
     }
    ]
   },
   {
    "words": [
     {
-     "surface": "நெஞ்சு",
+     "surface": "நெஞ்சுமலி",
      "parts": [
       {
        "text": "நெஞ்சு",
        "lemma": "நெஞ்சு",
        "gloss": "heart"
-      }
-     ],
-     "gloss": "heart"
-    },
-    {
-     "surface": "மலி",
-     "parts": [
+      },
       {
        "text": "மலி",
        "lemma": "மலி",
-       "gloss": "abound"
+       "gloss": "abundant"
       }
      ],
-     "gloss": "abounding"
+     "gloss": "heart-abundant"
     },
     {
      "surface": "உவகையர்",
      "parts": [
       {
-       "text": "உவகை",
+       "text": "உவகையர்",
        "lemma": "உவகை",
-       "gloss": "joy"
-      },
-      {
-       "text": "அர்",
-       "lemma": "அர்",
-       "gloss": "they of"
+       "gloss": "joyful ones"
       }
      ],
      "gloss": "joyful ones"
     },
     {
-     "surface": "வியன்",
+     "surface": "வியன்களம்",
      "parts": [
       {
        "text": "வியன்",
        "lemma": "வியன்",
        "gloss": "wide"
-      }
-     ],
-     "gloss": "wide"
-    },
-    {
-     "surface": "களம்",
-     "parts": [
+      },
       {
        "text": "களம்",
        "lemma": "களம்",
        "gloss": "arena"
       }
      ],
-     "gloss": "arena"
+     "gloss": "wide arena"
     },
     {
      "surface": "வாழ்த்த",
      "parts": [
       {
-       "text": "வாழ்த்து",
+       "text": "வாழ்த்த",
        "lemma": "வாழ்த்து",
-       "gloss": "praise"
-      },
-      {
-       "text": "அ",
-       "lemma": "அ",
-       "gloss": "infinitive suffix"
+       "gloss": "to praise"
       }
      ],
      "gloss": "to praise"
@@ -1851,56 +1503,39 @@
      "surface": "நீவாது",
      "parts": [
       {
-       "text": "நீவு",
+       "text": "நீவாது",
        "lemma": "நீவு",
-       "gloss": "stroke"
-      },
-      {
-       "text": "ஆது",
-       "lemma": "ஆது",
-       "gloss": "negative participle suffix"
+       "gloss": "without stroking"
       }
      ],
      "gloss": "without stroking"
     },
     {
-     "surface": "தொடி",
+     "surface": "தொடிசேர்பு",
      "parts": [
       {
        "text": "தொடி",
        "lemma": "தொடி",
-       "gloss": "ring"
-      }
-     ],
-     "gloss": "ring"
-    },
-    {
-     "surface": "சேர்பு",
-     "parts": [
-      {
-       "text": "சேர்",
-       "lemma": "சேர்",
-       "gloss": "reach"
+       "gloss": "ring/armlet"
       },
       {
-       "text": "பு",
-       "lemma": "பு",
-       "gloss": "verbal participle suffix"
+       "text": "சேர்பு",
+       "lemma": "சேர்",
+       "gloss": "reaching"
       }
      ],
-     "gloss": "reaching"
+     "gloss": "reaching the ring"
     },
     {
      "surface": "நின்று",
      "parts": [
       {
        "text": "நின்று",
-       "lemma": "நின்று",
-       "gloss": "standing"
+       "lemma": "நில்",
+       "gloss": "having stood"
       }
      ],
-     "gloss": "standing",
-     "split_unverified": true
+     "gloss": "having stood"
     }
    ]
   },
@@ -1921,14 +1556,9 @@
      "surface": "ஏவலின்",
      "parts": [
       {
-       "text": "ஏவல்",
+       "text": "ஏவலின்",
        "lemma": "ஏவல்",
-       "gloss": "command"
-      },
-      {
-       "text": "இன்",
-       "lemma": "இன்",
-       "gloss": "by"
+       "gloss": "by command"
       }
      ],
      "gloss": "by command"
@@ -1939,24 +1569,18 @@
       {
        "text": "ஒண்பொறி",
        "lemma": "ஒண்பொறி",
-       "gloss": "bright sparks"
+       "gloss": "bright spots"
       }
      ],
-     "gloss": "bright sparks",
-     "split_unverified": true
+     "gloss": "bright spots"
     },
     {
      "surface": "பிசிர",
      "parts": [
       {
-       "text": "பிசிர்",
+       "text": "பிசிர",
        "lemma": "பிசிர்",
-       "gloss": "scatter"
-      },
-      {
-       "text": "அ",
-       "lemma": "அ",
-       "gloss": "infinitive suffix"
+       "gloss": "to scatter"
       }
      ],
      "gloss": "to scatter"
@@ -1966,142 +1590,107 @@
   {
    "words": [
     {
-     "surface": "காடு",
+     "surface": "காடுதலைக்",
      "parts": [
       {
        "text": "காடு",
        "lemma": "காடு",
        "gloss": "forest"
-      }
-     ],
-     "gloss": "forest"
-    },
-    {
-     "surface": "தலை",
-     "parts": [
+      },
       {
        "text": "தலை",
        "lemma": "தலை",
-       "gloss": "head/place"
+       "gloss": "direction"
+      },
+      {
+       "text": "க்",
+       "lemma": "க்",
+       "gloss": "glide"
       }
      ],
-     "gloss": "towards"
+     "gloss": "towards the forest"
     },
     {
      "surface": "கொண்ட",
      "parts": [
       {
        "text": "கொண்ட",
-       "lemma": "கொண்ட",
-       "gloss": "took"
+       "lemma": "கொள்",
+       "gloss": "having taken"
       }
      ],
-     "gloss": "took",
-     "split_unverified": true
+     "gloss": "having taken"
     },
     {
-     "surface": "நாடு",
+     "surface": "நாடுகாண்",
      "parts": [
       {
        "text": "நாடு",
        "lemma": "நாடு",
        "gloss": "country"
-      }
-     ],
-     "gloss": "country"
-    },
-    {
-     "surface": "காண்",
-     "parts": [
+      },
       {
        "text": "காண்",
        "lemma": "காண்",
-       "gloss": "see"
+       "gloss": "to see"
       }
      ],
-     "gloss": "seeing"
+     "gloss": "seeing the country"
     },
     {
-     "surface": "அவிர்",
+     "surface": "அவிர்சுடர்",
      "parts": [
       {
        "text": "அவிர்",
        "lemma": "அவிர்",
-       "gloss": "shine"
-      }
-     ],
-     "gloss": "shining"
-    },
-    {
-     "surface": "சுடர்",
-     "parts": [
+       "gloss": "shining"
+      },
       {
        "text": "சுடர்",
        "lemma": "சுடர்",
-       "gloss": "fire"
+       "gloss": "light/fire"
       }
      ],
-     "gloss": "fire"
+     "gloss": "shining fire"
     }
    ]
   },
   {
    "words": [
     {
-     "surface": "அழல்",
+     "surface": "அழல்விடுபு",
      "parts": [
       {
        "text": "அழல்",
        "lemma": "அழல்",
        "gloss": "fire"
-      }
-     ],
-     "gloss": "fire"
-    },
-    {
-     "surface": "விடுபு",
-     "parts": [
+      },
       {
-       "text": "விடு",
+       "text": "விடுபு",
        "lemma": "விடு",
-       "gloss": "release"
-      },
-      {
-       "text": "பு",
-       "lemma": "பு",
-       "gloss": "verbal participle suffix"
+       "gloss": "emitting"
       }
      ],
-     "gloss": "releasing"
+     "gloss": "emitting fire"
     },
     {
-     "surface": "மாணஇய",
+     "surface": "மரீஇய",
      "parts": [
       {
-       "text": "மாண",
-       "lemma": "மாண",
-       "gloss": "gloriously"
-      },
-      {
-       "text": "இய",
-       "lemma": "இய",
-       "gloss": "suffix"
+       "text": "மரீஇய",
+       "lemma": "மருவு",
+       "gloss": "associated with"
       }
      ],
-     "gloss": "gloriously"
+     "gloss": "associated with"
     },
     {
      "surface": "மைந்தின்",
      "parts": [
       {
-       "text": "மைந்து",
+       "text": "மைந்தின்",
        "lemma": "மைந்து",
        "gloss": "strength"
-      },
-      {
-       "text": "இன்",
-       "lemma": "இன்",
-       "gloss": "oblique case suffix"
       }
      ],
      "gloss": "of strength"
@@ -2111,26 +1700,20 @@
   {
    "words": [
     {
-     "surface": "தொழில்",
+     "surface": "தொழில்புகல்",
      "parts": [
       {
        "text": "தொழில்",
        "lemma": "தொழில்",
-       "gloss": "work"
-      }
-     ],
-     "gloss": "work"
-    },
-    {
-     "surface": "புகல்",
-     "parts": [
+       "gloss": "work/warfare"
+      },
       {
        "text": "புகல்",
        "lemma": "புகல்",
-       "gloss": "desire"
+       "gloss": "desiring"
       }
      ],
-     "gloss": "desiring"
+     "gloss": "desiring warfare"
     },
     {
      "surface": "யானை",
@@ -2138,7 +1721,7 @@
       {
        "text": "யானை",
        "lemma": "யானை",
-       "gloss": "elephant"
+       "gloss": "elephants"
       }
      ],
      "gloss": "elephants"
@@ -2147,17 +1730,12 @@
      "surface": "நல்குவன்",
      "parts": [
       {
-       "text": "நல்கு",
+       "text": "நல்குவன்",
        "lemma": "நல்கு",
-       "gloss": "give"
-      },
-      {
-       "text": "அன்",
-       "lemma": "அன்",
-       "gloss": "he"
+       "gloss": "he will grant"
       }
      ],
-     "gloss": "he will give"
+     "gloss": "he will grant"
     },
     {
      "surface": "பலவே",
@@ -2170,7 +1748,7 @@
       {
        "text": "ஏ",
        "lemma": "ஏ",
-       "gloss": "emphasis"
+       "gloss": "indeed"
       }
      ],
      "gloss": "many indeed"
@@ -2178,10 +1756,10 @@
    ]
   }
  ],
- "literal": "With the retinue that desired the protection of war, at the front of the village / may it not perish, O lord, your army! / Sweet sound of roaring drum sounding, beaten with drumstick, / wounded-shouldered warriors in the front of war staying, / matured basil dark creeper fertile fields / having come, stayed, the army there. / 'Protectors who are there now, others?' saying, having cherished, / enduring fortress warriors' clamour having subsided, to be subdued, / enemies to perish, wearing flowers, having stayed, / white banner arranged, king possessing, difficult battle / having killed, victory having obtained, subjects having satisfied, / victory danced, armlet-shouldered greatness, / seven crowns possessed, beauty spread on the chest, / golden beautiful chaplet, golden chariot Nannan's / glowing flowers sirissa tree protected trunk cut down, / garland abundant of strength, fibre-crowned Chera king! / Weak-trunked unnam tree to wither, clear place / little mixed filtered liquor, suppliants to detain, / he himself giving, drank honeyed toddy, having rejoiced, / water roaring mountain side Neri lord! / Will you not go indeed, O few-bangles female dancer? / Blossomed like kino flowers shining jewels having worn, / soft-natured women beauty grace to excel, / bards fresh flowers to wear, youths / sweet joy unceasing soft words having desired, / heart abounding joyful ones wide arena to praise, / goad without stroking, ring reaching, standing, / mahouts by command, bright sparks to scatter, / forest towards took, country seeing, shining fire / fire releasing, gloriously of strength, / work desiring elephants he will give, many indeed.",
- "translation": "O Lord, may your army never perish! Accompanied by your retinue who seek the protection of war, your army has marched and camped in the fertile fields overgrown with dark creepers of mature basil, right at the entrance of the enemy's town, while sweet-sounding drums roar under the beat of drumsticks and wounded warriors take their positions. Fearing your might and wondering who else could protect them, the clamour of the enemy warriors in their enduring fortresses has subsided into silence. Wearing victory garlands, you fought so that your enemies perished, defeating the kings with their arrays of white banners in fierce battles. Having secured victory, you protected and satisfied your subjects, celebrating your triumph with your armlet-adorned shoulders. O Chera king, who wears a crown of fibre, possesses great strength, and is adorned with garlands! You cut down the sacred guardian sirissa tree of Nannan, who possessed a golden chariot, a beautiful golden chaplet, and a chest where beauty resides and which was adorned with seven crowns. O Lord of the water-roaring Neri mountain, who rejoices in drinking honeyed toddy and generously detains suppliants to drink clear filtered liquor, causing the weak-trunked unnam tree to wither! O female dancer wearing a few bangles, will you not go to him? If you go, your soft-natured women will be adorned with shining jewels that resemble blossomed kino flowers, and their beauty will excel. The bards will wear fresh flowers, and the youth, filled with unceasing joy, will speak soft words. With hearts full of joy, they will praise him in the wide arena. He will surely bestow upon you many battle-trained elephants—elephants that stand obediently to the mahouts' commands without the touch of a goad, scattering bright sparks as they charge towards the forest, glowing like fire with glorious strength.",
- "modern": "போர் நிழலை விரும்பிய சுற்றத்தோடு, ஊரின் முகப்பில் உன்னுடைய சேனை அழியாது இருப்பதாக, பெருமானே! இனிய இசை முழங்கும் முரசு ஒலிக்க, குறுந்தடியால் அடித்து முழக்க, புண்பட்ட தோள்களை உடைய வீரர்கள் போர்முனையில் தங்க, காய்த்த கரந்தை தாவரத்தின் கரிய கொடிகள் படர்ந்த விளைவயல்களில் வந்து தங்கியது உனது சேனை. இனி நம்மைக் காப்பவர் யார் என்று அஞ்சி, பகை மன்னர்களின் கோட்டை மறவர்கள் ஆரவாரம் அடங்கி ஒடுங்கினர். பகைவர்கள் அழியுமாறு வஞ்சிப் பூவைச் சூடிப் பொருது, வெண்மையான கேடயங்கள் வரிசையாகக் கொண்ட பகை வேந்தர்களின் அரிய போரை வென்று, அவர்களைப் புறங்காட்டி ஓடச் செய்து, உனது குடிமக்களைக் காத்து, வெற்றிக் கூத்தாடிய தொடி அணிந்த தோள்களை உடைய மேம்பட்டவனே! ஏழு கிரீடங்கள் பொருந்திய, திருமகள் தங்கும் மார்பினையும், பொன்னாலான மாலையையும், பொன்னாலான தேரையும் உடைய நன்னனின் ஒளிரும் பூக்களைக் கொண்ட வாகை என்னும் காவல் மரத்தை வேரோடு வெட்டி வீழ்த்திய, மாலை அணிந்த வலிமை மிக்க நார்முடிச் சேரலே! மெல்லிய கிளைகளைக் கொண்ட உன்ன மரத்தின் இலைகள் வாடுமாறு, தெளிந்த கள்ளினை இரவலர்கள் பருகி மகிழ, அவர்கள் தடுத்து நிறுத்தப்படாமல் உண்ணுமாறு நல்கிய, நீர் ஒலிக்கும் மலைநாட்டை உடைய நேரியோனே! சில வளையல்களை அணிந்த விறலியே, நீ அவனிடம் செல்ல மாட்டாயா? மலர்ந்த வேங்கைப் பூக்களைப் போன்ற விளங்கும் அணிகலன்களை அணிந்து, மெல்லிய இயல்புடைய மகளிர் அழகு சிறக்க, பாணர்கள் புதிய பூக்களைச் சூட, இளையவர்கள் இனிய களிப்பு நீங்காத மென்மொழிகளைப் பேசி மகிழ, நெஞ்சம் நிறைந்த மகிழ்ச்சியோடு பரந்த களத்தில் வாழ்த்த, அங்கு அங்குசத்தால் குத்தப்படாமல், கடகம் அணிந்த பாகர்களின் ஏவலுக்குக் கட்டுப்பட்டு, பொறிகள் சிதறக் காட்டை நோக்கி ஓடும், ஒளிரும் நெருப்பைக் கக்கும் வலிமை மிக்க, போர்த் தொழிலை விரும்பும் பல யானைகளை அவன் உனக்குக் கொடையாக வழங்குவான்.",
- "explanation": "This poem belongs to the Pāṭāṇ tiṇai and is of the Viṟaliyāṟṟuppaṭai genre, where the poet Kāppiyāṟṟuk Kāppiyanār guides a female dancer (viṟali) to the great Chera king, Kalaṅkāykkanni Nārmuṭic Cēral. The poet praises the king's immense military victories, specifically his defeat of Nannan and the cutting down of Nannan's guardian tree, the vākai. The poet describes how the king's army is victorious, bringing prosperity to his subjects and generous gifts to those who seek him. He assures the dancer that if she goes to the king, she and her troupe will be adorned with golden ornaments and receive many battle-trained elephants as gifts. The poem beautifully blends the fierce imagery of war with the soft, joyful celebrations of the bards and dancers.",
+ "literal": "With the retinue desiring the shade of battle, at the entrance of the town / may it not perish, O Lord, your army! / Sweet sound of the sounding drum to sound, having beaten and roared, / wounded-shouldered warriors on the battlefield to camp, / matured karanthai dark creepers in the fertile fields / having come, camp it took, the army there. / 'Saviours who are there now other than him?' thus thinking, / the enduring fortress warriors' sound having subsided and submitted, / enemies to perish, having worn flowers and boasted, / white shields arranged in rows, king-led difficult battle / having killed and won victory, having obtained, subjects having satisfied, / victory celebrated armlet-wearing shoulders' greatness, / seven crowns possessed, where beauty resides on the chest, / beautiful golden chaplet, golden chariot Nannan's / glowing-flowered vakai tree's guarded trunk cut down, / garland-abundant strength's fibre-crowned Cheral! / Lowly-trunked unnam tree to wither, clear source / lightly mixed liquor suppliants to detain, / he himself giving, drunk honey-like toddy, having rejoiced, / water-sounding mountain side's Neri-lord! / Will you not go indeed, few-bangled dancer? / Blossomed vengai-like shining jewels having worn, / soft-natured women's beautiful grace to excel, / bards fresh golden flowers to wear, youths / sweet joy without failing, soft words having desired, / heart-abundant joyful ones wide arena to praise, / goad without stroking, reaching the ring having stood, / mahouts' command, bright spots to scatter, / towards the forest having taken, seeing the country, shining fire / emitting fire, associated with strength, / desiring warfare, elephants he will grant, many indeed.",
+ "translation": "O Cheral of the fibre-crown, whose strength is adorned with garlands, who cut down the guarded vakai tree of Nannan of the golden chariot and beautiful golden chaplet! You won victory in the difficult battle against kings with rows of white shields, satisfying your subjects and celebrating victory with your armlet-wearing shoulders. O Lord of the water-sounding Neri mountain, who rejoices in drinking the honey-like toddy and detains suppliants with clear liquor! Will you not go to him, O dancer wearing few bangles? If you go, your soft-natured women will shine with jewels like blossomed vengai flowers, your bards will wear fresh golden flowers, and your youths will rejoice. The king will grant you many war-loving elephants that stand obediently without the touch of a goad, scattering bright sparks at the mahouts' command, looking like shining fires that light up the forest.",
+ "modern": "போர் நிழலை விரும்பும் சுற்றத்தோடு ஊரின் முகப்பில் வந்து தங்கியிருக்கும் உனது படை அழியாமல் இருப்பதாக, பெருமானே! இனிமையான ஓசையுடைய முரசு முழங்க, புண்பட்ட தோள்களை உடைய வீரர்கள் போர்க்களத்தில் தங்கியிருக்கிறார்கள். பகைவர்கள் அழியும்படி வாகை சூடி, போரில் வெற்றி பெற்று, மக்களைக் காத்தவன் நீ. பொன்னாலான தேரினையும் மாலையையும் உடைய நன்னனின் காவல் மரமான வாகை மரத்தை வெட்டி வீழ்த்திய வலிமை மிக்க நார்முடிச் சேரலே! இரவலர்களைத் தடுத்து நிறுத்தித் தேன் போன்ற கள்ளைக் கொடுத்து மகிழும் நேரிமலைத் தலைவனே! சில வளையல்களை அணிந்த விறலியே, நீ அவனிடம் செல்ல மாட்டாயா? நீ சென்றால், உனது மகளிர் வேங்கைப் பூ போன்ற அணிகலன்களை அணிந்து அழகு பெறுவர். பாணர்கள் பொன்னாலான பூக்களைச் சூடிக் கொள்வர். அங்குள்ள யானைகள் பாகனின் சொல்லுக்குக் கட்டுப்பட்டு, காடெல்லாம் விளங்கும் நெருப்புப் போலப் பொறிகளைச் சிதறிக்கொண்டு விளங்கும். அத்தகைய யானைகளைப் பரிசாக அவன் உனக்குப் பலவாக வழங்குவான்.",
+ "explanation": "This poem belongs to the Padan tinai and Viraliyatruppadai turai, where a poet directs a dancer (virali) to a generous patron. The poet, Kappiyatru Kappiyanar, addresses the Chera king Kalangaikkanni Narmudi Cheral, praising his military triumphs and immense generosity. The king is celebrated for defeating Nannan and cutting down his tutelary vakai tree, a symbol of absolute victory. The poet describes the king's mountain, Neri, and his habit of detaining bards and suppliants to feed them and give them sweet toddy. By visiting this great king, the dancer and her troupe are promised rich ornaments, golden flowers, and powerful war elephants that obey commands without the touch of a goad.",
  "model": "gemini-3.5-flash",
- "generated": "2026-11-29"
+ "generated": "2026-11-30"
 }
