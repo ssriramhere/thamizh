@@ -15,12 +15,18 @@
   const TEXTS = {
     kuruntokai: { title: 'Kuṟuntokai', ta: 'குறுந்தொகை', kind: 'akam',
       about: 'Short poems of love, four to eight lines each. Every poem is set in one of five landscapes, its tiṇai, and the colophon says who is speaking.' },
+    kalittokai: { title: 'Kalittokai', ta: 'கலித்தொகை', kind: 'akam', meter: 'kalippā',
+      about: 'A hundred and fifty love poems in kalippā, the dramatic meter: many are dialogues, with the speakers trading lines. After an invocation, five sections follow, one for each tiṇai; tradition gives each section to one poet. The lines are longer and the poems are built in parts joined by short linking words.' },
     narrinai: { title: 'Naṟṟiṇai', ta: 'நற்றிணை', kind: 'akam',
       about: 'Poems of love, eight to thirteen lines each, between Kuṟuntokai\'s short poems and Akanāṉūṟu\'s long ones. Each has its tiṇai and a note on who is speaking and when. The tiṇai labels were added by the anthology\'s editors.' },
     ainkurunuru: { title: 'Aiṅkuṟunūṟu', ta: 'ஐங்குறுநூறு', kind: 'akam',
       about: 'Five hundred very short love poems, three to six lines each, in five hundreds, one for each tiṇai and each by one poet, and in tens, each ten with its own title. Two poems are lost.' },
     akananuru: { title: 'Akanāṉūṟu', ta: 'அகநானூறு', kind: 'akam',
       about: 'The long love poems, thirteen to thirty-one lines each. The numbering sets the tiṇai: odd numbers are pālai, numbers ending in 2 and 8 kuṟiñci, 4 mullai, 6 marutam and 0 neytal. Each has its speaker and poet.' },
+    paripatal: { title: 'Paripāṭal', ta: 'பரிபாடல்', kind: 'puram', meter: 'paripāṭal', col: 'Sung to',
+      about: 'Songs to Tirumāl and Cevvēḷ (Murukaṉ) and on the river Vaiyai at Madurai, made to be sung: each names its poet, the musician who set it and its paṇ (melodic mode). Of seventy songs, twenty-two survive.' },
+    patirruppattu: { title: 'Patiṟṟuppattu', ta: 'பதிற்றுப்பத்து', kind: 'puram',
+      about: 'Ten tens of poems in praise of the Cēra kings, each ten by one poet for one king. The first and last tens are lost, so 80 poems survive, numbered 11 to 90. Each poem\'s colophon gives it a title, taken from a striking phrase in it, with its theme, meter and rhythm.' },
     purananuru: { title: 'Puṟanāṉūṟu', ta: 'புறநானூறு', kind: 'puram',
       about: 'Four hundred poems of the outer world: kings and patrons, war and its cost, giving, grief and conduct. The colophon gives each poem its tiṇai and its theme (tuṟai).' },
   };
@@ -31,11 +37,14 @@
     narrinai: 'Tamil text: Project Madurai etext of Naṟṟiṇai (pm0296). Etext, notes and proofreading: N. D. LogaSundaram and Ms. Selvanayagi, Chennai. Bare etext: Dr. K. Kalyanasundaram, Lausanne, Switzerland. © Project Madurai.',
     ainkurunuru: 'Tamil text: Tamil Virtual Academy (tamilvu.org) digital library, Aiṅkuṟunūṟu.',
     akananuru: 'Tamil text: Tamil Virtual Academy (tamilvu.org) digital library, Akanāṉūṟu.',
+    kalittokai: 'Tamil text: Project Madurai etext of Kalittokai (pmuni0221), from the romanized etext of Dr. Thomas Malten and colleagues, Institute of Indology and Tamil Studies, University of Cologne. Proofreading: R. Rajendran, Cincinnati. Web version: Dr. K. Kalyanasundaram, Lausanne. © Project Madurai.',
+    paripatal: 'Tamil text: Project Madurai etext of Paripāṭal (pmuni0087). Etext preparation: Ganesh Mohan, Chennai. Proofreading: Ms. Sarala Sandirasegarane, Kanpur. Web version: Dr. K. Kalyanasundaram, Lausanne. © Project Madurai.',
+    patirruppattu: 'Tamil text: Project Madurai etext of Patiṟṟuppattu (pmuni0038). Text input: Sivalingam Ramalingam, Helsinki. Proofreading and word separation: Periannan Chandrasekaran, Atlanta. © Project Madurai.',
     purananuru: 'Tamil text: Project Madurai etext of Puṟanāṉūṟu (pm0057). Etext preparation: staff and students of K.A.P. Viswanatham Higher Secondary School, Tiruchirappalli. Web version: Dr. K. Kalyanasundaram. © Project Madurai.',
   };
   const credit = (slug, p) => (p && p.source)
     ? '<p class="pm-credit">' + Th.esc(p.source.note) + ' <a href="/sources#' + p.source.code + '">Full credits</a></p>'
-    : '<p class="pm-credit">' + CREDIT[slug] + ' <a href="/sources#' + ({ kuruntokai: 'pm0110', purananuru: 'pm0057', narrinai: 'pm0296', ainkurunuru: 'tvu', akananuru: 'tvu' })[slug] + '">Full credits</a></p>';
+    : '<p class="pm-credit">' + CREDIT[slug] + ' <a href="/sources#' + ({ kuruntokai: 'pm0110', purananuru: 'pm0057', narrinai: 'pm0296', ainkurunuru: 'tvu', akananuru: 'tvu', patirruppattu: 'pmuni0038', kalittokai: 'pmuni0221', paripatal: 'pmuni0087' })[slug] + '">Full credits</a></p>';
   const esc = (s) => Th.esc(s == null ? '' : String(s));
 
   function chip(id, taName) {
@@ -67,7 +76,7 @@
         (tinai(id) ? ' style="--c:' + tinai(id).color + '"' : '') + '>' + (id === 'all' ? 'All ' + idx.count : label(id) + ' <span class="muted">' + counts[id] + '</span>') + '</button>').join('');
       const rows = idx.poems.filter((p) => cur === 'all' || p.tinai === cur);
       document.getElementById('rows').innerHTML =
-        '<div class="prow hd" aria-hidden="true"><span>Poem</span><span>First line</span><span>Poet</span><span>Tiṇai</span><span>' + (T.kind === 'akam' ? 'Speaker' : 'Theme (tuṟai)') + '</span></div>' +
+        '<div class="prow hd" aria-hidden="true"><span>Poem</span><span>First line</span><span>Poet</span><span>Tiṇai</span><span>' + (T.kind === 'akam' ? 'Speaker' : T.col || 'Theme (tuṟai)') + '</span></div>' +
         rows.map((p) => '<a class="prow" href="/poem?t=' + slug + '&n=' + p.n + '"><span class="num">' + p.n + '</span><span lang="ta" class="first">' + esc(p.first) + '</span>' +
           '<span class="muted">' + esc(p.poet) + '</span><span>' + chip(p.tinai) + '</span><span class="muted">' + esc(T.kind === 'akam' ? p.speaker : p.turai) + '</span></a>').join('');
     };
@@ -110,7 +119,7 @@
       (ai.translation ? '<p class="meaning" style="font-size:20px;font-weight:500">' + esc(ai.translation) + '</p><div class="approvebar" id="approve"></div>'
         : '<p class="pending">The AI translation is being prepared.</p>') + '</section>' +
       '<div role="tablist" class="tabs" aria-label="More on this poem">' +
-      ['Words', 'Meter · āciriyappā', 'In today\'s Tamil', 'Explanation'].map((l, i) => '<button type="button" role="tab" id="tab' + i + '" aria-controls="pane' + i + '" aria-selected="' + (i === 0) + '">' + l + '</button>').join('') + '</div>' +
+      ['Words', 'Meter · ' + (T.meter || 'āciriyappā'), 'In today\'s Tamil', 'Explanation'].map((l, i) => '<button type="button" role="tab" id="tab' + i + '" aria-controls="pane' + i + '" aria-selected="' + (i === 0) + '">' + l + '</button>').join('') + '</div>' +
       '<div class="layer">' + [words(p), meter(p), modern(p), explain(p)].map((h, i) => '<div role="tabpanel" id="pane' + i + '" aria-labelledby="tab' + i + '"' + (i ? ' hidden' : '') + '>' + h + '</div>').join('') + '</div>';
     if (ai.translation) Th.approve(document.getElementById('approve'), slug + '-' + n);
     document.querySelector('.tabs').addEventListener('click', (e) => {
@@ -162,9 +171,18 @@
     const c = p.colophon, t = tinai(c.tinai);
     const rows = [];
     if (c.speaker_ta) rows.push(['Who speaks', (c.speaker_en ? esc(c.speaker_en[0].toUpperCase() + c.speaker_en.slice(1)) + '<br>' : '') + '<span lang="ta" class="small">' + esc(c.speaker_ta) + '</span>']);
+    if (c.section_ta) rows.push(['Section', '<span lang="ta">' + esc(c.section_ta) + '</span>' + (p.text === 'kalittokai' && c.poet_ta ? '<br><span class="small muted">Poet as tradition assigns the section</span>' : '')]);
+    if (c.subject_ta) rows.push(['Sung to', '<span lang="ta">' + esc(c.subject_ta) + '</span>']);
+    if (c.pan_ta) rows.push(['Paṇ (mode)', '<span lang="ta">' + esc(c.pan_ta) + '</span>']);
+    if (c.music_ta) rows.push(['Music by', '<span lang="ta">' + esc(c.music_ta) + '</span>']);
+    if (c.title_ta) rows.push(['Title (peyar)', '<span lang="ta">' + esc(c.title_ta) + '</span>']);
     if (c.turai_ta) rows.push(['Theme (tuṟai)', '<span lang="ta">' + esc(c.turai_ta) + '</span>']);
+    if (c.tukku_ta) rows.push(['Meter (tūkku)', '<span lang="ta">' + esc(c.tukku_ta) + '</span>']);
+    if (c.vannam_ta) rows.push(['Rhythm (vaṇṇam)', '<span lang="ta">' + esc(c.vannam_ta) + '</span>']);
     if (c.addressed_ta) rows.push(['Addressed to', '<span lang="ta">' + esc(c.addressed_ta) + '</span>']);
-    if (c.decad) rows.push(['Group of ten', '<span lang="ta">' + esc(c.decad) + '</span>']);
+    if (c.decad) rows.push(typeof c.decad === 'number'
+      ? ['Ten (pattu)', ['', '', 'Second', 'Third', 'Fourth', 'Fifth', 'Sixth', 'Seventh', 'Eighth', 'Ninth'][c.decad] + ' ten']
+      : ['Group of ten', '<span lang="ta">' + esc(c.decad) + '</span>']);
     if (c.poet_ta) rows.push(['Poet', esc(c.poet_tr) + '<br><span lang="ta" class="small">' + esc(c.poet_ta) + '</span>']);
     return '<section class="card tinai-card"' + (t ? ' style="border-top:6px solid ' + t.color + '"' : '') + '>' +
       '<p class="eyebrow">Tiṇai</p><p lang="ta" style="font-size:28px;font-weight:700;' + (t ? 'color:' + t.color : '') + '">' + esc(c.tinai_ta || '—') + '</p>' +

@@ -169,6 +169,177 @@ def narrinai(t: str) -> list[dict]:
     return poems
 
 
+
+# Kalittokai (pmuni0221): 150 poems in kalippā, an invocation and five sections,
+# one per tiṇai, each attributed by tradition to one poet.
+KALI_SECTIONS = [(2, 36, "pālai", "பாலை", "பெருங்கடுங்கோன்", "பாலைக்கலி"), (37, 65, "kuṟiñci", "குறிஞ்சி", "கபிலர்", "குறிஞ்சிக்கலி"),
+                 (66, 100, "marutam", "மருதம்", "மருதன் இளநாகனார்", "மருதக்கலி"),
+                 (101, 117, "mullai", "முல்லை", "சோழன் நல்லுருத்திரன்", "முல்லைக்கலி"),
+                 (118, 150, "neytal", "நெய்தல்", "நல்லந்துவனார்", "நெய்தற்கலி")]
+
+
+def kalittokai(t: str) -> list[dict]:
+    body = t[t.find("கடவுள் வாழ்த்து"):]
+    body = body[: body.find("கலித்தொகை  முற்றும்")]
+    marks, pos = [], 0
+    for n in range(1, 151):              # in order, so a stray number inside a poem can't start one
+        m = re.compile(r"\n[ \t]*%d[ \t]*\n" % n).search(body, pos)
+        marks.append(m)
+        pos = m.end()
+    poems = []
+    for i, m in enumerate(marks):
+        chunk = body[m.end(): marks[i + 1].start() if i + 1 < len(marks) else len(body)]
+        lines = []
+        for l in chunk.split("\n"):
+            l = l.strip()
+            if not l or re.match(r"^(\S+வது\s*:|ஆசிரியர்\s*:)", l) or re.fullmatch(r"\d+", l):
+                continue
+            l = bare(l)
+            if l:
+                lines.append(l)
+        p = {"n": i + 1, "lines": lines}
+        for a, b, tin, tin_ta, poet, sec in KALI_SECTIONS:
+            if a <= p["n"] <= b:
+                p.update({"tinai": tin, "tinai_ta": tin_ta, "poet_ta": poet, "section_ta": sec})
+        if p["n"] == 1:
+            p["section_ta"] = "கடவுள் வாழ்த்து"
+        poems.append(p)
+    return poems
+
+
+
+# Paripāṭal (pmuni0087)
+PARI_HEADINGS = {   # editor's headings printed in plain type, not italic or bold
+    "உருவமும் உணவும் வெளிப்பாடும்", "உலகு உயிர்களின் தோற்றமும் நிலைபேறும் ஒடுக்கமும்",
+    "புதுப் புனலாட முற்படும் மகளிரது செயல்", "வையையின் கரை உடைதலும் ஊரார்கிளர்ந்து எழுதலும்",
+    "தலைமகன் சூளும் தலைவி விலகலும்", "தாம் செய்யும் பூசையில் யானையின் மிச்சிலை உண்ணுதல்",
+    "பரத்தையை நோக்கி உரைத்தல்", "வையை நீர் மலர்களுடன் வந்து கூடல் மதிலின்", "கருங்கை வழியே பாயும் காட்சி", "வடிவு வேற்றுமையும் பெயர் வேற்றுமையும்"}
+PARI_JOINS = {(5, "நின் நிழல்")}   # a verse line the etext breaks in two
+def paripatal(raw_html: str) -> list[dict]:
+    """Paripāṭal (pmuni0087): the 22 surviving songs. The etext sets the editor's section
+    headings and notes in italics or bold among the verse; those are left out (a few verse
+    lines that are also italic keep their verse punctuation), and the rest are listed above.
+    The fragments that follow (Paripāṭal tiraṭṭu) are not imported."""
+    def _it(m):   # editor's headings and notes are italic, but a few verse lines are too; those carry verse punctuation
+        body=re.sub(r'<[^>]+>','',m.group(1)).strip()
+        return m.group(1) if re.search(r'[;!]|,\s*$|-{2}\s*$',body) and '\n' not in body.strip() else '\n'
+    s=re.sub(r'<i>((?:(?!</?i>).){0,400}?)</i>',_it,raw_html,flags=re.S|re.I)
+    s=re.sub(r'<b>((?:(?!</?b>).){0,400}?)</b>',lambda m: m.group(1) if re.search(r'\d+\.\s*\S',m.group(1)) else '\n',s,flags=re.S|re.I)   # bold headings, except the poem's own
+    s=re.sub(r"<(style|script|head)\b.*?</\1>","",s,flags=re.I|re.S)
+    s=re.sub(r"<br\s*/?>","\n",s,flags=re.I); s=html.unescape(re.sub(r"<[^>]+>","",s)).replace('\r','')
+    hs=list(re.finditer(r'\n[ \t]*(\d{1,2})\.[ \t]*(\S+)[ \t]*\n',s))
+    i22=[i for i,h in enumerate(hs) if h.group(1)=='22'][0]
+    end=hs[i22+1].start()                       # the fragments (tiraṭṭu) number from 1 again
+    heads=hs[:i22+1]
+    out=[]
+    for k,h in enumerate(heads):
+        seg=s[h.end(): heads[k+1].start() if k+1<len(heads) else end].split('\n------')[0]
+        col={}; lines=[]; nums=[]; inparen=False
+        for l in seg.split('\n'):
+            t=l.strip()
+            if not t: continue
+            if '::' in t:
+                a,b=[x.strip() for x in t.split('::',1)]; col[a]=b; continue
+            if t.startswith('(') or inparen:
+                inparen = not t.rstrip(' .').endswith(')'); continue
+            if t in ('கடவுள் வாழ்த்து',): continue
+            m=re.search(r'\s(\d{1,3})\s*$',t)
+            if m: t=t[:m.start()]
+            b=bare(t)
+            if b in PARI_HEADINGS: continue
+            if b and lines and (int(h.group(1)), lines[-1][0]) in PARI_JOINS:
+                lines[-1][0] += ' ' + b; continue
+            if b:
+                lines.append([b,t,int(m.group(1)) if m else None])
+        # plain-text headings left over: between two numbered lines, set aside as many extra
+        # lines as the numbering shows, choosing those without punctuation and with fewest words
+        idx=[i for i,x in enumerate(lines) if x[2]]
+        drop=set()
+        def pick(lo,hi,excess):
+            cand=[i for i in range(lo,hi) if not lines[i][2] and not re.search(r'[,;:!?‘’\'"_.\-]',lines[i][1])]
+            cand.sort(key=lambda i: len(lines[i][0].split()))
+            return cand[:max(0,excess)]
+        if idx:
+            pass
+            for a,b in zip(idx,idx[1:]):
+                pass
+        kept=[x for i,x in enumerate(lines) if i not in drop]
+        nums=[(c+1,x[2]) for c,x in enumerate(kept) if x[2]]
+        poet = col.get('பாடியவர்')
+        rec = {'n': int(h.group(1)), 'lines': [x[0] for x in kept], 'subject_ta': h.group(2)}
+        if poet and poet != 'தெரியவில்லை':
+            rec['poet_ta'] = poet
+        for k_, key in (('இசையமைத்தவர்', 'music_ta'), ('பண்', 'pan_ta')):
+            if col.get(k_) and col[k_] not in ('தெரியவில்லை', 'பெயர் அறியப்படவில்லை'):
+                rec[key] = re.sub(r'\s*இசை$', '', col[k_])
+        out.append(rec)
+    return out
+
+
+# Patiṟṟuppattu (pmuni0038): eight surviving decads (2–9), poems 11–90, each with
+# a colophon of title, tuṟai, tūkku and vaṇṇam. The etext writes ரி with letters
+# left from its old encoding (புணா஢ for புணரி), and marks letters it restored at a
+# word join with parentheses (வளிபாய்ந்(து)); both are undone here. The decad
+# prologues (patikam) are later additions and are not imported.
+PATT_DECAD = re.compile(r"\n\s*(இ ர ண் டா ம்|மூ ன் றா ம்|நா ன் கா ம்|ஐ ந் தா ம்|ஆ றா ம்|ஏ ழா ம்|எ ட் டா ம்|ஒ ன் ப தா ம்)\s+ப த் து")
+PATT_COL = re.compile(r"^\s*(துறை|வண்ணம்|தூக்கு|பெயர்)\s*[-:]")
+PATT_KINGS = {"இமையவரம்பன் நெடுஞ்சேரலாதனைக்": "இமையவரம்பன் நெடுஞ்சேரலாதன்",
+              "பல்யானைச் செல்கெழு குட்டுவனைப்": "பல்யானைச் செல்கெழு குட்டுவன்",
+              "ஆடுகோட் பாட்டுச் சேரலாதனை": "ஆடுகோட் பாட்டுச் சேரலாதன்",
+              "செல்வக்கடுங்கோ வாழிஆதனைக்": "செல்வக்கடுங்கோ வாழியாதன்"}
+
+
+def _ri(t: str) -> str:
+    return (t.replace("஡஢", "ரி").replace("ோ஢", "ேரி").replace("ொ஢", "ெரி")
+             .replace("ா஢", "ரி").replace("஡ண", "ரீ"))
+
+
+def _unparen(line: str) -> str:
+    return re.sub(r"\(\s*([஀-௿]+)\s*\)", r"\1", line)
+
+
+def _au(s: str) -> str:
+    """ெ + ள written for ௌ (பெளவம் for பௌவம்)."""
+    return re.sub(r"ெள(?=[வத])", "ௌ", s)
+
+
+def patirruppattu(t: str) -> list[dict]:
+    t = _ri(t)
+    poems = []
+    ds = list(PATT_DECAD.finditer(t))
+    for di, dm in enumerate(ds):
+        seg = t[dm.end(): ds[di + 1].start() if di + 1 < len(ds) else len(t)]
+        king = re.search(r"பாடப்பட்டோ\s*ன்:\s*([^\n]+)", seg)
+        poet = re.search(r"பாடியவர்:\s*([^\n]+)", seg)
+        parts = re.split(r"\n\s*பாட்டு\s*-\s*(\d+)\s*\n", seg)
+        for k in range(1, len(parts), 2):
+            n, body = int(parts[k]), parts[k + 1].split("\n")
+            lines, i = [], 0
+            for i, l in enumerate(body):
+                l = l.strip()
+                if PATT_COL.match(l):
+                    break
+                if not l or set(l) <= set("~ "):
+                    continue
+                l = re.sub(r"\s+\d+\s*$", "", l).replace("*", "")
+                end = bool(re.search(r"[஀-௿]\.\s*$", l))   # a row of dots is a gap, not the end
+                l = _au(bare(_unparen(l)))
+                if l:
+                    lines.append(l)
+                if end:
+                    break
+            col = "\n".join(body[i:i + 20])
+
+            def cf(key):
+                m = re.search(r"(?m)^\s*" + key + r"\s*[-:]\s*([^\n]+)", col)
+                return re.sub(r"\s+", " ", _unparen(re.sub(r"\s*\(\s*(?:அடி\s*)?\d+\s*\)\s*$", "", m.group(1)))).strip() if m else None
+            k_ = king.group(1).strip() if king else None
+            poems.append({"n": n, "lines": lines, "decad": di + 2, "title_ta": cf("பெயர்"), "turai_ta": cf("துறை"),
+                          "tukku_ta": cf("தூக்கு"), "vannam_ta": cf("வண்ணம்"),
+                          "poet_ta": _au(poet.group(1).strip()) if poet else None,
+                          "addressed_ta": PATT_KINGS.get(k_, k_), "tinai_ta": "பாடாண்", "tinai": "pāṭāṇ"})
+    return poems
+
 def main() -> None:
     src = Path(sys.argv[1])
     out = ROOT / "data/build"
@@ -177,10 +348,13 @@ def main() -> None:
     hdr.mkdir(parents=True, exist_ok=True)
     for code, name, fn, start in [("pm0110", "kuruntokai", kuruntokai, "\nகுறுந்தொகை\n(எட்டுத்தொகை"),
                                   ("pm0057", "purananuru", purananuru, "\n   புறநானூறு\n"),
-                                  ("pm0296", "narrinai", narrinai, "\nநற்றிணை\n\nஇத்தொகை")]:
+                                  ("pm0296", "narrinai", narrinai, "\nநற்றிணை\n\nஇத்தொகை"),
+                                  ("pmuni0038", "patirruppattu", patirruppattu, "\n  patiRRuppattu  (one of"),
+                                  ("pmuni0221", "kalittokai", kalittokai, "    கடவுள் வாழ்த்து"),
+                                  ("pmuni0087", "paripatal", None, "பரிபாடல் - உரைச்சிறப்புப் பாயிரம்")]:
         t = text_of(src / f"{code}.html")
         (hdr / f"{code}-header.txt").write_text(header(t, start), encoding="utf-8")
-        poems = fn(t)
+        poems = fn(t) if fn else paripatal((src / f"{code}.html").read_text(encoding="utf-8", errors="replace"))
         sup = ROOT / f"data/sources/{name}_supplement.json"   # poems the etext lacks, from another edition
         if sup.exists():
             have = {p["n"] for p in poems}

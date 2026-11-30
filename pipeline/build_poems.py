@@ -18,6 +18,8 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
 from engine.akaval import scan_akaval  # noqa: E402
+from engine.kali import scan_kali  # noqa: E402
+from engine.paripatal import scan_paripatal  # noqa: E402
 from engine.tamil import translit  # noqa: E402
 
 TEXTS = {
@@ -26,6 +28,9 @@ TEXTS = {
     "narrinai": {"title": "Naṟṟiṇai", "ta": "நற்றிணை", "printed_feet": False},
     "ainkurunuru": {"title": "Aiṅkuṟunūṟu", "ta": "ஐங்குறுநூறு", "printed_feet": False},
     "akananuru": {"title": "Akanāṉūṟu", "ta": "அகநானூறு", "printed_feet": False},
+    "patirruppattu": {"title": "Patiṟṟuppattu", "ta": "பதிற்றுப்பத்து", "printed_feet": False},
+    "kalittokai": {"title": "Kalittokai", "ta": "கலித்தொகை", "printed_feet": False, "meter": "kali"},
+    "paripatal": {"title": "Paripāṭal", "ta": "பரிபாடல்", "printed_feet": False, "meter": "pari"},
 }
 # Speakers of the akam poems, as the colophons name them.
 SPEAKERS = {
@@ -88,13 +93,15 @@ def main() -> None:
         out.mkdir(parents=True, exist_ok=True)
         rows, with_ai = [], 0
         for p in poems:
-            scan = scan_akaval(p["lines"], meta["printed_feet"])
+            scan = (scan_kali(p["lines"]) if meta.get("meter") == "kali" else
+                    scan_paripatal(p["lines"]) if meta.get("meter") == "pari" else scan_akaval(p["lines"], meta["printed_feet"]))
+            scan.pop("stats", None)
             ai_f = ROOT / "data/ai" / slug / f"{p['n']}.json"
             ai = json.loads(ai_f.read_text()) if ai_f.exists() else None
             if ai:
                 with_ai += 1
                 ai = {k: ai[k] for k in ("lines", "literal", "translation", "modern", "explanation", "model") if k in ai}
-            col = {k: p.get(k) for k in ("tinai", "tinai_ta", "decad", "speaker_ta", "turai_ta", "poet_ta", "addressed_ta") if p.get(k)}
+            col = {k: p.get(k) for k in ("tinai", "tinai_ta", "decad", "section_ta", "subject_ta", "music_ta", "pan_ta", "title_ta", "speaker_ta", "turai_ta", "tukku_ta", "vannam_ta", "poet_ta", "addressed_ta") if p.get(k)}
             if p.get("speaker_ta"):
                 col["speaker_en"] = speaker_en(p["speaker_ta"])
             if p.get("poet_ta"):
@@ -114,7 +121,8 @@ def main() -> None:
             (out / f"{p['n']}.json").write_text(json.dumps(rec, ensure_ascii=False, separators=(",", ":")))
             rows.append({"n": p["n"], "first": p["lines"][0], "poet": col.get("poet_tr", ""), "tinai": p.get("tinai", ""),
                          "tinai_ta": p.get("tinai_ta", ""), "speaker": col.get("speaker_en") or translit(p.get("speaker_ta", "")) or "",
-                         "turai": cap(translit(first_text(p.get("turai_ta")))) if p.get("turai_ta") else "",
+                         "turai": cap(translit(first_text(p.get("turai_ta")))) if p.get("turai_ta") else
+                                  cap(translit(p["subject_ta"])) if p.get("subject_ta") else "",
                          "lines": len(p["lines"]), "meter": scan["meter"], "ai": bool(ai)})
         (out / "index.json").write_text(json.dumps({"text": slug, "title": meta["title"], "ta": meta["ta"],
                                                     "count": len(rows), "poems": rows}, ensure_ascii=False, separators=(",", ":")))

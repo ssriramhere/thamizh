@@ -75,5 +75,111 @@
    "why": "pm0057 lacks lines 3–4 (வட்கர் போகிய… / உச்சிக் கொண்ட…) and has பு ழல், பசும்புண் னக, வேங்கையடு; text from Avvai's edition",
    "status": "proposed"
   }
+ },
+ "patirruppattu": {
+  "50": {
+   "replace": [
+    [
+     "எஃகுமன்ண",
+     "எஃகுமீன்"
+    ]
+   ],
+   "why": "garbled எஃகுமீன் in the etext (Avvai Turaicāmi Piḷḷai's edition: எஃகுமீ னவிர்வர)",
+   "status": "proposed"
+  },
+  "84": {
+   "replace": [
+    [
+     "உடன்ருஎழுந்து",
+     "உடன்றுஎழுந்து"
+    ]
+   ],
+   "why": "ரு for று (Avvai Turaicāmi Piḷḷai's edition: உடன்றெழுந்து)",
+   "status": "proposed"
+  }
+ },
+ "kalittokai": {
+  "104": {
+   "replace": [
+    [
+     "அந்ஜ்சான்",
+     "அஞ்சான்"
+    ]
+   ],
+   "why": "ந்ஜ் for ஞ் in the etext",
+   "status": "proposed"
+  },
+  "118": {
+   "replace": [
+    [
+     "நெந்ஜ்சமும்",
+     "நெஞ்சமும்"
+    ]
+   ],
+   "why": "ந்ஜ் for ஞ் in the etext",
+   "status": "proposed"
+  },
+  "140": {
+   "replace": [
+    [
+     "உழிந்ஞையோடு",
+     "உழிஞையோடு"
+    ]
+   ],
+   "why": "stray ந் in உழிஞை",
+   "status": "proposed"
+  }
+ },
+ "paripatal": {
+  "2": {
+   "replace": [
+    [
+     "கிள்ர்ந்த",
+     "கிளர்ந்த"
+    ]
+   ],
+   "why": "ள் for ள in கிளர்ந்த",
+   "status": "proposed"
+  },
+  "5": {
+   "replace": [
+    [
+     "விண்னோர்",
+     "விண்ணோர்"
+    ]
+   ],
+   "why": "ன் for ண் in விண்ணோர்",
+   "status": "proposed"
+  },
+  "11": {
+   "replace": [
+    [
+     "எந்று",
+     "என்று"
+    ]
+   ],
+   "why": "ந் for ன் in என்று",
+   "status": "proposed"
+  },
+  "19": {
+   "replace": [
+    [
+     "வேள்லியின்",
+     "வேள்வியின்"
+    ]
+   ],
+   "why": "ல for வ in வேள்வியின்",
+   "status": "proposed"
+  },
+  "20": {
+   "replace": [
+    [
+     "கன்ணியும்",
+     "கண்ணியும்"
+    ]
+   ],
+   "why": "ன் for ண் in கண்ணியும்",
+   "status": "proposed"
+  }
  }
 }
