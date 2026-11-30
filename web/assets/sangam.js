@@ -106,6 +106,9 @@
     const pos = idx.poems.findIndex((x) => x.n === n);
     const prev = idx.poems[pos - 1], next = idx.poems[pos + 1];
     const c = p.colophon, ai = p.ai || {};
+    try { reviewed = (await Th.json('/data/reviewed.json'))[slug] || { t: {}, w: {} }; } catch (e) { reviewed = { t: {}, w: {} }; }
+    cur = { slug: slug, n: n, p: p };
+    const rvt = reviewed.t[String(n)];
     Th.meta(T.title + ' ' + n + (c.poet_tr ? ', by ' + c.poet_tr : '') + ': ' + p.lines.slice(0, 2).join(' ') + ' … Word by word, with translation and recitation.');
     document.getElementById('poem').innerHTML =
       '<section class="layer dark"><div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center">' +
@@ -116,12 +119,14 @@
       (p.timing ? '<div id="listen"></div>' : '') +
       (p.sync ? '<div class="nowword" id="nowword" aria-live="off"><span class="muted">Press play: each word\'s meaning shows here as it is read.</span></div>' : '') +
       '<p style="color:#BDBDB8;font-style:italic;font-size:15px">' + p.tr.map(esc).join('<br>') + '</p>' +
-      (ai.translation ? '<p class="meaning" style="font-size:20px;font-weight:500">' + esc(ai.translation) + '</p><div class="approvebar" id="approve"></div>'
-        : '<p class="pending">The AI translation is being prepared.</p>') + '</section>' +
+      (rvt ? '<p class="meaning" style="font-size:20px;font-weight:500">' + esc(rvt.t) + '</p><p class="small" style="color:#8FD19E;margin-top:8px">Reviewed translation · suggested by ' + esc(rvt.by) + '</p>'
+        : ai.translation ? '<p class="meaning" style="font-size:20px;font-weight:500">' + esc(ai.translation) + '</p><div class="approvebar" id="approve"></div>'
+        : '<p class="pending">The AI translation is being prepared.</p>') +
+      (ai.translation || rvt ? '<button type="button" class="linkbtn" id="tbtn" style="color:#F4F1EA;margin-top:10px">Suggest a better translation</button><div id="tform"></div>' : '') + '</section>' +
       '<div role="tablist" class="tabs" aria-label="More on this poem">' +
       ['Words', 'Meter · ' + (T.meter || 'āciriyappā'), 'In today\'s Tamil', 'Explanation'].map((l, i) => '<button type="button" role="tab" id="tab' + i + '" aria-controls="pane' + i + '" aria-selected="' + (i === 0) + '">' + l + '</button>').join('') + '</div>' +
       '<div class="layer">' + [words(p), meter(p), modern(p), explain(p)].map((h, i) => '<div role="tabpanel" id="pane' + i + '" aria-labelledby="tab' + i + '"' + (i ? ' hidden' : '') + '>' + h + '</div>').join('') + '</div>';
-    if (ai.translation) Th.approve(document.getElementById('approve'), slug + '-' + n);
+    if (ai.translation && !rvt) Th.approve(document.getElementById('approve'), slug + '-' + n);
     document.querySelector('.tabs').addEventListener('click', (e) => {
       const b = e.target.closest('[role=tab]');
       if (!b) return;
@@ -143,16 +148,123 @@
     }
   }
 
+  // ---- reader suggestions: each opens a pull request on GitHub (api/suggest.js); merged ones come back in reviewed.json
+  let reviewed = { t: {}, w: {} }, cur = null;
+  const wkey = (li, j) => li * 100 + j;
+  function wordInfo(p, li, j) {
+    const w = p.ai.lines[li].words[j], rv = reviewed.w[p.n + '-' + wkey(li, j)];
+    return rv && rv.surface === w.surface ? { surface: w.surface, parts: rv.parts, gloss: rv.gloss, by: rv.by } : w;
+  }
+
   function words(p) {
     const ai = p.ai;
     if (!ai || !ai.lines) return '<p class="pending">Word splits and glosses are being prepared.</p>';
-    return ai.lines.map((ln, i) => '<div style="margin-bottom:14px"><p class="small muted" style="font-weight:600;margin-bottom:6px">Line ' + (i + 1) +
-      (ln.as_printed ? ' · kept as printed; the word separation did not check out' : '') + '</p><div class="words">' +
-      ln.words.map((w) => '<div class="word"><span class="ta" lang="ta">' + esc(w.surface) + '</span>' +
-        (w.parts && w.parts.length > 1 ? '<span class="small muted" lang="ta" style="font-family:var(--ta-ui)">' + w.parts.map((x) => esc(x.text)).join(' + ') + '</span>' : '') +
-        '<span>' + (w.gloss ? esc(w.gloss) : '<span class="muted">—</span>') + '</span></div>').join('') + '</div></div>').join('') +
-      '<p class="small muted">Words separated and glossed by AI (' + esc(ai.model) + '). A split is shown only where its parts join back to the word by the joining rules.</p>';
+    return ai.lines.map((ln, i) => {
+      const trs = (p.tr[i] || '').split(' ');
+      const tr = trs.length === ln.words.length ? trs : [];
+      return '<div style="margin-bottom:14px"><p class="small muted" style="font-weight:600;margin-bottom:6px">Line ' + (i + 1) +
+        (ln.as_printed ? ' · kept as printed; the word separation did not check out' : '') + '</p><div class="words">' +
+        ln.words.map((w0, j) => {
+          const w = wordInfo(p, i, j);
+          return '<div class="word"><span class="ta" lang="ta">' + esc(w.surface) + '</span>' + (tr[j] ? '<span class="tr">' + esc(tr[j]) + '</span>' : '') +
+            (w.parts && w.parts.length > 1 ? '<span class="small muted" lang="ta" style="font-family:var(--ta-ui)">' + w.parts.map((x) => esc(x.text)).join(' + ') + '</span>' : '') +
+            '<span>' + (w.gloss ? esc(w.gloss) : '<span class="muted">—</span>') + '</span>' +
+            (w.by ? '<span class="reviewed">Reviewed · suggested by ' + esc(w.by) + '</span>' : '') +
+            '<button type="button" class="fix" data-li="' + i + '" data-j="' + j + '">Suggest a fix</button></div>';
+        }).join('') + '</div><div class="wordform" data-li="' + i + '"></div></div>';
+    }).join('') +
+      '<p class="small muted">Words separated and glossed by AI (' + esc(ai.model) + '). A split is shown only where its parts join back to the word by the joining rules. Spot a mistake? Use Suggest a fix on the word.</p>';
   }
+
+  const ABOUT = '<div class="row2"><input name="name" maxlength="80" placeholder="Name to credit if accepted" autocomplete="name">' +
+    '<input name="email" type="email" maxlength="254" placeholder="Email, never shown" autocomplete="email"></div>' +
+    '<input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">';
+  const ACTIONS = '<div class="actions"><button type="submit" class="btn">Send for review</button><button type="button" class="linkbtn" data-cancel>Cancel</button></div>' +
+    '<p class="hint">Reviewed in public on GitHub before anything changes. Your email is never published.</p><p class="msg" role="status"></p>';
+
+  async function send(form, body) {
+    const msg = form.querySelector('.msg'), btn = form.querySelector('button[type=submit]');
+    btn.disabled = true; msg.className = 'msg'; msg.textContent = 'Sending…';
+    try {
+      const r = await fetch('/api/suggest', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(Object.assign({ text: cur.slug, n: cur.n, name: form.name.value, email: form.email.value, website: form.website.value }, body)) });
+      const j = await r.json().catch(() => null);
+      if (!j || !j.ok) throw new Error((j && j.error) || 'We couldn\'t send that. Please try again.');
+      msg.className = 'msg ok'; msg.textContent = 'Thank you. Your suggestion will be reviewed before it appears.';
+      form.querySelectorAll('input, textarea, button[type=submit]').forEach((x) => (x.disabled = true));
+      form.querySelector('[data-cancel]').textContent = 'Close';
+    } catch (err) { msg.className = 'msg err'; msg.textContent = err.message; btn.disabled = false; }
+  }
+
+  function translationForm() {
+    const box = document.getElementById('tform');
+    const rv = reviewed.t[String(cur.n)], now = rv ? rv.t : ((cur.p.ai || {}).translation || '');
+    box.innerHTML = '<form class="sug" novalidate><label for="st">Your translation</label>' +
+      '<textarea id="st" name="t" rows="6" maxlength="1500">' + esc(now) + '</textarea>' +
+      '<label for="sn">Why? (optional)</label><input id="sn" name="note" maxlength="600" placeholder="What does the current one miss?">' + ABOUT + ACTIONS + '</form>';
+    const f = box.querySelector('form');
+    f.querySelector('textarea').focus();
+    f.querySelector('[data-cancel]').onclick = () => { box.innerHTML = ''; };
+    f.onsubmit = (e) => {
+      e.preventDefault();
+      const msg = f.querySelector('.msg'), t = f.t.value.trim();
+      if (t.length < 15) { msg.className = 'msg err'; msg.textContent = 'Write the full translation you suggest.'; return; }
+      if (t === now) { msg.className = 'msg err'; msg.textContent = 'That\'s the same as the current translation. Edit it first.'; return; }
+      send(f, { kind: 'translation', t: t, note: f.note.value, current: now });
+    };
+  }
+
+  function wordForm(li, j) {
+    const p = cur.p, w = wordInfo(p, li, j), surface = w.surface;
+    const g = w.parts && w.parts.length ? w : { parts: [{ text: surface, lemma: '', gloss: w.gloss || '' }], gloss: w.gloss || '' };
+    document.querySelectorAll('.wordform').forEach((x) => { x.innerHTML = ''; });
+    const box = document.querySelector('.wordform[data-li="' + li + '"]');
+    const partRow = (x) => '<div class="part"><input lang="ta" aria-label="Part" value="' + esc(x.text) + '"><input lang="ta" aria-label="Root word" value="' + esc(x.lemma || '') + '">' +
+      '<input class="g" aria-label="Meaning of this part" value="' + esc(x.gloss || '') + '"><button type="button" class="x" aria-label="Remove this part">×</button></div>';
+    box.innerHTML = '<form class="sug" novalidate style="margin-top:12px"><p style="font-size:15px">Correcting <b lang="ta" style="font-family:var(--ta-ui);font-size:18px">' + esc(surface) + '</b> in line ' + (li + 1) + '. Change what is wrong and leave the rest.</p>' +
+      '<div class="part hd" aria-hidden="true"><span>Part</span><span>Root word</span><span>Meaning</span><span></span></div>' +
+      '<div class="parts">' + g.parts.map(partRow).join('') + '</div>' +
+      '<div><button type="button" class="linkbtn" data-add>+ Add a part</button></div>' +
+      '<div class="joincheck" role="status" aria-live="polite"></div>' +
+      '<p class="hint">The check uses the same joining rules as the meter scan. You can still send a split that doesn\'t join; the reviewer sees the warning.</p>' +
+      '<label for="wg">Meaning of the whole word</label><input id="wg" name="gloss" maxlength="120" value="' + esc(g.gloss || '') + '">' +
+      '<label for="ww">Why?</label><input id="ww" name="why" maxlength="600" placeholder="What is wrong, and why. A reference helps.">' + ABOUT + ACTIONS + '</form>';
+    const f = box.querySelector('form'), list = f.querySelector('.parts'), out = f.querySelector('.joincheck');
+    const rows = () => [...list.querySelectorAll('.part')].map((r) => { const i = r.querySelectorAll('input'); return { text: i[0].value.trim(), lemma: i[1].value.trim(), gloss: i[2].value.trim() }; }).filter((x) => x.text);
+    const check = () => {
+      const ps = rows().map((x) => x.text);
+      if (!ps.length || !window.ThJoin) { out.className = 'joincheck'; out.textContent = ''; return false; }
+      const all = window.ThJoin.rejoin(ps.map((x) => x.normalize('NFC')));
+      const ok = all.has(surface.normalize('NFC'));
+      const shown = [...all].slice(0, 3).map(esc).join(', ');
+      out.className = 'joincheck ' + (ok ? 'ok' : 'no');
+      out.innerHTML = ok ? '<b>Joins back to <span lang="ta">' + esc(surface) + '</span>.</b>'
+        : '<b>Doesn\'t join back.</b> <span lang="ta">' + ps.map(esc).join(' + ') + '</span> joins as <span lang="ta">' + shown + '</span>, not <span lang="ta">' + esc(surface) + '</span>.';
+      return ok;
+    };
+    list.addEventListener('input', check);
+    list.addEventListener('click', (e) => { if (e.target.closest('.x')) { e.target.closest('.part').remove(); check(); } });
+    f.querySelector('[data-add]').onclick = () => { list.insertAdjacentHTML('beforeend', partRow({ text: '' })); list.lastElementChild.querySelector('input').focus(); };
+    f.querySelector('[data-cancel]').onclick = () => { box.innerHTML = ''; };
+    check();
+    box.scrollIntoView({ block: 'nearest' });
+    list.querySelector('input').focus();
+    f.onsubmit = (e) => {
+      e.preventDefault();
+      const msg = f.querySelector('.msg'), ps = rows();
+      if (!ps.length) { msg.className = 'msg err'; msg.textContent = 'Add at least one part.'; return; }
+      if (f.why.value.trim().length < 10) { msg.className = 'msg err'; msg.textContent = 'Say briefly what is wrong.'; return; }
+      send(f, { kind: 'word', wi: wkey(li, j), surface: surface, parts: ps, gloss: f.gloss.value, why: f.why.value, joins: check(),
+        current: { parts: (w.parts || []), gloss: w.gloss || '' } });
+    };
+  }
+
+  document.addEventListener('click', (e) => {
+    if (!cur) return;
+    const fix = e.target.closest('.word .fix');
+    if (fix) wordForm(parseInt(fix.dataset.li, 10), parseInt(fix.dataset.j, 10));
+    if (e.target.id === 'tbtn') translationForm();
+  });
 
   function meter(p) {
     const s = p.scan;

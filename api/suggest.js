@@ -21,9 +21,20 @@ const REPO = process.env.GITHUB_REPO || "ssriramhere/thamizh";
 const PER_IP_PER_HOUR = 10;
 const PER_DAY = 50;
 const EMAIL = /^[^\s@<>()\[\]\\,;:"]+@[^\s@<>()\[\]\\,;:"]+\.[^\s@<>()\[\]\\,;:"]{2,}$/;
+const poem = (slug) => (n) => `https://thamizh.ai/poem?t=${slug}&n=${n}`;
 const TEXTS = {
   kural: { title: "Tirukkuṟaḷ", max: 1330, unit: "Kuṟaḷ", url: (n) => `https://thamizh.ai/kural?n=${n}` },
+  kuruntokai: { title: "Kuṟuntokai", max: 401, url: poem("kuruntokai") },
+  narrinai: { title: "Naṟṟiṇai", max: 400, url: poem("narrinai") },
+  ainkurunuru: { title: "Aiṅkuṟunūṟu", max: 500, url: poem("ainkurunuru") },
+  akananuru: { title: "Akanāṉūṟu", max: 400, url: poem("akananuru") },
+  purananuru: { title: "Puṟanāṉūṟu", max: 400, url: poem("purananuru") },
+  patirruppattu: { title: "Patiṟṟuppattu", max: 90, url: poem("patirruppattu") },
+  kalittokai: { title: "Kalittokai", max: 150, url: poem("kalittokai") },
+  paripatal: { title: "Paripāṭal", max: 22, url: poem("paripatal") },
 };
+// In a Kuṟaḷ, wi counts the words of the couplet. In a poem, wi = line × 100 + word (both from 0).
+const where = (text, wi) => (text === "kural" ? `word ${wi + 1}` : `line ${Math.floor(wi / 100) + 1}, word ${(wi % 100) + 1}`);
 const TAMIL = /^[஀-௿]+$/;
 
 async function redis(commands) {
@@ -112,7 +123,7 @@ async function translation(req, res, b, T, n) {
 async function word(req, res, b, T, n) {
   const wi = Number(b.wi);
   const surface = clean(b.surface, 60);
-  if (!Number.isInteger(wi) || wi < 0 || wi > 40 || !TAMIL.test(surface)) {
+  if (!Number.isInteger(wi) || wi < 0 || wi > (b.text === "kural" ? 40 : 19999) || !TAMIL.test(surface)) {
     return res.status(400).json({ ok: false, error: "That word wasn't recognised. Reload the page and try again." });
   }
   const parts = (Array.isArray(b.parts) ? b.parts : []).slice(0, 8).map((p) => ({
@@ -137,7 +148,7 @@ async function word(req, res, b, T, n) {
     branch: `suggest-word-${b.text}-${n}-${wi}-${sid}`, path: `reviewed/words/${b.text}/${n}-${wi}.json`,
     file: { surface, parts, gloss, why, by: name || "a reader" },
     message: `Suggested correction: ${surface} in ${ref}`, title: `Word correction: ${surface} in ${ref}`,
-    body: [`A reader suggested a correction to **${surface}** (word ${wi + 1}) in **${ref}**: ${T.url(n)}`,
+    body: [`A reader suggested a correction to **${surface}** (${where(b.text, wi)}) in **${ref}**: ${T.url(n)}`,
       "", b.joins ? "✓ The parts join back to the printed word by the joining rules."
         : "⚠ The parts do **not** join back to the printed word by the site's joining rules. Check the split, or the rules may be missing a case.",
       "", "**Suggested**", fence(show(parts.map((p) => `${p.text} (${p.lemma || "?"}): ${p.gloss}`), gloss)),
