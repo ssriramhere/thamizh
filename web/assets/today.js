@@ -23,7 +23,7 @@
         where: 'Tirukkuṟaḷ ' + n + (chap ? ' · ' + cap(chap.tr) : ''), href: '/kural?n=' + n, timing: k.timing, sync: k.sync, audio: !!k.timing, base: Th.AUDIO + 'kural/' };
     }
     const idx = await Th.json('/data/' + id + '/index.json');
-    const ready = idx.poems.filter((p) => p.ai);
+    const ready = idx.poems.filter((p) => p.ai && p.reel);   // short enough for a reel under a minute
     const pick = ready[day() % ready.length];
     const p = await Th.json('/data/' + id + '/' + pick.n + '.json');
     const c = p.colophon;

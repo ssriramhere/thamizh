@@ -29,7 +29,7 @@ ROOT = HERE.parent
 WEB = ROOT / "web"
 RATE = 24000
 AUDIO = "https://storage.googleapis.com/thamizh-ai-audio/audio/"
-CAP = 8   # reels show at most this many lines; the site keeps the full poem
+MAX_SECONDS = 60   # a reel is the whole poem, under a minute; pipeline/reel_fit.py picks the poems
 VOICES = {"male": "Orus", "female": "Aoede"}
 TITLES = {"kural": "Tirukkuṟaḷ", "kuruntokai": "Kuṟuntokai", "purananuru": "Puṟanāṉūṟu"}
 TINAI = {"kuṟiñci": ("Kuṟiñci", "mountains", "#4B3F8F"), "mullai": ("Mullai", "forest", "#2F6B3A"),
@@ -65,19 +65,6 @@ def words_for_prompt(v: dict) -> str:
     return "; ".join(out)
 
 
-def cap(v: dict, full: bool = False) -> dict:
-    """Keep the first CAP lines of a long poem, with the timings and glosses for their words.
-    full=True ("full": true in data/reels/<text>-<n>.json) keeps the whole poem, for a poem
-    whose point comes after line CAP."""
-    if full or len(v["lines"]) <= CAP:
-        return v
-    k = sum(1 for l in v["lines"][:CAP] for w in l.split() if w != "…")
-    v = dict(v, lines=v["lines"][:CAP], tr=v["tr"][:CAP], sync=v["sync"][:k],
-             timing={x: t[:k] for x, t in v["timing"].items()}, cut={x: t[k][0] for x, t in v["timing"].items()},
-             total_lines=len(v["lines"]))
-    return v
-
-
 def extras(text: str, n: int, v: dict) -> dict:
     """Hook and word of the day, written once and kept for editing."""
     f = ROOT / f"data/reels/{text}-{n}.json"
@@ -92,17 +79,13 @@ def extras(text: str, n: int, v: dict) -> dict:
         f"\n\nTranslation: {v['translation']}\n\nWord meanings: {words_for_prompt(v)}\n\n"
         "1. hook: one plain English sentence of at most 12 words that makes someone want to hear the verse. "
         "Say only what the verse says; no commentary, no moral of your own, no exclamation marks, no emoji, no hashtags.\n"
-        + (f"3. excerpt: the video shows only the first {CAP} lines of this {v['total_lines']}-line poem. "
-           "Translate just those lines into English in the same plain style as the translation above.\n"
-           if v.get("cut") else "") +
         "2. word: one word from the word meanings above worth remembering. Give ta (the Tamil word exactly as listed), "
         "tr (its ISO 15919 transliteration), en (its meaning, a few words), and note (one sentence, under 25 words, "
         "on how the word is used in this verse).")
     schema = {"type": "object", "properties": {
         "hook": {"type": "string"},
         "word": {"type": "object", "properties": {k: {"type": "string"} for k in ("ta", "tr", "en", "note")},
-                 "required": ["ta", "tr", "en", "note"]},
-        "excerpt": {"type": "string"}}, "required": ["hook", "word"] + (["excerpt"] if v.get("cut") else [])}
+                 "required": ["ta", "tr", "en", "note"]}}, "required": ["hook", "word"]}
     import time
     for attempt in range(6):          # Vertex answers 429 when busy; wait and try again
         try:
@@ -164,11 +147,8 @@ def main() -> None:
     ap.add_argument("--voice", default="male", choices=sorted(VOICES))
     ap.add_argument("--dry", action="store_true", help="write data.js and sound only")
     a = ap.parse_args()
-    xf = ROOT / f"data/reels/{a.text}-{a.n}.json"
-    v = cap(verse(a.text, a.n), full=xf.exists() and json.loads(xf.read_text()).get("full", False))
+    v = verse(a.text, a.n)
     x = extras(a.text, a.n, v)
-    if v.get("cut"):
-        v["translation"] = x["excerpt"]
 
     from google.cloud import texttospeech as tts
     client = tts.TextToSpeechClient(transport="rest")
@@ -178,15 +158,11 @@ def main() -> None:
     audio = {k: say(client, tts, s, a.voice) for k, s in clips.items()}
     # the site's name: Tamil voice for தமிழ் (an English voice can't say ழ), English for the rest
     gap = np.zeros(int(0.12 * RATE), dtype=np.float32)
-    audio["end"] = np.concatenate([trim(say(client, tts, "Read the whole poem, word by word, at" if v.get("cut") else "Read it word by word, at", a.voice)), gap,
+    audio["end"] = np.concatenate([trim(say(client, tts, "Read it word by word, at", a.voice)), gap,
                                    trim(say(client, tts, "தமிழ்", a.voice, "ta-IN")), gap,
                                    trim(say(client, tts, "dot A I.", a.voice))])
     dur = {k: len(s) / RATE for k, s in audio.items()}
     rec = load_mp3(recitation(a.text, a.voice, a.n))
-    if v.get("cut"):   # stop just before the next line starts, with a short fade
-        rec = rec[:int((v["cut"][a.voice] - 0.08) * RATE)].copy()
-        f = int(0.25 * RATE)
-        rec[-f:] *= np.linspace(1, 0, f)
     # the word of the day, said on its own by the Tamil voice
     tword = trim(say(client, tts, w["ta"], a.voice, "ta-IN"))
 
@@ -202,11 +178,13 @@ def main() -> None:
     e_at = s4[1] + 0.4
     s5 = [s4[1], max(s4[1] + 4.0, e_at + dur["end"] + 1.2)]
     total = s5[1]
+    if total >= MAX_SECONDS:
+        sys.exit(f"{a.text} {a.n} {a.voice}: {total:.1f} s, over {MAX_SECONDS} s; not made")
 
     data = {"ref": v["ref"], "sub": v["sub"], "label": v["label"], "accent": v["accent"], "hook": x["hook"],
             "lines": v["lines"], "tr": v["tr"], "translation": v["translation"],
             "timing": [[t0 + rec_at, t1 + rec_at] for t0, t1 in v["timing"][a.voice]], "sync": v["sync"],
-            "word": w, "link": v["link"], "more": (v.get("total_lines") or 0) - len(v["lines"]), "tr_at": tr_at, "tr_dur": dur["tr"],
+            "word": w, "link": v["link"], "more": 0, "tr_at": tr_at, "tr_dur": dur["tr"],
             "scenes": {"s1": s1, "s2": s2, "s3": s3, "s4": s4, "s5": s5}, "total": total}
     (HERE / "data.js").write_text("window.DATA = " + json.dumps(data, ensure_ascii=False) + ";", encoding="utf-8")
 

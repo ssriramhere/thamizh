@@ -4,7 +4,8 @@
     python reels/schedule.py --ahead 7
 
 Each day's reel follows Today's verses: the texts take turns (Kuṟaḷ, Kuṟuntokai,
-Puṟanāṉūṟu), and the verse is the one that text shows that day. Missing reels are
+Puṟanāṉūṟu), and the verse is the one that text shows that day: only poems whose
+whole reel runs under a minute (pipeline/reel_fit.py), never an excerpt. Missing reels are
 made with make_reel.py; reels for days more than three days past are removed.
 web/data/reels.json lists the reel for each day, keyed by the same day number the
 site uses (days since 1970-01-01 in the reader's own date).
@@ -31,7 +32,7 @@ def pick(d: int) -> tuple[str, int]:
     text = TEXTS[d % len(TEXTS)]
     if text == "kural":
         return text, d % 1330 + 1
-    ready = [p for p in json.loads((WEB / f"data/{text}/index.json").read_text())["poems"] if p["ai"]]
+    ready = [p for p in json.loads((WEB / f"data/{text}/index.json").read_text())["poems"] if p["ai"] and p.get("reel")]   # under a minute, see pipeline/reel_fit.py
     return text, ready[d % len(ready)]["n"]
 
 
