@@ -33,7 +33,7 @@ sys.path.insert(0, str(ROOT))
 
 from engine.yappu import rejoin  # noqa: E402
 
-TITLES = {"kuruntokai": "Kuṟuntokai", "purananuru": "Puṟanāṉūṟu", "narrinai": "Naṟṟiṇai", "ainkurunuru": "Aiṅkuṟunūṟu", "akananuru": "Akanāṉūṟu", "patirruppattu": "Patiṟṟuppattu", "kalittokai": "Kalittokai", "paripatal": "Paripāṭal"}
+TITLES = {"kuruntokai": "Kuṟuntokai", "purananuru": "Puṟanāṉūṟu", "narrinai": "Naṟṟiṇai", "ainkurunuru": "Aiṅkuṟunūṟu", "akananuru": "Akanāṉūṟu", "patirruppattu": "Patiṟṟuppattu", "kalittokai": "Kalittokai", "paripatal": "Paripāṭal", "pattuppattu": "Pattuppāṭṭu"}
 GAP = "…"
 
 WORD = {
@@ -110,7 +110,7 @@ def word_ok(w: dict) -> bool:
 
 
 def context(text: str, p: dict) -> str:
-    bits = [f"{TITLES[text]} {p['n']}"]
+    bits = [p.get("label") or f"{TITLES[text]} {p['n']}"]
     if p.get("tinai_ta"):
         bits.append(f"tiṇai: {p['tinai_ta']}")
     if p.get("speaker_ta"):

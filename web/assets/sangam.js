@@ -27,6 +27,8 @@
       about: 'Songs to Tirumāl and Cevvēḷ (Murukaṉ) and on the river Vaiyai at Madurai, made to be sung: each names its poet, the musician who set it and its paṇ (melodic mode). Of seventy songs, twenty-two survive.' },
     patirruppattu: { title: 'Patiṟṟuppattu', ta: 'பதிற்றுப்பத்து', kind: 'puram',
       about: 'Ten tens of poems in praise of the Cēra kings, each ten by one poet for one king. The first and last tens are lost, so 80 poems survive, numbered 11 to 90. Each poem\'s colophon gives it a title, taken from a striking phrase in it, with its theme, meter and rhythm.' },
+    pattuppattu: { title: 'Pattuppāṭṭu', ta: 'பத்துப்பாட்டு', kind: 'puram', long: true, col: 'Length',
+      about: 'The Ten Songs: ten long poems, from 103 to 782 lines. Five are guides (āṟṟuppaṭai), in which a bard who has been rewarded sends another to the same patron, describing the road and the lands on the way; the others describe a city, a war camp in winter, a love in the hills and a king\'s country. Each poem is read here one section at a time.' },
     purananuru: { title: 'Puṟanāṉūṟu', ta: 'புறநானூறு', kind: 'puram',
       about: 'Four hundred poems of the outer world: kings and patrons, war and its cost, giving, grief and conduct. The colophon gives each poem its tiṇai and its theme (tuṟai).' },
   };
@@ -40,11 +42,12 @@
     kalittokai: 'Tamil text: Project Madurai etext of Kalittokai (pmuni0221), from the romanized etext of Dr. Thomas Malten and colleagues, Institute of Indology and Tamil Studies, University of Cologne. Proofreading: R. Rajendran, Cincinnati. Web version: Dr. K. Kalyanasundaram, Lausanne. © Project Madurai.',
     paripatal: 'Tamil text: Project Madurai etext of Paripāṭal (pmuni0087). Etext preparation: Ganesh Mohan, Chennai. Proofreading: Ms. Sarala Sandirasegarane, Kanpur. Web version: Dr. K. Kalyanasundaram, Lausanne. © Project Madurai.',
     patirruppattu: 'Tamil text: Project Madurai etext of Patiṟṟuppattu (pmuni0038). Text input: Sivalingam Ramalingam, Helsinki. Proofreading and word separation: Periannan Chandrasekaran, Atlanta. © Project Madurai.',
+    pattuppattu: 'Tamil text: Project Madurai etexts of the ten poems. Etext preparation: staff and students of K.A.P. Viswanatham Higher Secondary School, Tiruchirappalli. Proofreading: Ms. Sarala Sandirasegarane, Kanpur. Web version: Dr. K. Kalyanasundaram, Lausanne. Mullaippāṭṭu from U. Vē. Cāminātaiyar\'s edition (pmuni0488), from a scan provided by the Digital Library of India. © Project Madurai.',
     purananuru: 'Tamil text: Project Madurai etext of Puṟanāṉūṟu (pm0057). Etext preparation: staff and students of K.A.P. Viswanatham Higher Secondary School, Tiruchirappalli. Web version: Dr. K. Kalyanasundaram. © Project Madurai.',
   };
   const credit = (slug, p) => (p && p.source)
     ? '<p class="pm-credit">' + Th.esc(p.source.note) + ' <a href="/sources#' + p.source.code + '">Full credits</a></p>'
-    : '<p class="pm-credit">' + CREDIT[slug] + ' <a href="/sources#' + ({ kuruntokai: 'pm0110', purananuru: 'pm0057', narrinai: 'pm0296', ainkurunuru: 'tvu', akananuru: 'tvu', patirruppattu: 'pmuni0038', kalittokai: 'pmuni0221', paripatal: 'pmuni0087' })[slug] + '">Full credits</a></p>';
+    : '<p class="pm-credit">' + CREDIT[slug] + ' <a href="/sources#' + ({ kuruntokai: 'pm0110', purananuru: 'pm0057', narrinai: 'pm0296', ainkurunuru: 'tvu', akananuru: 'tvu', patirruppattu: 'pmuni0038', kalittokai: 'pmuni0221', paripatal: 'pmuni0087', pattuppattu: 'pattuppattu' })[slug] + '">Full credits</a></p>';
   const esc = (s) => Th.esc(s == null ? '' : String(s));
 
   function chip(id, taName) {
@@ -76,7 +79,7 @@
         (tinai(id) ? ' style="--c:' + tinai(id).color + '"' : '') + '>' + (id === 'all' ? 'All ' + idx.count : label(id) + ' <span class="muted">' + counts[id] + '</span>') + '</button>').join('');
       const rows = idx.poems.filter((p) => cur === 'all' || p.tinai === cur);
       document.getElementById('rows').innerHTML =
-        '<div class="prow hd" aria-hidden="true"><span>Poem</span><span>First line</span><span>Poet</span><span>Tiṇai</span><span>' + (T.kind === 'akam' ? 'Speaker' : T.col || 'Theme (tuṟai)') + '</span></div>' +
+        '<div class="prow hd" aria-hidden="true"><span>Poem</span><span>' + (T.long ? 'Title' : 'First line') + '</span><span>Poet</span><span>Tiṇai</span><span>' + (T.kind === 'akam' ? 'Speaker' : T.col || 'Theme (tuṟai)') + '</span></div>' +
         rows.map((p) => '<a class="prow" href="/poem?t=' + slug + '&n=' + p.n + '"><span class="num">' + p.n + '</span><span lang="ta" class="first">' + esc(p.first) + '</span>' +
           '<span class="muted">' + esc(p.poet) + '</span><span>' + chip(p.tinai) + '</span><span class="muted">' + esc(T.kind === 'akam' ? p.speaker : p.turai) + '</span></a>').join('');
     };
@@ -95,26 +98,41 @@
   // ---- poem page: /poem?t=kuruntokai&n=3
   async function poem() {
     const q = new URLSearchParams(location.search), slug = TEXTS[q.get('t')] ? q.get('t') : 'kuruntokai', T = TEXTS[slug];
-    const n = parseInt(q.get('n') || '1', 10);
-    Th.crumbs('<a href="/library">Library</a> › <a href="/anthology?t=' + slug + '">' + T.title + '</a> › <strong>' + n + '</strong>');
-    document.title = T.title + ' ' + n + ' · Thamizh.ai';
+    const pn = parseInt(q.get('n') || '1', 10), sn = parseInt(q.get('s') || '1', 10);
+    const n = T.long ? pn * 100 + sn : pn;     // a long poem is read a section at a time: unit n × 100 + s
     let p;
     try { p = await Th.json('/data/' + slug + '/' + n + '.json'); } catch (e) {
-      document.getElementById('poem').innerHTML = '<p class="pending">There is no poem ' + n + ' in ' + T.title + ' here.</p>'; return;
+      document.getElementById('poem').innerHTML = '<p class="pending">There is no ' + (T.long ? 'section ' + sn + ' of poem ' + pn : 'poem ' + n) + ' in ' + T.title + ' here.</p>'; return;
     }
     const idx = await Th.json('/data/' + slug + '/index.json');
-    const pos = idx.poems.findIndex((x) => x.n === n);
-    const prev = idx.poems[pos - 1], next = idx.poems[pos + 1];
+    const href = (x, s) => '/poem?t=' + slug + '&n=' + x + (T.long ? '&s=' + s : '');
+    let prev, next, name = T.title + ' ' + n;
+    if (T.long) {
+      const secs = p.poem.sections, pos = idx.poems.findIndex((x) => x.n === pn);
+      const pp = idx.poems[pos - 1], np = idx.poems[pos + 1];
+      prev = sn > 1 ? { href: href(pn, sn - 1), label: 'Previous section' } : pp ? { href: href(pp.n, pp.sections.length), label: 'Previous poem, ' + pp.title } : null;
+      next = sn < secs.length ? { href: href(pn, sn + 1), label: 'Next section, ' + secs[sn].title } : np ? { href: href(np.n, 1), label: 'Next poem, ' + np.title } : null;
+      name = p.poem.title + ' · ' + p.title;
+      Th.crumbs('<a href="/library">Library</a> › <a href="/anthology?t=' + slug + '">' + T.title + '</a> › <strong>' + esc(p.poem.title) + '</strong>');
+    } else {
+      const pos = idx.poems.findIndex((x) => x.n === n);
+      const a = idx.poems[pos - 1], b = idx.poems[pos + 1];
+      prev = a ? { href: href(a.n), label: 'Previous poem, ' + a.n } : null;
+      next = b ? { href: href(b.n), label: 'Next poem, ' + b.n } : null;
+      Th.crumbs('<a href="/library">Library</a> › <a href="/anthology?t=' + slug + '">' + T.title + '</a> › <strong>' + n + '</strong>');
+    }
+    document.title = name + ' · Thamizh.ai';
     const c = p.colophon, ai = p.ai || {};
     try { reviewed = (await Th.json('/data/reviewed.json'))[slug] || { t: {}, w: {} }; } catch (e) { reviewed = { t: {}, w: {} }; }
-    cur = { slug: slug, n: n, p: p };
+    cur = { slug: slug, n: n, p: p };   // for a long poem n is the section's unit
     const rvt = reviewed.t[String(n)];
-    Th.meta(T.title + ' ' + n + (c.poet_tr ? ', by ' + c.poet_tr : '') + ': ' + p.lines.slice(0, 2).join(' ') + ' … Word by word, with translation and recitation.');
+    Th.meta(name + (c.poet_tr ? ', by ' + c.poet_tr : '') + ': ' + p.lines.slice(0, 2).join(' ') + ' … Word by word, with translation and recitation.');
     document.getElementById('poem').innerHTML =
       '<section class="layer dark"><div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center">' +
-      '<p class="eyebrow">' + T.title + ' ' + n + (c.poet_tr ? ' · ' + esc(c.poet_tr) : '') + '</p>' +
-      '<div class="pager">' + (prev ? '<a href="/poem?t=' + slug + '&n=' + prev.n + '" aria-label="Previous poem, ' + prev.n + '">‹</a>' : '') +
-      (next ? '<a href="/poem?t=' + slug + '&n=' + next.n + '" aria-label="Next poem, ' + next.n + '">›</a>' : '') + '</div></div>' +
+      '<p class="eyebrow">' + (T.long ? T.title + ' ' + pn + ' · ' + esc(p.poem.title) : T.title + ' ' + n) + (c.poet_tr ? ' · ' + esc(c.poet_tr) : '') + '</p>' +
+      '<div class="pager">' + (prev ? '<a href="' + prev.href + '" aria-label="' + esc(prev.label) + '">‹</a>' : '') +
+      (next ? '<a href="' + next.href + '" aria-label="' + esc(next.label) + '">›</a>' : '') + '</div></div>' +
+      (T.long ? sections(p, href) : '') +
       '<div lang="ta" id="recited" style="font-family:var(--ta);font-size:clamp(20px,2.4vw,25px);line-height:1.75;font-weight:600">' + (window.ThListen ? ThListen.wrap(p.lines) : p.lines.map(esc).join('<br>')) + '</div>' +
       (p.timing ? '<div id="listen"></div>' : '') +
       (p.sync ? '<div class="nowword" id="nowword" aria-live="off"><span class="muted">Press play: each word\'s meaning shows here as it is read.</span></div>' : '') +
@@ -122,7 +140,8 @@
       (rvt ? '<p class="meaning" style="font-size:20px;font-weight:500">' + esc(rvt.t) + '</p><p class="small" style="color:#8FD19E;margin-top:8px">Reviewed translation · suggested by ' + esc(rvt.by) + '</p>'
         : ai.translation ? '<p class="meaning" style="font-size:20px;font-weight:500">' + esc(ai.translation) + '</p><div class="approvebar" id="approve"></div>'
         : '<p class="pending">The AI translation is being prepared.</p>') +
-      (ai.translation || rvt ? '<button type="button" class="linkbtn" id="tbtn" style="color:#F4F1EA;margin-top:10px">Suggest a better translation</button><div id="tform"></div>' : '') + '</section>' +
+      (ai.translation || rvt ? '<button type="button" class="linkbtn" id="tbtn" style="color:#F4F1EA;margin-top:10px">Suggest a better translation</button><div id="tform"></div>' : '') +
+      (T.long && next ? '<div><a class="secnext" href="' + next.href + '">' + esc(next.label) + ' →</a></div>' : '') + '</section>' +
       '<div role="tablist" class="tabs" aria-label="More on this poem">' +
       ['Words', 'Meter · ' + (T.meter || 'āciriyappā'), 'In today\'s Tamil', 'Explanation'].map((l, i) => '<button type="button" role="tab" id="tab' + i + '" aria-controls="pane' + i + '" aria-selected="' + (i === 0) + '">' + l + '</button>').join('') + '</div>' +
       '<div class="layer">' + [words(p), meter(p), modern(p), explain(p)].map((h, i) => '<div role="tabpanel" id="pane' + i + '" aria-labelledby="tab' + i + '"' + (i ? ' hidden' : '') + '>' + h + '</div>').join('') + '</div>';
@@ -148,6 +167,18 @@
     }
   }
 
+  // a long poem's sections: a strip with one segment per section, as wide as its lines
+  function sections(p, href) {
+    const P = p.poem;
+    return '<h1 lang="ta" style="font-size:clamp(26px,3.4vw,34px);margin:6px 0 0;color:#fff">' + esc(P.title_ta) + '</h1>' +
+      '<p style="color:#BDBDB8;margin:2px 0 14px">' + esc(P.title) + ' · ' + P.lines + ' lines · ' + P.sections.length + ' sections</p>' +
+      '<nav class="secstrip" aria-label="Sections of the poem">' + P.sections.map((x) =>
+        '<a href="' + href(P.n, x.s) + '" style="flex:' + (x.end - x.start + 1) + '"' + (x.s === p.s ? ' aria-current="page"' : '') +
+        ' title="' + x.s + '. ' + esc(x.title) + ' (lines ' + x.start + '–' + x.end + ')"><span>' + x.s + '</span></a>').join('') + '</nav>' +
+      '<p style="margin:12px 0 4px;font-size:18px;font-weight:600;color:#fff">' + p.s + ' · ' + esc(p.title) + '</p>' +
+      '<p class="small" style="color:#BDBDB8;margin-bottom:10px">Lines ' + p.start + '–' + (p.start + p.lines.length - 1) + ' · section ' + p.s + ' of ' + P.sections.length + '</p>';
+  }
+
   // ---- reader suggestions: each opens a pull request on GitHub (api/suggest.js); merged ones come back in reviewed.json
   let reviewed = { t: {}, w: {} }, cur = null;
   const wkey = (li, j) => li * 100 + j;
@@ -162,7 +193,7 @@
     return ai.lines.map((ln, i) => {
       const trs = (p.tr[i] || '').split(' ');
       const tr = trs.length === ln.words.length ? trs : [];
-      return '<div style="margin-bottom:14px"><p class="small muted" style="font-weight:600;margin-bottom:6px">Line ' + (i + 1) +
+      return '<div style="margin-bottom:14px"><p class="small muted" style="font-weight:600;margin-bottom:6px">Line ' + (i + (p.start || 1)) +
         (ln.as_printed ? ' · kept as printed; the word separation did not check out' : '') + '</p><div class="words">' +
         ln.words.map((w0, j) => {
           const w = wordInfo(p, i, j);
@@ -270,8 +301,9 @@
     const s = p.scan;
     return '<p style="font-size:18px;font-weight:700">' + esc(s.meter[0].toUpperCase() + s.meter.slice(1)) + '</p>' +
       '<ul class="checks">' + s.checks.map((c) => '<li><span aria-hidden="true">' + (c.ok ? '✓' : '·') + '</span> <b>' + esc(c.name) + ':</b> ' + esc(c.detail) + '</li>').join('') + '</ul>' +
-      '<div style="display:flex;flex-direction:column;gap:8px;margin-top:10px">' + s.lines.map((ln, i) => '<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:baseline"><span class="small muted" style="width:52px">Line ' + (i + 1) + '</span>' +
+      '<div style="display:flex;flex-direction:column;gap:8px;margin-top:10px">' + s.lines.map((ln, i) => '<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:baseline"><span class="small muted" style="width:52px">Line ' + (i + (p.start || 1)) + '</span>' +
         ln.map((f) => '<span class="foot"><span lang="ta">' + esc(f.text) + '</span><span class="small muted">' + esc(f.foot) + '</span></span>').join('') + '</div>').join('') + '</div>' +
+      (p.poem ? '<p class="small muted" style="margin-top:12px">The checks above are for the whole poem; the lines are this section\'s.</p>' : '') +
       (p.text !== 'kuruntokai' ? '<p class="small muted" style="margin-top:12px">This text is printed word by word, so the division into feet is the scanner\'s best fit.</p>' : '');
   }
 
@@ -287,7 +319,7 @@
     if (c.subject_ta) rows.push(['Sung to', '<span lang="ta">' + esc(c.subject_ta) + '</span>']);
     if (c.pan_ta) rows.push(['Paṇ (mode)', '<span lang="ta">' + esc(c.pan_ta) + '</span>']);
     if (c.music_ta) rows.push(['Music by', '<span lang="ta">' + esc(c.music_ta) + '</span>']);
-    if (c.title_ta) rows.push(['Title (peyar)', '<span lang="ta">' + esc(c.title_ta) + '</span>']);
+    if (c.title_ta) rows.push([p.poem ? 'Poem' : 'Title (peyar)', '<span lang="ta">' + esc(c.title_ta) + '</span>']);
     if (c.turai_ta) rows.push(['Theme (tuṟai)', '<span lang="ta">' + esc(c.turai_ta) + '</span>']);
     if (c.tukku_ta) rows.push(['Meter (tūkku)', '<span lang="ta">' + esc(c.tukku_ta) + '</span>']);
     if (c.vannam_ta) rows.push(['Rhythm (vaṇṇam)', '<span lang="ta">' + esc(c.vannam_ta) + '</span>']);

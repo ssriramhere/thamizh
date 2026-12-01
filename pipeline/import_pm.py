@@ -1,6 +1,6 @@
 """Import Caṅkam anthologies from Project Madurai etexts.
 
-    python pipeline/import_pm.py SRC_DIR
+    python pipeline/import_pm.py SRC_DIR [TEXT ...]
 
 Reads pm0110.html (Kuṟuntokai), pm0057.html (Puṟanāṉūṟu) and pm0296.html (Naṟṟiṇai) and writes
 data/build/<text>.json: one record per poem with its number, lines, tiṇai,
@@ -341,8 +341,68 @@ def patirruppattu(t: str) -> list[dict]:
                           "addressed_ta": PATT_KINGS.get(k_, k_), "tinai_ta": "பாடாண்", "tinai": "pāṭāṇ"})
     return poems
 
+
+# Pattuppāṭṭu: one etext per poem, in the traditional order. Each has a colophon of
+# "key :: value" rows, the poem with a line number every fifth or tenth line, and
+# "… முற்றிற்று" at the end. Mullaippāṭṭu comes in U. Vē. Cāminātaiyar's edition with
+# Naccināṟkkiniyar's commentary, whose text of the poem is printed in full first.
+# Tirumurukāṟṟuppaṭai's six shrine headings are kept as its sections; the editor's
+# subheadings within them (முனிவர்:, வேலன்: …) are dropped.
+PATTU = [("pmuni0067", "திருமுருகாற்றுப்படை"), ("pmuni0063", "பொருநராற்றுப்படை"), ("pmuni0064", "சிறுபாணாற்றுப்படை"),
+         ("pmuni0069", "பெரும்பாணாற்றுப்படை"), ("pmuni0488", "முல்லைப்பாட்டு"), ("pmuni0071", "மதுரைக்காஞ்சி"),
+         ("pmuni0070", "நெடுநல்வாடை"), ("pmuni0073", "குறிஞ்சிப்பாட்டு"), ("pmuni0077", "பட்டினப்பாலை"),
+         ("pmuni0078", "மலைபடுகடாம்")]
+PATTU_KEYS = {"பாடியவர்": "poet_ta", "பாடப்பட்டவன்": "addressed_ta", "திணை": "tinai_ta", "துறை": "turai_ta",
+              "பாவகை": "meter_ta", "மொத்த அடிகள்": "total", "மொத்த வரிகள்": "total"}
+
+
+def pattu_poem(t: str, n: int, title: str) -> dict:
+    t = _ri(t)
+    rec = {"n": n, "title_ta": title}
+    for m in re.finditer(r"(?m)^\s*(?:\S+\s+)*?(பாடியவர்|பாடப்பட்டவன்|திணை|துறை|பாவகை|மொத்த அடிகள்|மொத்த வரிகள்)\s*::\s*(.+?)\s*$", t):
+        rec.setdefault(PATTU_KEYS[m.group(1)], m.group(2).strip())
+    rec = {k: re.sub(r"ெள(?=[க-ஹ])", "ௌ", re.sub(r"\s+", " ", v)) if isinstance(v, str) else v for k, v in rec.items()}
+    total = int(rec.pop("total", 103))   # Mullaippāṭṭu's edition gives no count
+    if n == 5:      # its colophon, as the commentary and the tradition give it
+        rec.update({"poet_ta": "காவிரிப்பூம்பட்டினத்துப் பொன்வாணிகனார் மகனார் நப்பூதனார்", "tinai_ta": "முல்லை"})
+    if n == 5:      # the poem as printed before the commentary
+        a = t.index("நனந்தலை")
+        body = t[a: t.index("பூண்ட மாவே", a) + len("பூண்ட மாவே.")]
+    else:
+        a = list(re.finditer(r"(?m)^.*(?:மொத்த அடிகள்|மொத்த வரிகள்).*$", t))[0].end()
+        body = t[a: t.index("முற்றிற்று", a)]
+        body = body[: body.rfind("\n", 0, len(body))]
+    lines, sections = [], []
+    for l in body.split("\n"):
+        l = l.strip()
+        if not l or set(l) <= set("-. "):
+            continue
+        if re.fullmatch(r"[. ]*[஀-௿]+(?: [஀-௿]+){0,2} ?:[. ]*", l):   # the editor's subheadings
+            continue
+        h = re.match(r"^(\d)\.\s*([஀-௿ ]+)$", l)
+        if h:
+            sections.append({"start": len(lines) + 1, "title_ta": h.group(2).strip()})
+            continue
+        l = re.sub(r"[\s.]*\d+[\s.]*", " ", l)          # line numbers, sometimes inside a row of dots
+        l = _au(bare(l.rstrip(",- ")))
+        if l:
+            lines.append(l)
+    assert len(lines) == total, (title, len(lines), total)
+    t_ = rec.get("tinai_ta", "").replace("திணை", "").strip()
+    rec["tinai_ta"] = t_
+    if t_ in TINAI:
+        rec["tinai"] = TINAI[t_]
+    elif t_ in PURAM:
+        rec["tinai"] = PURAM[t_]
+    rec["lines"] = lines
+    if sections:
+        rec["sections"] = sections
+    return rec
+
+
 def main() -> None:
     src = Path(sys.argv[1])
+    only = set(sys.argv[2:])          # optional: import just these texts
     out = ROOT / "data/build"
     out.mkdir(parents=True, exist_ok=True)
     hdr = ROOT / "data/sources/projectmadurai"
@@ -353,6 +413,8 @@ def main() -> None:
                                   ("pmuni0038", "patirruppattu", patirruppattu, "\n  patiRRuppattu  (one of"),
                                   ("pmuni0221", "kalittokai", kalittokai, "    கடவுள் வாழ்த்து"),
                                   ("pmuni0087", "paripatal", None, "பரிபாடல் - உரைச்சிறப்புப் பாயிரம்")]:
+        if only and name not in only:
+            continue
         t = text_of(src / f"{code}.html")
         (hdr / f"{code}-header.txt").write_text(header(t, start), encoding="utf-8")
         poems = fn(t) if fn else paripatal((src / f"{code}.html").read_text(encoding="utf-8", errors="replace"))
@@ -372,10 +434,24 @@ def main() -> None:
                     p["lines"][hits[0]] = p["lines"][hits[0]].replace(a, b)
                 p.update({k: v for k, v in f.items() if k not in ("drop_lines", "replace", "why", "status")})
         (out / f"{name}.json").write_text(json.dumps(poems, ensure_ascii=False, indent=1), encoding="utf-8")
-        nums = [p["n"] for p in poems]
-        missing = sorted(set(range(1, max(nums) + 1)) - set(nums))
-        print(f"{name}: {len(poems)} poems, {sum(len(p['lines']) for p in poems)} lines, missing {missing[:20]}"
-              f"{'…' if len(missing) > 20 else ''}, without tiṇai {sum(1 for p in poems if 'tinai_ta' not in p)}")
+        report(name, poems)
+    if only and "pattuppattu" not in only:
+        return
+    poems = []
+    for i, (code, title) in enumerate(PATTU, 1):
+        t = text_of(next(f for f in (src / f"{code}.html", src / "pp" / f"{code}.html") if f.exists()))
+        start = re.search(r"\n.*(?:பத்துப் பாட்டுக்களில்|பொருநர் ஆற்றுப்படை \()|\n.*நனந்தலை யுலகம்", t)
+        (hdr / f"{code}-header.txt").write_text(header(t, start.group(0)), encoding="utf-8")
+        poems.append(pattu_poem(t, i, title))
+    (out / "pattuppattu.json").write_text(json.dumps(poems, ensure_ascii=False, indent=1), encoding="utf-8")
+    report("pattuppattu", poems)
+
+
+def report(name: str, poems: list[dict]) -> None:
+    nums = [p["n"] for p in poems]
+    missing = sorted(set(range(1, max(nums) + 1)) - set(nums))
+    print(f"{name}: {len(poems)} poems, {sum(len(p['lines']) for p in poems)} lines, missing {missing[:20]}"
+          f"{'…' if len(missing) > 20 else ''}, without tiṇai {sum(1 for p in poems if 'tinai_ta' not in p)}")
 
 
 if __name__ == "__main__":

@@ -7,6 +7,7 @@ The joined lines are then timed with Speech-to-Text in chunks of under 55 s
 matched to the printed words letter by letter, as for the Kuṟaḷ.
 
 Usage: python pipeline/tts_poems.py TEXT AUDIO_OUT [--workers 6]
+Pattuppāṭṭu is recited section by section (pipeline/pattu.py), <n> being the section's unit.
 Writes AUDIO_OUT/<text>/<male|female>/<n>.mp3 (mono, 32 kbps) and
 data/build/<text>_timings.json: {"<n>": {"male": [[start, end], ...], ...}}
 with one [start, end] per printed word (a gap … gets none).
@@ -43,7 +44,11 @@ def main() -> None:
     ap.add_argument("--workers", type=int, default=6)
     ap.add_argument("--range")
     args = ap.parse_args()
-    poems = json.loads((ROOT / f"data/build/{args.text}.json").read_text())
+    if args.text == "pattuppattu":     # recited section by section, numbered n × 100 + s
+        from pattu import units
+        poems = units()
+    else:
+        poems = json.loads((ROOT / f"data/build/{args.text}.json").read_text())
     if args.range:
         a, _, b = args.range.partition("-")
         poems = [p for p in poems if int(a) <= p["n"] <= int(b or a)]

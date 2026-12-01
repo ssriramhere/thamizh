@@ -1,6 +1,6 @@
 """Build the site's data for the Caṅkam anthologies.
 
-    python pipeline/build_poems.py
+    python pipeline/build_poems.py [TEXT ...]
 
 For each text in data/build/<text>.json writes:
   web/data/<text>/index.json   one row per poem: number, first line, poet,
@@ -14,12 +14,15 @@ import json
 import sys
 from pathlib import Path
 
+import reel_fit
+
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
 from engine.akaval import scan_akaval  # noqa: E402
 from engine.kali import scan_kali  # noqa: E402
 from engine.paripatal import scan_paripatal  # noqa: E402
+from engine.vanci import scan_long  # noqa: E402
 from engine.tamil import translit  # noqa: E402
 
 TEXTS = {
@@ -81,8 +84,64 @@ def first_text(s: str | None) -> str:
     return (s or "").split(";")[0].strip()
 
 
+def build_pattu() -> None:
+    """Pattuppāṭṭu: one file per section (unit n × 100 + s, see pipeline/pattu.py), each shaped
+    like a poem so the poem page can show it, with the poem's sections listed in every file;
+    and an index with one row per poem."""
+    from pattu import EN, units
+    poems = json.loads((ROOT / "data/build/pattuppattu.json").read_text())
+    tf = ROOT / "data/build/pattuppattu_timings.json"
+    timings = json.loads(tf.read_text()) if tf.exists() else {}
+    out = ROOT / "web/data/pattuppattu"
+    out.mkdir(parents=True, exist_ok=True)
+    rows, by_poem = [], {}
+    for u in units(poems):
+        by_poem.setdefault(u["poem"], []).append(u)
+    for p in poems:
+        us = by_poem.get(p["n"], [])
+        scan = scan_long(p["lines"])        # the whole poem, so vañci passages are seen whole
+        col = {k: p.get(k) for k in ("tinai", "tinai_ta", "turai_ta", "poet_ta", "addressed_ta") if p.get(k)}
+        if p.get("poet_ta"):
+            col["poet_tr"] = cap(translit(first_text(p["poet_ta"])))
+        col["title_ta"] = p["title_ta"]
+        secs = [{"s": u["s"], "u": u["n"], "start": u["start"], "end": u["end"], "title": u["title"],
+                 "ai": (ROOT / f"data/ai/pattuppattu/{p['n']}/{u['s']}.json").exists()} for u in us]
+        head = {"n": p["n"], "title": EN[p["n"]], "title_ta": p["title_ta"], "lines": len(p["lines"]), "sections": secs}
+        for u in us:
+            ai_f = ROOT / f"data/ai/pattuppattu/{p['n']}/{u['s']}.json"
+            ai = json.loads(ai_f.read_text()) if ai_f.exists() else None
+            if ai:
+                ai = {k: ai[k] for k in ("lines", "literal", "translation", "modern", "explanation", "model") if k in ai}
+            sl = slice(u["start"] - 1, u["end"])
+            rec = {"text": "pattuppattu", "n": u["n"], "poem": head, "s": u["s"], "start": u["start"], "title": u["title"],
+                   "lines": u["lines"], "tr": [translit(l) for l in u["lines"]], "colophon": col,
+                   "scan": {**{k: v for k, v in scan.items() if k != "lines"}, "lines": scan["lines"][sl]}, "ai": ai}
+            t = timings.get(str(u["n"]), {})
+            ws = [w for l in u["lines"] for w in l.split() if w != "…"]
+            if t.get("male") and t.get("female") and len(t["male"]) == len(ws) == len(t["female"]):
+                from timing_fix import smooth
+                rec["timing"] = {v: smooth(ws, t[v]) for v in ("male", "female")}
+                if ai and len(ai.get("lines", [])) == len(u["lines"]):
+                    rec["sync"] = gloss_sync(u["lines"], ai["lines"])
+            (out / f"{u['n']}.json").write_text(json.dumps(rec, ensure_ascii=False, separators=(",", ":")))
+        rows.append({"n": p["n"], "first": p["title_ta"], "title": EN[p["n"]], "poet": col.get("poet_tr", ""),
+                     "tinai": p.get("tinai", ""), "tinai_ta": p.get("tinai_ta", ""), "speaker": "",
+                     "turai": f"{len(p['lines'])} lines · {len(secs)} sections", "lines": len(p["lines"]),
+                     "meter": scan["meter"], "ai": bool(secs) and all(s["ai"] for s in secs), "reel": False,
+                     "sections": secs})
+    (out / "index.json").write_text(json.dumps({"text": "pattuppattu", "title": "Pattuppāṭṭu", "ta": "பத்துப்பாட்டு",
+                                                "count": len(rows), "poems": rows}, ensure_ascii=False, separators=(",", ":")))
+    print(f"pattuppattu: {len(rows)} poems, {sum(len(r['sections']) for r in rows)} sections, "
+          f"{sum(s['ai'] for r in rows for s in r['sections'])} with AI layers")
+
+
 def main() -> None:
+    only = set(sys.argv[1:])          # optional: build just these texts
+    if not only or "pattuppattu" in only:
+        build_pattu()
     for slug, meta in TEXTS.items():
+        if only and slug not in only:
+            continue
         src = ROOT / f"data/build/{slug}.json"
         if not src.exists():
             continue
@@ -123,7 +182,8 @@ def main() -> None:
                          "tinai_ta": p.get("tinai_ta", ""), "speaker": col.get("speaker_en") or translit(p.get("speaker_ta", "")) or "",
                          "turai": cap(translit(first_text(p.get("turai_ta")))) if p.get("turai_ta") else
                                   cap(translit(p["subject_ta"])) if p.get("subject_ta") else "",
-                         "lines": len(p["lines"]), "meter": scan["meter"], "ai": bool(ai)})
+                         "lines": len(p["lines"]), "meter": scan["meter"], "ai": bool(ai),
+                         "reel": reel_fit.fits(p["lines"], (ai or {}).get("translation"), rec.get("timing"))})
         (out / "index.json").write_text(json.dumps({"text": slug, "title": meta["title"], "ta": meta["ta"],
                                                     "count": len(rows), "poems": rows}, ensure_ascii=False, separators=(",", ":")))
         print(f"{slug}: {len(rows)} poems, {with_ai} with AI layers")

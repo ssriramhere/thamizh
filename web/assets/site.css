@@ -381,3 +381,10 @@ section.block { padding-top: 56px; padding-bottom: 56px; }
 .approve.on, .layer.dark .approve.on { background: #2E6B3A; border-color: #2E6B3A; color: #fff; }
 .approve:disabled { cursor: default; opacity: 1; }
 .approve:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+
+/* a long poem's sections (Pattuppāṭṭu) */
+.secstrip { display: flex; gap: 3px; width: 100%; }
+.secstrip a { min-width: 0; flex-basis: 0; height: 30px; border-radius: 5px; border: 1px solid rgba(255,255,255,.3); color: #BDBDB8; font-size: 12px; text-decoration: none; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.secstrip a:hover { border-color: #fff; color: #fff; }
+.secstrip a[aria-current="page"] { background: #fff; color: var(--ink); border-color: #fff; font-weight: 700; }
+.secnext { display: inline-block; margin-top: 18px; color: #fff; font-weight: 600; }
