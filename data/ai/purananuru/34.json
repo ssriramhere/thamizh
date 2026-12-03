@@ -3,63 +3,67 @@
   {
    "words": [
     {
-     "surface": "ஆன்மலை",
+     "surface": "ஆன்முலை",
      "parts": [
       {
-       "text": "ஆன்மலை",
-       "lemma": "ஆன்மலை",
-       "gloss": "cow's udder"
+       "text": "ஆன்",
+       "lemma": "ஆன்",
+       "gloss": "cow"
+      },
+      {
+       "text": "முலை",
+       "lemma": "முலை",
+       "gloss": "udder"
       }
      ],
-     "gloss": "cow's udder",
-     "split_unverified": true
+     "gloss": "cow's udder"
     },
     {
      "surface": "அறுத்த",
      "parts": [
       {
        "text": "அறு",
-       "lemma": "aṟu",
+       "lemma": "அறு",
        "gloss": "cut"
       },
       {
-       "text": "த்த்",
-       "lemma": "tt",
-       "gloss": "past tense marker"
-      },
-      {
-       "text": "அ",
-       "lemma": "a",
-       "gloss": "adjectival participle suffix"
+       "text": "த்த",
+       "lemma": "த்து",
+       "gloss": "past relative participle suffix"
       }
      ],
-     "gloss": "that cut"
+     "gloss": "cut"
     },
     {
      "surface": "அறனிலோர்க்கும்",
      "parts": [
       {
        "text": "அறன்",
-       "lemma": "aṟaṉ",
-       "gloss": "virtue/righteousness"
+       "lemma": "அறன்",
+       "gloss": "virtue"
       },
       {
        "text": "இல்",
-       "lemma": "il",
+       "lemma": "இல்",
        "gloss": "without"
       },
       {
-       "text": "ஓர்க்கு",
-       "lemma": "ōrkku",
-       "gloss": "to those who"
+       "text": "ஓர்",
+       "lemma": "ஓர்",
+       "gloss": "people"
+      },
+      {
+       "text": "க்கு",
+       "lemma": "கு",
+       "gloss": "to"
       },
       {
        "text": "உம்",
-       "lemma": "um",
-       "gloss": "and"
+       "lemma": "உம்",
+       "gloss": "even"
       }
      ],
-     "gloss": "and to those without virtue"
+     "gloss": "even to those without virtue"
     }
    ]
   },
@@ -70,8 +74,8 @@
      "parts": [
       {
        "text": "மாண்",
-       "lemma": "māṇ",
-       "gloss": "glorious/excellent"
+       "lemma": "மாண்",
+       "gloss": "excellent"
       }
      ],
      "gloss": "excellent"
@@ -81,8 +85,8 @@
      "parts": [
       {
        "text": "இழை",
-       "lemma": "ilai",
-       "gloss": "jewels/ornaments"
+       "lemma": "இழை",
+       "gloss": "jewels"
       }
      ],
      "gloss": "jewels"
@@ -92,7 +96,7 @@
      "parts": [
       {
        "text": "மகளிர்",
-       "lemma": "makaḷir",
+       "lemma": "மகளிர்",
        "gloss": "women"
       }
      ],
@@ -103,8 +107,8 @@
      "parts": [
       {
        "text": "கரு",
-       "lemma": "karu",
-       "gloss": "foetus/embryo"
+       "lemma": "கரு",
+       "gloss": "foetus"
       }
      ],
      "gloss": "foetus"
@@ -114,31 +118,31 @@
      "parts": [
       {
        "text": "சிதை",
-       "lemma": "citai",
+       "lemma": "சிதை",
        "gloss": "destroy"
       },
       {
-       "text": "த்த்",
-       "lemma": "tt",
-       "gloss": "past tense marker"
+       "text": "த்த",
+       "lemma": "த்து",
+       "gloss": "past"
       },
       {
        "text": "ஓர்",
-       "lemma": "ōr",
-       "gloss": "those who"
+       "lemma": "ஓர்",
+       "gloss": "people"
       },
       {
        "text": "க்கு",
-       "lemma": "ku",
+       "lemma": "கு",
        "gloss": "to"
       },
       {
        "text": "உம்",
-       "lemma": "um",
-       "gloss": "and"
+       "lemma": "உம்",
+       "gloss": "even"
       }
      ],
-     "gloss": "and to those who destroyed"
+     "gloss": "even to those who destroyed"
     }
    ]
   },
@@ -149,8 +153,8 @@
      "parts": [
       {
        "text": "குரவர்",
-       "lemma": "kuravar",
-       "gloss": "elders/parents"
+       "lemma": "குரவர்",
+       "gloss": "elders"
       }
      ],
      "gloss": "elders"
@@ -159,48 +163,39 @@
      "surface": "தப்பிய",
      "parts": [
       {
-       "text": "தப்பு",
-       "lemma": "tappu",
-       "gloss": "fail/transgress"
-      },
-      {
-       "text": "இ",
-       "lemma": "i",
-       "gloss": "past tense marker"
-      },
-      {
-       "text": "ய",
-       "lemma": "ya",
-       "gloss": "adjectival participle suffix"
+       "text": "தப்பிய",
+       "lemma": "தப்பிய",
+       "gloss": "who erred against"
       }
      ],
-     "gloss": "who transgressed against"
+     "gloss": "who erred against",
+     "split_unverified": true
     },
     {
      "surface": "கொடுமையோர்க்கும்",
      "parts": [
       {
        "text": "கொடுமை",
-       "lemma": "koṭumai",
-       "gloss": "cruelty/evil"
+       "lemma": "கொடுமை",
+       "gloss": "cruelty"
       },
       {
-       "text": "யோர்",
-       "lemma": "yōr",
-       "gloss": "those who"
+       "text": "ஓர்",
+       "lemma": "ஓர்",
+       "gloss": "people"
       },
       {
        "text": "க்கு",
-       "lemma": "ku",
+       "lemma": "கு",
        "gloss": "to"
       },
       {
        "text": "உம்",
-       "lemma": "um",
-       "gloss": "and"
+       "lemma": "உம்",
+       "gloss": "even"
       }
      ],
-     "gloss": "and to those of evil deeds"
+     "gloss": "even to those of cruelty"
     }
    ]
   },
@@ -211,70 +206,70 @@
      "parts": [
       {
        "text": "வழு",
-       "lemma": "vaḻu",
-       "gloss": "error/sin"
+       "lemma": "வழு",
+       "gloss": "fault"
       },
       {
        "text": "ஆய்",
-       "lemma": "āy",
+       "lemma": "ஆய்",
        "gloss": "having become"
       }
      ],
-     "gloss": "sinful"
+     "gloss": "faulty"
     },
     {
      "surface": "மருங்கின்",
      "parts": [
       {
        "text": "மருங்கு",
-       "lemma": "maruṅku",
-       "gloss": "side/way"
+       "lemma": "மருங்கு",
+       "gloss": "side"
       },
       {
        "text": "இன்",
-       "lemma": "iṉ",
-       "gloss": "of/locative"
+       "lemma": "இன்",
+       "gloss": "oblique case suffix"
       }
      ],
-     "gloss": "in the way of"
+     "gloss": "on the side"
     },
     {
      "surface": "கழுவாயும்",
      "parts": [
       {
        "text": "கழுவாய்",
-       "lemma": "kaḻuvāy",
-       "gloss": "expiation/atonement"
+       "lemma": "கழுவாய்",
+       "gloss": "expiation"
       },
       {
        "text": "உம்",
-       "lemma": "um",
-       "gloss": "even/also"
+       "lemma": "உம்",
+       "gloss": "also"
       }
      ],
-     "gloss": "even expiation"
+     "gloss": "expiation also"
     },
     {
      "surface": "உள",
      "parts": [
       {
        "text": "உள",
-       "lemma": "uḷa",
-       "gloss": "exist/are"
+       "lemma": "உளது",
+       "gloss": "are there"
       }
      ],
-     "gloss": "there exist"
+     "gloss": "are there"
     },
     {
      "surface": "என",
      "parts": [
       {
        "text": "என",
-       "lemma": "eṉa",
-       "gloss": "saying/that"
+       "lemma": "என",
+       "gloss": "thus"
       }
      ],
-     "gloss": "that"
+     "gloss": "thus"
     }
    ]
   },
@@ -285,7 +280,7 @@
      "parts": [
       {
        "text": "நிலம்",
-       "lemma": "nilam",
+       "lemma": "நிலம்",
        "gloss": "earth"
       }
      ],
@@ -295,33 +290,28 @@
      "surface": "புடைபெயர்வதாயினும்",
      "parts": [
       {
-       "text": "புடைபெயர்",
-       "lemma": "puṭaipeyar",
-       "gloss": "shift/move"
-      },
-      {
-       "text": "வது",
-       "lemma": "vatu",
-       "gloss": "nominalizing suffix"
+       "text": "புடைபெயர்வது",
+       "lemma": "புடைபெயர்தல்",
+       "gloss": "shifting"
       },
       {
        "text": "ஆயினும்",
-       "lemma": "āyiṉum",
+       "lemma": "ஆயினும்",
        "gloss": "even if"
       }
      ],
-     "gloss": "even if it shifts"
+     "gloss": "even if shifting"
     },
     {
      "surface": "ஒருவன்",
      "parts": [
       {
        "text": "ஒருவன்",
-       "lemma": "oruvaṉ",
+       "lemma": "ஒருவன்",
        "gloss": "one person"
       }
      ],
-     "gloss": "a person"
+     "gloss": "one person"
     }
    ]
   },
@@ -332,66 +322,70 @@
      "parts": [
       {
        "text": "செய்",
-       "lemma": "cey",
+       "lemma": "செய்",
        "gloss": "do"
       },
       {
        "text": "தி",
-       "lemma": "ti",
-       "gloss": "noun suffix (benefit/deed done)"
+       "lemma": "தி",
+       "gloss": "noun suffix"
       }
      ],
-     "gloss": "good deed done/benefit"
+     "gloss": "good deed done"
     },
     {
      "surface": "கொன்றோர்க்கு",
      "parts": [
       {
-       "text": "கொன்றோர்க்கு",
-       "lemma": "கொன்றோர்க்கு",
-       "gloss": "to those who destroyed"
+       "text": "கொன்றோர்",
+       "lemma": "கொன்றோர்",
+       "gloss": "those who destroyed"
+      },
+      {
+       "text": "க்கு",
+       "lemma": "கு",
+       "gloss": "to"
       }
      ],
-     "gloss": "to those who destroyed",
-     "split_unverified": true
+     "gloss": "to those who destroyed"
     },
     {
      "surface": "உய்தி",
      "parts": [
       {
        "text": "உய்",
-       "lemma": "uy",
-       "gloss": "escape/survive"
+       "lemma": "உய்",
+       "gloss": "escape"
       },
       {
        "text": "தி",
-       "lemma": "ti",
+       "lemma": "தி",
        "gloss": "noun suffix"
       }
      ],
-     "gloss": "escape/salvation"
+     "gloss": "escape"
     },
     {
      "surface": "இல்",
      "parts": [
       {
        "text": "இல்",
-       "lemma": "il",
-       "gloss": "not/there is not"
+       "lemma": "இல்",
+       "gloss": "not"
       }
      ],
-     "gloss": "there is none"
+     "gloss": "is not"
     },
     {
      "surface": "என",
      "parts": [
       {
        "text": "என",
-       "lemma": "eṉa",
-       "gloss": "saying/that"
+       "lemma": "என",
+       "gloss": "thus"
       }
      ],
-     "gloss": "that"
+     "gloss": "thus"
     }
    ]
   },
@@ -402,60 +396,54 @@
      "parts": [
       {
        "text": "அறம்",
-       "lemma": "aṟam",
-       "gloss": "righteousness/dharma"
+       "lemma": "அறம்",
+       "gloss": "virtue"
       }
      ],
-     "gloss": "righteousness"
+     "gloss": "virtue"
     },
     {
      "surface": "பாடின்றே",
      "parts": [
       {
-       "text": "பாடு",
-       "lemma": "pāṭu",
-       "gloss": "sing/declare"
-      },
-      {
-       "text": "இன்று",
-       "lemma": "iṉṟu",
-       "gloss": "it has"
+       "text": "பாடின்று",
+       "lemma": "பாடுதல்",
+       "gloss": "it sang"
       },
       {
        "text": "ஏ",
-       "lemma": "ē",
-       "gloss": "emphasis"
+       "lemma": "ஏ",
+       "gloss": "indeed"
       }
      ],
-     "gloss": "has declared indeed"
+     "gloss": "indeed it sang"
     },
     {
      "surface": "ஆயிழை",
      "parts": [
       {
        "text": "ஆய்",
-       "lemma": "āy",
-       "gloss": "select/beautiful"
+       "lemma": "ஆய்",
+       "gloss": "beautiful"
       },
       {
        "text": "இழை",
-       "lemma": "ilai",
+       "lemma": "இழை",
        "gloss": "jewels"
       }
      ],
-     "gloss": "of select jewels"
+     "gloss": "beautiful jewels"
     },
     {
      "surface": "கணவ",
      "parts": [
       {
        "text": "கணவ",
-       "lemma": "கணவ",
-       "gloss": "O husband!"
+       "lemma": "கணவன்",
+       "gloss": "husband (vocative)"
       }
      ],
-     "gloss": "O husband!",
-     "split_unverified": true
+     "gloss": "husband"
     }
    ]
   },
@@ -466,7 +454,7 @@
      "parts": [
       {
        "text": "காலை",
-       "lemma": "kālai",
+       "lemma": "காலை",
        "gloss": "morning"
       }
      ],
@@ -477,12 +465,12 @@
      "parts": [
       {
        "text": "அந்தி",
-       "lemma": "anti",
-       "gloss": "twilight/junction"
+       "lemma": "அந்தி",
+       "gloss": "twilight"
       },
       {
        "text": "உம்",
-       "lemma": "um",
+       "lemma": "உம்",
        "gloss": "and"
       }
      ],
@@ -493,7 +481,7 @@
      "parts": [
       {
        "text": "மாலை",
-       "lemma": "mālai",
+       "lemma": "மாலை",
        "gloss": "evening"
       }
      ],
@@ -504,12 +492,12 @@
      "parts": [
       {
        "text": "அந்தி",
-       "lemma": "anti",
-       "gloss": "twilight/junction"
+       "lemma": "அந்தி",
+       "gloss": "twilight"
       },
       {
        "text": "உம்",
-       "lemma": "um",
+       "lemma": "உம்",
        "gloss": "and"
       }
      ],
@@ -524,19 +512,19 @@
      "parts": [
       {
        "text": "புறவு",
-       "lemma": "puṟavu",
-       "gloss": "pigeon"
+       "lemma": "புறவு",
+       "gloss": "dove"
       }
      ],
-     "gloss": "pigeon"
+     "gloss": "dove"
     },
     {
      "surface": "கரு",
      "parts": [
       {
        "text": "கரு",
-       "lemma": "karu",
-       "gloss": "egg/embryo"
+       "lemma": "கரு",
+       "gloss": "egg"
       }
      ],
      "gloss": "egg"
@@ -546,7 +534,7 @@
      "parts": [
       {
        "text": "அன்ன",
-       "lemma": "anna",
+       "lemma": "அன்ன",
        "gloss": "like"
       }
      ],
@@ -558,10 +546,10 @@
       {
        "text": "புன்புல",
        "lemma": "புன்புல",
-       "gloss": "dry-land"
+       "gloss": "dry land"
       }
      ],
-     "gloss": "dry-land",
+     "gloss": "dry land",
      "split_unverified": true
     },
     {
@@ -569,12 +557,12 @@
      "parts": [
       {
        "text": "வரகு",
-       "lemma": "varaku",
+       "lemma": "வரகு",
        "gloss": "millet"
       },
       {
        "text": "இன்",
-       "lemma": "iṉ",
+       "lemma": "இன்",
        "gloss": "of"
       }
      ],
@@ -589,7 +577,7 @@
      "parts": [
       {
        "text": "பால்",
-       "lemma": "pāl",
+       "lemma": "பால்",
        "gloss": "milk"
       }
      ],
@@ -600,8 +588,8 @@
      "parts": [
       {
        "text": "பெய்",
-       "lemma": "pey",
-       "gloss": "pour/add"
+       "lemma": "பெய்",
+       "gloss": "pour"
       }
      ],
      "gloss": "poured"
@@ -611,8 +599,8 @@
      "parts": [
       {
        "text": "புன்கம்",
-       "lemma": "puṉkam",
-       "gloss": "cooked millet/food"
+       "lemma": "புன்கம்",
+       "gloss": "cooked millet"
       }
      ],
      "gloss": "cooked millet"
@@ -622,12 +610,12 @@
      "parts": [
       {
        "text": "தேன்",
-       "lemma": "tēṉ",
+       "lemma": "தேன்",
        "gloss": "honey"
       },
       {
        "text": "ஒடு",
-       "lemma": "oṭu",
+       "lemma": "ஒடு",
        "gloss": "with"
       }
      ],
@@ -638,12 +626,12 @@
      "parts": [
       {
        "text": "மயக்கு",
-       "lemma": "mayakku",
-       "gloss": "mix/blend"
+       "lemma": "மயக்கு",
+       "gloss": "mix"
       },
       {
        "text": "இ",
-       "lemma": "i",
+       "lemma": "இ",
        "gloss": "having"
       }
      ],
@@ -658,16 +646,16 @@
      "parts": [
       {
        "text": "குறு",
-       "lemma": "kuṟu",
-       "gloss": "small"
+       "lemma": "குறு",
+       "gloss": "short"
       },
       {
        "text": "முயல்",
-       "lemma": "muyal",
+       "lemma": "முயல்",
        "gloss": "hare"
       }
      ],
-     "gloss": "small hare"
+     "gloss": "short hare"
     },
     {
      "surface": "கொழுஞ்சூடு",
@@ -675,10 +663,10 @@
       {
        "text": "கொழுஞ்சூடு",
        "lemma": "கொழுஞ்சூடு",
-       "gloss": "rich roasted meat"
+       "gloss": "fat roasted meat"
       }
      ],
-     "gloss": "rich roasted meat",
+     "gloss": "fat roasted meat",
      "split_unverified": true
     },
     {
@@ -686,37 +674,32 @@
      "parts": [
       {
        "text": "கிழி",
-       "lemma": "kiḻi",
-       "gloss": "tear/shred"
+       "lemma": "கிழி",
+       "gloss": "tear"
       },
       {
-       "text": "த்த்",
-       "lemma": "tt",
-       "gloss": "past tense marker"
-      },
-      {
-       "text": "அ",
-       "lemma": "a",
-       "gloss": "adjectival participle suffix"
+       "text": "த்த",
+       "lemma": "த்து",
+       "gloss": "past relative participle"
       }
      ],
-     "gloss": "that tore/shredded"
+     "gloss": "carved"
     },
     {
      "surface": "ஒக்கலொடு",
      "parts": [
       {
        "text": "ஒக்கல்",
-       "lemma": "okkal",
-       "gloss": "kinsfolk/family"
+       "lemma": "ஒக்கல்",
+       "gloss": "relatives"
       },
       {
        "text": "ஒடு",
-       "lemma": "oṭu",
+       "lemma": "ஒடு",
        "gloss": "with"
       }
      ],
-     "gloss": "with kinsfolk"
+     "gloss": "with relatives"
     }
    ]
   },
@@ -727,48 +710,39 @@
      "parts": [
       {
        "text": "இரத்தி",
-       "lemma": "iratti",
+       "lemma": "இரத்தி",
        "gloss": "jujube tree"
       }
      ],
-     "gloss": "jujube trees"
+     "gloss": "jujube tree"
     },
     {
      "surface": "நீடிய",
      "parts": [
       {
-       "text": "நீடு",
-       "lemma": "nīṭu",
-       "gloss": "grow long/extend"
-      },
-      {
-       "text": "இ",
-       "lemma": "i",
-       "gloss": "past tense marker"
-      },
-      {
-       "text": "ய",
-       "lemma": "ya",
-       "gloss": "adjectival participle suffix"
+       "text": "நீடிய",
+       "lemma": "நீடிய",
+       "gloss": "grown tall"
       }
      ],
-     "gloss": "that grew tall"
+     "gloss": "grown tall",
+     "split_unverified": true
     },
     {
      "surface": "அகன்தலை",
      "parts": [
       {
        "text": "அகன்",
-       "lemma": "akaṉ",
+       "lemma": "அகன்",
        "gloss": "wide"
       },
       {
        "text": "தலை",
-       "lemma": "talai",
-       "gloss": "place/area"
+       "lemma": "தலை",
+       "gloss": "place"
       }
      ],
-     "gloss": "wide area"
+     "gloss": "wide space"
     },
     {
      "surface": "மன்றத்து",
@@ -776,10 +750,10 @@
       {
        "text": "மன்றத்து",
        "lemma": "மன்றத்து",
-       "gloss": "of the common ground"
+       "gloss": "in the common ground"
       }
      ],
-     "gloss": "of the common ground",
+     "gloss": "in the common ground",
      "split_unverified": true
     }
    ]
@@ -787,48 +761,54 @@
   {
    "words": [
     {
-     "surface": "கரப்பில்",
+     "surface": "கரப்பு",
      "parts": [
       {
        "text": "கரப்பு",
-       "lemma": "karappu",
+       "lemma": "கரப்பு",
        "gloss": "concealment"
-      },
+      }
+     ],
+     "gloss": "concealment"
+    },
+    {
+     "surface": "இல்",
+     "parts": [
       {
        "text": "இல்",
-       "lemma": "il",
+       "lemma": "இல்",
        "gloss": "without"
       }
      ],
-     "gloss": "without concealment"
+     "gloss": "without"
     },
     {
      "surface": "உள்ளமொடு",
      "parts": [
       {
        "text": "உள்ளம்",
-       "lemma": "uḷḷam",
-       "gloss": "heart/mind"
+       "lemma": "உள்ளம்",
+       "gloss": "heart"
       },
       {
        "text": "ஒடு",
-       "lemma": "oṭu",
+       "lemma": "ஒடு",
        "gloss": "with"
       }
      ],
-     "gloss": "with a heart"
+     "gloss": "with heart"
     },
     {
      "surface": "வேண்டுமொழி",
      "parts": [
       {
        "text": "வேண்டு",
-       "lemma": "vēṇṭu",
-       "gloss": "desire/request"
+       "lemma": "வேண்டு",
+       "gloss": "desire"
       },
       {
        "text": "மொழி",
-       "lemma": "moḻi",
+       "lemma": "மொழி",
        "gloss": "words"
       }
      ],
@@ -839,12 +819,12 @@
      "parts": [
       {
        "text": "பயிற்று",
-       "lemma": "payiṟṟu",
-       "gloss": "make repeatedly/practice"
+       "lemma": "பயிற்று",
+       "gloss": "utter repeatedly"
       },
       {
        "text": "இ",
-       "lemma": "i",
+       "lemma": "இ",
        "gloss": "having"
       }
      ],
@@ -859,11 +839,11 @@
      "parts": [
       {
        "text": "அமலை",
-       "lemma": "amalai",
-       "gloss": "abundance/thick heap"
+       "lemma": "அமலை",
+       "gloss": "abundance"
       }
      ],
-     "gloss": "thick heap"
+     "gloss": "abundance"
     },
     {
      "surface": "கொழுஞ்சோறு",
@@ -871,35 +851,39 @@
       {
        "text": "கொழுஞ்சோறு",
        "lemma": "கொழுஞ்சோறு",
-       "gloss": "rich cooked rice"
+       "gloss": "rich rice"
       }
      ],
-     "gloss": "rich cooked rice",
+     "gloss": "rich rice",
      "split_unverified": true
     },
     {
      "surface": "ஆர்ந்த",
      "parts": [
       {
-       "text": "ஆர்ந்த",
-       "lemma": "ஆர்ந்த",
-       "gloss": "who ate to satisfaction"
+       "text": "ஆர்",
+       "lemma": "ஆர்",
+       "gloss": "be full"
+      },
+      {
+       "text": "ந்த",
+       "lemma": "ந்த",
+       "gloss": "past relative participle"
       }
      ],
-     "gloss": "who ate to satisfaction",
-     "split_unverified": true
+     "gloss": "satiated"
     },
     {
      "surface": "பாணர்க்கு",
      "parts": [
       {
        "text": "பாணர்",
-       "lemma": "pāṇar",
+       "lemma": "பாணர்",
        "gloss": "bards"
       },
       {
        "text": "க்கு",
-       "lemma": "ku",
+       "lemma": "கு",
        "gloss": "to"
       }
      ],
@@ -914,23 +898,23 @@
      "parts": [
       {
        "text": "அகல்",
-       "lemma": "akal",
-       "gloss": "leave/depart"
+       "lemma": "அகல்",
+       "gloss": "leave"
       },
       {
        "text": "ஆ",
-       "lemma": "ā",
-       "gloss": "negative relative participle suffix"
+       "lemma": "ஆ",
+       "gloss": "negative relative participle"
       }
      ],
-     "gloss": "never-leaving"
+     "gloss": "unleaving"
     },
     {
      "surface": "செல்வம்",
      "parts": [
       {
        "text": "செல்வம்",
-       "lemma": "celvam",
+       "lemma": "செல்வம்",
        "gloss": "wealth"
       }
      ],
@@ -941,12 +925,12 @@
      "parts": [
       {
        "text": "முழுவது",
-       "lemma": "muḻuvatu",
+       "lemma": "முழுவது",
        "gloss": "entirety"
       },
       {
        "text": "உம்",
-       "lemma": "um",
+       "lemma": "உம்",
        "gloss": "completely"
       }
      ],
@@ -957,21 +941,16 @@
      "parts": [
       {
        "text": "செய்",
-       "lemma": "cey",
-       "gloss": "do/make"
+       "lemma": "செய்",
+       "gloss": "do"
       },
       {
-       "text": "த்",
-       "lemma": "t",
-       "gloss": "past tense marker"
-      },
-      {
-       "text": "ஓன்",
-       "lemma": "ōṉ",
-       "gloss": "he who"
+       "text": "தோன்",
+       "lemma": "தோன்",
+       "gloss": "he who did"
       }
      ],
-     "gloss": "he who made/bestowed"
+     "gloss": "he who gave"
     }
    ]
   },
@@ -982,12 +961,12 @@
      "parts": [
       {
        "text": "எம்",
-       "lemma": "em",
+       "lemma": "எம்",
        "gloss": "our"
       },
       {
        "text": "கோன்",
-       "lemma": "kōṉ",
+       "lemma": "கோன்",
        "gloss": "king"
       }
      ],
@@ -998,23 +977,23 @@
      "parts": [
       {
        "text": "வளவன்",
-       "lemma": "vaḷavaṉ",
-       "gloss": "Valavan (Chola king)"
+       "lemma": "வளவன்",
+       "gloss": "Vaḷavaṉ"
       }
      ],
-     "gloss": "Valavan"
+     "gloss": "Vaḷavaṉ"
     },
     {
      "surface": "வாழ்க",
      "parts": [
       {
        "text": "வாழ்",
-       "lemma": "vāḻ",
+       "lemma": "வாழ்",
        "gloss": "live"
       },
       {
        "text": "க",
-       "lemma": "ka",
+       "lemma": "க",
        "gloss": "optative suffix"
       }
      ],
@@ -1024,24 +1003,19 @@
      "surface": "என்று",
      "parts": [
       {
-       "text": "என்",
-       "lemma": "eṉ",
-       "gloss": "say"
-      },
-      {
-       "text": "று",
-       "lemma": "ṟu",
-       "gloss": "having"
+       "text": "என்று",
+       "lemma": "என்று",
+       "gloss": "thus"
       }
      ],
-     "gloss": "saying"
+     "gloss": "thus"
     },
     {
      "surface": "நின்",
      "parts": [
       {
        "text": "நின்",
-       "lemma": "niṉ",
+       "lemma": "நீ",
        "gloss": "your"
       }
      ],
@@ -1056,55 +1030,55 @@
      "parts": [
       {
        "text": "பீடு",
-       "lemma": "pīṭu",
-       "gloss": "greatness/pride"
+       "lemma": "பீடு",
+       "gloss": "majesty"
       },
       {
        "text": "கெழு",
-       "lemma": "keḻu",
+       "lemma": "கெழு",
        "gloss": "having"
       }
      ],
-     "gloss": "having greatness"
+     "gloss": "majestic"
     },
     {
      "surface": "நோன்தாள்",
      "parts": [
       {
        "text": "நோன்",
-       "lemma": "nōṉ",
-       "gloss": "enduring/strong"
+       "lemma": "நோன்",
+       "gloss": "strong"
       },
       {
        "text": "தாள்",
-       "lemma": "tāḷ",
-       "gloss": "effort/feet"
+       "lemma": "தாள்",
+       "gloss": "feet"
       }
      ],
-     "gloss": "strong feet/effort"
+     "gloss": "strong feet"
     },
     {
      "surface": "பாடேன்",
      "parts": [
       {
        "text": "பாடு",
-       "lemma": "pāṭu",
+       "lemma": "பாடு",
        "gloss": "sing"
       },
       {
        "text": "ஏன்",
-       "lemma": "ēṉ",
-       "gloss": "I (negative)"
+       "lemma": "ஏன்",
+       "gloss": "negative first person singular"
       }
      ],
-     "gloss": "I do not sing"
+     "gloss": "I will not sing"
     },
     {
      "surface": "ஆயின்",
      "parts": [
       {
        "text": "ஆயின்",
-       "lemma": "āyiṉ",
+       "lemma": "ஆயின்",
        "gloss": "if"
       }
      ],
@@ -1115,68 +1089,55 @@
   {
    "words": [
     {
-     "surface": "படுபு",
+     "surface": "படுபறி",
      "parts": [
       {
-       "text": "படு",
-       "lemma": "paṭu",
-       "gloss": "set/sink"
-      },
-      {
-       "text": "பு",
-       "lemma": "pu",
-       "gloss": "verbal participle suffix"
+       "text": "படுபறி",
+       "lemma": "படுபறி",
+       "gloss": "knowing the setting"
       }
      ],
-     "gloss": "having set"
+     "gloss": "knowing the setting",
+     "split_unverified": true
     },
     {
-     "surface": "அறியலனே",
+     "surface": "அலனே",
      "parts": [
       {
-       "text": "அறி",
-       "lemma": "aṟi",
-       "gloss": "know"
-      },
-      {
        "text": "அலன்",
-       "lemma": "alaṉ",
-       "gloss": "he does not"
+       "lemma": "அலன்",
+       "gloss": "he is not"
       },
       {
        "text": "ஏ",
-       "lemma": "ē",
-       "gloss": "emphasis"
+       "lemma": "ஏ",
+       "gloss": "indeed"
       }
      ],
-     "gloss": "he does not know indeed"
+     "gloss": "he is not indeed"
     },
     {
-     "surface": "பல்கதிர்",
+     "surface": "பல்கதிர்ச்",
      "parts": [
       {
-       "text": "பல்",
-       "lemma": "pal",
-       "gloss": "many"
-      },
-      {
-       "text": "கதிர்",
-       "lemma": "katir",
-       "gloss": "ray"
+       "text": "பல்கதிர்ச்",
+       "lemma": "பல்கதிர்ச்",
+       "gloss": "many-rayed"
       }
      ],
-     "gloss": "many-rayed"
+     "gloss": "many-rayed",
+     "split_unverified": true
     },
     {
      "surface": "செல்வன்",
      "parts": [
       {
        "text": "செல்வன்",
-       "lemma": "celvaṉ",
-       "gloss": "lord/sun"
+       "lemma": "செல்வன்",
+       "gloss": "lord"
       }
      ],
-     "gloss": "lord (the sun)"
+     "gloss": "lord"
     }
    ]
   },
@@ -1187,13 +1148,13 @@
      "parts": [
       {
        "text": "யான்",
-       "lemma": "yāṉ",
+       "lemma": "யான்",
        "gloss": "I"
       },
       {
        "text": "ஓ",
-       "lemma": "ō",
-       "gloss": "interrogative/emphasis"
+       "lemma": "ஓ",
+       "gloss": "clitic of emphasis"
       }
      ],
      "gloss": "as for me"
@@ -1203,36 +1164,30 @@
      "parts": [
       {
        "text": "தஞ்சம்",
-       "lemma": "tañcam",
-       "gloss": "easy/insignificant"
+       "lemma": "தஞ்சம்",
+       "gloss": "helpless"
       }
      ],
-     "gloss": "insignificant"
+     "gloss": "helpless"
     },
     {
      "surface": "பெரும",
      "parts": [
       {
        "text": "பெரும",
-       "lemma": "பெரும",
-       "gloss": "O great lord!"
+       "lemma": "பெருமான்",
+       "gloss": "O great lord (vocative)"
       }
      ],
-     "gloss": "O great lord!",
-     "split_unverified": true
+     "gloss": "O great lord"
     },
     {
      "surface": "இவ்",
      "parts": [
       {
-       "text": "இ",
-       "lemma": "i",
+       "text": "இவ்",
+       "lemma": "இ",
        "gloss": "this"
-      },
-      {
-       "text": "வ்",
-       "lemma": "v",
-       "gloss": "demonstrative consonant"
       }
      ],
      "gloss": "this"
@@ -1258,8 +1213,8 @@
      "parts": [
       {
        "text": "சான்றோர்",
-       "lemma": "cāṉṟōr",
-       "gloss": "noble/virtuous people"
+       "lemma": "சான்றோர்",
+       "gloss": "noble people"
       }
      ],
      "gloss": "noble people"
@@ -1268,34 +1223,44 @@
      "surface": "செய்த",
      "parts": [
       {
-       "text": "செய்த",
-       "lemma": "செய்த",
-       "gloss": "that did"
+       "text": "செய்",
+       "lemma": "செய்",
+       "gloss": "do"
+      },
+      {
+       "text": "த",
+       "lemma": "த",
+       "gloss": "past relative participle"
       }
      ],
-     "gloss": "that did",
-     "split_unverified": true
+     "gloss": "done"
     },
     {
-     "surface": "நன்றுண்டாயின்",
+     "surface": "நன்று",
      "parts": [
       {
        "text": "நன்று",
-       "lemma": "naṉṟu",
-       "gloss": "good deed/virtue"
-      },
+       "lemma": "நன்று",
+       "gloss": "good"
+      }
+     ],
+     "gloss": "good"
+    },
+    {
+     "surface": "உண்டாயின்",
+     "parts": [
       {
        "text": "உண்டு",
-       "lemma": "uṇṭu",
-       "gloss": "exists"
+       "lemma": "உண்டு",
+       "gloss": "there is"
       },
       {
        "text": "ஆயின்",
-       "lemma": "āyiṉ",
+       "lemma": "ஆயின்",
        "gloss": "if"
       }
      ],
-     "gloss": "if there is good deed"
+     "gloss": "if there is"
     }
    ]
   },
@@ -1307,10 +1272,10 @@
       {
        "text": "இமையத்து",
        "lemma": "இமையத்து",
-       "gloss": "of the Himalayas"
+       "gloss": "in the Himalayas"
       }
      ],
-     "gloss": "of the Himalayas",
+     "gloss": "in the Himalayas",
      "split_unverified": true
     },
     {
@@ -1318,12 +1283,12 @@
      "parts": [
       {
        "text": "ஈண்டு",
-       "lemma": "īṇṭu",
-       "gloss": "gather/assemble"
+       "lemma": "ஈண்டு",
+       "gloss": "gather"
       },
       {
        "text": "இ",
-       "lemma": "i",
+       "lemma": "இ",
        "gloss": "having"
       }
      ],
@@ -1334,13 +1299,13 @@
      "parts": [
       {
        "text": "இன்",
-       "lemma": "iṉ",
+       "lemma": "இன்",
        "gloss": "sweet"
       },
       {
        "text": "குரல்",
-       "lemma": "kural",
-       "gloss": "sound/thunder"
+       "lemma": "குரல்",
+       "gloss": "sound"
       }
      ],
      "gloss": "sweet sound"
@@ -1350,16 +1315,16 @@
      "parts": [
       {
        "text": "பயிற்று",
-       "lemma": "payiṟṟu",
-       "gloss": "make repeatedly/practice"
+       "lemma": "பயிற்று",
+       "gloss": "utter repeatedly"
       },
       {
        "text": "இ",
-       "lemma": "i",
+       "lemma": "இ",
        "gloss": "having"
       }
      ],
-     "gloss": "having made repeatedly"
+     "gloss": "having uttered repeatedly"
     }
    ]
   },
@@ -1370,23 +1335,23 @@
      "parts": [
       {
        "text": "கொண்டல்",
-       "lemma": "koṇṭal",
-       "gloss": "east wind/cloud"
+       "lemma": "கொண்டல்",
+       "gloss": "cloud"
       }
      ],
-     "gloss": "east wind cloud"
+     "gloss": "cloud"
     },
     {
      "surface": "மாமழை",
      "parts": [
       {
        "text": "மா",
-       "lemma": "mā",
+       "lemma": "மா",
        "gloss": "great"
       },
       {
        "text": "மழை",
-       "lemma": "maḻai",
+       "lemma": "மழை",
        "gloss": "rain"
       }
      ],
@@ -1397,21 +1362,16 @@
      "parts": [
       {
        "text": "பொழி",
-       "lemma": "poḻi",
+       "lemma": "பொழி",
        "gloss": "pour"
       },
       {
-       "text": "ந்த்",
-       "lemma": "nt",
-       "gloss": "past tense marker"
-      },
-      {
-       "text": "அ",
-       "lemma": "a",
-       "gloss": "adjectival participle suffix"
+       "text": "ந்த",
+       "lemma": "ந்த",
+       "gloss": "past relative participle"
       }
      ],
-     "gloss": "that poured"
+     "gloss": "poured"
     }
    ]
   },
@@ -1422,34 +1382,34 @@
      "parts": [
       {
        "text": "நுண்",
-       "lemma": "nuṇ",
-       "gloss": "fine/tiny"
+       "lemma": "நுண்",
+       "gloss": "fine"
       },
       {
        "text": "பல்",
-       "lemma": "pal",
+       "lemma": "பல்",
        "gloss": "many"
       }
      ],
-     "gloss": "many fine"
+     "gloss": "fine and many"
     },
     {
      "surface": "துளியினும்",
      "parts": [
       {
        "text": "துளி",
-       "lemma": "tuḷi",
+       "lemma": "துளி",
        "gloss": "drop"
       },
       {
        "text": "இன்",
-       "lemma": "iṉ",
+       "lemma": "இன்",
        "gloss": "than"
       },
       {
        "text": "உம்",
-       "lemma": "um",
-       "gloss": "even/also"
+       "lemma": "உம்",
+       "gloss": "even"
       }
      ],
      "gloss": "even more than the drops"
@@ -1459,12 +1419,12 @@
      "parts": [
       {
        "text": "வாழ்",
-       "lemma": "vāḻ",
+       "lemma": "வாழ்",
        "gloss": "live"
       },
       {
        "text": "இய",
-       "lemma": "iya",
+       "lemma": "இய",
        "gloss": "optative suffix"
       }
      ],
@@ -1475,13 +1435,13 @@
      "parts": [
       {
        "text": "பல",
-       "lemma": "pala",
+       "lemma": "பல",
        "gloss": "many"
       },
       {
        "text": "ஏ",
-       "lemma": "ē",
-       "gloss": "emphasis"
+       "lemma": "ஏ",
+       "gloss": "indeed"
       }
      ],
      "gloss": "many indeed"
@@ -1489,10 +1449,10 @@
    ]
   }
  ],
- "literal": "Even for those who cut the cow's udder, devoid of virtue, / and those who destroy the foetus of women wearing excellent ornaments, / and those of evil deeds who transgressed against their elders, / there exist ways of expiation, they say. / Even if the earth shifts from its place, / for those who destroy a benefit done, there is no escape, / so has righteousness declared, O husband of the well-adorned one! / Morning and evening, / mixing the cooked millet, which looks like the egg of a pigeon, with milk and honey, / and with kinsfolk who shredded the rich roasted meat of a small hare, / in the wide common ground where jujube trees grow tall, / with a heart free of concealment, uttering desired words, / to the bards who ate to satisfaction the thick heap of rich cooked rice, / he who bestowed never-leaving wealth completely, / 'May our king Valavan live long!' saying, if I do not sing of your / great and strong feet, / the sun of many rays does not know setting! / As for me, I am insignificant, O great lord! If there is any good deed / done by the noble people of this world, / may you live many more years than the many fine drops / of the great rain poured by the clouds of the east wind, / gathering over the Himalayas and making sweet sounds repeatedly!",
- "translation": "Even for those who cut the cow's udder, devoid of virtue, and those who destroy the foetus of women wearing excellent ornaments, and those of evil deeds who transgressed against their elders, there exist ways of expiation, they say. Even if the earth shifts from its place, for those who destroy a benefit done, there is no escape, so has righteousness declared, O husband of the well-adorned one! Morning and evening, mixing the cooked millet, which looks like the egg of a pigeon, with milk and honey, and with kinsfolk who shredded the rich roasted meat of a small hare, in the wide common ground where jujube trees grow tall, with a heart free of concealment, uttering desired words, to the bards who ate to satisfaction the thick heap of rich cooked rice, he who bestowed never-leaving wealth completely, 'May our king Valavan live long!' saying, if I do not sing of your great and strong feet, the sun of many rays does not know setting! As for me, I am insignificant, O great lord! If there is any good deed done by the noble people of this world, may you live many more years than the many fine drops of the great rain poured by the clouds of the east wind, gathering over the Himalayas and making sweet sounds repeatedly!",
- "modern": "பசுவின் மடியை அறுத்த அறமற்றவர்களுக்கும், சிறந்த அணிகலன்களை அணிந்த பெண்களின் கருவை அழித்தவர்களுக்கும், தம் அறிவுரை கூறும் பெரியோர்களுக்குத் தீங்கு செய்த கொடியவர்களுக்கும் கூடப் பாவ விமோசனம் உண்டு என்று கூறுவர். இந்த நிலமே நிலைபெயர்ந்து போனாலும், ஒருவன் செய்த உதவியை மறந்தவர்க்கு (நன்றி கொன்றவர்க்கு) உய்வு இல்லை என்று அறநூல் பாடுகின்றது, சிறந்த அணிகலன்களை அணிந்தவளின் கணவனே! காலையிலும் மாலையிலும், புறாவின் முட்டையைப் போன்ற புன்புல வரகரிசிச் சோற்றைப் பாலும் தேனும் கலந்து பிசைந்து, சிறிய முயலின் கொழுத்த இறைச்சியைப் பகிர்ந்துண்ணும் சுற்றத்தாரோடு, இலந்தை மரங்கள் நிறைந்த அகன்ற மன்றத்தில், ஒளிவு மறைவற்ற நெஞ்சத்தோடு இன்சொல் பேசி, குவியலான சோற்றை வயிறார உண்ட பாணர்களுக்கு நீங்காத செல்வத்தை முழுமையாக வழங்கியவன், 'எம் அரசன் வளவன் வாழ்க!' என்று வாழ்த்தி உனது பெருமை பொருந்திய வலிமையான பாதங்களைப் பாடாமல் போனால், பல கதிர்களை உடைய ஞாயிறு மேற்றிசையில் மறையவே மாட்டான்! பெருமானே! இவ்வுலகத்துச் சான்றோர் செய்த நல்வினை என்று ஒன்று இருக்குமாயின், இமயமலையில் திரண்டு இனிய இடிக்குரல் எழுப்பிக் கொண்டல் மேகம் பொழிந்த நுட்பமான பல மழைத்துளிகளைக் காட்டிலும் பல ஆண்டுகள் நீ வாழ்வாயாக!",
- "explanation": "The poet Alathur Kizhar is praising the Chola king Kulamuttrathu Thunjia Killi Valavan. He emphasizes the gravity of ingratitude by comparing it to the worst sins like killing a cow, causing abortion, or harming elders, for which expiations exist, whereas there is no redemption for ingratitude. The poet describes the king's immense generosity towards bards, who are fed with rich food like millet mixed with milk and honey, and roasted hare meat, in the common assembly ground. He declares that if he does not sing the praise of such a generous king, the sun itself would refuse to set. Finally, he blesses the king to live for more years than the raindrops that fall from the clouds over the Himalayas, invoking the merit of all the good deeds done by noble people in the world.",
+ "literal": "Even to those who cut the cow's udder, depriving of virtue / Even to those who destroyed the foetus of women wearing excellent jewels / Even to those of cruelty who erred against their elders / there are expiations on the side of wrong, thus they say / Even if the earth shifts from its place, for a person / who destroyed a benefit done, there is no escape, thus / virtue indeed sang, O husband of the one with beautiful jewels! / Morning twilight and evening twilight, / like the egg of a dove, the millet of the dry land, / mixing the milk-poured porridge with honey, / with relatives who carved the fat roasted meat of short hare, / in the wide common ground where jujube trees grow tall, / uttering repeatedly desired words with a heart free of concealment, / to the bards who were satiated with abundant rich rice, / he who gave entire enduring wealth, / saying 'May our king Vaḷavaṉ live long!' thus your / majestic strong feet if I do not sing, / the lord of many rays (the sun) indeed does not know setting! / As for me, I am helpless, O great lord! In this world, / if there is good done by noble people, / gathering in the Himalayas, uttering repeatedly sweet sounds, / the great rain poured by the clouds / may you live many more days than its fine, numerous drops!",
+ "translation": "O husband of the lady adorned with choice jewels! Virtue itself has sung that even for those who commit the heinous sins of cutting a cow's udder, aborting a woman's foetus, or betraying their elders, there are ways of expiation. But even if the earth itself should shift, there is no escape for one who destroys a good deed done to him. If I do not sing of your majestic, enduring feet, wishing 'May our king Vaḷavaṉ live long!'—he who, in the wide common ground shaded by tall jujube trees, with a heart free of deceit, spoke kind words and bestowed endless wealth upon bards who feasted on thick, rich rice and fat roasted hare meat carved and shared with their kin, mixed with dry-land millet porridge, milk, and honey—then the many-rayed sun would surely forget to set! As for me, O great lord, I am humble. If there is any merit in the good deeds done by the righteous in this world, may you live for many more years than the countless fine drops of rain poured by the dark clouds that gather over the Himalayas with sweet, rumbling sounds!",
+ "modern": "சிறந்த அணிகலன்களை அணிந்த பெண்ணின் கணவனே! பசுவின் மடியை அறுத்த அறமற்றவர்களுக்கும், பெண்களின் கருவை அழித்தவர்களுக்கும், அறிவில் சிறந்த பெரியோர்களுக்குத் தீங்கு செய்த கொடியவர்களுக்கும் கூடத் தப்பித்துக் கொள்ளும் கழுவாய்கள் (பரிகாரங்கள்) உண்டு என்று கூறுவர். ஆனால், இந்த நிலமே நிலைபெயர்ந்து போனாலும், தனக்குச் செய்த நன்மையை அழித்தவனுக்கு (செய்ந்நன்றி கொன்றவனுக்கு) உய்வு இல்லை என்று அறநூல் பாடியுள்ளது. முள் நிறைந்த இலந்தை மரங்கள் வளர்ந்த அகன்ற மன்றத்தில், ஒளிவு மறைவற்ற நெஞ்சத்தோடு இன்சொற்கள் பேசி, புறாவின் முட்டை போன்ற புன்புல வரகரிசிச் சோற்றைப் பாலோடும் தேனோடும் கலந்து, குறுமுயலின் கொழுத்த இறைச்சியைப் பகிர்ந்துண்டு மகிழும் சுற்றத்தாரோடு கூடிய பாணர்களுக்கு, என்றும் நீங்காத செல்வங்கள் முழுவதையும் அள்ளித் தந்தவன் நீ. 'எம் அரசன் வளவன் வாழ்க!' என்று உன்னுடைய பெருமை பொருந்திய வலிமையான அடிகளை நான் பாடாவிட்டால், பல கதிர்களை உடைய ஞாயிறு தன் திசையறிந்து மறைய மாட்டான்! பெருமானே! இவ்வுலகில் சான்றோர்கள் செய்த நல்வினை என்று ஒன்று இருக்குமானால், இனிமையான முழக்கத்தோடு இமயமலையில் திரண்டு கொண்டல் மேகம் பொழிந்த நுட்பமான பல மழைத்துளிகளைக் காட்டிலும் நீ பல காலம் வாழ்வாயாக!",
+ "explanation": "The poet Ālattūr Kiḻār addresses the Chola king Kiḷḷi Vaḷavaṉ, who died at Kuḷamuṟṟam, praising his immense generosity and righteous rule. The poem begins with a powerful ethical statement: while there are expiations for terrible sins like harming cows, aborting foetuses, or disrespecting elders, there is absolutely no redemption for ingratitude (destroying a benefit received). The poet describes the bards enjoying a rich feast of dry-land millet, milk, honey, and roasted hare meat in the common ground, showing the king's boundless patronage. The poet declares that if he fails to sing the praises of such a generous king, the sun itself would fail to set, disrupting the cosmic order. Finally, the poet blesses the king to live longer than the countless raindrops that fall on the Himalayas, invoking the merit of all the good deeds done by righteous people in the world.",
  "model": "gemini-3.5-flash",
- "generated": "2026-11-26"
+ "generated": "2026-12-03"
 }

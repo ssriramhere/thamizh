@@ -432,7 +432,7 @@ def main() -> None:
                     hits = [i for i, l in enumerate(p["lines"]) if a in l]
                     assert len(hits) == 1, (name, p["n"], a)
                     p["lines"][hits[0]] = p["lines"][hits[0]].replace(a, b)
-                p.update({k: v for k, v in f.items() if k not in ("drop_lines", "replace", "why", "status")})
+                p.update({k: v for k, v in f.items() if k not in ("drop_lines", "replace", "why", "status", "status_note")})
         (out / f"{name}.json").write_text(json.dumps(poems, ensure_ascii=False, indent=1), encoding="utf-8")
         report(name, poems)
     if only and "pattuppattu" not in only:

@@ -1,5 +1,5 @@
 {
- "_note": "Fixes to the Project Madurai etexts where an editor's note runs into the poem, or a word is mistyped. Confirmed by the editor (2026-11-27, 2026-11-30).",
+ "_note": "Fixes to the Project Madurai etexts where an editor's note runs into the poem, or a word is mistyped. Confirmed by the editor (2026-11-27, 2026-11-30). Fixes marked \"applied\" were made without that review (2026-12-03); suggestions on the poem pages can still change them.",
  "purananuru": {
   "7": {
    "turai_ta": "கொற்றவள்ளை; மழபுல வஞ்சியும் ஆம்",
@@ -50,8 +50,12 @@
      "பஃறேர்"
     ]
    ],
-   "why": "extra pulli in பஃறேர்",
-   "status": "checked"
+   "why": "extra pulli in பஃறேர்; the etext's note that the poet, patron, tiṇai and tuṟai are not known stood as the first line",
+   "status": "checked",
+   "drop_lines": [
+    0
+   ],
+   "status_note": "the word fix was checked by the editor; the dropped note line was applied 2026-12-03"
   },
   "100": {
    "lines": [
@@ -73,7 +77,48 @@
     "note": "The Project Madurai etext pm0057 drops two lines of this poem and garbles three words, so the text is taken from Project Madurai's etext of Avvai Su. Turaicāmi Piḷḷai's edition (pmuni0494_02). That edition prints the text with words joined, as in older printings."
    },
    "why": "pm0057 lacks lines 3–4 (வட்கர் போகிய… / உச்சிக் கொண்ட…) and has பு ழல், பசும்புண் னக, வேங்கையடு; text from Avvai's edition",
-   "status": "proposed"
+   "status": "applied"
+  },
+  "34": {
+   "replace": [
+    [
+     "ஆன்மலை",
+     "ஆன்முலை"
+    ]
+   ],
+   "why": "ஆன்முலை, the cow's udder: the etext's ஆன்மலை is a slip",
+   "status": "applied"
+  },
+  "174": {
+   "drop_lines": [
+    0
+   ],
+   "tinai_ta": "வாகை",
+   "turai_ta": "அரச வாகை",
+   "why": "the etext prints திணை as ணை, so its colophon line was read as the first line of the poem",
+   "status": "applied",
+   "tinai": "vākai"
+  },
+  "244": {
+   "drop_lines": [
+    0
+   ],
+   "why": "the etext's note that the poem survives only in fragments stood as its first line",
+   "status": "applied"
+  },
+  "282": {
+   "drop_lines": [
+    0
+   ],
+   "why": "the etext's note that the tiṇai and tuṟai are not known stood as the first line",
+   "status": "applied"
+  },
+  "289": {
+   "drop_lines": [
+    0
+   ],
+   "why": "the etext's note that the tiṇai and tuṟai are not known stood as the first line",
+   "status": "applied"
   }
  },
  "patirruppattu": {
@@ -120,7 +165,7 @@
     ]
    ],
    "why": "ரு for று (Avvai Turaicāmi Piḷḷai's edition: உடன்றெழுந்து)",
-   "status": "proposed"
+   "status": "applied"
   }
  },
  "kalittokai": {
@@ -132,7 +177,7 @@
     ]
    ],
    "why": "ந்ஜ் for ஞ் in the etext",
-   "status": "proposed"
+   "status": "applied"
   },
   "118": {
    "replace": [
@@ -142,7 +187,7 @@
     ]
    ],
    "why": "ந்ஜ் for ஞ் in the etext",
-   "status": "proposed"
+   "status": "applied"
   },
   "140": {
    "replace": [
@@ -152,7 +197,7 @@
     ]
    ],
    "why": "stray ந் in உழிஞை",
-   "status": "proposed"
+   "status": "applied"
   }
  },
  "paripatal": {
@@ -164,7 +209,7 @@
     ]
    ],
    "why": "ள் for ள in கிளர்ந்த",
-   "status": "proposed"
+   "status": "applied"
   },
   "5": {
    "replace": [
@@ -174,7 +219,7 @@
     ]
    ],
    "why": "ன் for ண் in விண்ணோர்",
-   "status": "proposed"
+   "status": "applied"
   },
   "11": {
    "replace": [
@@ -184,7 +229,7 @@
     ]
    ],
    "why": "ந் for ன் in என்று",
-   "status": "proposed"
+   "status": "applied"
   },
   "19": {
    "replace": [
@@ -194,7 +239,7 @@
     ]
    ],
    "why": "ல for வ in வேள்வியின்",
-   "status": "proposed"
+   "status": "applied"
   },
   "20": {
    "replace": [
@@ -204,7 +249,7 @@
     ]
    ],
    "why": "ன் for ண் in கண்ணியும்",
-   "status": "proposed"
+   "status": "applied"
   }
  }
 }

@@ -3,77 +3,16 @@
   {
    "words": [
     {
-     "surface": "ணை",
-     "parts": [
-      {
-       "text": "ணை",
-       "lemma": "ணை",
-       "gloss": "genre"
-      }
-     ],
-     "gloss": "genre",
-     "split_unverified": true
-    },
-    {
-     "surface": "வாகை",
-     "parts": [
-      {
-       "text": "வாகை",
-       "lemma": "vākai",
-       "gloss": "victory/vākai flower"
-      }
-     ],
-     "gloss": "victory theme"
-    },
-    {
-     "surface": "துறை",
-     "parts": [
-      {
-       "text": "துறை",
-       "lemma": "tuṟai",
-       "gloss": "sub-theme"
-      }
-     ],
-     "gloss": "sub-theme"
-    },
-    {
-     "surface": "அரச",
-     "parts": [
-      {
-       "text": "அரச",
-       "lemma": "அரச",
-       "gloss": "royal"
-      }
-     ],
-     "gloss": "royal",
-     "split_unverified": true
-    },
-    {
-     "surface": "வாகை",
-     "parts": [
-      {
-       "text": "வாகை",
-       "lemma": "vākai",
-       "gloss": "victory/vākai flower"
-      }
-     ],
-     "gloss": "victory theme"
-    }
-   ]
-  },
-  {
-   "words": [
-    {
      "surface": "அணங்குடை",
      "parts": [
       {
        "text": "அணங்கு",
-       "lemma": "aṇaṅku",
-       "gloss": "terror/sacred power"
+       "lemma": "aṇaṅgu",
+       "gloss": "terror"
       },
       {
        "text": "உடை",
-       "lemma": "uṭai",
+       "lemma": "uḍai",
        "gloss": "possessing"
       }
      ],
@@ -94,27 +33,13 @@
      "surface": "கணம்கொண்டுஒளித்தெனச்",
      "parts": [
       {
-       "text": "கணம்",
-       "lemma": "kaṇam",
-       "gloss": "group"
-      },
-      {
-       "text": "கொண்டு",
-       "lemma": "koṇṭu",
-       "gloss": "having taken"
-      },
-      {
-       "text": "ஒளித்தென",
-       "lemma": "oḷittaṉa",
-       "gloss": "as they hid"
-      },
-      {
-       "text": "ச்",
-       "lemma": "c",
-       "gloss": "increment"
+       "text": "கணம்கொண்டுஒளித்தெனச்",
+       "lemma": "கணம்கொண்டுஒளித்தெனச்",
+       "gloss": "because they took as a group and hid"
       }
      ],
-     "gloss": "as they took in a group and hid"
+     "gloss": "because they took as a group and hid",
+     "split_unverified": true
     }
    ]
   },
@@ -126,28 +51,23 @@
       {
        "text": "சேண்",
        "lemma": "cēṇ",
-       "gloss": "distance/sky"
+       "gloss": "distance"
       },
       {
        "text": "விளங்கு",
-       "lemma": "viḷaṅku",
+       "lemma": "viḷaṅgu",
        "gloss": "shining"
       }
      ],
-     "gloss": "shining in the sky"
+     "gloss": "shining in the high sky"
     },
     {
      "surface": "சிறப்பின்",
      "parts": [
       {
-       "text": "சிறப்பு",
+       "text": "சிறப்பின்",
        "lemma": "ciṟappu",
-       "gloss": "excellence"
-      },
-      {
-       "text": "இன்",
-       "lemma": "iṉ",
-       "gloss": "of"
+       "gloss": "of excellence"
       }
      ],
      "gloss": "of excellence"
@@ -168,7 +88,7 @@
      "parts": [
       {
        "text": "காணாது",
-       "lemma": "kāṇātu",
+       "lemma": "kāṇ",
        "gloss": "not seeing"
       }
      ],
@@ -189,44 +109,43 @@
       {
        "text": "கண்",
        "lemma": "kaṇ",
-       "gloss": "place/eye"
+       "gloss": "place"
       }
      ],
-     "gloss": "place of darkness"
+     "gloss": "the place of darkness"
     },
     {
      "surface": "கெடுத்த",
      "parts": [
       {
        "text": "கெடுத்த",
-       "lemma": "keṭutta",
-       "gloss": "lost/destroyed"
+       "lemma": "keḍu",
+       "gloss": "which ruined"
       }
      ],
-     "gloss": "lost"
+     "gloss": "which destroyed"
     },
     {
      "surface": "பருதி",
      "parts": [
       {
        "text": "பருதி",
-       "lemma": "paruti",
-       "gloss": "disc/sun/earth"
+       "lemma": "parudi",
+       "gloss": "sun's sphere"
       }
      ],
-     "gloss": "circular"
+     "gloss": "the sun's sphere"
     },
     {
      "surface": "ஞாலத்து",
      "parts": [
       {
        "text": "ஞாலத்து",
-       "lemma": "ஞாலத்து",
+       "lemma": "ñālam",
        "gloss": "of the world"
       }
      ],
-     "gloss": "of the world",
-     "split_unverified": true
+     "gloss": "of the world"
     }
    ]
   },
@@ -237,8 +156,8 @@
      "parts": [
       {
        "text": "இடும்பை",
-       "lemma": "iṭumpai",
-       "gloss": "affliction"
+       "lemma": "iḍumbai",
+       "gloss": "suffering"
       },
       {
        "text": "கொள்",
@@ -246,7 +165,7 @@
        "gloss": "having"
       }
      ],
-     "gloss": "having affliction"
+     "gloss": "having suffering"
     },
     {
      "surface": "பருவரல்",
@@ -263,33 +182,29 @@
      "surface": "தீரக்",
      "parts": [
       {
-       "text": "தீர",
-       "lemma": "tīra",
+       "text": "தீரக்",
+       "lemma": "தீரக்",
        "gloss": "to end"
-      },
-      {
-       "text": "க்",
-       "lemma": "k",
-       "gloss": "increment"
       }
      ],
-     "gloss": "to end"
+     "gloss": "to end",
+     "split_unverified": true
     },
     {
      "surface": "கடுந்திறல்",
      "parts": [
       {
        "text": "கடும்",
-       "lemma": "kaṭum",
+       "lemma": "kaḍu",
        "gloss": "fierce"
       },
       {
        "text": "திறல்",
        "lemma": "tiṟal",
-       "gloss": "power"
+       "gloss": "strength"
       }
      ],
-     "gloss": "fierce power"
+     "gloss": "fierce strength"
     }
    ]
   },
@@ -301,10 +216,10 @@
       {
        "text": "அஞ்சன்",
        "lemma": "அஞ்சன்",
-       "gloss": "black-hued"
+       "gloss": "dark-hued"
       }
      ],
-     "gloss": "black-hued",
+     "gloss": "dark-hued",
      "split_unverified": true
     },
     {
@@ -312,19 +227,18 @@
      "parts": [
       {
        "text": "உருவன்",
-       "lemma": "உருவன்",
+       "lemma": "uruvaṉ",
        "gloss": "he of the form"
       }
      ],
-     "gloss": "he of the form",
-     "split_unverified": true
+     "gloss": "he of the form"
     },
     {
      "surface": "தந்து",
      "parts": [
       {
        "text": "தந்து",
-       "lemma": "tantu",
+       "lemma": "tā",
        "gloss": "having brought back"
       }
      ],
@@ -336,11 +250,11 @@
       {
        "text": "நிறுத்து",
        "lemma": "niṟuttu",
-       "gloss": "having established"
+       "gloss": "restored"
       },
       {
        "text": "ஆங்கு",
-       "lemma": "āṅku",
+       "lemma": "āṅgu",
        "gloss": "like"
       }
      ],
@@ -379,7 +293,7 @@
      "parts": [
       {
        "text": "இருந்த",
-       "lemma": "irunta",
+       "lemma": "iru",
        "gloss": "who was"
       }
      ],
@@ -406,7 +320,7 @@
        "gloss": "time"
       }
      ],
-     "gloss": "time"
+     "gloss": "at the time of"
     }
    ]
   },
@@ -422,22 +336,22 @@
       },
       {
        "text": "எழுந்து",
-       "lemma": "eḻuntu",
+       "lemma": "eḻu",
        "gloss": "sounding"
       }
      ],
-     "gloss": "drum sounding"
+     "gloss": "drums sounding"
     },
     {
      "surface": "இரங்கும்",
      "parts": [
       {
        "text": "இரங்கும்",
-       "lemma": "iraṅkum",
-       "gloss": "resounding"
+       "lemma": "iraṅgu",
+       "gloss": "roaring"
       }
      ],
-     "gloss": "resounding"
+     "gloss": "roaring"
     },
     {
      "surface": "முற்றமொடு",
@@ -449,7 +363,7 @@
       },
       {
        "text": "ஒடு",
-       "lemma": "oṭu",
+       "lemma": "oḍu",
        "gloss": "with"
       }
      ],
@@ -465,11 +379,11 @@
       },
       {
        "text": "பொருது",
-       "lemma": "porutu",
+       "lemma": "poru",
        "gloss": "dashing against"
       }
      ],
-     "gloss": "dashing against the bank"
+     "gloss": "dashing against the banks"
     }
    ]
   },
@@ -479,33 +393,24 @@
      "surface": "இரங்குபுனல்",
      "parts": [
       {
-       "text": "இரங்கு",
-       "lemma": "iraṅku",
-       "gloss": "roaring"
-      },
-      {
-       "text": "புனல்",
-       "lemma": "puṉal",
-       "gloss": "water"
+       "text": "இரங்குபுனல்",
+       "lemma": "இரங்குபுனல்",
+       "gloss": "roaring water"
       }
      ],
-     "gloss": "roaring water"
+     "gloss": "roaring water",
+     "split_unverified": true
     },
     {
      "surface": "நெரிதரு",
      "parts": [
       {
-       "text": "நெரி",
-       "lemma": "neri",
-       "gloss": "surging"
-      },
-      {
-       "text": "தரு",
-       "lemma": "taru",
-       "gloss": "bringing"
+       "text": "நெரிதரு",
+       "lemma": "neridaru",
+       "gloss": "overflowing"
       }
      ],
-     "gloss": "surging"
+     "gloss": "overflowing"
     },
     {
      "surface": "மிகுபெருங்",
@@ -540,7 +445,7 @@
       {
        "text": "மல்லல்",
        "lemma": "mallal",
-       "gloss": "fertility/abundance"
+       "gloss": "fertility"
       }
      ],
      "gloss": "fertile"
@@ -555,8 +460,8 @@
       },
       {
        "text": "நாட்டு",
-       "lemma": "nāṭṭu",
-       "gloss": "of the country"
+       "lemma": "nāḍu",
+       "gloss": "country"
       }
      ],
      "gloss": "of the good country"
@@ -576,17 +481,13 @@
      "surface": "தீரப்",
      "parts": [
       {
-       "text": "தீர",
-       "lemma": "tīra",
+       "text": "தீரப்",
+       "lemma": "தீரப்",
        "gloss": "to end"
-      },
-      {
-       "text": "ப்",
-       "lemma": "p",
-       "gloss": "increment"
       }
      ],
-     "gloss": "to end"
+     "gloss": "to end",
+     "split_unverified": true
     }
    ]
   },
@@ -597,8 +498,8 @@
      "parts": [
       {
        "text": "பொய்யா",
-       "lemma": "poyyā",
-       "gloss": "unlying/truthful"
+       "lemma": "poy",
+       "gloss": "untruth-less"
       }
      ],
      "gloss": "truthful"
@@ -621,7 +522,7 @@
       {
        "text": "கபிலன்",
        "lemma": "kapilaṉ",
-       "gloss": "poet Kapilar"
+       "gloss": "Kapilar"
       }
      ],
      "gloss": "Kapilar"
@@ -631,7 +532,7 @@
      "parts": [
       {
        "text": "பாடிய",
-       "lemma": "pāṭiya",
+       "lemma": "pāḍu",
        "gloss": "sung by"
       }
      ],
@@ -647,7 +548,7 @@
       {
        "text": "மை",
        "lemma": "mai",
-       "gloss": "cloud/darkness"
+       "gloss": "cloud"
       },
       {
        "text": "அணி",
@@ -662,7 +563,7 @@
      "parts": [
       {
        "text": "நெடு",
-       "lemma": "neṭu",
+       "lemma": "neḍu",
        "gloss": "tall"
       },
       {
@@ -678,8 +579,8 @@
      "parts": [
       {
        "text": "ஆங்கண்",
-       "lemma": "āṅkaṇ",
-       "gloss": "there/at that place"
+       "lemma": "āṅgaṇ",
+       "gloss": "there"
       }
      ],
      "gloss": "there"
@@ -688,17 +589,13 @@
      "surface": "ஒய்யெனச்",
      "parts": [
       {
-       "text": "ஒய்யென",
-       "lemma": "oyyeṉa",
+       "text": "ஒய்யெனச்",
+       "lemma": "ஒய்யெனச்",
        "gloss": "swiftly"
-      },
-      {
-       "text": "ச்",
-       "lemma": "c",
-       "gloss": "increment"
       }
      ],
-     "gloss": "swiftly"
+     "gloss": "swiftly",
+     "split_unverified": true
     }
    ]
   },
@@ -752,7 +649,7 @@
      "parts": [
       {
        "text": "கண்ட",
-       "lemma": "kaṇṭa",
+       "lemma": "kāṇ",
        "gloss": "who saw"
       }
      ],
@@ -782,14 +679,9 @@
      "surface": "சிறப்பின்",
      "parts": [
       {
-       "text": "சிறப்பு",
+       "text": "சிறப்பின்",
        "lemma": "ciṟappu",
-       "gloss": "excellence"
-      },
-      {
-       "text": "இன்",
-       "lemma": "iṉ",
-       "gloss": "of"
+       "gloss": "of excellence"
       }
      ],
      "gloss": "of excellence"
@@ -798,14 +690,9 @@
      "surface": "முள்ளூர்",
      "parts": [
       {
-       "text": "முள்",
-       "lemma": "muḷ",
-       "gloss": "thorn"
-      },
-      {
-       "text": "ஊர்",
-       "lemma": "ūr",
-       "gloss": "town/hill"
+       "text": "முள்ளூர்",
+       "lemma": "muḷḷūr",
+       "gloss": "Mullur"
       }
      ],
      "gloss": "Mullur"
@@ -814,17 +701,12 @@
      "surface": "மீமிசை",
      "parts": [
       {
-       "text": "மீ",
-       "lemma": "mī",
-       "gloss": "high"
-      },
-      {
-       "text": "மிசை",
-       "lemma": "micai",
+       "text": "மீமிசை",
+       "lemma": "mīmicai",
        "gloss": "upon"
       }
      ],
-     "gloss": "high upon"
+     "gloss": "on top of"
     }
    ]
   },
@@ -851,7 +733,7 @@
      "parts": [
       {
        "text": "இருந்த",
-       "lemma": "irunta",
+       "lemma": "iru",
        "gloss": "who was"
       }
      ],
@@ -868,7 +750,7 @@
       {
        "text": "விறல்",
        "lemma": "viṟal",
-       "gloss": "victory/strength"
+       "gloss": "victory"
       }
      ],
      "gloss": "greatly victorious"
@@ -879,7 +761,7 @@
       {
        "text": "வளவன்",
        "lemma": "vaḷavaṉ",
-       "gloss": "Chola king"
+       "gloss": "Valavan"
       }
      ],
      "gloss": "Valavan"
@@ -902,26 +784,30 @@
        "gloss": "resembling"
       }
      ],
-     "gloss": "moon-resembling"
+     "gloss": "resembling the moon"
     },
     {
      "surface": "வெண்குடை",
      "parts": [
       {
-       "text": "வெண்குடை",
-       "lemma": "வெண்குடை",
-       "gloss": "white umbrella"
+       "text": "வெண்",
+       "lemma": "veṇ",
+       "gloss": "white"
+      },
+      {
+       "text": "குடை",
+       "lemma": "kuḍai",
+       "gloss": "umbrella"
       }
      ],
-     "gloss": "white umbrella",
-     "split_unverified": true
+     "gloss": "white umbrella"
     },
     {
      "surface": "காட்டி",
      "parts": [
       {
        "text": "காட்டி",
-       "lemma": "kāṭti",
+       "lemma": "kāṭṭu",
        "gloss": "having shown"
       }
      ],
@@ -937,7 +823,7 @@
       },
       {
        "text": "குடை",
-       "lemma": "kuṭai",
+       "lemma": "kuḍai",
        "gloss": "umbrella"
       }
      ],
@@ -951,24 +837,19 @@
      "surface": "புதுமையின்",
      "parts": [
       {
-       "text": "புதுமை",
-       "lemma": "putumai",
-       "gloss": "novelty"
-      },
-      {
-       "text": "இன்",
-       "lemma": "iṉ",
-       "gloss": "with/by"
+       "text": "புதுமையின்",
+       "lemma": "pudumai",
+       "gloss": "anew"
       }
      ],
-     "gloss": "with novelty"
+     "gloss": "anew"
     },
     {
      "surface": "நிறுத்த",
      "parts": [
       {
        "text": "நிறுத்த",
-       "lemma": "niṟutta",
+       "lemma": "niṟuttu",
        "gloss": "established"
       }
      ],
@@ -980,10 +861,10 @@
       {
        "text": "புகழ்மேம்",
        "lemma": "புகழ்மேம்",
-       "gloss": "fame"
+       "gloss": "excelling in fame"
       }
      ],
-     "gloss": "fame",
+     "gloss": "excelling in fame",
      "split_unverified": true
     },
     {
@@ -991,11 +872,11 @@
      "parts": [
       {
        "text": "படுந",
-       "lemma": "paṭuṉa",
-       "gloss": "O you who excel!"
+       "lemma": "paḍu",
+       "gloss": "O you who"
       }
      ],
-     "gloss": "O you who excel!"
+     "gloss": "O you who!"
     }
    ]
   },
@@ -1006,7 +887,7 @@
      "parts": [
       {
        "text": "விடர்",
-       "lemma": "viṭar",
+       "lemma": "viḍar",
        "gloss": "mountain cleft"
       },
       {
@@ -1022,11 +903,11 @@
      "parts": [
       {
        "text": "பொறித்த",
-       "lemma": "poṟitta",
-       "gloss": "engraved"
+       "lemma": "poṟi",
+       "gloss": "carved"
       }
      ],
-     "gloss": "engraved"
+     "gloss": "carved"
     },
     {
      "surface": "கோட்டைச்",
@@ -1034,27 +915,23 @@
       {
        "text": "கோட்டைச்",
        "lemma": "கோட்டைச்",
-       "gloss": "on the peak"
+       "gloss": "fort"
       }
      ],
-     "gloss": "on the peak",
+     "gloss": "fort",
      "split_unverified": true
     },
     {
      "surface": "சுடர்ப்",
      "parts": [
       {
-       "text": "சுடர்",
-       "lemma": "cuṭar",
+       "text": "சுடர்ப்",
+       "lemma": "சுடர்ப்",
        "gloss": "glowing"
-      },
-      {
-       "text": "ப்",
-       "lemma": "p",
-       "gloss": "increment"
       }
      ],
-     "gloss": "glowing"
+     "gloss": "glowing",
+     "split_unverified": true
     },
     {
      "surface": "பூண்",
@@ -1076,7 +953,7 @@
      "parts": [
       {
        "text": "சுரும்பு",
-       "lemma": "curumpu",
+       "lemma": "curumbu",
        "gloss": "bees"
       },
       {
@@ -1091,46 +968,37 @@
      "surface": "கண்ணிப்",
      "parts": [
       {
-       "text": "கண்ணி",
-       "lemma": "kaṇṇi",
-       "gloss": "chaplet/garland"
-      },
-      {
-       "text": "ப்",
-       "lemma": "p",
-       "gloss": "increment"
+       "text": "கண்ணிப்",
+       "lemma": "கண்ணிப்",
+       "gloss": "garland"
       }
      ],
-     "gloss": "garland"
+     "gloss": "garland",
+     "split_unverified": true
     },
     {
      "surface": "பெரும்பெயர்",
      "parts": [
       {
        "text": "பெரும்",
-       "lemma": "perum",
+       "lemma": "peru",
        "gloss": "great"
       },
       {
        "text": "பெயர்",
        "lemma": "peyar",
-       "gloss": "name/fame"
+       "gloss": "fame"
       }
      ],
-     "gloss": "greatly famed"
+     "gloss": "of great fame"
     },
     {
      "surface": "நும்முன்",
      "parts": [
       {
-       "text": "நும்",
-       "lemma": "num",
-       "gloss": "your"
-      },
-      {
-       "text": "முன்",
-       "lemma": "muṉ",
-       "gloss": "elder brother"
+       "text": "நும்முன்",
+       "lemma": "nummuṉ",
+       "gloss": "your elder brother"
       }
      ],
      "gloss": "your elder brother"
@@ -1144,7 +1012,7 @@
      "parts": [
       {
        "text": "ஈண்டு",
-       "lemma": "īṇṭu",
+       "lemma": "īṇḍu",
        "gloss": "here"
       },
       {
@@ -1166,7 +1034,7 @@
       {
        "text": "வினை",
        "lemma": "viṉai",
-       "gloss": "deeds/karma"
+       "gloss": "deeds"
       }
      ],
      "gloss": "good deeds"
@@ -1176,27 +1044,27 @@
      "parts": [
       {
        "text": "யாண்டு",
-       "lemma": "yāṇṭu",
-       "gloss": "where"
+       "lemma": "yāṇḍu",
+       "gloss": "there"
       },
       {
        "text": "சென்று",
-       "lemma": "ceṉṟu",
+       "lemma": "cel",
        "gloss": "having gone"
       }
      ],
-     "gloss": "having gone where"
+     "gloss": "having gone there"
     },
     {
      "surface": "உணீஇயர்",
      "parts": [
       {
        "text": "உணீஇயர்",
-       "lemma": "uṇīiyar",
-       "gloss": "to experience/enjoy"
+       "lemma": "uṇ",
+       "gloss": "to enjoy"
       }
      ],
-     "gloss": "to experience"
+     "gloss": "to enjoy"
     }
    ]
   },
@@ -1207,8 +1075,8 @@
      "parts": [
       {
        "text": "உயர்ந்தோர்",
-       "lemma": "uyarntōr",
-       "gloss": "noble ones/gods"
+       "lemma": "uyarndōr",
+       "gloss": "noble ones"
       }
      ],
      "gloss": "noble ones"
@@ -1217,24 +1085,20 @@
      "surface": "உலகத்துப்",
      "parts": [
       {
-       "text": "உலகத்து",
-       "lemma": "ulakattu",
-       "gloss": "of the world"
-      },
-      {
-       "text": "ப்",
-       "lemma": "p",
-       "gloss": "increment"
+       "text": "உலகத்துப்",
+       "lemma": "உலகத்துப்",
+       "gloss": "to the world of"
       }
      ],
-     "gloss": "to the world of"
+     "gloss": "to the world of",
+     "split_unverified": true
     },
     {
      "surface": "பெயர்ந்தனன்",
      "parts": [
       {
        "text": "பெயர்ந்தனன்",
-       "lemma": "peyarntaṉaṉ",
+       "lemma": "peyar",
        "gloss": "he departed"
       }
      ],
@@ -1245,11 +1109,11 @@
      "parts": [
       {
        "text": "ஆகலின்",
-       "lemma": "ākaliṉ",
-       "gloss": "because"
+       "lemma": "āgaliṉ",
+       "gloss": "therefore"
       }
      ],
-     "gloss": "because"
+     "gloss": "therefore"
     }
    ]
   },
@@ -1261,31 +1125,26 @@
       {
        "text": "ஆறு",
        "lemma": "āṟu",
-       "gloss": "way/path"
+       "gloss": "way"
       },
       {
        "text": "கொள்",
        "lemma": "koḷ",
-       "gloss": "having"
+       "gloss": "taking"
       }
      ],
-     "gloss": "having paths"
+     "gloss": "taking paths"
     },
     {
      "surface": "மருங்கின்",
      "parts": [
       {
-       "text": "மருங்கு",
-       "lemma": "maruṅku",
-       "gloss": "side"
-      },
-      {
-       "text": "இன்",
-       "lemma": "iṉ",
-       "gloss": "of"
+       "text": "மருங்கின்",
+       "lemma": "maruṅgu",
+       "gloss": "on the sides"
       }
      ],
-     "gloss": "on the side of"
+     "gloss": "on the sides"
     },
     {
      "surface": "மாதிரம்",
@@ -1303,8 +1162,8 @@
      "parts": [
       {
        "text": "துழவும்",
-       "lemma": "tuḻavum",
-       "gloss": "searching/wandering"
+       "lemma": "tuḻavu",
+       "gloss": "searching"
       }
      ],
      "gloss": "searching"
@@ -1319,7 +1178,7 @@
       {
        "text": "கவலை",
        "lemma": "kavalai",
-       "gloss": "anxiety/worry"
+       "gloss": "anxious"
       }
      ],
      "gloss": "anxious"
@@ -1329,12 +1188,11 @@
      "parts": [
       {
        "text": "நெஞ்சத்து",
-       "lemma": "நெஞ்சத்து",
+       "lemma": "neñcam",
        "gloss": "of the heart"
       }
      ],
-     "gloss": "of the heart",
-     "split_unverified": true
+     "gloss": "of the heart"
     },
     {
      "surface": "அவலந்",
@@ -1353,7 +1211,7 @@
      "parts": [
       {
        "text": "தீர",
-       "lemma": "tīra",
+       "lemma": "tīr",
        "gloss": "to end"
       }
      ],
@@ -1401,7 +1259,7 @@
        "gloss": "garland"
       }
      ],
-     "gloss": "with arranged garlands"
+     "gloss": "wearing arranged garlands"
     },
     {
      "surface": "அண்ணல்",
@@ -1409,10 +1267,10 @@
       {
        "text": "அண்ணல்",
        "lemma": "aṇṇal",
-       "gloss": "lord/chief"
+       "gloss": "lord"
       }
      ],
-     "gloss": "lord"
+     "gloss": "O lord!"
     }
    ]
   },
@@ -1424,31 +1282,27 @@
       {
        "text": "கல்",
        "lemma": "kal",
-       "gloss": "stone/rock"
+       "gloss": "stone"
       },
       {
        "text": "கண்",
        "lemma": "kaṇ",
-       "gloss": "place/surface"
+       "gloss": "place"
       }
      ],
-     "gloss": "rocky surface"
+     "gloss": "stony ground"
     },
     {
      "surface": "பொடியக்",
      "parts": [
       {
-       "text": "பொடிய",
-       "lemma": "poṭiya",
+       "text": "பொடியக்",
+       "lemma": "பொடியக்",
        "gloss": "to crumble"
-      },
-      {
-       "text": "க்",
-       "lemma": "k",
-       "gloss": "increment"
       }
      ],
-     "gloss": "to crumble"
+     "gloss": "to crumble",
+     "split_unverified": true
     },
     {
      "surface": "கானம்",
@@ -1466,8 +1320,8 @@
      "parts": [
       {
        "text": "வெம்ப",
-       "lemma": "vempa",
-       "gloss": "to burn/wither"
+       "lemma": "vembu",
+       "gloss": "to burn"
       }
      ],
      "gloss": "to burn"
@@ -1496,17 +1350,12 @@
      "surface": "வரைப்பில்",
      "parts": [
       {
-       "text": "வரைப்பு",
+       "text": "வரைப்பில்",
        "lemma": "varaippu",
-       "gloss": "domain/region"
-      },
-      {
-       "text": "இல்",
-       "lemma": "il",
-       "gloss": "in"
+       "gloss": "in the region"
       }
      ],
-     "gloss": "in the domain"
+     "gloss": "in the region"
     },
     {
      "surface": "கயம்பல",
@@ -1514,7 +1363,7 @@
       {
        "text": "கயம்",
        "lemma": "kayam",
-       "gloss": "pond/tank"
+       "gloss": "ponds"
       },
       {
        "text": "பல",
@@ -1528,17 +1377,13 @@
      "surface": "உணங்கக்",
      "parts": [
       {
-       "text": "உணங்க",
-       "lemma": "uṇaṅka",
+       "text": "உணங்கக்",
+       "lemma": "உணங்கக்",
        "gloss": "to dry up"
-      },
-      {
-       "text": "க்",
-       "lemma": "k",
-       "gloss": "increment"
       }
      ],
-     "gloss": "to dry up"
+     "gloss": "to dry up",
+     "split_unverified": true
     }
    ]
   },
@@ -1549,8 +1394,8 @@
      "parts": [
       {
        "text": "கோடை",
-       "lemma": "kōṭai",
-       "gloss": "summer/west wind"
+       "lemma": "kōḍai",
+       "gloss": "summer"
       }
      ],
      "gloss": "summer"
@@ -1560,7 +1405,7 @@
      "parts": [
       {
        "text": "நீடிய",
-       "lemma": "nīṭiya",
+       "lemma": "nīḍu",
        "gloss": "prolonged"
       }
      ],
@@ -1571,7 +1416,7 @@
      "parts": [
       {
        "text": "பைது",
-       "lemma": "paitu",
+       "lemma": "paidu",
        "gloss": "greenness"
       },
       {
@@ -1580,7 +1425,7 @@
        "gloss": "without"
       }
      ],
-     "gloss": "lacking greenness"
+     "gloss": "without greenness"
     },
     {
      "surface": "காலை",
@@ -1618,8 +1463,8 @@
      "parts": [
       {
        "text": "நெளிய",
-       "lemma": "neḷiya",
-       "gloss": "to soften/yield"
+       "lemma": "neḷi",
+       "gloss": "to soften"
       }
      ],
      "gloss": "to soften"
@@ -1629,11 +1474,11 @@
      "parts": [
       {
        "text": "ஈண்டி",
-       "lemma": "īṇṭi",
-       "gloss": "having gathered"
+       "lemma": "īṇḍu",
+       "gloss": "gathering"
       }
      ],
-     "gloss": "having gathered"
+     "gloss": "gathering"
     }
    ]
   },
@@ -1659,17 +1504,12 @@
      "surface": "கருவிய",
      "parts": [
       {
-       "text": "கருவி",
+       "text": "கருவிய",
        "lemma": "karuvi",
-       "gloss": "cloud/instrument"
-      },
-      {
-       "text": "அ",
-       "lemma": "a",
-       "gloss": "having"
+       "gloss": "having clouds"
       }
      ],
-     "gloss": "having clouds"
+     "gloss": "accompanied by clouds"
     },
     {
      "surface": "மழைபொழிந்",
@@ -1677,10 +1517,10 @@
       {
        "text": "மழைபொழிந்",
        "lemma": "மழைபொழிந்",
-       "gloss": "rain"
+       "gloss": "rain having poured"
       }
      ],
-     "gloss": "rain",
+     "gloss": "rain having poured",
      "split_unverified": true
     },
     {
@@ -1689,19 +1529,19 @@
       {
        "text": "தாங்கே",
        "lemma": "தாங்கே",
-       "gloss": "just like"
+       "gloss": "just like that"
       }
      ],
-     "gloss": "just like",
+     "gloss": "just like that",
      "split_unverified": true
     }
    ]
   }
  ],
- "literal": "Genre: Vākai, Sub-theme: Arasa Vākai / As the terrifying demons took in a group and hid / the sun of far-shining excellence, not seeing it, / in the circular world which lost its eye of light to darkness, / to end the distress and affliction, he of fierce power, / the black-hued one, brought it back and restored it, just like that / at the time of distress when he was without his kingdom, / with the courtyard where drums sound and roar, dashing against the banks / the roaring water of the surging, abundantly great Kaveri / to end the distress of the fertile good country, / sung by Kapilar of the untruthless tongue, / there on the tall mountain adorned with clouds, swiftly / seeing the retreating backs of the warriors who desired battle, / high upon Mullur of blameless excellence, / the greatly victorious Valavan who was on the difficult path, / having shown his moon-resembling white umbrella, that umbrella / O you who excel in fame, establishing it with novelty! / On the peak where the cave tiger is engraved, wearing glowing ornaments / and a garland buzzing with bees, your greatly famed elder brother, / to enjoy the good deeds done here, having gone there, / because he departed to the world of the noble ones, / on the side of the paths, searching the directions / with an anxious heart, to end our sorrow, / you appeared indeed, O lord with arranged garlands! / As the rocky surface crumbled and the forest burned, / as many ponds in the domain of abundant water dried up, / at the time of prolonged summer lacking greenness, / the vast earth softening, having gathered, / just like the rain having clouds of roaring thunder pours!",
- "translation": "Just as the dark-hued Lord of fierce power brought back and restored the sun when the terrifying demons had gathered and hidden its far-shining glory, leaving the circular world in blind darkness and deep distress, so too, when the Chola king Valavan, having lost his kingdom, was in exile on the difficult, high paths of Mullur hill—the hill of blameless excellence sung by Kapilar of the untruthless tongue, where the tall peaks are adorned with clouds and where warriors desiring battle swiftly turned their backs in retreat—you showed your moon-like white umbrella and established it anew, O you who excel in fame! When your greatly famed elder brother, who wore glowing ornaments and a bee-buzzing garland, and had the cave-tiger emblem engraved on his peaks, departed to the world of the gods to enjoy the fruits of his good deeds done here, we were left wandering the paths, searching all directions with anxious hearts. To end our deep sorrow, you appeared, O lord adorned with arranged garlands! Your arrival is like the sudden pouring of thunder-roaring rain-clouds upon the vast, parched earth, softening it, after a prolonged summer has stripped away all greenness, crumbled the rocks, scorched the forests, and dried up the many ponds of this water-rich land.",
- "modern": "அச்சம் தரும் அசுரர்கள் கூட்டமாகச் சேர்ந்து, வானில் விளங்கும் ஞாயிற்றை மறைத்ததால், உலகம் இருளில் மூழ்கித் தவித்தது. அப்போது, கரிய நிறமுடைய திருமால் அந்த ஞாயிற்றை மீண்டும் கொண்டு வந்து உலகத்தின் துயரத்தைத் தீர்த்தார். அதுபோல, சோழ மன்னன் தன் அரசை இழந்து அல்லல் உற்ற காலத்தில், பொய்யா நாவுடைய கபிலர் பாடிய மேகங்கள் சூழ்ந்த முள்ளூர் மலையின் உச்சியில், போரை விரும்பிய வீரர்கள் புறமுதுகிட்டு ஓடுமாறு செய்து, தன் வெண்கொற்றக் குடையைக் காட்டி, புதிய முறையில் ஆட்சியை நிலைநிறுத்திய புகழாளனே! குகைப்புலியைத் தன் கொடியில் பொறித்தவனும், ஒளிவீசும் அணிகலன்களையும் வண்டுகள் மொய்க்கும் மாலையையும் அணிந்தவனுமான உனது புகழ்பெற்ற அண்ணன், தான் செய்த நல்வினைகளின் பயனை நுகரத் தேவருலகம் சென்றான். அதனால், வழிகளில் திசை தெரியாமல் அலைந்து, கவலை தோய்ந்த நெஞ்சத்தோடு வருந்திய எங்களது துன்பம் தீர நீ தோன்றினாய். பாறைகள் பொடியாகி, காடுகள் வெம்பி, நீர்நிலைகள் வறண்டு, பசுமை அழிந்த நீண்ட கோடைக் காலத்தில், பூமி குளிருமாறு இடி முழக்கத்துடன் பொழியும் மழையைப் போல நீ வந்து எங்களைக் காத்தாய்.",
- "explanation": "The poet Māṟōkkattu Nappacalaiyār addresses Malaiyamāṉ Cōḻiya Vēṉāti Tirukkaṇṇaṉ in a time of deep grief. Tirukkaṇṇaṉ's illustrious elder brother (the chieftain Kāri) has passed away, leaving the land and its poets in despair, wandering like lost travelers. The poet compares this dark period to the mythical time when demons stole the sun, and praises Tirukkaṇṇaṉ's rise to leadership as the return of the sun by Vishnu. Tirukkaṇṇaṉ had previously shown his valor by helping the exiled Chola king (Valavan) regain his throne under a new white umbrella. His timely arrival to lead his people now is beautifully compared to life-giving rain pouring over a parched, summer-scorched landscape, bringing relief and softening the earth. This poem belongs to the Vākai tiṇai, celebrating the righteous victory and noble lineage of a leader.",
+ "literal": "Because the terrifying demons took as a group and hid / the sun of far-shining excellence, not seeing it, / in the world where the sun's sphere was lost to darkness, / to end the suffering and distress, the dark-hued one of fierce strength / brought it back and restored it, just like that / at the time of distress when the Chola king had lost his kingdom / with the courtyard where drums sound and roar, and the roaring water / of the overflowing, abundantly great Kaveri river dashes against the banks, / to end the distress of the fertile good country, / sung by Kapilar of the truthful tongue, / on the tall mountain adorned with clouds, swiftly / seeing the retreating backs of the warriors who desired battle, / on top of the blameless, excellent Mullur, / the greatly victorious Valavan who was on the difficult path, / showed his white umbrella resembling the moon, and that umbrella / established anew, O you who excel in fame! / With the cave tiger carved on your fort, with glowing ornaments, / with a garland full of buzzing bees, your elder brother of great fame, / to enjoy the good deeds done here, having gone there / to the world of the noble ones, departed, and therefore, / searching the directions on the sides of the paths, / to end the sorrow of our anxious hearts, / you appeared indeed, O lord wearing arranged garlands! / When the stony ground crumbles to dust and the forest burns, / when many ponds in the region of abundant water dry up, / in the prolonged summer time when greenness is lost, / gathering so that the vast earth softens, / just like the rain accompanied by roaring thunder pours.",
+ "translation": "Just as the dark-hued Lord of fierce strength brought back and restored the sun of far-shining excellence when the terrifying demons hid it, leaving the world in dark distress, you appeared, O Lord wearing arranged garlands, to end the sorrow of our anxious hearts! When the Chola king had lost his kingdom, and the fertile country of the roaring Kaveri river was in deep distress, the great Valavan, who was on the difficult path atop the blameless Mullur hill—where the truthful Kapilar sang and where the warriors who desired battle were forced to retreat—showed his moon-like white umbrella and established his fame anew. Your elder brother of great fame, who wore glowing ornaments and a garland buzzing with bees, and whose fort was carved with the cave tiger, departed to the world of the gods to enjoy the fruits of his good deeds. As we wandered in anxiety, you appeared, just like the rain accompanied by roaring thunder pours down to soften the vast earth during a prolonged summer when rocks crumble to dust, forests burn, and even deep ponds dry up.",
+ "modern": "அச்சம் தரும் அசுரர்கள் கூட்டமாகச் சேர்ந்து சூரியனை மறைத்தபோது, உலகம் இருளில் மூழ்கித் தவித்தது. அப்போது, மிகுந்த வலிமை கொண்ட கரிய நிறமுடைய திருமால் சூரியனை மீண்டும் கொண்டு வந்து நிறுத்தியது போல, சோழ மன்னன் தன் அரசை இழந்து தவித்த காலத்தில், காவிரி பாயும் வளமான நாட்டின் துன்பம் தீர, பொய்யா நாவினைக் கொண்ட கபிலன் பாடிய மேகங்கள் சூழ்ந்த முள்ளூர் மலையின் உச்சியில், போரை விரும்பிய பகைவர்கள் முதுகு காட்டி ஓடுமாறு செய்து, சந்திரன் போன்ற தன் வெண்கொற்றக் குடையை மீண்டும் நிலைநாட்டினான் சோழன். அத்தகைய சோழனுக்குத் துணையாக நின்று, புலிச்சின்னம் பொறித்த கோட்டையையும், ஒளிவீசும் அணிகலன்களையும், வண்டுகள் மொய்க்கும் மாலையையும் உடைய உன் அண்ணன், தான் செய்த நல்வினைகளின் பயனை அனுபவிக்கத் தேவலோகம் சென்றான். அவன் மறைவால் திசை தெரியாமல் வருந்திய எமது கவலை தீர, மாலை அணிந்த தலைவனே, நீ தோன்றினாய்! பாறைகள் பொடிபடக் காடுகள் வெந்து, நீர்நிலைகள் வற்றி, பசுமை இழந்த கோடைக் காலத்தில், பூமி குளிருமாறு இடி முழக்கத்துடன் மழை பொழிவது போல நீ வந்து எங்களைக் காத்தாய்.",
+ "explanation": "This poem is addressed to Malaiyamāṉ Cōḻiya Vēṉāti Tirukkaṇṇaṉ by the poet Māṟōkkattu Nappacalaiyār under the theme of 'Araca Vākai' (the victory and greatness of a king). The poet praises Tirukkaṇṇaṉ for appearing as a savior after the death of his illustrious elder brother, comparing his arrival to a sudden, life-giving rainstorm during a devastating summer drought. The poem recalls how Tirukkaṇṇaṉ's brother helped the Chola king regain his lost kingdom, restoring his moon-like white umbrella of sovereignty atop the famous Mullur hill, which was celebrated by the truthful poet Kapilar. The poet uses powerful mythological and natural imagery, comparing the restoration of the kingdom to Vishnu rescuing the sun from demons, and Tirukkaṇṇaṉ's arrival to thunderous rain softening the parched earth. Key words like 'அஞ்சன் உருவன்' (the dark-hued one/Vishnu), 'முள்ளூர்' (Mullur hill), and 'மழைபொழிந்தாங்கே' (just like the rain poured) highlight the themes of divine restoration, historical alliance, and timely benevolence.",
  "model": "gemini-3.5-flash",
- "generated": "2026-11-26"
+ "generated": "2026-12-03"
 }

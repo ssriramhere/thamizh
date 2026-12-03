@@ -3,79 +3,20 @@
   {
    "words": [
     {
-     "surface": "திணையும்",
+     "surface": "எஃகுஉளம்",
      "parts": [
       {
-       "text": "திணை",
-       "lemma": "tiṇai",
-       "gloss": "genre"
-      },
-      {
-       "text": "உம்",
-       "lemma": "um",
-       "gloss": "and"
-      }
-     ],
-     "gloss": "and the genre"
-    },
-    {
-     "surface": "துறையும்",
-     "parts": [
-      {
-       "text": "துறை",
-       "lemma": "tuṟai",
-       "gloss": "sub-theme"
-      },
-      {
-       "text": "உம்",
-       "lemma": "um",
-       "gloss": "and"
-      }
-     ],
-     "gloss": "and the sub-theme"
-    },
-    {
-     "surface": "தெரிந்தில",
-     "parts": [
-      {
-       "text": "தெரிந்து",
-       "lemma": "terintu",
-       "gloss": "known"
-      },
-      {
-       "text": "இல",
-       "lemma": "ila",
-       "gloss": "are not"
-      }
-     ],
-     "gloss": "are not known"
-    }
-   ]
-  },
-  {
-   "words": [
-    {
-     "surface": "எ·கு",
-     "parts": [
-      {
-       "text": "எ·கு",
-       "lemma": "எ·கு",
+       "text": "எஃகு",
+       "lemma": "எஃகு",
        "gloss": "spear"
-      }
-     ],
-     "gloss": "spear",
-     "split_unverified": true
-    },
-    {
-     "surface": "உளம்",
-     "parts": [
+      },
       {
        "text": "உளம்",
        "lemma": "உளம்",
        "gloss": "chest"
       }
      ],
-     "gloss": "chest"
+     "gloss": "spear in the chest"
     },
     {
      "surface": "கழிய",
@@ -83,37 +24,26 @@
       {
        "text": "கழி",
        "lemma": "கழி",
-       "gloss": "pass through"
+       "gloss": "to pass through"
       },
       {
        "text": "அ",
        "lemma": "அ",
-       "gloss": "infinitival suffix"
+       "gloss": "infinitive suffix"
       }
      ],
      "gloss": "to pass through"
     },
     {
-     "surface": "இரு",
+     "surface": "இருநில",
      "parts": [
       {
-       "text": "இரு",
-       "lemma": "இரு",
-       "gloss": "vast"
+       "text": "இருநில",
+       "lemma": "இருநில",
+       "gloss": "vast earth"
       }
      ],
-     "gloss": "vast"
-    },
-    {
-     "surface": "நில",
-     "parts": [
-      {
-       "text": "நில",
-       "lemma": "நில",
-       "gloss": "earth"
-      }
-     ],
-     "gloss": "earth",
+     "gloss": "vast earth",
      "split_unverified": true
     },
     {
@@ -130,7 +60,7 @@
        "gloss": "locative suffix"
       }
      ],
-     "gloss": "on the side"
+     "gloss": "on the side of"
     }
    ]
   },
@@ -140,13 +70,13 @@
      "surface": "அருங்கடன்",
      "parts": [
       {
-       "text": "அருமை",
-       "lemma": "arumai",
+       "text": "அரும்",
+       "lemma": "அருமை",
        "gloss": "difficult"
       },
       {
        "text": "கடன்",
-       "lemma": "kaṭaṉ",
+       "lemma": "கடன்",
        "gloss": "duty"
       }
      ],
@@ -157,33 +87,37 @@
      "parts": [
       {
        "text": "இறு",
-       "lemma": "iṟu",
-       "gloss": "to perform"
+       "lemma": "இறு",
+       "gloss": "to discharge"
       },
       {
-       "text": "த்",
-       "lemma": "t",
-       "gloss": "past tense"
-      },
-      {
-       "text": "அ",
-       "lemma": "a",
-       "gloss": "adjectival participle suffix"
+       "text": "த்த",
+       "lemma": "த்த",
+       "gloss": "past relative participle suffix"
       }
      ],
-     "gloss": "who performed"
+     "gloss": "who discharged"
     },
     {
      "surface": "பெருஞ்செயாளனை",
      "parts": [
       {
-       "text": "பெருஞ்செயாளனை",
-       "lemma": "பெருஞ்செயாளனை",
-       "gloss": "the great doer of deeds"
+       "text": "பெருமை",
+       "lemma": "பெருமை",
+       "gloss": "great"
+      },
+      {
+       "text": "செயாளன்",
+       "lemma": "செயாளன்",
+       "gloss": "doer/hero"
+      },
+      {
+       "text": "ஐ",
+       "lemma": "ஐ",
+       "gloss": "accusative suffix"
       }
      ],
-     "gloss": "the great doer of deeds",
-     "split_unverified": true
+     "gloss": "the great hero"
     }
    ]
   },
@@ -194,18 +128,18 @@
      "parts": [
       {
        "text": "யாண்டு",
-       "lemma": "yāṇṭu",
+       "lemma": "யாண்டு",
        "gloss": "where"
       },
       {
        "text": "உளன்",
-       "lemma": "uḷaṉ",
-       "gloss": "is he"
+       "lemma": "உள்",
+       "gloss": "he is"
       },
       {
        "text": "ஓ",
-       "lemma": "ō",
-       "gloss": "interrogative particle"
+       "lemma": "ஓ",
+       "gloss": "interrogative clitic"
       }
      ],
      "gloss": "where is he?"
@@ -215,28 +149,28 @@
      "parts": [
       {
        "text": "என்",
-       "lemma": "eṉ",
+       "lemma": "என்",
        "gloss": "to say"
       },
       {
        "text": "அ",
-       "lemma": "a",
+       "lemma": "அ",
        "gloss": "infinitive suffix"
       }
      ],
-     "gloss": "thus"
+     "gloss": "saying"
     },
     {
      "surface": "வினவுதி",
      "parts": [
       {
        "text": "வினவு",
-       "lemma": "viṉavu",
+       "lemma": "வினவு",
        "gloss": "to ask"
       },
       {
        "text": "தி",
-       "lemma": "ti",
+       "lemma": "தி",
        "gloss": "second person singular suffix"
       }
      ],
@@ -247,7 +181,7 @@
      "parts": [
       {
        "text": "ஆயின்",
-       "lemma": "āyiṉ",
+       "lemma": "ஆயின்",
        "gloss": "if"
       }
      ],
@@ -277,44 +211,44 @@
      "parts": [
       {
        "text": "வரு",
-       "lemma": "varu",
+       "lemma": "வரு",
        "gloss": "coming"
       },
       {
        "text": "படை",
-       "lemma": "paṭai",
+       "lemma": "படை",
        "gloss": "army"
       }
      ],
-     "gloss": "the coming army"
+     "gloss": "incoming army"
     },
     {
      "surface": "தாங்கி",
      "parts": [
       {
        "text": "தாங்கு",
-       "lemma": "tāṅku",
-       "gloss": "to withstand"
+       "lemma": "தாங்கு",
+       "gloss": "to resist"
       },
       {
        "text": "இ",
-       "lemma": "i",
+       "lemma": "இ",
        "gloss": "verbal participle suffix"
       }
      ],
-     "gloss": "having withstood"
+     "gloss": "having resisted"
     },
     {
      "surface": "கிளர்தார்",
      "parts": [
       {
        "text": "கிளர்",
-       "lemma": "kiḷar",
+       "lemma": "கிளர்",
        "gloss": "shining"
       },
       {
        "text": "தார்",
-       "lemma": "tār",
+       "lemma": "தார்",
        "gloss": "garland"
       }
      ],
@@ -325,11 +259,11 @@
      "parts": [
       {
        "text": "அகலம்",
-       "lemma": "akalam",
+       "lemma": "அகலம்",
        "gloss": "chest"
       }
      ],
-     "gloss": "chest"
+     "gloss": "broad chest"
     }
    ]
   },
@@ -339,13 +273,13 @@
      "surface": "அருங்கடன்",
      "parts": [
       {
-       "text": "அருமை",
-       "lemma": "arumai",
+       "text": "அரும்",
+       "lemma": "அருமை",
        "gloss": "difficult"
       },
       {
        "text": "கடன்",
-       "lemma": "kaṭaṉ",
+       "lemma": "கடன்",
        "gloss": "duty"
       }
      ],
@@ -356,23 +290,23 @@
      "parts": [
       {
        "text": "இறு",
-       "lemma": "iṟu",
-       "gloss": "to perform"
+       "lemma": "இறு",
+       "gloss": "to discharge"
       },
       {
        "text": "மார்",
-       "lemma": "mār",
+       "lemma": "மார்",
        "gloss": "purposive suffix"
       }
      ],
-     "gloss": "in order to perform"
+     "gloss": "to discharge"
     },
     {
      "surface": "வயவர்",
      "parts": [
       {
        "text": "வயவர்",
-       "lemma": "vayavar",
+       "lemma": "வயவர்",
        "gloss": "warriors"
       }
      ],
@@ -383,16 +317,16 @@
      "parts": [
       {
        "text": "எறி",
-       "lemma": "eṟi",
+       "lemma": "எறி",
        "gloss": "to strike"
       },
       {
        "text": "அ",
-       "lemma": "a",
+       "lemma": "அ",
        "gloss": "infinitive suffix"
       }
      ],
-     "gloss": "to strike"
+     "gloss": "when they struck"
     }
    ]
   },
@@ -403,12 +337,12 @@
      "parts": [
       {
        "text": "உடம்பு",
-       "lemma": "uṭampu",
+       "lemma": "உடம்பு",
        "gloss": "body"
       },
       {
        "text": "உம்",
-       "lemma": "um",
+       "lemma": "உம்",
        "gloss": "even"
       }
      ],
@@ -419,13 +353,13 @@
      "parts": [
       {
        "text": "தோன்று",
-       "lemma": "tōṉṟu",
+       "lemma": "தோன்று",
        "gloss": "to appear"
       },
       {
        "text": "ஆ",
-       "lemma": "ā",
-       "gloss": "negative participle"
+       "lemma": "ஆ",
+       "gloss": "negative participle suffix"
       }
      ],
      "gloss": "not appearing"
@@ -434,13 +368,22 @@
      "surface": "உயிர்கெட்டன்றே",
      "parts": [
       {
-       "text": "உயிர்கெட்டன்றே",
-       "lemma": "உயிர்கெட்டன்றே",
-       "gloss": "life was indeed lost"
+       "text": "உயிர்",
+       "lemma": "உயிர்",
+       "gloss": "life"
+      },
+      {
+       "text": "கெட்டன்று",
+       "lemma": "கெடு",
+       "gloss": "perished"
+      },
+      {
+       "text": "ஏ",
+       "lemma": "ஏ",
+       "gloss": "indeed"
       }
      ],
-     "gloss": "life was indeed lost",
-     "split_unverified": true
+     "gloss": "life perished indeed"
     }
    ]
   },
@@ -451,40 +394,44 @@
      "parts": [
       {
        "text": "மலைய்",
-       "lemma": "malaiy",
+       "lemma": "மலைய்",
        "gloss": "to fight"
       },
       {
        "text": "உநர்",
-       "lemma": "uṉar",
-       "gloss": "they who do"
+       "lemma": "உநர்",
+       "gloss": "participial noun suffix"
       }
      ],
-     "gloss": "those who fight"
+     "gloss": "opposing fighters"
     },
     {
      "surface": "மடங்கி",
      "parts": [
       {
-       "text": "மடங்கி",
-       "lemma": "மடங்கி",
-       "gloss": "having retreated"
+       "text": "மடங்கு",
+       "lemma": "மடங்கு",
+       "gloss": "to retreat"
+      },
+      {
+       "text": "இ",
+       "lemma": "இ",
+       "gloss": "verbal participle suffix"
       }
      ],
-     "gloss": "having retreated",
-     "split_unverified": true
+     "gloss": "having retreated"
     },
     {
      "surface": "மாறுஎதிர்",
      "parts": [
       {
        "text": "மாறு",
-       "lemma": "māṟu",
-       "gloss": "opposition"
+       "lemma": "மாறு",
+       "gloss": "opposite"
       },
       {
        "text": "எதிர்",
-       "lemma": "etir",
+       "lemma": "எதிர்",
        "gloss": "against"
       }
      ],
@@ -495,16 +442,16 @@
      "parts": [
       {
        "text": "கழி",
-       "lemma": "kaḻi",
-       "gloss": "to perish"
+       "lemma": "கழி",
+       "gloss": "to flee"
       },
       {
        "text": "அ",
-       "lemma": "a",
+       "lemma": "அ",
        "gloss": "infinitive suffix"
       }
      ],
-     "gloss": "to perish"
+     "gloss": "to flee"
     }
    ]
   },
@@ -514,24 +461,29 @@
      "surface": "அலகை",
      "parts": [
       {
-       "text": "அலகை",
-       "lemma": "alakai",
-       "gloss": "shield"
+       "text": "அலகு",
+       "lemma": "அலகு",
+       "gloss": "measure"
+      },
+      {
+       "text": "ஐ",
+       "lemma": "ஐ",
+       "gloss": "suffix"
       }
      ],
-     "gloss": "shield"
+     "gloss": "measure/shape"
     },
     {
      "surface": "போகி",
      "parts": [
       {
-       "text": "போகு",
-       "lemma": "pōku",
-       "gloss": "to be lost"
+       "text": "போ",
+       "lemma": "போ",
+       "gloss": "to go"
       },
       {
-       "text": "இ",
-       "lemma": "i",
+       "text": "கி",
+       "lemma": "கி",
        "gloss": "verbal participle suffix"
       }
      ],
@@ -543,10 +495,10 @@
       {
        "text": "சிதைந்து",
        "lemma": "சிதைந்து",
-       "gloss": "having shattered"
+       "gloss": "having been shattered"
       }
      ],
-     "gloss": "having shattered",
+     "gloss": "having been shattered",
      "split_unverified": true
     },
     {
@@ -554,7 +506,7 @@
      "parts": [
       {
        "text": "வேறு",
-       "lemma": "vēṟu",
+       "lemma": "வேறு",
        "gloss": "different"
       }
      ],
@@ -565,16 +517,16 @@
      "parts": [
       {
        "text": "ஆகு",
-       "lemma": "āku",
+       "lemma": "ஆகு",
        "gloss": "to become"
       },
       {
        "text": "இய",
-       "lemma": "iya",
-       "gloss": "past participle suffix"
+       "lemma": "இய",
+       "gloss": "relative participle suffix"
       }
      ],
-     "gloss": "which became"
+     "gloss": "having become"
     }
    ]
   },
@@ -585,55 +537,39 @@
      "parts": [
       {
        "text": "பலகை",
-       "lemma": "palakai",
-       "gloss": "wooden shield"
+       "lemma": "பலகை",
+       "gloss": "shield"
       }
      ],
-     "gloss": "wooden shield"
+     "gloss": "shield"
     },
     {
      "surface": "அல்லது",
      "parts": [
       {
-       "text": "அல்லது",
-       "lemma": "allatu",
-       "gloss": "except"
-      }
-     ],
-     "gloss": "other than"
-    },
-    {
-     "surface": "களத்து",
-     "parts": [
-      {
-       "text": "களத்து",
-       "lemma": "களத்து",
-       "gloss": "on the battlefield"
-      }
-     ],
-     "gloss": "on the battlefield",
-     "split_unverified": true
-    },
-    {
-     "surface": "ஒழியதே",
-     "parts": [
-      {
-       "text": "ஒழி",
-       "lemma": "oḻi",
-       "gloss": "to remain"
+       "text": "அல்",
+       "lemma": "அல்",
+       "gloss": "not"
       },
       {
        "text": "அது",
-       "lemma": "atu",
-       "gloss": "it"
-      },
-      {
-       "text": "ஏ",
-       "lemma": "ē",
-       "gloss": "emphasis"
+       "lemma": "அது",
+       "gloss": "neuter singular suffix"
       }
      ],
-     "gloss": "indeed nothing else remains"
+     "gloss": "except"
+    },
+    {
+     "surface": "களத்துஒழியதே",
+     "parts": [
+      {
+       "text": "களத்துஒழியதே",
+       "lemma": "களத்துஒழியதே",
+       "gloss": "indeed remained on the battlefield"
+      }
+     ],
+     "gloss": "indeed remained on the battlefield",
+     "split_unverified": true
     }
    ]
   },
@@ -644,39 +580,44 @@
      "parts": [
       {
        "text": "சேண்",
-       "lemma": "cēṇ",
+       "lemma": "சேண்",
        "gloss": "distance"
       },
       {
        "text": "விளங்கு",
-       "lemma": "viḷaṅku",
+       "lemma": "விளங்கு",
        "gloss": "shining"
       }
      ],
-     "gloss": "far-shining"
+     "gloss": "shining far and wide"
     },
     {
      "surface": "நல்லிசை",
      "parts": [
       {
-       "text": "நல்லிசை",
-       "lemma": "நல்லிசை",
-       "gloss": "good fame"
+       "text": "நல்",
+       "lemma": "நன்மை",
+       "gloss": "good"
+      },
+      {
+       "text": "இசை",
+       "lemma": "இசை",
+       "gloss": "fame"
       }
      ],
-     "gloss": "good fame",
-     "split_unverified": true
+     "gloss": "good fame"
     },
     {
      "surface": "நிறீஇ",
      "parts": [
       {
        "text": "நிறீஇ",
-       "lemma": "niṟīi",
+       "lemma": "நிறீஇ",
        "gloss": "having established"
       }
      ],
-     "gloss": "having established"
+     "gloss": "having established",
+     "split_unverified": true
     }
    ]
   },
@@ -687,38 +628,38 @@
      "parts": [
       {
        "text": "நா",
-       "lemma": "nā",
+       "lemma": "நா",
        "gloss": "tongue"
       },
       {
        "text": "நவில்",
-       "lemma": "navil",
-       "gloss": "practising"
+       "lemma": "நவில்",
+       "gloss": "speaking"
       }
      ],
-     "gloss": "tongue-practising"
+     "gloss": "tongue-practiced"
     },
     {
      "surface": "புலவர்",
      "parts": [
       {
        "text": "புலவர்",
-       "lemma": "pulavar",
+       "lemma": "புலவர்",
        "gloss": "poets"
       }
      ],
-     "gloss": "of poets"
+     "gloss": "poets"
     },
     {
      "surface": "வாய்",
      "parts": [
       {
        "text": "வாய்",
-       "lemma": "vāy",
+       "lemma": "வாய்",
        "gloss": "mouth"
       }
      ],
-     "gloss": "in the mouth"
+     "gloss": "mouth"
     },
     {
      "surface": "உளானே",
@@ -726,19 +667,19 @@
       {
        "text": "உளானே",
        "lemma": "உளானே",
-       "gloss": "he indeed is"
+       "gloss": "he is indeed in"
       }
      ],
-     "gloss": "he indeed is",
+     "gloss": "he is indeed in",
      "split_unverified": true
     }
    ]
   }
  ],
- "literal": "and the genre and the sub-theme are not known. / When the spear passed through his chest, on this great earth / the great doer of deeds who performed his difficult duty, / if you ask, 'Where is he?' / ... / Withstanding the coming army, on his chest with a prominent garland, / as warriors struck to perform their difficult duty, / his body not even appearing, his life was lost. / As those who fought retreated and perished in opposition, / his wicker shield gone, shattered and changed, / other than his wooden shield, nothing remains on the battlefield. / Having established his far-shining good fame, / he is indeed in the mouths of poets whose tongues practice songs.",
- "translation": "The genre and sub-theme of this poem are lost. When a spear pierced his chest, he performed his ultimate duty on this wide earth. If you ask, 'Where is that great hero now?' ... Withstanding the oncoming army, his chest adorned with a bright garland was struck by enemy warriors performing their own fierce duty. His body was shattered beyond recognition, and his life was lost. As the opposing fighters retreated and fell, his wicker shield was destroyed and broken to pieces. Now, nothing remains on the battlefield except his shattered wooden shield. But having established a far-shining, glorious fame, he lives on in the mouths of poets whose tongues praise his valor.",
- "modern": "திணையும் துறையும் அறியப்படவில்லை. மார்பில் வேல் பாய்ந்து இறந்துபோக, இப்பெரிய பூமியில் தன் அரிய கடமையைச் செய்து முடித்த அந்தப் பெருஞ்செயலாளன் எங்கே இருக்கிறான் என்று நீ கேட்பாயானால்: ... எதிர்த்து வந்த படையைத் தடுத்து நிறுத்தி, விளங்கும் மாலையணிந்த தன் மார்பில், பகை வீரர்கள் தங்கள் அரிய கடமையைச் செய்யுமாறு தாக்கியபோது, அவனது உடம்பும் தெரியாதவாறு அவனது உயிர் அழிந்தது. அவனோடு போரிட்டவர்கள் பின்வாங்கி மடியுமாறு, அவனது தோல் கேடயம் அழிந்து சிதைந்துபோக, அவனது மரக் கேடயத்தைத் தவிர வேறு எதுவும் அந்தப் போர்க்களத்தில் எஞ்சியிருக்கவில்லை. விண்ணளவும் விளங்கும் நல்ல புகழை நிலைநிறுத்திவிட்டு, அவன் நாவால் பாடும் புலவர்களின் வாயில் வாழ்கிறான்.",
- "explanation": "This poem belongs to the Puranaanooru collection, and its tiṇai (genre) and tuṟai (theme) are lost in the manuscripts. A speaker, likely a bard or a fellow warrior, is answering someone who asks about the whereabouts of a great hero who died in battle. The speaker explains that the hero stood firm against the oncoming enemy, receiving spear thrusts directly to his chest. His body was so utterly destroyed in the fierce combat that nothing of him remains on the battlefield except his shattered wooden shield. However, the hero is not truly gone; by sacrificing his life for his duty, he established an enduring fame and now lives forever in the songs of the poets.",
+ "literal": "Spear having pierced the chest, on the side of the vast earth / the great hero who discharged his difficult duty / if you ask, 'where is he?' / … / withstanding the incoming army, on his broad chest with a shining garland / as warriors struck to discharge their difficult duty / even his body not appearing, his life perished indeed / opposing fighters retreating and fleeing in return / having lost its shape, shattered and become different / except for his shield, which indeed remained on the battlefield / having established his good fame shining far and wide / he is indeed in the mouths of poets whose tongues practice [his praise].",
+ "translation": "If you ask, 'Where is the great hero who discharged his difficult duty on this vast earth, with a spear piercing through his chest?' ... Withstanding the incoming army on his broad chest adorned with a shining garland, as enemy warriors struck him to discharge their own difficult duty, his body vanished from sight and his life perished. As the opposing fighters retreated and fled, his shield, shattered beyond recognition and completely ruined, was all that remained on the battlefield. But having established his good fame that shines far and wide, he now lives in the mouths of poets whose tongues sing his praise.",
+ "modern": "மார்பில் வேல் பாய்ந்து ஊடுருவ, இப்பெரிய உலகத்தில் தன் அரிய கடமையைச் செய்து முடித்த அந்தப் பெருவீரன் எங்கே இருக்கிறான் என்று நீ கேட்பாயானால், ... பகைவர்களின் படையைத் தன் விளங்கும் மாலை அணிந்த அகன்ற மார்பால் தாங்கி, தன் கடமையைச் செய்ய வந்த பகை வீரர்கள் தாக்க, தன் உடலும் தெரியாதவாறு அவன் உயிர் அழிந்தது. அவனை எதிர்த்துப் போரிட்டவர்கள் பின்வாங்கி ஓட, போர்க்களத்தில் சிதைந்து உருக்குலைந்து போன அவனுடைய கேடயம் மட்டுமே எஞ்சிக் கிடக்கிறது. ஆனால், எங்கும் விளங்கும் தன் நல்ல புகழை நிலைநிறுத்திவிட்டு, நாக்கினால் பாடும் புலவர்களின் வாயில் அவன் வாழ்ந்து கொண்டிருக்கிறான்.",
+ "explanation": "This poem belongs to the Puṟam genre, specifically under the theme of praising a fallen hero's valor. A visitor or a passerby asks where the great warrior is, who fought bravely on the battlefield. The poet responds by describing the hero's final moments: he stood firm against the incoming enemy army, receiving their spear thrusts directly on his chest. His body was so utterly destroyed in the fierce combat that nothing of him remained on the field except his shattered shield. Though his physical body has perished, the poet declares that the hero has established everlasting fame and now lives eternally in the songs of the poets.",
  "model": "gemini-3.5-flash",
- "generated": "2026-11-26"
+ "generated": "2026-12-03"
 }

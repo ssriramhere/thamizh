@@ -3,76 +3,6 @@
   {
    "words": [
     {
-     "surface": "பாடல்",
-     "parts": [
-      {
-       "text": "பாடல்",
-       "lemma": "பாடல்",
-       "gloss": "song"
-      }
-     ],
-     "gloss": "song"
-    },
-    {
-     "surface": "உம்",
-     "parts": [
-      {
-       "text": "உம்",
-       "lemma": "உம்",
-       "gloss": "also"
-      }
-     ],
-     "gloss": "also"
-    },
-    {
-     "surface": "சிதைந்து",
-     "parts": [
-      {
-       "text": "சிதைந்து",
-       "lemma": "சிதை",
-       "gloss": "having been damaged"
-      }
-     ],
-     "gloss": "having been damaged"
-    },
-    {
-     "surface": "ஏ",
-     "parts": [
-      {
-       "text": "ஏ",
-       "lemma": "ஏ",
-       "gloss": "indeed"
-      }
-     ],
-     "gloss": "indeed"
-    },
-    {
-     "surface": "கிடைத்து",
-     "parts": [
-      {
-       "text": "கிடைத்து",
-       "lemma": "கிடை",
-       "gloss": "having been obtained"
-      }
-     ],
-     "gloss": "having been obtained"
-    },
-    {
-     "surface": "உள்ளன",
-     "parts": [
-      {
-       "text": "உள்ளன",
-       "lemma": "உள்",
-       "gloss": "they are"
-      }
-     ],
-     "gloss": "they are"
-    }
-   ]
-  },
-  {
-   "words": [
-    {
      "surface": "பாணர்",
      "parts": [
       {
@@ -94,10 +24,10 @@
       {
        "text": "உம்",
        "lemma": "உம்",
-       "gloss": "also"
+       "gloss": "and"
       }
      ],
-     "gloss": "head also"
+     "gloss": "and the heads"
     },
     {
      "surface": "வண்டு",
@@ -115,19 +45,25 @@
      "parts": [
       {
        "text": "சென்று",
-       "lemma": "செல்",
+       "lemma": "சென்று",
        "gloss": "having gone"
       }
      ],
-     "gloss": "having gone"
+     "gloss": "having gone",
+     "split_unverified": true
     },
     {
      "surface": "ஊதா",
      "parts": [
       {
-       "text": "ஊதா",
+       "text": "ஊது",
        "lemma": "ஊது",
-       "gloss": "do not hum"
+       "gloss": "hum"
+      },
+      {
+       "text": "ஆ",
+       "lemma": "ஆ",
+       "gloss": "negative suffix"
       }
      ],
      "gloss": "do not hum"
@@ -140,9 +76,14 @@
      "surface": "விறலியர்",
      "parts": [
       {
-       "text": "விறலியர்",
+       "text": "விறலி",
        "lemma": "விறலி",
-       "gloss": "female dancers"
+       "gloss": "female dancer"
+      },
+      {
+       "text": "அர்",
+       "lemma": "அர்",
+       "gloss": "plural suffix"
       }
      ],
      "gloss": "female dancers"
@@ -151,17 +92,22 @@
      "surface": "முன்கையும்",
      "parts": [
       {
-       "text": "முன்கை",
-       "lemma": "முன்கை",
-       "gloss": "forearm"
+       "text": "முன்",
+       "lemma": "முன்",
+       "gloss": "front"
+      },
+      {
+       "text": "கை",
+       "lemma": "கை",
+       "gloss": "hand/arm"
       },
       {
        "text": "உம்",
        "lemma": "உம்",
-       "gloss": "also"
+       "gloss": "and"
       }
      ],
-     "gloss": "forearm also"
+     "gloss": "and the forearms"
     },
     {
      "surface": "தொடியின்",
@@ -183,9 +129,14 @@
      "surface": "பொலியா",
      "parts": [
       {
-       "text": "பொலியா",
+       "text": "பொலி",
        "lemma": "பொலி",
-       "gloss": "do not shine"
+       "gloss": "shine"
+      },
+      {
+       "text": "ஆ",
+       "lemma": "ஆ",
+       "gloss": "negative suffix"
       }
      ],
      "gloss": "do not shine"
@@ -209,17 +160,13 @@
      "surface": "மாக்களும்",
      "parts": [
       {
-       "text": "மாக்கள்",
-       "lemma": "மாக்கள்",
-       "gloss": "people"
-      },
-      {
-       "text": "உம்",
-       "lemma": "உம்",
-       "gloss": "also"
+       "text": "மாக்களும்",
+       "lemma": "மாக்களும்",
+       "gloss": "and the people"
       }
      ],
-     "gloss": "people also"
+     "gloss": "and the people",
+     "split_unverified": true
     },
     {
      "surface": "…",
@@ -227,18 +174,18 @@
       {
        "text": "…",
        "lemma": "…",
-       "gloss": "…"
+       "gloss": "gap"
       }
      ],
-     "gloss": "…"
+     "gloss": "gap"
     }
    ]
   }
  ],
- "literal": "The song also indeed is obtained damaged / The heads of bards also, bees having gone, do not hum upon / The forearms of female dancers also do not shine with bangles / The begging people also …",
- "translation": "The song itself is preserved only in a damaged state. Bees no longer swarm and hum over the heads of the bards, the forearms of the dancing women no longer shine with bangles, and the needy people who beg...",
- "modern": "இப்பாடலும் சிதைந்த நிலையிலேயே கிடைத்துள்ளது. பாணர்களுடைய தலையிலே வண்டுகள் சென்று மொய்ப்பதில்லை; விறலியரின் முன்கைகள் வளையல்களால் பொலிவு பெறுவதில்லை; இரவலர்களாகிய மக்களும்...",
- "explanation": "This is a fragmented Puram poem belonging to the theme of mourning (Kanchi tinai), lamenting the death of a generous patron. The first line is a modern editorial note indicating that the manuscript of the poem was found in a damaged state. The remaining lines describe the sorrowful state of the court after the patron's demise. Since the patron is gone, the bards (pāṇar) no longer wear the fresh, fragrant flower wreaths he used to give them, so bees do not swarm around their heads. The female dancers (viṟaliyar) no longer wear the golden bangles (toṭi) he gifted, leaving their forearms bare and without luster. The poem cuts off while describing the plight of the begging mendicants (iraval makkaḷ) who have lost their sole protector.",
+ "literal": "The heads of bards, bees having gone, do not hum upon / The forearms of female dancers, with bangles, do not shine / And the begging people …",
+ "translation": "Bees no longer go and hum upon the heads of the bards. The forearms of the dancing women no longer shine with bangles. And the begging people...",
+ "modern": "பாணர்களுடைய தலைகளில் வண்டுகள் சென்று மொய்ப்பதில்லை. விறலியரின் முன்கைகள் வளையல்களால் பொலிவு பெறுவதில்லை. இரவலர்களாகிய மக்களும்...",
+ "explanation": "This poem is a lamentation on the death of a generous patron. In classical Tamil society, bards and dancing women relied entirely on the patronage of kings and chieftains, who gifted them golden lotus flowers for their hair and golden bangles for their arms. With the death of the patron, the bards no longer wear these golden flowers, so bees no longer swarm around their heads. Similarly, the dancing women's arms are bare and no longer shine with precious ornaments. The poem ends abruptly, highlighting the utter helplessness and grief of the needy people who have lost their protector.",
  "model": "gemini-3.5-flash",
- "generated": "2026-11-26"
+ "generated": "2026-12-03"
 }
