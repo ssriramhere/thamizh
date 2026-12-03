@@ -388,3 +388,14 @@ section.block { padding-top: 56px; padding-bottom: 56px; }
 .secstrip a:hover { border-color: #fff; color: #fff; }
 .secstrip a[aria-current="page"] { background: #fff; color: var(--ink); border-color: #fff; font-weight: 700; }
 .secnext { display: inline-block; margin-top: 18px; color: #fff; font-weight: 600; }
+/* Tolkāppiyam: a chapter's sūtras, and the chips the poem pages cite them with */
+.sutras { display: flex; flex-direction: column; gap: 4px; margin-top: 20px; }
+.sutra { display: grid; grid-template-columns: 52px 1fr; gap: 12px; padding: 12px 10px; border-radius: 10px; scroll-margin-top: 90px; }
+.sutra.cited { background: #FFF6DE; box-shadow: inset 4px 0 0 #C9A23A; }
+.sutra .snum { font-weight: 700; color: var(--muted, #6b6b66); text-decoration: none; padding-top: 4px; }
+.sutra .sl { font-family: 'Noto Serif Tamil', serif; font-size: 19px; line-height: 1.55; }
+.sutra .str { margin-bottom: 4px; }
+.cite { display: inline-block; line-height: 1.4; padding: 4px 10px; border-radius: 999px; border: 1px solid #D9D3C3; background: #FBF8F0; font-size: 13px; text-decoration: none; color: inherit; }
+.cite:hover { border-color: #C9A23A; }
+.cite b { font-weight: 600; }
+.cards.three { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }

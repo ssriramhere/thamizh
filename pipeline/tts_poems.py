@@ -44,9 +44,9 @@ def main() -> None:
     ap.add_argument("--workers", type=int, default=6)
     ap.add_argument("--range")
     args = ap.parse_args()
-    if args.text == "pattuppattu":     # recited section by section, numbered n × 100 + s
+    if args.text in ("pattuppattu", "cilappatikaram"):     # recited section by section, numbered n × 100 + s
         from pattu import units
-        poems = units()
+        poems = units(text=args.text)
     else:
         poems = json.loads((ROOT / f"data/build/{args.text}.json").read_text())
     if args.range:

@@ -35,10 +35,12 @@ const TEXTS = {
   // read a section at a time: n is the section's unit, poem × 100 + section
   pattuppattu: { title: "Pattuppāṭṭu", max: 1099, unit: "Pattuppāṭṭu section",
     url: (n) => `https://thamizh.ai/poem?t=pattuppattu&n=${Math.floor(n / 100)}&s=${n % 100}` },
+  cilappatikaram: { title: "Cilappatikāram", max: 3099, unit: "Cilappatikāram section",
+    url: (n) => `https://thamizh.ai/poem?t=cilappatikaram&n=${Math.floor(n / 100)}&s=${n % 100}` },
 };
 // In a Kuṟaḷ, wi counts the words of the couplet. In a poem, wi = line × 100 + word (both from 0).
 // In a Pattuppāṭṭu section the line is counted within the section.
-const where = (text, wi) => (text === "kural" ? `word ${wi + 1}` : `line ${Math.floor(wi / 100) + 1}${text === "pattuppattu" ? " of the section" : ""}, word ${(wi % 100) + 1}`);
+const where = (text, wi) => (text === "kural" ? `word ${wi + 1}` : `line ${Math.floor(wi / 100) + 1}${text === "pattuppattu" || text === "cilappatikaram" ? " of the section" : ""}, word ${(wi % 100) + 1}`);
 const TAMIL = /^[஀-௿]+$/;
 
 async function redis(commands) {

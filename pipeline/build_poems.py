@@ -84,38 +84,85 @@ def first_text(s: str | None) -> str:
     return (s or "").split(";")[0].strip()
 
 
-def build_pattu() -> None:
-    """Pattuppāṭṭu: one file per section (unit n × 100 + s, see pipeline/pattu.py), each shaped
-    like a poem so the poem page can show it, with the poem's sections listed in every file;
-    and an index with one row per poem."""
-    from pattu import EN, units
-    poems = json.loads((ROOT / "data/build/pattuppattu.json").read_text())
-    tf = ROOT / "data/build/pattuppattu_timings.json"
+# The meters and kinds Cilappatikāram's etext marks on its parts, as the meter tab names them.
+CIL_KIND = {
+    "நிலைமண்டில ஆசிரியப்பா": "nilaimaṇṭila āciriyappā: every line of four feet",
+    "இணைக்குறள் ஆசிரியப்பா": "iṇaikkuṟaḷ āciriyappā: āciriyam with some shorter lines between the first and the last",
+    "சிந்தியல் வெண்பாக்கள்": "cintiyal veṇpās: veṇpās of three lines",
+    "மயங்கிசைக் கொச்சகக் கலிப்பா": "mayaṅkicaik koccakak kalippā: kali in stanzas of mixed rhythm",
+    "கலி வெண்பா": "kaliveṇpā: a long run in veṇpā rhythm",
+    "வெண்பா": "veṇpā",
+    "கட்டுரை": "kaṭṭurai: the closing summary",
+    "நூற் கட்டுரை": "nūṟ kaṭṭurai: the summary that closes the epic",
+    "உரைப்பாட்டு மடை": "uraippāṭṭu maṭai: the prose passage that links the songs",
+    "கானல் வரி": "kāṉal vari: the songs of the seashore",
+}
+
+
+def long_meter(p: dict, start: int, scan: dict) -> dict:
+    """Cilappatikāram: the meter tab names the part's meter as the etext marks it; the feet are the scanner's
+    division of each line, with no checks, since the parts are in different meters."""
+    from pattu import block_of
+    b = block_of(p, start)
+    kind = b["kind"] if b else ""
+    if kind:
+        name = CIL_KIND.get(kind, kind)
+        detail = f"the etext marks this part as {kind}"
+    elif p["title_ta"].endswith("காதை"):
+        name, detail = "āciriyappā", "the etext marks no meter here; the kātais are in āciriyam"
+    else:
+        name, detail = "songs", "the etext marks no meter here"
+    return {"meter": name, "checks": [{"name": "meter", "ok": True, "detail": detail}], "lines": scan["lines"]}
+
+
+def build_long(text: str = "pattuppattu") -> None:
+    """A long work, Pattuppāṭṭu or Cilappatikāram: one file per section (unit n × 100 + s, see
+    pipeline/pattu.py), each shaped like a poem so the poem page can show it, with the poem's sections
+    listed in every file; and an index with one row per poem or kātai."""
+    from pattu import KANTAM, LONG, units
+    L = LONG[text]
+    src = ROOT / f"data/build/{text}.json"
+    if not src.exists():
+        return
+    poems = json.loads(src.read_text())
+    tf = ROOT / f"data/build/{text}_timings.json"
     timings = json.loads(tf.read_text()) if tf.exists() else {}
-    out = ROOT / "web/data/pattuppattu"
+    out = ROOT / f"web/data/{text}"
     out.mkdir(parents=True, exist_ok=True)
     rows, by_poem = [], {}
-    for u in units(poems):
+    for u in units(poems, text):
         by_poem.setdefault(u["poem"], []).append(u)
     for p in poems:
         us = by_poem.get(p["n"], [])
-        scan = scan_long(p["lines"])        # the whole poem, so vañci passages are seen whole
-        col = {k: p.get(k) for k in ("tinai", "tinai_ta", "turai_ta", "poet_ta", "addressed_ta") if p.get(k)}
-        if p.get("poet_ta"):
-            col["poet_tr"] = cap(translit(first_text(p["poet_ta"])))
+        if not us:
+            continue
+        epic = text != "pattuppattu"
+        scan = scan_akaval(p["lines"], False) if epic else scan_long(p["lines"])   # the whole poem, so vañci passages are seen whole
+        scan.pop("stats", None)
+        col = {k: p.get(k) for k in ("tinai", "tinai_ta", "turai_ta", "poet_ta", "addressed_ta", "kantam_ta") if p.get(k)}
+        if L.get("poet_ta"):
+            col["poet_ta"] = L["poet_ta"]
+        if col.get("poet_ta"):
+            col["poet_tr"] = cap(translit(first_text(col["poet_ta"])))
         col["title_ta"] = p["title_ta"]
+        if epic:
+            col["kantam"] = KANTAM[p["kantam"]]
+            if p.get("note_ta"):
+                col["note_ta"], col["note_en"] = p["note_ta"], p.get("note_en", "")
         secs = [{"s": u["s"], "u": u["n"], "start": u["start"], "end": u["end"], "title": u["title"],
-                 "ai": (ROOT / f"data/ai/pattuppattu/{p['n']}/{u['s']}.json").exists()} for u in us]
-        head = {"n": p["n"], "title": EN[p["n"]], "title_ta": p["title_ta"], "lines": len(p["lines"]), "sections": secs}
+                 "ai": (ROOT / f"data/ai/{text}/{p['n']}/{u['s']}.json").exists()} for u in us]
+        head = {"n": p["n"], "title": L["en"][p["n"]], "title_ta": p["title_ta"], "lines": len(p["lines"]), "sections": secs}
         for u in us:
-            ai_f = ROOT / f"data/ai/pattuppattu/{p['n']}/{u['s']}.json"
+            ai_f = ROOT / f"data/ai/{text}/{p['n']}/{u['s']}.json"
             ai = json.loads(ai_f.read_text()) if ai_f.exists() else None
             if ai:
                 ai = {k: ai[k] for k in ("lines", "literal", "translation", "modern", "explanation", "model") if k in ai}
             sl = slice(u["start"] - 1, u["end"])
-            rec = {"text": "pattuppattu", "n": u["n"], "poem": head, "s": u["s"], "start": u["start"], "title": u["title"],
-                   "lines": u["lines"], "tr": [translit(l) for l in u["lines"]], "colophon": col,
-                   "scan": {**{k: v for k, v in scan.items() if k != "lines"}, "lines": scan["lines"][sl]}, "ai": ai}
+            part = {"lines": scan["lines"][sl]}
+            sc = (long_meter(p, u["start"], part) if epic else
+                  {**{k: v for k, v in scan.items() if k != "lines"}, "lines": scan["lines"][sl]})
+            rec = {"text": text, "n": u["n"], "poem": head, "s": u["s"], "start": u["start"], "title": u["title"],
+                   "lines": u["lines"], "tr": [translit(l) for l in u["lines"]], "colophon": col, "scan": sc, "ai": ai}
             t = timings.get(str(u["n"]), {})
             ws = [w for l in u["lines"] for w in l.split() if w != "…"]
             if t.get("male") and t.get("female") and len(t["male"]) == len(ws) == len(t["female"]):
@@ -124,21 +171,22 @@ def build_pattu() -> None:
                 if ai and len(ai.get("lines", [])) == len(u["lines"]):
                     rec["sync"] = gloss_sync(u["lines"], ai["lines"])
             (out / f"{u['n']}.json").write_text(json.dumps(rec, ensure_ascii=False, separators=(",", ":")))
-        rows.append({"n": p["n"], "first": p["title_ta"], "title": EN[p["n"]], "poet": col.get("poet_tr", ""),
+        rows.append({"n": p["n"], "first": p["title_ta"], "title": L["en"][p["n"]], "poet": col.get("poet_tr", ""),
                      "tinai": p.get("tinai", ""), "tinai_ta": p.get("tinai_ta", ""), "speaker": "",
                      "turai": f"{len(p['lines'])} lines · {len(secs)} sections", "lines": len(p["lines"]),
-                     "meter": scan["meter"], "ai": bool(secs) and all(s["ai"] for s in secs), "reel": False,
-                     "sections": secs})
-    (out / "index.json").write_text(json.dumps({"text": "pattuppattu", "title": "Pattuppāṭṭu", "ta": "பத்துப்பாட்டு",
+                     "meter": scan["meter"] if not epic else "", "ai": all(s["ai"] for s in secs), "reel": False,
+                     "sections": secs, **({"kantam": KANTAM[p["kantam"]]} if epic else {})})
+    (out / "index.json").write_text(json.dumps({"text": text, "title": L["title"], "ta": L["ta"],
                                                 "count": len(rows), "poems": rows}, ensure_ascii=False, separators=(",", ":")))
-    print(f"pattuppattu: {len(rows)} poems, {sum(len(r['sections']) for r in rows)} sections, "
+    print(f"{text}: {len(rows)} poems, {sum(len(r['sections']) for r in rows)} sections, "
           f"{sum(s['ai'] for r in rows for s in r['sections'])} with AI layers")
 
 
 def main() -> None:
     only = set(sys.argv[1:])          # optional: build just these texts
-    if not only or "pattuppattu" in only:
-        build_pattu()
+    for text in ("pattuppattu", "cilappatikaram"):
+        if not only or text in only:
+            build_long(text)
     for slug, meta in TEXTS.items():
         if only and slug not in only:
             continue
