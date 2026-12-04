@@ -9,6 +9,7 @@
     const links = [
       ['/learn', 'Learn'],
       ['/library', 'Library'],
+      ['/grammar', 'Grammar'],
       ['/today', 'Today\'s verses'],
     ];
     el.innerHTML =
