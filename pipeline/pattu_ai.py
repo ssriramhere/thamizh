@@ -35,13 +35,29 @@ def units(poem: dict, text: str = "pattuppattu") -> list[dict]:
             head = f"Pattuppāṭṭu {poem['n']}, {en} ({poem['title_ta']}), {len(poem['lines'])} lines"
             whole = "the poem"
         else:
-            prev = f"; the section before it: {secs[k - 2]['title']}" if k > 1 else "; it opens the kātai"
+            prev = f"; the section before it: {secs[k - 2]['title']}" if k > 1 else f"; it opens the {LONG[text]['part']}"
             b = block_of(poem, s["start"])
             kind = f"; this part of the kātai is in {b['kind']}" if b and b["kind"] else ""
-            head = (f"Cilappatikāram, the Tamil epic of Iḷaṅkō Aṭikaḷ, {KANTAM[poem['kantam']]}, "
-                    + ("the patikam (prologue)" if poem["n"] == 0 else f"kātai {poem['n']}, {en}")
-                    + f" ({poem['title_ta']}), {len(poem['lines'])} lines{kind}")
-            whole = "the kātai and in the story of the epic"
+            if text == "villibharatam":
+                vols = {0: "", 1: "first volume", 2: "second volume", 3: "third volume", 4: "fourth volume"}
+                head = (f"Villi Bhāratam, Villiputtūrār's Tamil Mahābhārata, " + (f"{vols[poem['vol']]}, " if poem.get("vol") else "")
+                        + ("the ciṟappup pāyiram (preface)" if poem["n"] == 0 else f"sarukkam {poem['n']}, {en}")
+                        + f" ({poem['title_ta']}), {len(poem['lines'])} lines")
+                work = None
+            elif text == "tiruvacakam":
+                b = block_of(poem, s["start"])
+                kind = f"; in {b['kind']}" if b and b["kind"] else ""
+                head = (f"Tiruvācakam of Māṇikkavācakar, patikam {poem['n']}, {en} ({poem['title_ta']}), {len(poem['lines'])} lines{kind}"
+                        + (f"; sung {poem['notes'][0]}" if poem.get("notes") else ""))
+                work = None
+            else:
+                work = ("Maṇimēkalai, the Tamil epic of Cīttalaic Cāttaṉār, " if text == "manimekalai" else
+                    f"Cilappatikāram, the Tamil epic of Iḷaṅkō Aṭikaḷ, {KANTAM[poem['kantam']]}, ")
+            if work:
+                head = (work + ("the patikam (prologue)" if poem["n"] == 0 else f"kātai {poem['n']}, {en}")
+                        + f" ({poem['title_ta']}), {len(poem['lines'])} lines{kind}")
+            whole = ("the patikam" if text == "tiruvacakam" else "the sarukkam and in the story of the Mahābhārata" if text == "villibharatam"
+                     else "the kātai and in the story of the epic")
         out.append({**{x: poem.get(x) for x in ("tinai_ta", "turai_ta", "poet_ta", "addressed_ta")},
                     **({"poet_ta": LONG[text]["poet_ta"]} if LONG[text].get("poet_ta") else {}),
                     "n": k, "lines": poem["lines"][s["start"] - 1: s["end"]],

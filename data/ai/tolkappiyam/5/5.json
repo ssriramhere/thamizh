@@ -1,0 +1,10 @@
+{
+ "translation": "When any letter that can be word-initial follows, those two consonants [ṇ and ṉ] standing [at the end of the preceding word] have no alteration in non-case relations [alvaḻi].",
+ "explanation": "This rule states that when a word ending in either of the two nasal consonants, ṇ or ṉ, is followed by any word-initial letter in a non-case relation, no change occurs to the final consonant. It establishes a general pattern of non-alteration for these two endings in alvaḻi combinations.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "அவன் + வந்தான் = அவன்வந்தான்",
+  "note": "In this non-case combination of a subject and a verb, the word 'அவன்' ending in the consonant 'ṉ' (ன்) is followed by 'வந்தான்' starting with 'v' (வ), and the final consonant remains completely unchanged."
+ },
+ "model": "gemini-3.5-flash"
+}

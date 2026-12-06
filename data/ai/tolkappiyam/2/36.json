@@ -1,0 +1,10 @@
+{
+ "translation": "Vowels, excluding 'au', can occur in the final position of a word.",
+ "explanation": "This rule defines which vowel sounds are permitted to end a word in Tamil. It declares that all vowels except the diphthong 'au' can appear in the word-final position, either as independent vowels or as part of a consonant-vowel compound. The restricted vowel 'au' is dealt with in the following sūtra, which limits its final occurrence to specific combinations.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "அரி",
+  "note": "The word 'ari' ends with the short vowel 'i' (in the consonant-vowel form 'ri'), demonstrating one of the eleven vowels allowed at the end of a word under this rule."
+ },
+ "model": "gemini-3.5-flash"
+}

@@ -1,0 +1,10 @@
+{
+ "translation": "When the word *āyiram* [thousand] occurs, the *u* [the short u vowel] of the first two numbers is lost.",
+ "explanation": "This rule governs the compounding of the word *āyiram* (thousand) when it is preceded by the first two cardinal numbers, *oṉṟu* (one) and *iraṇṭu* (two). It states that the final short *u* of these two numeral words is dropped when they combine with *āyiram*. This deletion of the final vowel prepares the words for compounding, which may also undergo further optional changes like lengthening in subsequent rules.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "ஒன்று + ஆயிரம் = ஒன்றாயிரம்",
+  "note": "When the numeral *oṉṟu* (one) is followed by *āyiram* (thousand), the final short *u* of *oṉṟu* is dropped, resulting in *oṉṟāyiram* (one thousand)."
+ },
+ "model": "gemini-3.5-flash"
+}

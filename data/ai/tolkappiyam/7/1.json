@@ -1,0 +1,10 @@
+{
+ "translation": "Before a noun ending in the vowel 'a' [akaram], if [the plosives] k, c, t, or p appear in a non-case relation [al-vaḻi], their respective corresponding consonants will double in between.",
+ "explanation": "This rule describes the sandhi behavior of nouns ending in the short vowel 'a' when followed by a word starting with one of the four plosives (k, c, t, p) in a non-case relation. It specifies that the initial plosive of the second word must be doubled. This serves as the general rule for 'a'-ending nouns in non-case contexts before subsequent rules introduce exceptions or specific categories.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "விள + குறிது = விளக்குறிது",
+  "note": "The noun 'viḷa' (wood-apple tree) ends in the short vowel 'a'. When followed by 'kuṟitu' (is small) starting with 'k' in a non-case relation, the consonant 'k' doubles, resulting in 'viḷakkuṟitu'."
+ },
+ "model": "gemini-3.5-flash"
+}

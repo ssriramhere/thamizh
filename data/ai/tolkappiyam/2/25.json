@@ -1,0 +1,10 @@
+{
+ "translation": "The shortened letter 'i' [ikaram] and the letter 'y' [yakaram] blend at the end of a word.",
+ "explanation": "This rule describes the occurrence of the shortened vowel 'i' at the end of a word. It specifies that when a word ending in a shortened 'u' is followed by a word starting with the semi-vowel 'y', the vowel changes to a shortened 'i'.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "நாடு + யாது = நாடியாது",
+  "note": "In this example, the word 'nāṭu' ends in a shortened 'u'. When it is followed by 'yātu' which begins with 'y', the final vowel becomes a shortened 'i', forming 'nāṭiyātu'."
+ },
+ "model": "gemini-3.5-flash"
+}

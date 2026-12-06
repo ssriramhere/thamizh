@@ -1,0 +1,10 @@
+{
+ "translation": "If it is case relation, the other two [words] require the appearance of the increment called 'akku'.",
+ "explanation": "This rule governs the inflection of the words 'īm' (funeral pyre) and 'kam' (smith's workshop) when they enter into case-relation (vēṟṟumai) combinations. Unlike 'urum' (thunder), which was grouped with them in the preceding sūtra, these two words must take the inflectional increment (cāriyai) 'akku' before the succeeding word. This results in the insertion of 'akku' and the doubling of any following plosive consonant.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "கம் + குடம் = கமக்குடம்",
+  "note": "In this case-relation compound meaning 'the pot of the smith's workshop', the noun 'kam' combines with 'kuṭam'. The increment 'akku' is inserted, and the initial plosive of the second word doubles, yielding 'kamakkuṭam'."
+ },
+ "model": "gemini-3.5-flash"
+}

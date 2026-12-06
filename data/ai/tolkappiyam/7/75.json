@@ -1,0 +1,10 @@
+{
+ "translation": "For the word ending in the vowel 'ē' [specifically the noun 'ē' meaning arrow], the short letter 'e' [ekaram] will come.",
+ "explanation": "This rule governs the sandhi behavior of the monosyllabic noun 'ē' meaning arrow. When it enters into a compound with a following word, the long vowel 'ē' shortens to 'e' and is followed by the glide 'y', transforming the base into 'eya' before the following consonant is doubled. This rule applies to both case-relation and non-case-relation compounds.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "ஏ + கணை = எயக்கணை",
+  "note": "When the noun 'ē' (arrow) joins with 'kaṇai' (shaft/arrow), the long 'ē' shortens to 'e' and takes the glide 'y' to become 'eya', resulting in the compound 'eyakkaṇai'."
+ },
+ "model": "gemini-3.5-flash"
+}

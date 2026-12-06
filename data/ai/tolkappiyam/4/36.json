@@ -1,0 +1,10 @@
+{
+ "translation": "Before a consonant-ending [puḷḷi īṟu], a vowel [uyir] does not stand alone; it unites with that consonant, losing its independent nature.",
+ "explanation": "This rule governs the basic phonetic union when a word ending in a consonant is followed by a word starting with a vowel. It specifies that the incoming vowel cannot remain as an independent letter; instead, it must merge with the preceding consonant to form a compound consonant-vowel character, losing its separate identity.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "அவன் + அழுதான் = அவனழுதான்",
+  "note": "The word 'அவன்' ends in the consonant 'ன்' and is followed by 'அழுதான்' which starts with the vowel 'அ'. The vowel merges with the consonant to form the compound letter 'ன', losing its independent form."
+ },
+ "model": "gemini-3.5-flash"
+}

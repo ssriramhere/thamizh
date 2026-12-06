@@ -1,0 +1,10 @@
+{
+ "translation": "The ending in the vowel 'ō' [ōkāra] is of the same nature as that in 'ē' [ēkāra].",
+ "explanation": "This rule specifies that words ending in the long vowel 'ō' follow the same sandhi rules as those ending in the long vowel 'ē'. In practice, this means that particles or clitics ending in 'ō' (such as those expressing doubt or interrogation) do not cause a following plosive consonant to double when words are joined.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "அவனோ + கொண்டான் = அவனோ கொண்டான்",
+  "note": "The interrogative particle 'ō' in 'அவனோ' (avanō) ends in the vowel 'ō'. When it is followed by 'கொண்டான்' (koṇṭāṉ), which begins with the plosive 'க்' (k), the plosive does not double, matching the behavior of the 'ē' ending."
+ },
+ "model": "gemini-3.5-flash"
+}

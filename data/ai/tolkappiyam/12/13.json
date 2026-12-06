@@ -1,0 +1,10 @@
+{
+ "translation": "Those who understand [the language] will discern the [intended] case relation from the discourse that reveals the true meaning, before the final noun.",
+ "explanation": "This rule explains how to resolve ambiguity when case relations are not explicitly marked or when they overlap. It states that the correct case meaning is determined by the context of the wider discourse which clarifies the true intent, particularly in relation to the noun that concludes the phrase. This emphasizes that semantic context and real-world knowledge guide grammatical interpretation.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "புலி கொன்ற யானை",
+  "note": "This phrase can mean either 'the elephant that killed the tiger' or 'the elephant killed by the tiger'. According to the rule, the actual case relation of the noun 'puli' (tiger) before the final noun 'yāṉai' (elephant) is understood clearly from the surrounding context of the text."
+ },
+ "model": "gemini-3.5-flash"
+}

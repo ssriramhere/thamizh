@@ -1,0 +1,10 @@
+{
+ "translation": "The standing word [niṟutta sol] and the coming word [kuṟittu varu kiḷavi] that is aimed at, even if they appear with attributes [aṭai], are fit for the state of joining [puṇar nilai].",
+ "explanation": "This rule establishes that the basic rules of sandhi, or word-joining, apply to the core words even when they are accompanied by modifiers or attributes. The standing word (the first word) and the coming word (the second word) undergo their regular phonetic changes regardless of any preceding adjectives or qualifying terms attached to them.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "பெரு மரம் + கிளை = பெரு மரக்கிளை",
+  "note": "Here, the standing word 'maram' (tree) is qualified by the attribute 'peru' (big). Despite this attribute, the core sandhi rule between 'maram' and 'kiḷai' (branch) still takes place normally, resulting in the loss of the final 'm' and the doubling of the incoming 'k'."
+ },
+ "model": "gemini-3.5-flash"
+}

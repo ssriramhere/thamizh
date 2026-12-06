@@ -1,0 +1,10 @@
+{
+ "translation": "The vowel 'i' of the increment 'ikku' is of the same nature [i.e., is elided] when it occurs after a word ending in the vowel 'i'.",
+ "explanation": "This rule governs the behavior of the inflectional increment 'ikku' when it is appended to a noun ending in the vowel 'i'. It states that the initial 'i' of the increment is dropped to avoid the duplication of the 'i' sound at the word boundary. This follows the same pattern of vowel elision established in the preceding sūtra for the increment 'attu'.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "ஆடி + இக்கு = ஆடிக்கு",
+  "note": "When the increment 'ikku' is added to the noun 'āṭi' (which ends in the vowel 'i'), the initial 'i' of 'ikku' is dropped, resulting in 'āṭikku' rather than retaining both vowels."
+ },
+ "model": "gemini-3.5-flash"
+}

@@ -1,0 +1,10 @@
+{
+ "translation": "The single noun 'num' [you] will have a nasal consonant [melleḻuttu] increased.",
+ "explanation": "This rule governs the sandhi behavior of the personal pronoun 'num' (meaning 'you' in the plural or honorific) when it is followed by a word starting with a plosive. Instead of undergoing other standard alterations for words ending in '-m', the final '-m' of 'num' is replaced by the homorganic nasal of the succeeding plosive. This rule applies to both case-relation and non-case-relation contexts.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "நும் + கை = நுங்கை",
+  "note": "When the pronoun 'num' (your) combines with the word 'kai' (hand) starting with the plosive 'k', the final '-m' of 'num' is replaced by the homorganic nasal 'ṅ', resulting in 'nuṅkai' (your hand)."
+ },
+ "model": "gemini-3.5-flash"
+}

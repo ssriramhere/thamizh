@@ -1,0 +1,10 @@
+{
+ "translation": "When different noun words [peyark kiḷavi] denoting a single object [oru poruḷ] are spoken of with different actions [toḻil vēṟu], they do not occupy a single place [oṉṟu iṭaṉ ilavē].",
+ "explanation": "This rule governs sentence construction when a single individual or object is referred to by different names or titles. If these different designations are associated with distinct actions, they cannot be syntactically combined under a single predicate. Instead, they must be expressed in separate clauses to maintain clarity and avoid ambiguity.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "ஆசிரியர் கற்பித்தார்; புலவர் பாடினார்",
+  "note": "Even if the teacher (ஆசிரியர்) and the poet (புலவர்) refer to the same individual, because they perform different actions (teaching and singing), the nouns and their respective verbs must be stated in separate clauses rather than being merged into a single predicate."
+ },
+ "model": "gemini-3.5-flash"
+}

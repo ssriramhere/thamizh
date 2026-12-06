@@ -1,0 +1,10 @@
+{
+ "translation": "There are also words where [the increment] iṉ [இன்] comes in between.",
+ "explanation": "This rule states that the increment 'iṉ' can also occur in the middle of inflecting words. Following the previous rule where nouns ending in '-m' receive the increment 'attu', this rule allows 'iṉ' to be inserted after 'attu' and before the case suffix, resulting in a double increment.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "மரம் + ஐ = மரத்தினை",
+  "note": "The noun 'maram' (tree) ends in '-m'. When the accusative case suffix 'ai' is added, it takes the increment 'attu' and then 'iṉ' is inserted in between, producing 'marattiṉai'."
+ },
+ "model": "gemini-3.5-flash"
+}

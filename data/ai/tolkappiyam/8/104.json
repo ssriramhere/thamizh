@@ -1,0 +1,10 @@
+{
+ "translation": "The occurrence of the āytam [the dependent sound 'ஃ'] is not excluded when the sound 't' [takaram] follows.",
+ "explanation": "This rule describes a specific sandhi change for words ending in the lateral consonants 'l' or 'ḷ' when they are followed by a word beginning with 't'. It specifies that the final consonant can optionally transform into the dependent sound 'āytam' while the following 't' becomes a plosive ('ṟ' or 'ṭ'). This rule allows for alternative phonetic variations in non-case relations.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "கல் + தீது = கஃறீது",
+  "note": "When the word 'kal' (stone) ending in 'l' is followed by 'tītu' (bad) starting with 't', the final 'l' optionally becomes 'āytam' and the 't' becomes 'ṟ', yielding 'kaḵṟītu'."
+ },
+ "model": "gemini-3.5-flash"
+}

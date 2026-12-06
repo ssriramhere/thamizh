@@ -1,0 +1,10 @@
+{
+ "translation": "Even when combining with a consonant [mey], the vowel [uyir] does not change its nature.",
+ "explanation": "This rule states that when a vowel joins with a consonant to form a syllabic letter, the vowel's inherent qualities, such as its duration, remain unaltered. It governs the phonological behavior of vowels in consonant-vowel combinations, ensuring that short vowels remain short and long vowels remain long.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "க் + அ = க, க் + ஆ = கா",
+  "note": "When the consonant 'k' (க்) combines with the short vowel 'a' (அ), it forms the short syllable 'ka' (க) of one measure. When it combines with the long vowel 'ā' (ஆ), it forms the long syllable 'kā' (கா) of two measures, demonstrating that the vowel's quantity does not change when joined with a consonant."
+ },
+ "model": "gemini-3.5-flash"
+}

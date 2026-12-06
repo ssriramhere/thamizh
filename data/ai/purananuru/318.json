@@ -116,13 +116,22 @@
      "surface": "பசித்தன்று",
      "parts": [
       {
-       "text": "பசித்தன்று",
-       "lemma": "பசித்தன்று",
-       "gloss": ""
+       "text": "பசி",
+       "lemma": "பசி",
+       "gloss": "hunger"
+      },
+      {
+       "text": "த்து",
+       "lemma": "த்து",
+       "gloss": "past tense marker"
+      },
+      {
+       "text": "அன்று",
+       "lemma": "அன்று",
+       "gloss": "neuter singular suffix"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "it was hungry"
     },
     {
      "surface": "அம்ம",
@@ -130,38 +139,44 @@
       {
        "text": "அம்ம",
        "lemma": "அம்ம",
-       "gloss": ""
+       "gloss": "lo"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "lo"
     },
     {
      "surface": "பெருந்தகை",
      "parts": [
       {
-       "text": "பெருந்தகை",
-       "lemma": "பெருந்தகை",
-       "gloss": ""
+       "text": "பெருமை",
+       "lemma": "பெருமை",
+       "gloss": "greatness"
+      },
+      {
+       "text": "தகை",
+       "lemma": "தகை",
+       "gloss": "dignity"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "one of great dignity"
     },
     {
      "surface": "ஊரே",
      "parts": [
       {
-       "text": "ஊரே",
-       "lemma": "ஊரே",
-       "gloss": ""
+       "text": "ஊர்",
+       "lemma": "ஊர்",
+       "gloss": "town"
+      },
+      {
+       "text": "ஏ",
+       "lemma": "ஏ",
+       "gloss": "indeed"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "the town indeed"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -480,40 +495,54 @@
      "surface": "யாணர்த்து",
      "parts": [
       {
-       "text": "யாணர்த்து",
-       "lemma": "யாணர்த்து",
-       "gloss": ""
+       "text": "யாணர்",
+       "lemma": "யாணர்",
+       "gloss": "prosperity"
+      },
+      {
+       "text": "து",
+       "lemma": "து",
+       "gloss": "it"
       }
      ],
-     "gloss": "",
+     "gloss": "it is of prosperity"
+    },
+    {
+     "surface": "ஆகும்",
+     "parts": [
+      {
+       "text": "ஆகும்",
+       "lemma": "ஆகும்",
+       "gloss": "will become"
+      }
+     ],
+     "gloss": "will become",
      "split_unverified": true
     },
     {
-     "surface": "ஆகும்வேந்துவிழு",
+     "surface": "வேந்து",
      "parts": [
       {
-       "text": "ஆகும்வேந்துவிழு",
-       "lemma": "ஆகும்வேந்துவிழு",
-       "gloss": ""
+       "text": "வேந்து",
+       "lemma": "வேந்து",
+       "gloss": "king"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "king"
     },
     {
-     "surface": "முறினே",
+     "surface": "விழுமுறினே",
      "parts": [
       {
-       "text": "முறினே",
-       "lemma": "முறினே",
-       "gloss": ""
+       "text": "விழுமுறினே",
+       "lemma": "விழுமுறினே",
+       "gloss": "if [the king] experiences distress"
       }
      ],
-     "gloss": "",
+     "gloss": "if [the king] experiences distress",
      "split_unverified": true
     }
-   ],
-   "as_printed": true
+   ]
   }
  ],
  "literal": "Plucked greens to wither, brought firewood to dry / with the peacock-like graceful dark-skinned woman / it is hungry indeed, the great-natured town / The house-dwelling sparrow, the black-throated male / with the split fibers of the bards' lute strings, and strong animal's / voice-like peacock feathers, built nest / eating the rice of the big wet-field paddy, with its / grey-backed female dwells / it will be prosperous, if the king encounters distress.",

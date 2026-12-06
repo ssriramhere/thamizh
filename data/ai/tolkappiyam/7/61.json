@@ -1,0 +1,10 @@
+{
+ "translation": "Vowel-ending words with a demonstrative prefix behave like case-markers; it is natural that the following plosive does not double in between.",
+ "explanation": "This rule governs the sandhi behavior of demonstrative pronouns ending in vowels, such as 'atu' (that) and 'itu' (this), in non-case relations. It states that they behave like case-markers, meaning they do not cause the initial plosive of the following word to double. Thus, the following plosive remains in its natural, single state.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "அது + குறிது = அதுகுறிது",
+  "note": "The demonstrative pronoun 'atu' (that) ends in the vowel 'u'. When followed by 'kuṟitu' (is short), which begins with the plosive 'k', the plosive does not double, demonstrating the rule."
+ },
+ "model": "gemini-3.5-flash"
+}

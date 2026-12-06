@@ -1,0 +1,10 @@
+{
+ "translation": "There are also cases where the final [consonant] of a word with a long [vowel] remains unchanged.",
+ "explanation": "This rule applies to words ending in the consonant -l that contain a long vowel. It specifies that in certain combinations, the final consonant of such words may remain in its natural state without undergoing the usual sandhi alterations. This serves as an exception to the general rules of consonant transformation in word-junctions.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "கால் + கடிது = கால்கடிது",
+  "note": "In this combination, the word 'கால்' (kāl, meaning leg or wind) has a long vowel before the final consonant -l. When it joins with 'கடிது' (kaṭitu), the final -l remains unchanged as 'கால்கடிது' (kālkaṭitu) rather than transforming into another sound."
+ },
+ "model": "gemini-3.5-flash"
+}

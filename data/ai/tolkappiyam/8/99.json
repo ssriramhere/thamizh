@@ -1,0 +1,10 @@
+{
+ "translation": "Even if a vowel comes in front, that nature [the sandhi behavior described in the previous rule] does not change.",
+ "explanation": "This rule ensures that the sandhi behavior of the numeral nouns described in the preceding sūtra remains constant even when followed by a vowel-initial word. While sandhi rules often distinguish between following consonants and vowels, this rule maintains uniformity for these specific numeral forms. It prevents any deviation in the inflectional increment or modification when a vowel follows.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "ஆயிரம் + ஒன்று = ஆயிரத்தொன்று",
+  "note": "This shows the numeral 'āyiram' [thousand] combining with the vowel-initial 'oṉṟu' [one] to form 'āyirattoṉṟu', preserving the inflectional increment 'attu' just as it would before a consonant-initial word."
+ },
+ "model": "gemini-3.5-flash"
+}

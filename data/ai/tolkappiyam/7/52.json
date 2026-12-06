@@ -1,0 +1,10 @@
+{
+ "translation": "The word ending in the vowel 'u' [ukaram] is of the same nature as that ending in 'a' [akaram].",
+ "explanation": "This rule specifies that words ending in the vowel 'u' behave in sandhi (word-joining) exactly like words ending in 'a'. When such a word is followed by a term beginning with a plosive consonant, that plosive is doubled in the resulting compound.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "தெரு + கடிது = தெருக்கடிது",
+  "note": "The word 'teru' (street) ends in the vowel 'u'. When joined with 'kaṭitu' (is harsh), the initial plosive 'k' doubles to 'kk' (க்), demonstrating the rule that 'u'-ending words follow the sandhi pattern of 'a'-ending words."
+ },
+ "model": "gemini-3.5-flash"
+}

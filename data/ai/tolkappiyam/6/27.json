@@ -1,0 +1,10 @@
+{
+ "translation": "When speaking of all numeral words from one onwards that are combined with ten, there is no defect if the increment āṉ [an oblique case increment] occurs in between; in that case, the portion 'aḥtu' is lost, but the consonant 'p' must be preserved.",
+ "explanation": "This rule governs the inflection of compound numbers ending in ten (paḥtu) when they receive case suffixes. It allows the insertion of the increment 'āṉ' between the noun and the case ending. When this increment is used, the 'aḥtu' segment of the number is deleted, while the consonant 'p' is kept to form the base.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "ஒருபஃது + ஐ = ஒருபானை",
+  "note": "When the number 'orupaḥtu' (ten) is followed by the accusative case suffix 'ai', the segment 'aḥtu' is dropped, the consonant 'p' is preserved, and the increment 'āṉ' is inserted, resulting in 'orupāṉai'."
+ },
+ "model": "gemini-3.5-flash"
+}

@@ -62,51 +62,52 @@
      "parts": [
       {
        "text": "புலர்ந்த",
-       "lemma": "புலர்ந்த",
-       "gloss": ""
+       "lemma": "புலர்தல்",
+       "gloss": "dried"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "dried"
     },
     {
      "surface": "சாந்தின்",
      "parts": [
       {
-       "text": "சாந்தின்",
-       "lemma": "சாந்தின்",
-       "gloss": ""
+       "text": "சாந்து",
+       "lemma": "சாந்து",
+       "gloss": "sandalwood paste"
+      },
+      {
+       "text": "இன்",
+       "lemma": "இன்",
+       "gloss": "of"
       }
      ],
-     "gloss": "",
+     "gloss": "of sandalwood paste"
+    },
+    {
+     "surface": "விரவுப்பூம்",
+     "parts": [
+      {
+       "text": "விரவுப்பூம்",
+       "lemma": "விரவுப்பூம்",
+       "gloss": "mixed flowers"
+      }
+     ],
+     "gloss": "mixed flowers",
      "split_unverified": true
     },
     {
-     "surface": "விரவுப்பூந்",
+     "surface": "தெரியல்",
      "parts": [
       {
-       "text": "விரவுப்பூந்",
-       "lemma": "விரவுப்பூந்",
-       "gloss": ""
+       "text": "தெரியல்",
+       "lemma": "தெரியல்",
+       "gloss": "garland"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
-    },
-    {
-     "surface": "தெரியற்",
-     "parts": [
-      {
-       "text": "தெரியற்",
-       "lemma": "தெரியற்",
-       "gloss": ""
-      }
-     ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "garland"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -568,28 +569,20 @@
   {
    "words": [
     {
-     "surface": "களந்",
+     "surface": "களந்தோறும்",
      "parts": [
       {
-       "text": "களந்",
-       "lemma": "களந்",
-       "gloss": ""
-      }
-     ],
-     "gloss": "",
-     "split_unverified": true
-    },
-    {
-     "surface": "தோறும்",
-     "parts": [
+       "text": "களம்",
+       "lemma": "களம்",
+       "gloss": "place"
+      },
       {
        "text": "தோறும்",
        "lemma": "தோறும்",
-       "gloss": ""
+       "gloss": "every"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "in every place"
     },
     {
      "surface": "கள்",
@@ -597,52 +590,41 @@
       {
        "text": "கள்",
        "lemma": "கள்",
-       "gloss": ""
+       "gloss": "toddy"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "toddy"
     },
     {
-     "surface": "ளரிப்ப",
+     "surface": "அரிப்ப",
      "parts": [
       {
-       "text": "ளரிப்ப",
-       "lemma": "ளரிப்ப",
-       "gloss": ""
+       "text": "அரிப்ப",
+       "lemma": "அரித்தல்",
+       "gloss": "to filter"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "filtering"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
     {
-     "surface": "மரந்",
+     "surface": "மரந்தோறு",
      "parts": [
       {
-       "text": "மரந்",
-       "lemma": "மரந்",
-       "gloss": ""
-      }
-     ],
-     "gloss": "",
-     "split_unverified": true
-    },
-    {
-     "surface": "தோறு",
-     "parts": [
+       "text": "மரம்",
+       "lemma": "மரம்",
+       "gloss": "tree"
+      },
       {
        "text": "தோறு",
        "lemma": "தோறு",
-       "gloss": ""
+       "gloss": "every"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "under every tree"
     },
     {
      "surface": "மை",
@@ -650,26 +632,23 @@
       {
        "text": "மை",
        "lemma": "மை",
-       "gloss": ""
+       "gloss": "sheep"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "sheep"
     },
     {
      "surface": "வீழ்ப்ப",
      "parts": [
       {
        "text": "வீழ்ப்ப",
-       "lemma": "வீழ்ப்ப",
-       "gloss": ""
+       "lemma": "வீழ்த்தல்",
+       "gloss": "to fell"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "slaughtering"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -1943,13 +1922,17 @@
      "surface": "மறமிகு",
      "parts": [
       {
-       "text": "மறமிகு",
-       "lemma": "மறமிகு",
-       "gloss": ""
+       "text": "மறம்",
+       "lemma": "மறம்",
+       "gloss": "valour"
+      },
+      {
+       "text": "மிகு",
+       "lemma": "மிகு",
+       "gloss": "abundant"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "valour-abundant"
     },
     {
      "surface": "சிறப்பிற்",
@@ -1957,10 +1940,10 @@
       {
        "text": "சிறப்பிற்",
        "lemma": "சிறப்பிற்",
-       "gloss": ""
+       "gloss": "of excellence"
       }
      ],
-     "gloss": "",
+     "gloss": "of excellence",
      "split_unverified": true
     },
     {
@@ -1969,10 +1952,10 @@
       {
        "text": "குறுநில",
        "lemma": "குறுநில",
-       "gloss": ""
+       "gloss": "of the small land"
       }
      ],
-     "gloss": "",
+     "gloss": "of the small land",
      "split_unverified": true
     },
     {
@@ -1981,14 +1964,13 @@
       {
        "text": "மன்ன",
        "lemma": "மன்ன",
-       "gloss": ""
+       "gloss": "kings"
       }
      ],
-     "gloss": "",
+     "gloss": "kings",
      "split_unverified": true
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -1998,23 +1980,27 @@
       {
        "text": "ரவரும்",
        "lemma": "ரவரும்",
-       "gloss": ""
+       "gloss": "they also"
       }
      ],
-     "gloss": "",
+     "gloss": "they also",
      "split_unverified": true
     },
     {
      "surface": "பிறகும்",
      "parts": [
       {
-       "text": "பிறகும்",
-       "lemma": "பிறகும்",
-       "gloss": ""
+       "text": "பிறகு",
+       "lemma": "பிறகு",
+       "gloss": "other"
+      },
+      {
+       "text": "உம்",
+       "lemma": "உம்",
+       "gloss": "also"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "others also"
     },
     {
      "surface": "துவன்றிப்",
@@ -2022,14 +2008,13 @@
       {
        "text": "துவன்றிப்",
        "lemma": "துவன்றிப்",
-       "gloss": ""
+       "gloss": "having crowded"
       }
      ],
-     "gloss": "",
+     "gloss": "having crowded",
      "split_unverified": true
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [

@@ -1,0 +1,10 @@
+{
+ "translation": "The words that reveal gender-and-number [pāl] appearing in verbs [vinai] and the words that reveal gender-and-number [pāl] appearing in nouns [peyar] must not be confused with each other; they must conform to their respective traditional usage [marapu].",
+ "explanation": "This rule establishes the grammatical requirement of gender and number agreement between nouns and verbs in a sentence. It dictates that the gender-number marker of a subject noun must match the gender-number marker of its corresponding finite verb. Any mismatch or confusion between these categories violates the traditional syntactic structure of the language.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "அவன் வந்தான்",
+  "note": "In this correct usage, the masculine singular pronoun 'avaṉ' (he) matches the masculine singular verb 'vantāṉ' (came). Combining 'avaṉ' with a feminine verb like 'vantāḷ' (she came) would be an error of gender-number confusion prohibited by this rule."
+ },
+ "model": "gemini-3.5-flash"
+}

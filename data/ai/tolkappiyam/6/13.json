@@ -1,0 +1,10 @@
+{
+ "translation": "Following the consonant 'm' [m-puḷḷi], the inflectional increment [cāriyai] is 'attu'.",
+ "explanation": "This rule governs the inflection of nouns that end in the consonant 'm' when they are followed by case suffixes. It mandates that the increment 'attu' must be inserted between the noun stem and the case ending. In this process, the final 'm' of the noun stem is dropped before the increment is attached.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "மரம் + ஐ = மரத்தை",
+  "note": "The noun 'maram' (tree) ends in the consonant 'm'. When the accusative case suffix 'ai' is added, the increment 'attu' is inserted and the final 'm' is lost, yielding 'marattai'."
+ },
+ "model": "gemini-3.5-flash"
+}

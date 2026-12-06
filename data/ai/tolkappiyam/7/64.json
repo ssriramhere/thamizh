@@ -1,0 +1,10 @@
+{
+ "translation": "In case-relation [vēṟṟumai] also, it is of the same nature.",
+ "explanation": "This rule specifies that nouns ending in the vowel 'u' behave in case-relations exactly as they do in non-case relations. When such a noun is followed by a word starting with a plosive, the plosive is doubled, and no inflectional increment is inserted between them.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "கடு + கோடு = கடுக்கோடு",
+  "note": "The noun 'கடு' (kaṭu, a tree) ends in 'u'. When combined with 'கோடு' (kōṭu, branch) in a genitive case-relation ('branch of the kaṭu tree'), the initial plosive of the second word doubles to 'க்' (k), resulting in 'கடுக்கோடு' (kaṭukkōṭu) without any inflectional increment."
+ },
+ "model": "gemini-3.5-flash"
+}

@@ -11,6 +11,7 @@ For each text in data/build/<text>.json writes:
 from __future__ import annotations
 
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -23,6 +24,7 @@ from engine.akaval import scan_akaval  # noqa: E402
 from engine.kali import scan_kali  # noqa: E402
 from engine.paripatal import scan_paripatal  # noqa: E402
 from engine.vanci import scan_long  # noqa: E402
+from engine.venpa import scan_venpa  # noqa: E402
 from engine.tamil import translit  # noqa: E402
 
 TEXTS = {
@@ -35,6 +37,12 @@ TEXTS = {
     "kalittokai": {"title": "Kalittokai", "ta": "கலித்தொகை", "printed_feet": False, "meter": "kali"},
     "paripatal": {"title": "Paripāṭal", "ta": "பரிபாடல்", "printed_feet": False, "meter": "pari"},
 }
+TEXTS["bharatiyar"] = {"title": "Bhāratiyār", "ta": "பாரதியார் பாடல்கள்", "printed_feet": False, "meter": "song"}
+# Patiṉeṇkīḻkkaṇakku: the eighteen shorter works, in veṇpā (pipeline/import_tvu_lib.py)
+sys.path.insert(0, str(ROOT / "pipeline"))
+from import_tvu_lib import WORKS as _KK  # noqa: E402
+for _slug, (_lib, _en, _ta, _poet, _t) in _KK.items():
+    TEXTS[_slug] = {"title": _en, "ta": _ta, "printed_feet": False, "meter": "kanchi" if _slug == "mudumoli_kanchi" else "venpa"}
 # Speakers of the akam poems, as the colophons name them.
 SPEAKERS = {
     "தலைவி": "the heroine (talaivi)", "தலைமகள்": "the heroine (talaivi)", "தலைவன்": "the hero (talaivaṉ)",
@@ -99,13 +107,15 @@ CIL_KIND = {
 }
 
 
-def long_meter(p: dict, start: int, scan: dict) -> dict:
+def long_meter(p: dict, start: int, scan: dict, text: str = "cilappatikaram") -> dict:
     """Cilappatikāram: the meter tab names the part's meter as the etext marks it; the feet are the scanner's
     division of each line, with no checks, since the parts are in different meters."""
     from pattu import block_of
     b = block_of(p, start)
     kind = b["kind"] if b else ""
-    if kind:
+    if text == "villibharatam":
+        name, detail = "viruttam", "verses in viruttam; the library marks no meter by verse"
+    elif kind:
         name = CIL_KIND.get(kind, kind)
         detail = f"the etext marks this part as {kind}"
     elif p["title_ta"].endswith("காதை"):
@@ -137,7 +147,12 @@ def build_long(text: str = "pattuppattu") -> None:
         if not us:
             continue
         epic = text != "pattuppattu"
-        scan = scan_akaval(p["lines"], False) if epic else scan_long(p["lines"])   # the whole poem, so vañci passages are seen whole
+        try:
+            if text in ("tiruvacakam", "villibharatam"):     # verses in many meters: named per part, not scanned
+                raise IndexError
+            scan = scan_akaval(p["lines"], text == "manimekalai") if epic else scan_long(p["lines"])   # the whole poem, so vañci passages are seen whole
+        except IndexError:      # a line the scanner can't cut (a stray mark): show the lines without feet
+            scan = {"meter": "", "ok": False, "checks": [], "lines": [[] for _ in p["lines"]]}
         scan.pop("stats", None)
         col = {k: p.get(k) for k in ("tinai", "tinai_ta", "turai_ta", "poet_ta", "addressed_ta", "kantam_ta") if p.get(k)}
         if L.get("poet_ta"):
@@ -145,7 +160,7 @@ def build_long(text: str = "pattuppattu") -> None:
         if col.get("poet_ta"):
             col["poet_tr"] = cap(translit(first_text(col["poet_ta"])))
         col["title_ta"] = p["title_ta"]
-        if epic:
+        if epic and p.get("kantam"):
             col["kantam"] = KANTAM[p["kantam"]]
             if p.get("note_ta"):
                 col["note_ta"], col["note_en"] = p["note_ta"], p.get("note_en", "")
@@ -159,7 +174,7 @@ def build_long(text: str = "pattuppattu") -> None:
                 ai = {k: ai[k] for k in ("lines", "literal", "translation", "modern", "explanation", "model") if k in ai}
             sl = slice(u["start"] - 1, u["end"])
             part = {"lines": scan["lines"][sl]}
-            sc = (long_meter(p, u["start"], part) if epic else
+            sc = (long_meter(p, u["start"], part, text) if epic else
                   {**{k: v for k, v in scan.items() if k != "lines"}, "lines": scan["lines"][sl]})
             rec = {"text": text, "n": u["n"], "poem": head, "s": u["s"], "start": u["start"], "title": u["title"],
                    "lines": u["lines"], "tr": [translit(l) for l in u["lines"]], "colophon": col, "scan": sc, "ai": ai}
@@ -175,7 +190,7 @@ def build_long(text: str = "pattuppattu") -> None:
                      "tinai": p.get("tinai", ""), "tinai_ta": p.get("tinai_ta", ""), "speaker": "",
                      "turai": f"{len(p['lines'])} lines · {len(secs)} sections", "lines": len(p["lines"]),
                      "meter": scan["meter"] if not epic else "", "ai": all(s["ai"] for s in secs), "reel": False,
-                     "sections": secs, **({"kantam": KANTAM[p["kantam"]]} if epic else {})})
+                     "sections": secs, **({"kantam": KANTAM[p["kantam"]]} if epic and p.get("kantam") else {})})
     (out / "index.json").write_text(json.dumps({"text": text, "title": L["title"], "ta": L["ta"],
                                                 "count": len(rows), "poems": rows}, ensure_ascii=False, separators=(",", ":")))
     print(f"{text}: {len(rows)} poems, {sum(len(r['sections']) for r in rows)} sections, "
@@ -184,7 +199,7 @@ def build_long(text: str = "pattuppattu") -> None:
 
 def main() -> None:
     only = set(sys.argv[1:])          # optional: build just these texts
-    for text in ("pattuppattu", "cilappatikaram"):
+    for text in ("pattuppattu", "cilappatikaram", "manimekalai", "tiruvacakam", "villibharatam"):
         if not only or text in only:
             build_long(text)
     for slug, meta in TEXTS.items():
@@ -200,7 +215,10 @@ def main() -> None:
         out.mkdir(parents=True, exist_ok=True)
         rows, with_ai = [], 0
         for p in poems:
-            scan = (scan_kali(p["lines"]) if meta.get("meter") == "kali" else
+            scan = (scan_venpa(p["lines"]) if meta.get("meter") == "venpa" else
+                    {"meter": "kuṟaḷ veṇceṉtuṟai, one-line sayings", "ok": True, "checks": [], "lines": []} if meta.get("meter") == "kanchi" else
+                    {"meter": "song (icaip pāṭal), sung to a tune rather than scanned by feet", "ok": True, "checks": [], "lines": []} if meta.get("meter") == "song" else
+                    scan_kali(p["lines"]) if meta.get("meter") == "kali" else
                     scan_paripatal(p["lines"]) if meta.get("meter") == "pari" else scan_akaval(p["lines"], meta["printed_feet"]))
             scan.pop("stats", None)
             ai_f = ROOT / "data/ai" / slug / f"{p['n']}.json"
@@ -208,7 +226,7 @@ def main() -> None:
             if ai:
                 with_ai += 1
                 ai = {k: ai[k] for k in ("lines", "literal", "translation", "modern", "explanation", "model") if k in ai}
-            col = {k: p.get(k) for k in ("tinai", "tinai_ta", "decad", "section_ta", "subject_ta", "music_ta", "pan_ta", "title_ta", "speaker_ta", "turai_ta", "tukku_ta", "vannam_ta", "poet_ta", "addressed_ta") if p.get(k)}
+            col = {k: p.get(k) for k in ("tinai", "tinai_ta", "chapter", "section", "notes", "decad", "section_ta", "subject_ta", "music_ta", "pan_ta", "title_ta", "speaker_ta", "turai_ta", "tukku_ta", "vannam_ta", "poet_ta", "addressed_ta") if p.get(k)}
             if p.get("speaker_ta"):
                 col["speaker_en"] = speaker_en(p["speaker_ta"])
             if p.get("poet_ta"):
@@ -226,11 +244,13 @@ def main() -> None:
                 if ai and len(ai.get("lines", [])) == len(p["lines"]):
                     rec["sync"] = gloss_sync(p["lines"], ai["lines"])
             (out / f"{p['n']}.json").write_text(json.dumps(rec, ensure_ascii=False, separators=(",", ":")))
-            rows.append({"n": p["n"], "first": p["lines"][0], "poet": col.get("poet_tr", ""), "tinai": p.get("tinai", ""),
+            rows.append({"n": p["n"], "first": p["lines"][0], **({"title_ta": p["title_ta"], "section": p.get("section", "")} if slug == "bharatiyar" else {}), "poet": col.get("poet_tr", ""), "tinai": p.get("tinai", ""),
                          "tinai_ta": p.get("tinai_ta", ""), "speaker": col.get("speaker_en") or translit(p.get("speaker_ta", "")) or "",
                          "turai": cap(translit(first_text(p.get("turai_ta")))) if p.get("turai_ta") else
-                                  cap(translit(p["subject_ta"])) if p.get("subject_ta") else "",
+                                  cap(translit(p["subject_ta"])) if p.get("subject_ta") else
+                                  f"{len(p['lines'])} lines" if slug in _KK or slug == "bharatiyar" else "",
                          "lines": len(p["lines"]), "meter": scan["meter"], "ai": bool(ai),
+                         **({"chapter": p["chapter"]} if p.get("chapter") and not re.match(r"\d", p["chapter"]) else {}),
                          "reel": reel_fit.fits(p["lines"], (ai or {}).get("translation"), rec.get("timing"))})
         (out / "index.json").write_text(json.dumps({"text": slug, "title": meta["title"], "ta": meta["ta"],
                                                     "count": len(rows), "poems": rows}, ensure_ascii=False, separators=(",", ":")))

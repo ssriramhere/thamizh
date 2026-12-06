@@ -1,0 +1,10 @@
+{
+ "translation": "If a plosive follows a word ending in the letter ṇ [ṇakāram], it becomes ṭ [ṭakāram] in a case-relation [vēṟṟumai] context.",
+ "explanation": "This rule governs the sandhi behavior of words ending in the retroflex nasal consonant ṇ when they are followed by a word beginning with a plosive. In a case-relation compound, the final nasal ṇ changes into the retroflex plosive ṭ. This phonetic transformation is restricted to combinations that carry a case-relation meaning.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "மண் + குடம் = மட்குடம்",
+  "note": "The word 'maṇ' (clay) ends in the consonant ṇ. When it combines with 'kuṭam' (pot) in a case-relation meaning 'pot made of clay', the final ṇ changes to ṭ, forming 'maṭkuṭam'."
+ },
+ "model": "gemini-3.5-flash"
+}

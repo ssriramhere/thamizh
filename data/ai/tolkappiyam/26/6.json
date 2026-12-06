@@ -1,0 +1,10 @@
+{
+ "translation": "A single short letter does not become the first metrical unit [acai] by splitting a word.",
+ "explanation": "This rule governs the scanning of metrical syllables at the beginning of a word. It states that a single short syllable cannot be isolated to form a single metrical unit (nēr acai) by splitting it from the rest of the word. Instead, it must be combined with the subsequent syllable to form a double metrical unit (nirai acai).",
+ "example": {
+  "kind": "illustration",
+  "tamil": "அணி",
+  "note": "In the word 'aṇi', the initial short syllable 'a' cannot be split to form a single metrical unit on its own; it must combine with the following syllable 'ṇi' to form a double metrical unit."
+ },
+ "model": "gemini-3.5-flash"
+}

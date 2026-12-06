@@ -1,0 +1,10 @@
+{
+ "translation": "There are also words where the intermediate consonant [oṟṟu] of the same class [iṉam] does not double; in that case, there is no doubling of the following plosive [valleḻuttu].",
+ "explanation": "This rule specifies an exception to the preceding rule regarding two-letter and vowel-continuous words ending in shortened 'u' in case-relations. It states that for certain words of these types, the intermediate consonant does not undergo doubling or modification. When this intermediate doubling does not occur, the initial plosive of the coming word also remains undoubled.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "வரகு + கதிர் = வரகுகதிர்",
+  "note": "Here, the vowel-continuous word 'varaku' (millet) combines with 'katir' (ear of grain) in a case relation. The intermediate consonant does not double, and consequently, the initial plosive 'k' of the second word does not double, resulting in 'varakukatir'."
+ },
+ "model": "gemini-3.5-flash"
+}

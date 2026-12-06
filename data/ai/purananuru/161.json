@@ -146,25 +146,28 @@
      "surface": "பெருமலை",
      "parts": [
       {
-       "text": "பெருமலை",
-       "lemma": "பெருமலை",
-       "gloss": ""
+       "text": "பெரு",
+       "lemma": "பெரு",
+       "gloss": "big"
+      },
+      {
+       "text": "மலை",
+       "lemma": "மலை",
+       "gloss": "mountain"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "big mountain"
     },
     {
-     "surface": "யன்ன",
+     "surface": "அன்ன",
      "parts": [
       {
-       "text": "யன்ன",
-       "lemma": "யன்ன",
-       "gloss": ""
+       "text": "அன்ன",
+       "lemma": "அன்ன",
+       "gloss": "like"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "like"
     },
     {
      "surface": "தோன்றுதல்",
@@ -172,26 +175,28 @@
       {
        "text": "தோன்றுதல்",
        "lemma": "தோன்றுதல்",
-       "gloss": ""
+       "gloss": "appearing"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "appearing"
     },
     {
      "surface": "சூன்முதிர்பு",
      "parts": [
       {
-       "text": "சூன்முதிர்பு",
-       "lemma": "சூன்முதிர்பு",
-       "gloss": ""
+       "text": "சூல்",
+       "lemma": "சூல்",
+       "gloss": "pregnancy"
+      },
+      {
+       "text": "முதிர்பு",
+       "lemma": "முதிர்பு",
+       "gloss": "maturing"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "pregnancy maturing"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -536,13 +541,17 @@
      "surface": "அன்பில்",
      "parts": [
       {
-       "text": "அன்பில்",
-       "lemma": "அன்பில்",
-       "gloss": ""
+       "text": "அன்பு",
+       "lemma": "அன்பு",
+       "gloss": "love"
+      },
+      {
+       "text": "இல்",
+       "lemma": "இல்",
+       "gloss": "without"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "loveless"
     },
     {
      "surface": "ஆடவர்",
@@ -550,23 +559,21 @@
       {
        "text": "ஆடவர்",
        "lemma": "ஆடவர்",
-       "gloss": ""
+       "gloss": "men"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "men"
     },
     {
      "surface": "கொன்று",
      "parts": [
       {
        "text": "கொன்று",
-       "lemma": "கொன்று",
-       "gloss": ""
+       "lemma": "கொல்",
+       "gloss": "having killed"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "having killed"
     },
     {
      "surface": "ஆறு",
@@ -574,26 +581,23 @@
       {
        "text": "ஆறு",
        "lemma": "ஆறு",
-       "gloss": ""
+       "gloss": "way"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "way"
     },
     {
-     "surface": "கவரச்",
+     "surface": "கவர",
      "parts": [
       {
-       "text": "கவரச்",
-       "lemma": "கவரச்",
-       "gloss": ""
+       "text": "கவர",
+       "lemma": "கவர்",
+       "gloss": "to seize"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "to seize"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -662,10 +666,10 @@
       {
        "text": "வன்கலை",
        "lemma": "வன்கலை",
-       "gloss": ""
+       "gloss": "strong male deer"
       }
      ],
-     "gloss": "",
+     "gloss": "strong male deer",
      "split_unverified": true
     },
     {
@@ -673,12 +677,11 @@
      "parts": [
       {
        "text": "தெவிட்டும்",
-       "lemma": "தெவிட்டும்",
-       "gloss": ""
+       "lemma": "தெவிட்டு",
+       "gloss": "calling out"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "calling out"
     },
     {
      "surface": "அருஞ்சுரம்",
@@ -686,10 +689,10 @@
       {
        "text": "அருஞ்சுரம்",
        "lemma": "அருஞ்சுரம்",
-       "gloss": ""
+       "gloss": "difficult desert"
       }
      ],
-     "gloss": "",
+     "gloss": "difficult desert",
      "split_unverified": true
     },
     {
@@ -697,15 +700,13 @@
      "parts": [
       {
        "text": "இறந்தோர்க்கு",
-       "lemma": "இறந்தோர்க்கு",
-       "gloss": ""
+       "lemma": "இறத்தல்",
+       "gloss": "to those who traversed"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "to those who traversed"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -715,11 +716,10 @@
       {
        "text": "இற்றை",
        "lemma": "இற்றை",
-       "gloss": ""
+       "gloss": "this day"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "this day"
     },
     {
      "surface": "நாளடும்",
@@ -727,23 +727,27 @@
       {
        "text": "நாளடும்",
        "lemma": "நாளடும்",
-       "gloss": ""
+       "gloss": "with the day"
       }
      ],
-     "gloss": "",
+     "gloss": "with the day",
      "split_unverified": true
     },
     {
-     "surface": "யாண்டுதலைப்",
+     "surface": "யாண்டுதலை",
      "parts": [
       {
-       "text": "யாண்டுதலைப்",
-       "lemma": "யாண்டுதலைப்",
-       "gloss": ""
+       "text": "யாண்டு",
+       "lemma": "யாண்டு",
+       "gloss": "year"
+      },
+      {
+       "text": "தலை",
+       "lemma": "தலை",
+       "gloss": "beginning"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "beginning of the year"
     },
     {
      "surface": "பெயர்",
@@ -751,26 +755,23 @@
       {
        "text": "பெயர்",
        "lemma": "பெயர்",
-       "gloss": ""
+       "gloss": "to return"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "to return"
     },
     {
-     "surface": "எனக்",
+     "surface": "என",
      "parts": [
       {
-       "text": "எனக்",
-       "lemma": "எனக்",
-       "gloss": ""
+       "text": "என",
+       "lemma": "என",
+       "gloss": "thus"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "thus"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [

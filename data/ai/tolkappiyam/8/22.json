@@ -1,0 +1,10 @@
+{
+ "translation": "The ending of the word āyiram [thousand] will associate with the increment attu when a matching number comes before it.",
+ "explanation": "This rule governs how the word 'āyiram' (thousand) combines with a subsequent numeral to form compound numbers. When a matching number follows 'āyiram', its final -m ending is replaced by the inflectional increment 'attu'. This rule ensures the correct sandhi form for numbers like one thousand and one.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "ஆயிரம் + ஒன்று = ஆயிரத்து ஒன்று",
+  "note": "When the word 'āyiram' (thousand) is followed by 'oṉṟu' (one), the final -m of 'āyiram' is replaced by the increment 'attu', resulting in 'āyirattu oṉṟu' (one thousand and one)."
+ },
+ "model": "gemini-3.5-flash"
+}

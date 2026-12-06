@@ -1,0 +1,10 @@
+{
+ "translation": "When the kinship term tantai [father] follows a proper name, the initial consonant of tantai is lost and the vowel 'a' remains, while in that proper name, the ending 'aṉ' is lost, leaving its consonant.",
+ "explanation": "This rule describes the compounding of a personal proper name ending in '-aṉ' with the kinship term 'tantai' (father). When they merge, the initial 't-' of 'tantai' is dropped, leaving 'antai', and the final '-aṉ' of the preceding proper name is deleted while retaining its preceding consonant. This results in a blended kinship term representing 'the father of so-and-so'.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "சாத்தன் + தந்தை = சாத்தந்தை",
+  "note": "In this compound meaning 'Cāttaṉ's father', the proper name 'Cāttaṉ' loses its '-aṉ' ending to become 'Cātt-', and 'tantai' loses its initial 't-' to become '-antai', which combine to form 'Cāttantai'."
+ },
+ "model": "gemini-3.5-flash"
+}

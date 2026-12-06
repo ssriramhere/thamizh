@@ -1,0 +1,10 @@
+{
+ "translation": "They say that the increment 'ē' is appropriate for all existing words ending in a vowel or a consonant that denote measure, weight, or number, when they are followed by their respective subordinate terms that appear after them.",
+ "explanation": "This rule explains the sandhi behavior of words representing measurements of volume, weight, or numerical values when they are combined with smaller, subordinate units. When such terms are joined, the inflectional increment 'ē' is inserted between the primary unit and the subsequent smaller unit. This rule applies universally to these categories, whether the preceding word ends in a vowel or a consonant.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "உழக்கு + ஆழாக்கு = உழக்கேஆழாக்கு",
+  "note": "The word 'uḻakku' (a measure) is joined with 'āḻākku' (a smaller measure) by inserting the increment 'ē' between them, demonstrating how the rule links a primary measure to its subordinate."
+ },
+ "model": "gemini-3.5-flash"
+}

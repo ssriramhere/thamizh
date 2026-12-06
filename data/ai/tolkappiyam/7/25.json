@@ -1,0 +1,10 @@
+{
+ "translation": "For the word 'irā' [night], the sound 'a' [akaram] does not occur.",
+ "explanation": "This rule governs the sandhi behavior of the specific noun 'irā' (night), which ends in the long vowel 'ā'. While the preceding rule prescribes the insertion of the increment 'a' (akaram) for certain words ending in 'ā' when followed by a hard consonant, this rule explicitly exempts 'irā' from that requirement. Consequently, it combines with a following word without receiving this increment.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "இரா + பள்ளி = இராப்பள்ளி",
+  "note": "When the word 'irā' (night) combines with 'paḷḷi' (school), the increment 'a' is not added, resulting in 'irāppaḷḷi' with only the doubling of the following consonant 'p'."
+ },
+ "model": "gemini-3.5-flash"
+}

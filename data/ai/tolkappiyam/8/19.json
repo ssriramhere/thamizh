@@ -1,0 +1,10 @@
+{
+ "translation": "In all non-case relations [alvaḻi], [the final -m] becomes a nasal [melleḻuttu].",
+ "explanation": "This rule specifies the sandhi behavior of words ending in the consonant -m when they are followed by a word beginning with a plosive in a non-case relation (alvaḻi). Instead of dropping or undergoing other changes, the final -m is replaced by the homorganic nasal corresponding to the incoming plosive. This maintains a smooth nasal transition between the words.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "நிலம் + கடந்தான் = நிலங்கடந்தான்",
+  "note": "In this non-case combination, the word 'nilam' (land) ends in -m and is followed by 'kaṭantāṉ' (crossed) starting with the plosive 'k'. The final -m changes to the homorganic nasal 'ṅ' (மெல்லெழுத்து), forming 'nilaṅkaṭantāṉ'."
+ },
+ "model": "gemini-3.5-flash"
+}

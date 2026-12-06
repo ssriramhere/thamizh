@@ -1602,52 +1602,77 @@
      "surface": "தணியா",
      "parts": [
       {
-       "text": "தணியா",
-       "lemma": "தணியா",
-       "gloss": ""
+       "text": "தணி",
+       "lemma": "தணி",
+       "gloss": "appease"
+      },
+      {
+       "text": "ஆ",
+       "lemma": "ஆ",
+       "gloss": "negative relative participle suffix"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "unappeasable"
     },
     {
-     "surface": "வேட்கையுஞ்",
+     "surface": "வேட்கையும்",
      "parts": [
       {
-       "text": "வேட்கையுஞ்",
-       "lemma": "வேட்கையுஞ்",
-       "gloss": ""
+       "text": "வேட்கை",
+       "lemma": "வேட்கை",
+       "gloss": "desire"
+      },
+      {
+       "text": "உம்",
+       "lemma": "உம்",
+       "gloss": "and"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "and desire"
     },
     {
-     "surface": "சிறிதுதணித்",
+     "surface": "சிறிது",
      "parts": [
       {
-       "text": "சிறிதுதணித்",
-       "lemma": "சிறிதுதணித்",
-       "gloss": ""
+       "text": "சிறிது",
+       "lemma": "சிறிது",
+       "gloss": "a little"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "a little"
     },
     {
-     "surface": "தனனே",
+     "surface": "தணித்தனனே",
      "parts": [
       {
-       "text": "தனனே",
-       "lemma": "தனனே",
-       "gloss": ""
+       "text": "தணி",
+       "lemma": "தணி",
+       "gloss": "appease"
+      },
+      {
+       "text": "த்",
+       "lemma": "த்",
+       "gloss": "past tense marker"
+      },
+      {
+       "text": "த்",
+       "lemma": "த்",
+       "gloss": "past tense marker"
+      },
+      {
+       "text": "அனன்",
+       "lemma": "அனன்",
+       "gloss": "he"
+      },
+      {
+       "text": "ஏ",
+       "lemma": "ஏ",
+       "gloss": "indeed"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "he appeased indeed"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -1846,13 +1871,17 @@
      "surface": "சிறைப்படு",
      "parts": [
       {
-       "text": "சிறைப்படு",
-       "lemma": "சிறைப்படு",
-       "gloss": ""
+       "text": "சிறை",
+       "lemma": "சிறை",
+       "gloss": "prison"
+      },
+      {
+       "text": "படு",
+       "lemma": "படு",
+       "gloss": "befall"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "prison-befalling"
     },
     {
      "surface": "கோட்டஞ்",
@@ -1860,23 +1889,27 @@
       {
        "text": "கோட்டஞ்",
        "lemma": "கோட்டஞ்",
-       "gloss": ""
+       "gloss": "jail"
       }
      ],
-     "gloss": "",
+     "gloss": "jail",
      "split_unverified": true
     },
     {
      "surface": "சீமின்",
      "parts": [
       {
-       "text": "சீமின்",
-       "lemma": "சீமின்",
-       "gloss": ""
+       "text": "சீ",
+       "lemma": "சீ",
+       "gloss": "sweep"
+      },
+      {
+       "text": "மின்",
+       "lemma": "மின்",
+       "gloss": "plural imperative suffix"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "cleanse!"
     },
     {
      "surface": "யாவதுங்",
@@ -1884,14 +1917,13 @@
       {
        "text": "யாவதுங்",
        "lemma": "யாவதுங்",
-       "gloss": ""
+       "gloss": "whatsoever"
       }
      ],
-     "gloss": "",
+     "gloss": "whatsoever",
      "split_unverified": true
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -2155,13 +2187,17 @@
      "surface": "கோன்முறை",
      "parts": [
       {
-       "text": "கோன்முறை",
-       "lemma": "கோன்முறை",
-       "gloss": ""
+       "text": "கோல்",
+       "lemma": "கோல்",
+       "gloss": "sceptre"
+      },
+      {
+       "text": "முறை",
+       "lemma": "முறை",
+       "gloss": "justice"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "sceptred justice"
     },
     {
      "surface": "யறைந்த",
@@ -2169,10 +2205,10 @@
       {
        "text": "யறைந்த",
        "lemma": "யறைந்த",
-       "gloss": ""
+       "gloss": "who proclaimed"
       }
      ],
-     "gloss": "",
+     "gloss": "who proclaimed",
      "split_unverified": true
     },
     {
@@ -2180,12 +2216,11 @@
      "parts": [
       {
        "text": "கொற்ற",
-       "lemma": "கொற்ற",
-       "gloss": ""
+       "lemma": "கொற்றம்",
+       "gloss": "victorious"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "victorious"
     },
     {
      "surface": "வேந்தன்",
@@ -2193,14 +2228,12 @@
       {
        "text": "வேந்தன்",
        "lemma": "வேந்தன்",
-       "gloss": ""
+       "gloss": "king"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "king"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [

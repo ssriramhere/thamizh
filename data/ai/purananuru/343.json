@@ -675,37 +675,49 @@
      "surface": "தந்தையும்",
      "parts": [
       {
-       "text": "தந்தையும்",
-       "lemma": "தந்தையும்",
-       "gloss": ""
+       "text": "தந்தை",
+       "lemma": "தந்தை",
+       "gloss": "father"
+      },
+      {
+       "text": "உம்",
+       "lemma": "உம்",
+       "gloss": "even"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "even the father"
     },
     {
      "surface": "கொடாஅன்",
      "parts": [
       {
-       "text": "கொடாஅன்",
-       "lemma": "கொடாஅன்",
-       "gloss": ""
+       "text": "கொடு",
+       "lemma": "கொடு",
+       "gloss": "give"
+      },
+      {
+       "text": "ஆ",
+       "lemma": "ஆ",
+       "gloss": "not"
+      },
+      {
+       "text": "அன்",
+       "lemma": "அன்",
+       "gloss": "he"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "he who does not give"
     },
     {
      "surface": "ஆயின்",
      "parts": [
       {
        "text": "ஆயின்",
-       "lemma": "ஆயின்",
-       "gloss": ""
+       "lemma": "ஆகு",
+       "gloss": "if it is so"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "if so / but"
     },
     {
      "surface": "வந்தோர்",
@@ -713,14 +725,13 @@
       {
        "text": "வந்தோர்",
        "lemma": "வந்தோர்",
-       "gloss": ""
+       "gloss": "those who came"
       }
      ],
-     "gloss": "",
+     "gloss": "those who came",
      "split_unverified": true
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -781,40 +792,83 @@
      "surface": "வருந்தின்று",
      "parts": [
       {
-       "text": "வருந்தின்று",
-       "lemma": "வருந்தின்று",
-       "gloss": ""
+       "text": "வருந்து",
+       "lemma": "வருந்து",
+       "gloss": "suffer"
+      },
+      {
+       "text": "இன்று",
+       "lemma": "இன்று",
+       "gloss": "it (past tense)"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "it suffered"
     },
     {
      "surface": "கொல்லோ",
      "parts": [
       {
-       "text": "கொல்லோ",
-       "lemma": "கொல்லோ",
-       "gloss": ""
+       "text": "கொல்",
+       "lemma": "கொல்",
+       "gloss": "particle of doubt"
+      },
+      {
+       "text": "ஓ",
+       "lemma": "ஓ",
+       "gloss": "clitic of emphasis"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "indeed / is it not?"
     },
     {
-     "surface": "தானேபருந்துஉயிர்த்து",
+     "surface": "தானே",
      "parts": [
       {
-       "text": "தானேபருந்துஉயிர்த்து",
-       "lemma": "தானேபருந்துஉயிர்த்து",
-       "gloss": ""
+       "text": "தான்",
+       "lemma": "தான்",
+       "gloss": "self"
+      },
+      {
+       "text": "ஏ",
+       "lemma": "ஏ",
+       "gloss": "emphasis"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "itself / indeed"
+    },
+    {
+     "surface": "பருந்து",
+     "parts": [
+      {
+       "text": "பருந்து",
+       "lemma": "பருந்து",
+       "gloss": "kite / vulture"
+      }
+     ],
+     "gloss": "kite / vulture"
+    },
+    {
+     "surface": "உயிர்த்து",
+     "parts": [
+      {
+       "text": "உயிர்",
+       "lemma": "உயிர்",
+       "gloss": "breathe / sigh"
+      },
+      {
+       "text": "த்",
+       "lemma": "த்",
+       "gloss": "past tense marker"
+      },
+      {
+       "text": "து",
+       "lemma": "து",
+       "gloss": "having"
+      }
+     ],
+     "gloss": "having sighed"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [

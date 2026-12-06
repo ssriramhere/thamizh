@@ -24,6 +24,24 @@ const EMAIL = /^[^\s@<>()\[\]\\,;:"]+@[^\s@<>()\[\]\\,;:"]+\.[^\s@<>()\[\]\\,;:"
 const poem = (slug) => (n) => `https://thamizh.ai/poem?t=${slug}&n=${n}`;
 const TEXTS = {
   kural: { title: "Tirukkuṟaḷ", max: 1330, unit: "Kuṟaḷ", url: (n) => `https://thamizh.ai/kural?n=${n}` },
+  naladiyar: { title: "Nālaṭiyār", max: 400, url: poem("naladiyar") },
+  nanmanikkatikai: { title: "Nāṉmaṇikkaṭikai", max: 104, url: poem("nanmanikkatikai") },
+  inna_narpatu: { title: "Iṉṉā nāṟpatu", max: 40, url: poem("inna_narpatu") },
+  iniyavai_narpatu: { title: "Iṉiyavai nāṟpatu", max: 40, url: poem("iniyavai_narpatu") },
+  kar_narpatu: { title: "Kār nāṟpatu", max: 40, url: poem("kar_narpatu") },
+  kalavali_narpatu: { title: "Kaḷavaḻi nāṟpatu", max: 41, url: poem("kalavali_narpatu") },
+  aintinai_aimpatu: { title: "Aintiṇai aimpatu", max: 51, url: poem("aintinai_aimpatu") },
+  aintinai_elupatu: { title: "Aintiṇai eḻupatu", max: 66, url: poem("aintinai_elupatu") },
+  tinaimoli_aimpatu: { title: "Tiṇaimoḻi aimpatu", max: 50, url: poem("tinaimoli_aimpatu") },
+  tinaimalai: { title: "Tiṇaimālai nūṟṟaimpatu", max: 154, url: poem("tinaimalai") },
+  kainnilai: { title: "Kainnilai", max: 60, url: poem("kainnilai") },
+  tirikatukam: { title: "Tirikaṭukam", max: 100, url: poem("tirikatukam") },
+  acarakkovai: { title: "Ācārakkōvai", max: 100, url: poem("acarakkovai") },
+  palamoli: { title: "Paḻamoḻi nāṉūṟu", max: 400, url: poem("palamoli") },
+  sirupanchamulam: { title: "Ciṟupañcamūlam", max: 97, url: poem("sirupanchamulam") },
+  mudumoli_kanchi: { title: "Mutumoḻikkāñci", max: 100, url: poem("mudumoli_kanchi") },
+  elati: { title: "Elāti", max: 81, url: poem("elati") },
+  bharatiyar: { title: "Bhāratiyār", max: 100, url: poem("bharatiyar") },
   kuruntokai: { title: "Kuṟuntokai", max: 401, url: poem("kuruntokai") },
   narrinai: { title: "Naṟṟiṇai", max: 400, url: poem("narrinai") },
   ainkurunuru: { title: "Aiṅkuṟunūṟu", max: 500, url: poem("ainkurunuru") },
@@ -35,12 +53,18 @@ const TEXTS = {
   // read a section at a time: n is the section's unit, poem × 100 + section
   pattuppattu: { title: "Pattuppāṭṭu", max: 1099, unit: "Pattuppāṭṭu section",
     url: (n) => `https://thamizh.ai/poem?t=pattuppattu&n=${Math.floor(n / 100)}&s=${n % 100}` },
+  manimekalai: { title: "Maṇimēkalai", max: 3099, unit: "Maṇimēkalai section",
+    url: (n) => `https://thamizh.ai/poem?t=manimekalai&n=${Math.floor(n / 100)}&s=${n % 100}` },
+  tiruvacakam: { title: "Tiruvācakam", max: 5199, unit: "Tiruvācakam section",
+    url: (n) => `https://thamizh.ai/poem?t=tiruvacakam&n=${Math.floor(n / 100)}&s=${n % 100}` },
+  villibharatam: { title: "Villi Bhāratam", max: 4699, unit: "Villi Bhāratam section",
+    url: (n) => `https://thamizh.ai/poem?t=villibharatam&n=${Math.floor(n / 100)}&s=${n % 100}` },
   cilappatikaram: { title: "Cilappatikāram", max: 3099, unit: "Cilappatikāram section",
     url: (n) => `https://thamizh.ai/poem?t=cilappatikaram&n=${Math.floor(n / 100)}&s=${n % 100}` },
 };
 // In a Kuṟaḷ, wi counts the words of the couplet. In a poem, wi = line × 100 + word (both from 0).
 // In a Pattuppāṭṭu section the line is counted within the section.
-const where = (text, wi) => (text === "kural" ? `word ${wi + 1}` : `line ${Math.floor(wi / 100) + 1}${text === "pattuppattu" || text === "cilappatikaram" ? " of the section" : ""}, word ${(wi % 100) + 1}`);
+const where = (text, wi) => (text === "kural" ? `word ${wi + 1}` : `line ${Math.floor(wi / 100) + 1}${["pattuppattu", "cilappatikaram", "manimekalai", "tiruvacakam", "villibharatam"].includes(text) ? " of the section" : ""}, word ${(wi % 100) + 1}`);
 const TAMIL = /^[஀-௿]+$/;
 
 async function redis(commands) {

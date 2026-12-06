@@ -1,0 +1,10 @@
+{
+ "translation": "The word 'kīḻ' [below] appears with optional alternation.",
+ "explanation": "This rule governs the sandhi behavior of the word 'kīḻ' (meaning 'below' or 'under') when followed by a hard consonant. It states that the combination occurs with alternation, meaning it can either retain the final 'ḻ' and double the following plosive, or transform the final 'ḻ' into 'ṭ'.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "கீழ் + குடம் = கீழ்க்குடம் / கீட்குடம்",
+  "note": "When the word 'kīḻ' (below) is followed by 'kuṭam' (pot), it can either combine as 'kīḻkkuṭam' where the final 'ḻ' is retained and the following plosive doubles, or as 'kīṭkuṭam' where the 'ḻ' changes to 'ṭ'."
+ },
+ "model": "gemini-3.5-flash"
+}

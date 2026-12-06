@@ -1,0 +1,10 @@
+{
+ "translation": "They say there are also related words of that class which come with the increment 'ak' while the consonant does not change its nature.",
+ "explanation": "This rule describes a specific sandhi behavior for certain words ending in the shortened 'u' (kuṟṟiyalukaram) when they combine with a following word. It states that some words belonging to these classes can take the inflectional increment 'ak' during combination. When this happens, the consonant that originally held the shortened 'u' remains unchanged (it does not double or alter), and the 'u' is replaced by the increment 'ak'.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "எருது + கோடு = எருதக்கோடு",
+  "note": "Here, the word 'eṟutu' (bull), which ends in a shortened 'u', combines with 'kōṭu' (horn). The shortened 'u' is dropped, the increment 'ak' is inserted, and the consonant 't' remains unchanged, resulting in 'eṟutakkōṭu' (bull's horn)."
+ },
+ "model": "gemini-3.5-flash"
+}

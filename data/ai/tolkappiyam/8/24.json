@@ -1,0 +1,10 @@
+{
+ "translation": "Words denoting measure [aḷavu] and weight [niṟai] behave in the manner of case-relations [vēṟṟumai].",
+ "explanation": "This rule dictates that when a word ending in a consonant is followed by a word signifying a measure or a weight, the sandhi changes follow the rules of case-relation rather than non-case relation. This ensures that the final consonant undergoes the standard hardening or modification prescribed for case-relation combinations.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "பொன் + கழஞ்சு = பொற்கழஞ்சு",
+  "note": "The word 'பொன்' (gold) ends in the consonant 'ன்'. When combined with 'கழஞ்சு' (a unit of weight), it follows case-relation sandhi rules, transforming the final 'ன்' into 'ற்' to form 'பொற்கழஞ்சு'."
+ },
+ "model": "gemini-3.5-flash"
+}

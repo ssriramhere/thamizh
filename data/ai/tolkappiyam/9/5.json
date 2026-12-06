@@ -1,0 +1,10 @@
+{
+ "translation": "When the letter ya [yakaram] comes as the initial of the following word, the letter i [ikaram] becomes shortened, and the u-ending word [ukarak kiḷavi] does not appear at all.",
+ "explanation": "This rule explains the transformation of a shortened u (kuṟṟiyalukaram) when it is followed by a word beginning with the semi-vowel y. The final shortened u of the preceding word is completely dropped, and in its place, a shortened i (kuṟṟiyalikaram) is produced. This governs the specific sandhi behavior where u changes to i before y.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "கொக்கு + யாது = கொக்கியாது",
+  "note": "In this example, the word 'kokku' ends in a shortened u. When the word 'yātu' (starting with y) follows it, the u is replaced by a shortened i, forming 'kokkiyātu'."
+ },
+ "model": "gemini-3.5-flash"
+}

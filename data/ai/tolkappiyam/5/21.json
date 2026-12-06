@@ -1,0 +1,10 @@
+{
+ "translation": "The consonant ending that is conjoined with the vowel 'u' [u-karam] remains in its natural state [iyarkai] when 'y' [ya-karam] or a vowel [uyir] follows.",
+ "explanation": "This rule describes the behavior of words ending in consonants that are pronounced with an enunciative 'u' vowel. When these words are followed by a word beginning with the consonant 'y' or any vowel, they do not undergo complex sandhi transformations but instead retain their natural form, allowing the final consonant to join directly with the incoming sound.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "உரிஞு + யாது = உரிஞ்யாது",
+  "note": "The word 'uriñu' ends in the consonant 'ñ' with an enunciative 'u'. When followed by 'yātu' starting with 'y', the 'u' drops and the consonant 'ñ' joins naturally with 'y' to form 'uriñyātu'."
+ },
+ "model": "gemini-3.5-flash"
+}

@@ -1,0 +1,10 @@
+{
+ "translation": "The negative elliptical word [etirmarai eccam] has its completion in a negative.",
+ "explanation": "This rule governs the syntactic resolution of a word or particle that carries a negative implication but is left incomplete. It states that such an elliptical form must be completed by a verb or word that is also in the negative. This ensures that the implied negation is grammatically and semantically fulfilled.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "யானோ கொண்டேன்? கொள்ளேன்",
+  "note": "In this illustration, the interrogative particle 'ō' in 'yāṉō' ('Did I?') acts as a negative ellipse implying 'I did not', which is syntactically completed by the negative verb 'koḷḷēṉ' ('I did not take')."
+ },
+ "model": "gemini-3.5-flash"
+}

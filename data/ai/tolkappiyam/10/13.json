@@ -1,0 +1,10 @@
+{
+ "translation": "Avoid errors in replies [ceppu] and questions [viṉā].",
+ "explanation": "This rule mandates that both questions and their corresponding answers must be free from incongruity or grammatical error. It governs the logical and syntactic agreement between an inquiry and its response, ensuring that the reply directly and correctly addresses the question asked.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "வினா: சாத்தன் வந்தானோ? செப்பு: சாத்தன் வந்தான்.",
+  "note": "This illustrates a correct question and answer pair. Asking 'Did Cattan come?' and replying 'Cattan came' avoids the error of mismatching the subject or the topic of inquiry."
+ },
+ "model": "gemini-3.5-flash"
+}

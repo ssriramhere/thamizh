@@ -1,0 +1,10 @@
+{
+ "translation": "The word ending in the vowel ē [ஏ] is of the same nature as that ending in the vowel ū [ஊ].",
+ "explanation": "This rule specifies that words ending in the long vowel 'ē' follow the same sandhi rules as those ending in the long vowel 'ū'. When a word ending in 'ē' is followed by a word beginning with a plosive in a case-relation compound, the plosive is doubled.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "சே + குடம் = சேக்குடம்",
+  "note": "The word 'cē' (bull) ends in the long vowel 'ē'. When it combines with 'kuṭam' (pot) in a case relation, the initial plosive 'k' of the second word is doubled to form 'cēkkuṭam', following the pattern of words ending in 'ū'."
+ },
+ "model": "gemini-3.5-flash"
+}

@@ -1,0 +1,10 @@
+{
+ "translation": "The measure named 'kalam' [a unit of dry measure] takes the increment 'attu' [an inflectional increment] in between.",
+ "explanation": "This rule specifies the sandhi behavior of the measurement word 'kalam' when it undergoes compounding. It states that the inflectional increment 'attu' must be inserted between 'kalam' and the following word. This changes the base form 'kalam' to 'kalattu' before the final compound is formed.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "கலம் + குறை = கலத்துக்குறை",
+  "note": "When the measure 'kalam' is combined with 'kuṟai' (deficit), the increment 'attu' is inserted in between, resulting in the compound form 'kalattukkuṟai'."
+ },
+ "model": "gemini-3.5-flash"
+}

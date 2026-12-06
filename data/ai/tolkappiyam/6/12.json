@@ -1,0 +1,10 @@
+{
+ "translation": "The other [words ending in] 'v' [vakaram] will associate with [the increment] 'iṉ'.",
+ "explanation": "This rule specifies the inflectional increment for nouns ending in the consonant 'v' that are not demonstrative pronouns. When such nouns are followed by a case suffix, they receive the increment 'iṉ' before the suffix is attached. This distinguishes them from the demonstratives 'av', 'iv', and 'uv' which follow a different rule of transformation.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "தெவ் + ஐ = தெவ்வினை",
+  "note": "The noun 'tevv' (enemy) ends in 'v'. When combined with the accusative case suffix 'ai', the increment 'iṉ' is inserted, yielding 'tevviṉai' (of the enemy) after applying standard doubling rules."
+ },
+ "model": "gemini-3.5-flash"
+}

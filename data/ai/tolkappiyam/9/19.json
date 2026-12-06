@@ -1,0 +1,10 @@
+{
+ "translation": "If the others [consonants] come before [it], it [the āytam character] does not remain.",
+ "explanation": "This sūtra governs the behavior of the āytam letter in demonstrative pronouns like 'ahtu' (அஃது) when followed by a consonant in non-case relations. While the previous rule preserves the āytam before a vowel, this rule dictates that the āytam is dropped when a consonant follows. This causes the word to revert to its simpler form, such as 'atu' (அது).",
+ "example": {
+  "kind": "illustration",
+  "tamil": "அஃது + கடிது = அது கடிது",
+  "note": "Here, the word 'அஃது' (ahtu) is followed by 'கடிது' (kaṭitu), which begins with the consonant 'க' (ka). In accordance with the rule, the āytam letter 'ஃ' is dropped, yielding 'அது கடிது' (atu kaṭitu)."
+ },
+ "model": "gemini-3.5-flash"
+}

@@ -1,0 +1,10 @@
+{
+ "translation": "Except in the meanings of the second [ai] and seventh [kaṇ] cases, the actual case suffixes do not undergo ellipsis at the end of words.",
+ "explanation": "This rule governs the ellipsis of case markers in Tamil syntax. It states that while the markers for the second (accusative) and seventh (locative) cases can be omitted or implied in certain contexts, the markers for other cases must be explicitly expressed at the end of the noun. This prevents ambiguity by ensuring that relations like instrument, purpose, or source are always clearly marked.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "சாத்தனோடு வந்தான்",
+  "note": "In this phrase meaning 'he came with Cāttaṉ', the third case marker '-ōṭu' (with) is explicitly attached to the noun. According to the rule, this marker cannot be elided to 'சாத்தன் வந்தான்' while still retaining the associative meaning, unlike the second or seventh cases which frequently undergo ellipsis."
+ },
+ "model": "gemini-3.5-flash"
+}

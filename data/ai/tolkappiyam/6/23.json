@@ -1,0 +1,10 @@
+{
+ "translation": "Before [a word with] an ending of shortened u [kuṟṟiyalukaram], the increment [cāriyai] called 'iṉ' will appear completely.",
+ "explanation": "This rule specifies the inflectional increment that must be inserted when a noun ending in a shortened 'u' (kuṟṟiyalukaram) is followed by a case suffix. It dictates that the increment 'iṉ' is added in its entirety to link the base noun and the case ending. This is a general rule for words of this phonetic shape during declension.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "வண்டு + ஐ = வண்டினை",
+  "note": "The noun 'vaṇṭu' (bee) ends in a shortened 'u'. When combined with the second case suffix 'ai', the increment 'iṉ' is inserted between them, yielding 'vaṇṭiṉai' (the bee, as an object)."
+ },
+ "model": "gemini-3.5-flash"
+}

@@ -1,0 +1,10 @@
+{
+ "translation": "Those other than vowels [uyir] and consonant-vowels [uyirmey] do not become the beginning [mutal] of a word [moḻi].",
+ "explanation": "This rule defines the restriction on what sounds can initiate a word in Tamil. It specifies that only vowels and consonant-vowel compounds are permitted at the beginning of a word, thereby excluding pure consonants and secondary sounds like the āytam. This ensures that every Tamil word begins with a fully vocalized sound.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "க் (pure consonant) / ஃ (āytam)",
+  "note": "A pure consonant such as 'க்' or the dependent letter 'ஃ' cannot appear at the start of a word; they must either combine with a vowel to form a consonant-vowel like 'க' (ka) or appear in the middle of a word."
+ },
+ "model": "gemini-3.5-flash"
+}

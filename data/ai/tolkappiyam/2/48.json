@@ -1,0 +1,10 @@
+{
+ "translation": "The letter 'v' [vakaram] occurs at the end of four words.",
+ "explanation": "This rule restricts the occurrence of the consonant 'v' at the end of words in Tamil. It declares that there are only four specific words in the language that can end with this sound. These words are the three demonstrative pronouns and a word meaning enmity.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "அவ், இவ், உவ், தெவ்",
+  "note": "These are the only four words in Tamil that end with the consonant 'v' (வகரம்), representing the demonstrative pronouns 'av', 'iv', 'uv' and the noun 'tev' (enmity)."
+ },
+ "model": "gemini-3.5-flash"
+}

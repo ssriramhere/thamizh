@@ -1,0 +1,10 @@
+{
+ "translation": "If a plosive follows a word ending in the letter ṉ [the alveolar nasal], it becomes ṟ [the alveolar plosive] in a case-relation context.",
+ "explanation": "This rule describes the sandhi behavior of words ending in the consonant ṉ when they are followed by a hard consonant or plosive. In a case-relation combination, the final nasal ṉ changes into the corresponding alveolar plosive ṟ. This rule governs noun-noun combinations where the first noun acts as an attribute or case-modifier to the second.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "பொன் + குடம் = பொற்குடம்",
+  "note": "The noun 'poṉ' (gold) ends in the nasal ṉ. When combined with 'kuṭam' (pot) beginning with the plosive 'k' in a case relation, the ṉ changes to ṟ, yielding 'poṟkuṭam'."
+ },
+ "model": "gemini-3.5-flash"
+}

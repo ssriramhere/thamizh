@@ -1,0 +1,10 @@
+{
+ "translation": "If a soft consonant [nasal] follows, there is alternation with the final consonant.",
+ "explanation": "This rule describes the sandhi behavior of nouns ending in the consonant 'v' when followed by a word beginning with a soft consonant. It specifies that the final consonant can either remain unchanged or alternate by transforming into the corresponding nasal. This results in two permissible sandhi forms for such combinations.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "கவ் + மாண் = கம்மாண் / கவ்மாண்",
+  "note": "When the word 'kav' ending in 'v' is followed by 'māṇ' starting with the nasal 'm', the final 'v' either becomes 'm' or remains as 'v', showing the alternation allowed by the rule."
+ },
+ "model": "gemini-3.5-flash"
+}

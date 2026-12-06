@@ -1,0 +1,10 @@
+{
+ "translation": "They say that the final consonant and the u-vowel of the third-person word 'ellārum' [all of them] and the second-person word 'ellīrum' [all of you] are lost; the consonant 'r' must remain; the particle 'um' will stand at the very end; 'tam' will come in the middle for the third-person word, and 'num' will come in the middle for the second-person word.",
+ "explanation": "This rule governs how the collective pronouns 'ellārum' (third person) and 'ellīrum' (second person) combine with case suffixes. When a case suffix is attached, the final '-um' of the base word is removed, leaving the final consonant 'r', and is shifted to the very end of the inflected form. Additionally, the inflectional increments 'tam' (for the third person) and 'num' (for the second person) are inserted between the modified base and the case suffix.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "எல்லாரும் + ஐ = எல்லார்தம்மையும்",
+  "note": "When the third-person pronoun 'ellārum' (all of them) merges with the accusative case suffix 'ai', the final 'u' and 'm' are dropped, the increment 'tam' is inserted in the middle, and 'um' is placed at the end, yielding 'ellārtammaiyum'."
+ },
+ "model": "gemini-3.5-flash"
+}

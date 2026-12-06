@@ -77,6 +77,7 @@ def main() -> None:
     OUT = ROOT / f"data/ai/{a.text}/sections"
     poems = json.loads((ROOT / f"data/build/{a.text}.json").read_text())
     what = ("one long Caṅkam poem from Pattuppāṭṭu" if a.text == "pattuppattu" else
+            "one kātai (canto) of Maṇimēkalai, the Tamil epic of Cīttalaic Cāttaṉār" if a.text == "manimekalai" else
             "one kātai (canto) of Cilappatikāram, the Tamil epic of Iḷaṅkō Aṭikaḷ")
     instructions = INSTRUCTIONS.replace("{what}", what)
     from google import genai

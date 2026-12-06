@@ -78,10 +78,10 @@
       {
        "text": "கடவுட்",
        "lemma": "கடவுட்",
-       "gloss": ""
+       "gloss": "divine"
       }
      ],
-     "gloss": "",
+     "gloss": "divine",
      "split_unverified": true
     },
     {
@@ -90,23 +90,27 @@
       {
        "text": "பத்தினிக்",
        "lemma": "பத்தினிக்",
-       "gloss": ""
+       "gloss": "chaste wife"
       }
      ],
-     "gloss": "",
+     "gloss": "chaste wife",
      "split_unverified": true
     },
     {
      "surface": "கற்கால்",
      "parts": [
       {
-       "text": "கற்கால்",
-       "lemma": "கற்கால்",
-       "gloss": ""
+       "text": "கல்",
+       "lemma": "கல்",
+       "gloss": "stone"
+      },
+      {
+       "text": "கால்",
+       "lemma": "கால்",
+       "gloss": "bringing"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "bringing of the stone"
     },
     {
      "surface": "கொண்டபின்",
@@ -114,14 +118,13 @@
       {
        "text": "கொண்டபின்",
        "lemma": "கொண்டபின்",
-       "gloss": ""
+       "gloss": "after taking"
       }
      ],
-     "gloss": "",
+     "gloss": "after taking",
      "split_unverified": true
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -446,52 +449,68 @@
      "surface": "உயிர்த்தொகை",
      "parts": [
       {
-       "text": "உயிர்த்தொகை",
-       "lemma": "உயிர்த்தொகை",
-       "gloss": ""
+       "text": "உயிர்",
+       "lemma": "உயிர்",
+       "gloss": "life"
+      },
+      {
+       "text": "தொகை",
+       "lemma": "தொகை",
+       "gloss": "sum"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "sum of lives"
     },
     {
-     "surface": "யுண்ட",
+     "surface": "உண்ட",
      "parts": [
       {
-       "text": "யுண்ட",
-       "lemma": "யுண்ட",
-       "gloss": ""
+       "text": "உண்ட",
+       "lemma": "உண்",
+       "gloss": "that consumed"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "consumed"
     },
     {
-     "surface": "வொன்பதிற்",
+     "surface": "ஒன்பதிற்று",
      "parts": [
       {
-       "text": "வொன்பதிற்",
-       "lemma": "வொன்பதிற்",
-       "gloss": ""
+       "text": "ஒன்பது",
+       "lemma": "ஒன்பது",
+       "gloss": "nine"
+      },
+      {
+       "text": "இற்று",
+       "lemma": "இற்று",
+       "gloss": "oblique suffix"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "nine"
     },
     {
-     "surface": "றிரட்டியென்று",
+     "surface": "இரட்டி",
      "parts": [
       {
-       "text": "றிரட்டியென்று",
-       "lemma": "றிரட்டியென்று",
-       "gloss": ""
+       "text": "இரட்டி",
+       "lemma": "இரட்டி",
+       "gloss": "double"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "double"
+    },
+    {
+     "surface": "என்று",
+     "parts": [
+      {
+       "text": "என்று",
+       "lemma": "என்று",
+       "gloss": "saying"
+      }
+     ],
+     "gloss": "thus"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -1478,10 +1497,10 @@
       {
        "text": "நீணில",
        "lemma": "நீணில",
-       "gloss": ""
+       "gloss": "vast land"
       }
      ],
-     "gloss": "",
+     "gloss": "vast land",
      "split_unverified": true
     },
     {
@@ -1489,39 +1508,46 @@
      "parts": [
       {
        "text": "மன்னர்",
-       "lemma": "மன்னர்",
-       "gloss": ""
+       "lemma": "மன்னன்",
+       "gloss": "kings"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "kings"
     },
     {
-     "surface": "நெஞ்சுபுக",
+     "surface": "நெஞ்சு",
      "parts": [
       {
-       "text": "நெஞ்சுபுக",
-       "lemma": "நெஞ்சுபுக",
-       "gloss": ""
+       "text": "நெஞ்சு",
+       "lemma": "நெஞ்சு",
+       "gloss": "heart"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "heart"
     },
     {
-     "surface": "லழித்து",
+     "surface": "புகல்",
      "parts": [
       {
-       "text": "லழித்து",
-       "lemma": "லழித்து",
-       "gloss": ""
+       "text": "புகல்",
+       "lemma": "புகல்",
+       "gloss": "refuge"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "refuge"
+    },
+    {
+     "surface": "அழித்து",
+     "parts": [
+      {
+       "text": "அழித்து",
+       "lemma": "அழி",
+       "gloss": "having destroyed"
+      }
+     ],
+     "gloss": "having destroyed"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [

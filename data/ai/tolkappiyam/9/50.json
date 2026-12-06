@@ -1,0 +1,10 @@
+{
+ "translation": "The words three, four, and five also have the nature of the appearing letter 'v' [vakaram].",
+ "explanation": "This rule explains how the numbers three, four, and five behave when followed by a word starting with a vowel. The final syllables of these numbers are dropped, and the consonant 'v' appears to join with the following vowel. This is typically observed when these numbers are prefixed to units of measure.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "மூன்று + உழக்கு = மூவுழக்கு",
+  "note": "Here, the word 'mūṉṟu' (three) combines with 'uḻakku' (a measure); the ending '-ṉṟu' is dropped and 'v' is introduced, resulting in 'mūvuḻakku'."
+ },
+ "model": "gemini-3.5-flash"
+}

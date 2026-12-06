@@ -960,11 +960,11 @@
      "parts": [
       {
        "text": "வாயி",
-       "lemma": "வாயி",
-       "gloss": ""
+       "lemma": "வாயில்",
+       "gloss": "gate"
       }
      ],
-     "gloss": "",
+     "gloss": "gate",
      "split_unverified": true
     },
     {
@@ -972,11 +972,11 @@
      "parts": [
       {
        "text": "லாலரின்",
-       "lemma": "லாலரின்",
-       "gloss": ""
+       "lemma": "ஆளர்",
+       "gloss": "through the gatekeepers"
       }
      ],
-     "gloss": "",
+     "gloss": "through the gatekeepers",
      "split_unverified": true
     },
     {
@@ -984,11 +984,11 @@
      "parts": [
       {
        "text": "மாடலற்",
-       "lemma": "மாடலற்",
-       "gloss": ""
+       "lemma": "மாடலன்",
+       "gloss": "Mātalan"
       }
      ],
-     "gloss": "",
+     "gloss": "Mātalan",
      "split_unverified": true
     },
     {
@@ -996,11 +996,11 @@
      "parts": [
       {
        "text": "கூஉய்",
-       "lemma": "கூஉய்",
-       "gloss": ""
+       "lemma": "கூவு",
+       "gloss": "having called"
       }
      ],
-     "gloss": "",
+     "gloss": "having called",
      "split_unverified": true
     }
    ],
@@ -1056,27 +1056,50 @@
   {
    "words": [
     {
-     "surface": "வளங்கெழு",
+     "surface": "வளங்",
      "parts": [
       {
-       "text": "வளங்கெழு",
-       "lemma": "வளங்கெழு",
-       "gloss": ""
+       "text": "வளங்",
+       "lemma": "வளங்",
+       "gloss": "fertility"
       }
      ],
-     "gloss": "",
+     "gloss": "fertility",
      "split_unverified": true
     },
     {
-     "surface": "நன்னாட்டு",
+     "surface": "கெழு",
      "parts": [
       {
-       "text": "நன்னாட்டு",
-       "lemma": "நன்னாட்டு",
-       "gloss": ""
+       "text": "கெழு",
+       "lemma": "கெழு",
+       "gloss": "having"
       }
      ],
-     "gloss": "",
+     "gloss": "having"
+    },
+    {
+     "surface": "நன்",
+     "parts": [
+      {
+       "text": "நன்",
+       "lemma": "நன்",
+       "gloss": "good"
+      }
+     ],
+     "gloss": "good",
+     "split_unverified": true
+    },
+    {
+     "surface": "நாட்டு",
+     "parts": [
+      {
+       "text": "நாட்டு",
+       "lemma": "நாட்டு",
+       "gloss": "of the country"
+      }
+     ],
+     "gloss": "of the country",
      "split_unverified": true
     },
     {
@@ -1085,26 +1108,28 @@
       {
        "text": "மன்னவன்",
        "lemma": "மன்னவன்",
-       "gloss": ""
+       "gloss": "king"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "king"
     },
     {
      "surface": "கொற்றமொடு",
      "parts": [
       {
-       "text": "கொற்றமொடு",
-       "lemma": "கொற்றமொடு",
-       "gloss": ""
+       "text": "கொற்றம்",
+       "lemma": "கொற்றம்",
+       "gloss": "victory"
+      },
+      {
+       "text": "ஒடு",
+       "lemma": "ஒடு",
+       "gloss": "with"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "with victory"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -1762,13 +1787,17 @@
      "surface": "தீதோ",
      "parts": [
       {
-       "text": "தீதோ",
-       "lemma": "தீதோ",
-       "gloss": ""
+       "text": "தீது",
+       "lemma": "தீது",
+       "gloss": "evil"
+      },
+      {
+       "text": "ஓ",
+       "lemma": "ஓ",
+       "gloss": "interrogative particle"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "is it evil?"
     },
     {
      "surface": "இல்லைச்",
@@ -1776,10 +1805,10 @@
       {
        "text": "இல்லைச்",
        "lemma": "இல்லைச்",
-       "gloss": ""
+       "gloss": "there is not"
       }
      ],
-     "gloss": "",
+     "gloss": "there is not",
      "split_unverified": true
     },
     {
@@ -1788,10 +1817,10 @@
       {
        "text": "செல்லற்",
        "lemma": "செல்லற்",
-       "gloss": ""
+       "gloss": "distress"
       }
      ],
-     "gloss": "",
+     "gloss": "distress",
      "split_unverified": true
     },
     {
@@ -1800,14 +1829,13 @@
       {
        "text": "காலையுங்",
        "lemma": "காலையுங்",
-       "gloss": ""
+       "gloss": "even at the time"
       }
      ],
-     "gloss": "",
+     "gloss": "even at the time",
      "split_unverified": true
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -1942,13 +1970,17 @@
      "surface": "பெருமகன்",
      "parts": [
       {
-       "text": "பெருமகன்",
-       "lemma": "பெருமகன்",
-       "gloss": ""
+       "text": "பெருமை",
+       "lemma": "பெருமை",
+       "gloss": "greatness"
+      },
+      {
+       "text": "மகன்",
+       "lemma": "மகன்",
+       "gloss": "son"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "great king"
     },
     {
      "surface": "மறையோற்",
@@ -1956,10 +1988,10 @@
       {
        "text": "மறையோற்",
        "lemma": "மறையோற்",
-       "gloss": ""
+       "gloss": "Brahmin"
       }
      ],
-     "gloss": "",
+     "gloss": "Brahmin",
      "split_unverified": true
     },
     {
@@ -1967,27 +1999,40 @@
      "parts": [
       {
        "text": "பேணி",
-       "lemma": "பேணி",
-       "gloss": ""
+       "lemma": "பேணு",
+       "gloss": "having honored"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "having honored"
     },
     {
-     "surface": "யாங்கவற்கு",
+     "surface": "ஆங்கு",
      "parts": [
       {
-       "text": "யாங்கவற்கு",
-       "lemma": "யாங்கவற்கு",
-       "gloss": ""
+       "text": "ஆங்கு",
+       "lemma": "ஆங்கு",
+       "gloss": "thus"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "thus"
+    },
+    {
+     "surface": "அவற்கு",
+     "parts": [
+      {
+       "text": "அவன்",
+       "lemma": "அவன்",
+       "gloss": "he"
+      },
+      {
+       "text": "கு",
+       "lemma": "கு",
+       "gloss": "to"
+      }
+     ],
+     "gloss": "to him"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -2127,10 +2172,10 @@
       {
        "text": "மாடல",
        "lemma": "மாடல",
-       "gloss": ""
+       "gloss": "Madalan"
       }
      ],
-     "gloss": "",
+     "gloss": "Madalan",
      "split_unverified": true
     },
     {
@@ -2139,38 +2184,56 @@
       {
        "text": "மறையோன்",
        "lemma": "மறையோன்",
-       "gloss": ""
+       "gloss": "Brahmin"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "Brahmin"
     },
     {
-     "surface": "கொள்கென்",
+     "surface": "கொள்க",
      "parts": [
       {
-       "text": "கொள்கென்",
-       "lemma": "கொள்கென்",
-       "gloss": ""
+       "text": "கொள்க",
+       "lemma": "கொள்",
+       "gloss": "may you accept"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "may you accept"
     },
     {
-     "surface": "றளித்தாங்கு",
+     "surface": "என்று",
      "parts": [
       {
-       "text": "றளித்தாங்கு",
-       "lemma": "றளித்தாங்கு",
-       "gloss": ""
+       "text": "என்று",
+       "lemma": "என்",
+       "gloss": "having said"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "having said"
+    },
+    {
+     "surface": "அளித்து",
+     "parts": [
+      {
+       "text": "அளித்து",
+       "lemma": "அளி",
+       "gloss": "having given"
+      }
+     ],
+     "gloss": "having given"
+    },
+    {
+     "surface": "ஆங்கு",
+     "parts": [
+      {
+       "text": "ஆங்கு",
+       "lemma": "ஆங்கு",
+       "gloss": "then"
+      }
+     ],
+     "gloss": "then"
     }
-   ],
-   "as_printed": true
+   ]
   }
  ],
  "literal": "As the wide-mouthed world was swallowed by deep darkness / as the day departed, in the mature, affliction-abundant evening / as the red fire spread, illuminating the directions / in the twilight red sky, the white crescent moon appeared / as the great noble king looked at the crescent-like beauty / the astrologer, rising at the opportune time of the lord, spoke: / 'Thirty-two months have passed since leaving Vanci, / O King ruling the earth, live long!' thus praising / inside the street of chariots with banners and tall walls with curved canopies / where long pillars and curtains were arranged in order / going to one side of the dwellings and lanes / which looked like seeing hills, both short and tall / ascending the palace seat, the golden pedestal under the artistic canopy / of renowned design made by the handiwork of artisans / the king called Matalan through the gatekeepers / and asked: 'After the young kings died, / is the righteous sceptre and victory of the king of the fertile good country without evil?' / 'O our King, live long!' thus praising / the auspicious brahmin Matalan spoke: / 'With the victory of the war-spear that destroyed the three fortresses, to the wonder of the celestials wearing bright gemmed ornaments, / and the righteous sceptre of the one who cut and gave his body to end the long misery of the short-paced dove and remove the affliction of the swooping hawk, / is there ever a time when these would deviate and become different? / There is no evil, even in times of distress, / to the lord of the land protected by the Cauvery,' / hearing the chief of the rare Vedas say this, / the great king, honoring the brahmin, then to him / gave fifty times his own weight in pure gold, / the spear-bearing king wearing palmyra full of petals, / saying 'O brahmin Matalan, may you take this!'",

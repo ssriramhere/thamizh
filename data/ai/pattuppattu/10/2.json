@@ -552,28 +552,37 @@
   {
    "words": [
     {
-     "surface": "முனைபாழ்",
+     "surface": "முனை",
      "parts": [
       {
-       "text": "முனைபாழ்",
-       "lemma": "முனைபாழ்",
-       "gloss": ""
+       "text": "முனை",
+       "lemma": "முனை",
+       "gloss": "battlefront"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "battlefront"
+    },
+    {
+     "surface": "பாழ்",
+     "parts": [
+      {
+       "text": "பாழ்",
+       "lemma": "பாழ்",
+       "gloss": "desolation"
+      }
+     ],
+     "gloss": "desolation"
     },
     {
      "surface": "படுக்கும்",
      "parts": [
       {
        "text": "படுக்கும்",
-       "lemma": "படுக்கும்",
-       "gloss": ""
+       "lemma": "படு",
+       "gloss": "causing"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "causing"
     },
     {
      "surface": "துன்னருந்",
@@ -581,26 +590,29 @@
       {
        "text": "துன்னருந்",
        "lemma": "துன்னருந்",
-       "gloss": ""
+       "gloss": "difficult to approach"
       }
      ],
-     "gloss": "",
+     "gloss": "difficult to approach",
      "split_unverified": true
     },
     {
      "surface": "துப்பின்",
      "parts": [
       {
-       "text": "துப்பின்",
-       "lemma": "துப்பின்",
-       "gloss": ""
+       "text": "துப்பு",
+       "lemma": "துப்பு",
+       "gloss": "strength"
+      },
+      {
+       "text": "இன்",
+       "lemma": "இன்",
+       "gloss": "oblique suffix"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "of strength"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -1121,55 +1133,83 @@
   {
    "words": [
     {
-     "surface": "வீற்றுவளஞ்",
+     "surface": "வீற்று",
      "parts": [
       {
-       "text": "வீற்றுவளஞ்",
-       "lemma": "வீற்றுவளஞ்",
-       "gloss": ""
+       "text": "வீற்று",
+       "lemma": "வீறு",
+       "gloss": "distinct"
       }
      ],
-     "gloss": "",
+     "gloss": "distinct"
+    },
+    {
+     "surface": "வளஞ்",
+     "parts": [
+      {
+       "text": "வளஞ்",
+       "lemma": "வளஞ்",
+       "gloss": "fertility"
+      }
+     ],
+     "gloss": "fertility",
      "split_unverified": true
     },
     {
-     "surface": "சுரக்குஅவ",
+     "surface": "சுரக்கு",
      "parts": [
       {
-       "text": "சுரக்குஅவ",
-       "lemma": "சுரக்குஅவ",
-       "gloss": ""
+       "text": "சுரக்கு",
+       "lemma": "சுர",
+       "gloss": "yielding"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "yielding"
+    },
+    {
+     "surface": "அவ",
+     "parts": [
+      {
+       "text": "அவ",
+       "lemma": "அவன்",
+       "gloss": "his"
+      }
+     ],
+     "gloss": "his"
     },
     {
      "surface": "நாடுபடு",
      "parts": [
       {
-       "text": "நாடுபடு",
-       "lemma": "நாடுபடு",
-       "gloss": ""
+       "text": "நாடு",
+       "lemma": "நாடு",
+       "gloss": "country"
+      },
+      {
+       "text": "படு",
+       "lemma": "படு",
+       "gloss": "produced"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "produced in the country"
     },
     {
      "surface": "வல்சியும்",
      "parts": [
       {
-       "text": "வல்சியும்",
-       "lemma": "வல்சியும்",
-       "gloss": ""
+       "text": "வல்சி",
+       "lemma": "வல்சி",
+       "gloss": "food"
+      },
+      {
+       "text": "உம்",
+       "lemma": "உம்",
+       "gloss": "and"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "and the food"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -1237,12 +1277,11 @@
      "parts": [
       {
        "text": "தொலையா",
-       "lemma": "தொலையா",
-       "gloss": ""
+       "lemma": "தொலை",
+       "gloss": "indestructible"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "indestructible"
     },
     {
      "surface": "னல்லிசை",
@@ -1250,23 +1289,27 @@
       {
        "text": "னல்லிசை",
        "lemma": "னல்லிசை",
-       "gloss": ""
+       "gloss": "good fame"
       }
      ],
-     "gloss": "",
+     "gloss": "good fame",
      "split_unverified": true
     },
     {
      "surface": "உலகமொடு",
      "parts": [
       {
-       "text": "உலகமொடு",
-       "lemma": "உலகமொடு",
-       "gloss": ""
+       "text": "உலகம்",
+       "lemma": "உலகம்",
+       "gloss": "world"
+      },
+      {
+       "text": "ஒடு",
+       "lemma": "ஒடு",
+       "gloss": "with"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "with the world"
     },
     {
      "surface": "நிற்பப்",
@@ -1274,14 +1317,13 @@
       {
        "text": "நிற்பப்",
        "lemma": "நிற்பப்",
-       "gloss": ""
+       "gloss": "to stand"
       }
      ],
-     "gloss": "",
+     "gloss": "to stand",
      "split_unverified": true
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -1361,23 +1403,33 @@
       {
        "text": "புலவோர்க்குச்",
        "lemma": "புலவோர்க்குச்",
-       "gloss": ""
+       "gloss": "to the scholars"
       }
      ],
-     "gloss": "",
+     "gloss": "to the scholars",
      "split_unverified": true
     },
     {
-     "surface": "சுரக்கும்அவ",
+     "surface": "சுரக்கும்",
      "parts": [
       {
-       "text": "சுரக்கும்அவ",
-       "lemma": "சுரக்கும்அவ",
-       "gloss": ""
+       "text": "சுரக்கும்",
+       "lemma": "சுர",
+       "gloss": "yielding"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "yielding"
+    },
+    {
+     "surface": "அவ",
+     "parts": [
+      {
+       "text": "அவ",
+       "lemma": "அவன்",
+       "gloss": "his"
+      }
+     ],
+     "gloss": "his"
     },
     {
      "surface": "நீகை",
@@ -1385,26 +1437,29 @@
       {
        "text": "நீகை",
        "lemma": "நீகை",
-       "gloss": ""
+       "gloss": "generosity"
       }
      ],
-     "gloss": "",
+     "gloss": "generosity",
      "split_unverified": true
     },
     {
      "surface": "மாரியும்",
      "parts": [
       {
-       "text": "மாரியும்",
-       "lemma": "மாரியும்",
-       "gloss": ""
+       "text": "மாரி",
+       "lemma": "மாரி",
+       "gloss": "rain"
+      },
+      {
+       "text": "உம்",
+       "lemma": "உம்",
+       "gloss": "and"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "and the rain"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -1457,55 +1512,66 @@
   {
    "words": [
     {
-     "surface": "அரசுமுழுது",
+     "surface": "அரசு",
      "parts": [
       {
-       "text": "அரசுமுழுது",
-       "lemma": "அரசுமுழுது",
-       "gloss": ""
+       "text": "அரசு",
+       "lemma": "அரசு",
+       "gloss": "kingship"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "kingship"
+    },
+    {
+     "surface": "முழுது",
+     "parts": [
+      {
+       "text": "முழுது",
+       "lemma": "முழுது",
+       "gloss": "entire"
+      }
+     ],
+     "gloss": "entire"
     },
     {
      "surface": "கொடுப்பினும்",
      "parts": [
       {
        "text": "கொடுப்பினும்",
-       "lemma": "கொடுப்பினும்",
-       "gloss": ""
+       "lemma": "கொடு",
+       "gloss": "even if giving"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "even if giving"
     },
     {
      "surface": "அமரா",
      "parts": [
       {
        "text": "அமரா",
-       "lemma": "அமரா",
-       "gloss": ""
+       "lemma": "அமர்",
+       "gloss": "not desiring"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "not desiring"
     },
     {
      "surface": "நோக்கமொடு",
      "parts": [
       {
-       "text": "நோக்கமொடு",
-       "lemma": "நோக்கமொடு",
-       "gloss": ""
+       "text": "நோக்கம்",
+       "lemma": "நோக்கம்",
+       "gloss": "look"
+      },
+      {
+       "text": "ஒடு",
+       "lemma": "ஒடு",
+       "gloss": "with"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "with a look"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -1573,24 +1639,27 @@
      "parts": [
       {
        "text": "வீயாது",
-       "lemma": "வீயாது",
-       "gloss": ""
+       "lemma": "வீ",
+       "gloss": "without ceasing"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "without ceasing"
     },
     {
      "surface": "சுரக்குமவ",
      "parts": [
       {
-       "text": "சுரக்குமவ",
-       "lemma": "சுரக்குமவ",
-       "gloss": ""
+       "text": "சுரக்கும்",
+       "lemma": "சுர",
+       "gloss": "yielding"
+      },
+      {
+       "text": "அவ",
+       "lemma": "அவன்",
+       "gloss": "his"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "his yielding"
     },
     {
      "surface": "நாள்மகி",
@@ -1598,10 +1667,10 @@
       {
        "text": "நாள்மகி",
        "lemma": "நாள்மகி",
-       "gloss": ""
+       "gloss": "morning drinking"
       }
      ],
-     "gloss": "",
+     "gloss": "morning drinking",
      "split_unverified": true
     },
     {
@@ -1610,14 +1679,13 @@
       {
        "text": "ழிருக்கையும்",
        "lemma": "ழிருக்கையும்",
-       "gloss": ""
+       "gloss": "and the presence"
       }
      ],
-     "gloss": "",
+     "gloss": "and the presence",
      "split_unverified": true
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -2285,25 +2353,33 @@
      "surface": "புரைத்தோல்",
      "parts": [
       {
-       "text": "புரைத்தோல்",
-       "lemma": "புரைத்தோல்",
-       "gloss": ""
+       "text": "புரை",
+       "lemma": "புரை",
+       "gloss": "greatness"
+      },
+      {
+       "text": "தோல்",
+       "lemma": "தோல்",
+       "gloss": "shield"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "great shield"
     },
     {
      "surface": "வரைப்பின்",
      "parts": [
       {
-       "text": "வரைப்பின்",
-       "lemma": "வரைப்பின்",
-       "gloss": ""
+       "text": "வரைப்பு",
+       "lemma": "வரைப்பு",
+       "gloss": "boundary"
+      },
+      {
+       "text": "இன்",
+       "lemma": "இன்",
+       "gloss": "oblique suffix"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "of the boundary"
     },
     {
      "surface": "வேனிழற்",
@@ -2311,10 +2387,10 @@
       {
        "text": "வேனிழற்",
        "lemma": "வேனிழற்",
-       "gloss": ""
+       "gloss": "shade of spears"
       }
      ],
-     "gloss": "",
+     "gloss": "shade of spears",
      "split_unverified": true
     },
     {
@@ -2323,14 +2399,13 @@
       {
        "text": "புலவோர்க்குக்",
        "lemma": "புலவோர்க்குக்",
-       "gloss": ""
+       "gloss": "to the scholars"
       }
      ],
-     "gloss": "",
+     "gloss": "to the scholars",
      "split_unverified": true
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [

@@ -1,0 +1,10 @@
+{
+ "translation": "Northern words [vaṭacol] are those words which, excluding northern letters, become words conjoined with [Tamil] letters.",
+ "explanation": "This rule governs the adaptation of Sanskrit loanwords into Tamil. It specifies that when words from the northern language (Sanskrit) are borrowed, any phonemes or letters unique to that language must be discarded or substituted. The borrowed words must be fully integrated using only the native letters and phonological rules of Tamil.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "இராசன் (irācaṉ)",
+  "note": "The Sanskrit word 'rājan' (king) is adapted into Tamil as 'irācaṉ' by adding an initial vowel 'i' because Tamil words cannot begin with the consonant 'r', and by replacing the Sanskrit consonant 'j' with the Tamil letter 'c'."
+ },
+ "model": "gemini-3.5-flash"
+}

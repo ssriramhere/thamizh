@@ -29,6 +29,48 @@
       about: 'Ten tens of poems in praise of the Cēra kings, each ten by one poet for one king. The first and last tens are lost, so 80 poems survive, numbered 11 to 90. Each poem\'s colophon gives it a title, taken from a striking phrase in it, with its theme, meter and rhythm.' },
     pattuppattu: { title: 'Pattuppāṭṭu', ta: 'பத்துப்பாட்டு', kind: 'puram', long: true, col: 'Length',
       about: 'The Ten Songs: ten long poems, from 103 to 782 lines. Five are guides (āṟṟuppaṭai), in which a bard who has been rewarded sends another to the same patron, describing the road and the lands on the way; the others describe a city, a war camp in winter, a love in the hills and a king\'s country. Each poem is read here one section at a time.' },
+    naladiyar: { title: 'Nālaṭiyār', ta: 'நாலடியார்', kind: 'neeti', kk: true, meter: 'veṇpā', col: 'Length',
+      about: "Four hundred quatrains on virtue, wealth and love, in forty chapters of ten, traditionally ascribed to Jain monks." },
+    nanmanikkatikai: { title: 'Nāṉmaṇikkaṭikai', ta: 'நான்மணிக்கடிகை', kind: 'neeti', kk: true, meter: 'veṇpā', col: 'Length',
+      about: "Verses by Viḷampinākaṉār, each setting four things side by side: four gems on one string." },
+    inna_narpatu: { title: 'Iṉṉā nāṟpatu', ta: 'இன்னா நாற்பது', kind: 'neeti', kk: true, meter: 'veṇpā', col: 'Length',
+      about: "Forty verses by Kapilar, each naming four things that are painful (iṉṉā)." },
+    iniyavai_narpatu: { title: 'Iṉiyavai nāṟpatu', ta: 'இனியவை நாற்பது', kind: 'neeti', kk: true, meter: 'veṇpā', col: 'Length',
+      about: "Forty verses by Pūtañcēntaṉār, each naming things that are sweet (iṉiyavai)." },
+    kar_narpatu: { title: 'Kār nāṟpatu', ta: 'கார் நாற்பது', kind: 'akam', kk: true, meter: 'veṇpā', col: 'Length',
+      about: "Forty love poems of the rainy season, in the mullai tiṇai: the heroine waits for the hero, who promised to come back with the rains." },
+    kalavali_narpatu: { title: 'Kaḷavaḻi nāṟpatu', ta: 'களவழி நாற்பது', kind: 'neeti', kk: true, meter: 'veṇpā', col: 'Length',
+      about: "Verses by Poykaiyār on the field after a battle; tradition places it after a Cōḻa victory over a Cēra king." },
+    aintinai_aimpatu: { title: 'Aintiṇai aimpatu', ta: 'ஐந்திணை ஐம்பது', kind: 'akam', kk: true, meter: 'veṇpā', col: 'Length',
+      about: "Fifty love poems, ten for each of the five tiṇais." },
+    aintinai_elupatu: { title: 'Aintiṇai eḻupatu', ta: 'ஐந்திணை எழுபது', kind: 'akam', kk: true, meter: 'veṇpā', col: 'Length',
+      about: "Seventy love poems across the five tiṇais; a few are lost." },
+    tinaimoli_aimpatu: { title: 'Tiṇaimoḻi aimpatu', ta: 'திணைமொழி ஐம்பது', kind: 'akam', kk: true, meter: 'veṇpā', col: 'Length',
+      about: "Fifty love poems, ten for each of the five tiṇais." },
+    tinaimalai: { title: 'Tiṇaimālai nūṟṟaimpatu', ta: 'திணைமாலை நூற்றைம்பது', kind: 'akam', kk: true, meter: 'veṇpā', col: 'Length',
+      about: "A hundred and fifty love poems across the five tiṇais." },
+    kainnilai: { title: 'Kainnilai', ta: 'கைந்நிலை', kind: 'akam', kk: true, meter: 'veṇpā', col: 'Length',
+      about: "Sixty love poems, twelve for each tiṇai; parts of several are lost." },
+    tirikatukam: { title: 'Tirikaṭukam', ta: 'திரிகடுகம்', kind: 'neeti', kk: true, meter: 'veṇpā', col: 'Length',
+      about: "A hundred verses by Nallātaṉār, each naming three things that heal, like the three spices of the medicine trikaṭukam." },
+    acarakkovai: { title: 'Ācārakkōvai', ta: 'ஆசாரக் கோவை', kind: 'neeti', kk: true, meter: 'veṇpā', col: 'Length',
+      about: "A hundred verses by Peruvāyiṉ Muḷḷiyār on right conduct in daily life, in several kinds of veṇpā." },
+    palamoli: { title: 'Paḻamoḻi nāṉūṟu', ta: 'பழமொழி நானூறு', kind: 'neeti', kk: true, meter: 'veṇpā', col: 'Length',
+      about: "Four hundred verses by Muṉṟuṟai Araiyaṉār, each closing on a proverb." },
+    sirupanchamulam: { title: 'Ciṟupañcamūlam', ta: 'சிறுபஞ்ச மூலம்', kind: 'neeti', kk: true, meter: 'veṇpā', col: 'Length',
+      about: "Verses by Kāriyācāṉ, each naming five things, like the five roots of the medicine of that name." },
+    mudumoli_kanchi: { title: 'Mutumoḻikkāñci', ta: 'முதுமொழிக் காஞ்சி', kind: 'neeti', kk: true, meter: 'veṇpā', col: 'Length',
+      about: "A hundred one-line sayings by Maturaik Kūṭalūr Kiḻār, in ten tens." },
+    elati: { title: 'Elāti', ta: 'ஏலாதி', kind: 'neeti', kk: true, meter: 'veṇpā', col: 'Length',
+      about: "Verses by Kaṇimētāviyār, each naming six things, like the six spices of the medicine elāti." },
+    manimekalai: { title: 'Maṇimēkalai', ta: 'மணிமேகலை', kind: 'epic', long: true, epic: true, part: 'kātai', col: 'Length',
+      about: 'Cīttalaic Cāttaṉār\'s epic, the sequel to Cilappatikāram: Maṇimēkalai, daughter of Kōvalaṉ and Mātavi, turns from the life of a dancer to the Buddha\'s teaching. A prologue (patikam) and thirty kātais, all in āciriyam, read here one section at a time.' },
+    tiruvacakam: { title: 'Tiruvācakam', ta: 'திருவாசகம்', kind: 'epic', long: true, epic: true, part: 'patikam', col: 'Length',
+      about: 'Māṇikkavācakar\'s hymns to Śiva: fifty-one patikams in many meters, from the long āciriyam of Civapurāṇam to the morning songs of Tiruvempāvai and Tiruppaḷḷiyeḻucci. Each patikam is read here a few verses at a time.' },
+    villibharatam: { title: 'Villi Bhāratam', ta: 'வில்லி பாரதம்', kind: 'epic', long: true, epic: true, part: 'sarukkam', col: 'Length',
+      about: 'Villiputtūrār\'s Tamil Mahābhārata, in viruttam verses: from the Kuru line to the eighteenth day of the war, in forty-six sarukkams after a preface (pāyiram). Each sarukkam is read here five verses at a time.' },
+    bharatiyar: { title: 'Bhāratiyār', ta: 'பாரதியார் பாடல்கள்', kind: 'songs', meter: 'song', col: 'Length',
+      about: 'A hundred songs of Subramania Bharati (1882–1921): his songs of the nation, Kaṇṇaṉ pāṭṭu, and devotional songs. Modern Tamil, made to be sung; his works were made public property in 1949.' },
     cilappatikaram: { title: 'Cilappatikāram', ta: 'சிலப்பதிகாரம்', kind: 'epic', long: true, epic: true, col: 'Length',
       about: 'The epic of the anklet, by Iḷaṅkō Aṭikaḷ: the story of Kaṇṇaki and Kōvalaṉ, told in thirty kātais (cantos) across three books named for the three kingdoms\' cities, Pukār, Maturai and Vañci, after a prologue (patikam). Most kātais are in āciriyam; some are song cycles, with veṇpās and prose passages between. Each kātai is read here one section at a time.' },
     purananuru: { title: 'Puṟanāṉūṟu', ta: 'புறநானூறு', kind: 'puram',
@@ -44,13 +86,34 @@
     kalittokai: 'Tamil text: Project Madurai etext of Kalittokai (pmuni0221), from the romanized etext of Dr. Thomas Malten and colleagues, Institute of Indology and Tamil Studies, University of Cologne. Proofreading: R. Rajendran, Cincinnati. Web version: Dr. K. Kalyanasundaram, Lausanne. © Project Madurai.',
     paripatal: 'Tamil text: Project Madurai etext of Paripāṭal (pmuni0087). Etext preparation: Ganesh Mohan, Chennai. Proofreading: Ms. Sarala Sandirasegarane, Kanpur. Web version: Dr. K. Kalyanasundaram, Lausanne. © Project Madurai.',
     patirruppattu: 'Tamil text: Project Madurai etext of Patiṟṟuppattu (pmuni0038). Text input: Sivalingam Ramalingam, Helsinki. Proofreading and word separation: Periannan Chandrasekaran, Atlanta. © Project Madurai.',
+    naladiyar: 'Tamil text: Tamil Virtual Academy (tamilvu.org) digital library, Nālaṭiyār.',
+    nanmanikkatikai: 'Tamil text: Tamil Virtual Academy (tamilvu.org) digital library, Nāṉmaṇikkaṭikai.',
+    inna_narpatu: 'Tamil text: Tamil Virtual Academy (tamilvu.org) digital library, Iṉṉā nāṟpatu.',
+    iniyavai_narpatu: 'Tamil text: Tamil Virtual Academy (tamilvu.org) digital library, Iṉiyavai nāṟpatu.',
+    kar_narpatu: 'Tamil text: Tamil Virtual Academy (tamilvu.org) digital library, Kār nāṟpatu.',
+    kalavali_narpatu: 'Tamil text: Tamil Virtual Academy (tamilvu.org) digital library, Kaḷavaḻi nāṟpatu.',
+    aintinai_aimpatu: 'Tamil text: Tamil Virtual Academy (tamilvu.org) digital library, Aintiṇai aimpatu.',
+    aintinai_elupatu: 'Tamil text: Tamil Virtual Academy (tamilvu.org) digital library, Aintiṇai eḻupatu.',
+    tinaimoli_aimpatu: 'Tamil text: Tamil Virtual Academy (tamilvu.org) digital library, Tiṇaimoḻi aimpatu.',
+    tinaimalai: 'Tamil text: Tamil Virtual Academy (tamilvu.org) digital library, Tiṇaimālai nūṟṟaimpatu.',
+    kainnilai: 'Tamil text: Tamil Virtual Academy (tamilvu.org) digital library, Kainnilai.',
+    tirikatukam: 'Tamil text: Tamil Virtual Academy (tamilvu.org) digital library, Tirikaṭukam.',
+    acarakkovai: 'Tamil text: Tamil Virtual Academy (tamilvu.org) digital library, Ācārakkōvai.',
+    palamoli: 'Tamil text: Tamil Virtual Academy (tamilvu.org) digital library, Paḻamoḻi nāṉūṟu.',
+    sirupanchamulam: 'Tamil text: Tamil Virtual Academy (tamilvu.org) digital library, Ciṟupañcamūlam.',
+    mudumoli_kanchi: 'Tamil text: Tamil Virtual Academy (tamilvu.org) digital library, Mutumoḻikkāñci.',
+    elati: 'Tamil text: Tamil Virtual Academy (tamilvu.org) digital library, Elāti.',
+    manimekalai: 'Tamil text: Project Madurai etext of Maṇimēkalai (pmuni0141). © Project Madurai.',
+    tiruvacakam: 'Tamil text: Project Madurai etexts of Tiruvācakam (pmuni0003_01, pmuni0003_02). © Project Madurai.',
+    villibharatam: 'Tamil text: Tamil Virtual Academy (tamilvu.org) digital library, Villi Bhāratam.',
+    bharatiyar: 'Tamil text: Project Madurai etexts of Bharati\'s songs (pmuni0012_01, pmuni0012_02, pmuni0049). © Project Madurai.',
     cilappatikaram: 'Tamil text: Project Madurai etexts of Cilappatikāram (pmuni0046, pmuni0111_01, pmuni0111_02). © Project Madurai.',
     pattuppattu: 'Tamil text: Project Madurai etexts of the ten poems. Etext preparation: staff and students of K.A.P. Viswanatham Higher Secondary School, Tiruchirappalli. Proofreading: Ms. Sarala Sandirasegarane, Kanpur. Web version: Dr. K. Kalyanasundaram, Lausanne. Mullaippāṭṭu from U. Vē. Cāminātaiyar\'s edition (pmuni0488), from a scan provided by the Digital Library of India. © Project Madurai.',
     purananuru: 'Tamil text: Project Madurai etext of Puṟanāṉūṟu (pm0057). Etext preparation: staff and students of K.A.P. Viswanatham Higher Secondary School, Tiruchirappalli. Web version: Dr. K. Kalyanasundaram. © Project Madurai.',
   };
   const credit = (slug, p) => (p && p.source)
     ? '<p class="pm-credit">' + Th.esc(p.source.note) + ' <a href="/sources#' + p.source.code + '">Full credits</a></p>'
-    : '<p class="pm-credit">' + CREDIT[slug] + ' <a href="/sources#' + ({ kuruntokai: 'pm0110', purananuru: 'pm0057', narrinai: 'pm0296', ainkurunuru: 'tvu', akananuru: 'tvu', patirruppattu: 'pmuni0038', kalittokai: 'pmuni0221', paripatal: 'pmuni0087', pattuppattu: 'pattuppattu', cilappatikaram: 'cilappatikaram' })[slug] + '">Full credits</a></p>';
+    : '<p class="pm-credit">' + CREDIT[slug] + ' <a href="/sources#' + ({ kuruntokai: 'pm0110', purananuru: 'pm0057', narrinai: 'pm0296', ainkurunuru: 'tvu', akananuru: 'tvu', patirruppattu: 'pmuni0038', kalittokai: 'pmuni0221', paripatal: 'pmuni0087', pattuppattu: 'pattuppattu', cilappatikaram: 'cilappatikaram', manimekalai: 'manimekalai', tiruvacakam: 'tiruvacakam', villibharatam: 'tvu', bharatiyar: 'bharatiyar', naladiyar: 'tvu', nanmanikkatikai: 'tvu', inna_narpatu: 'tvu', iniyavai_narpatu: 'tvu', kar_narpatu: 'tvu', kalavali_narpatu: 'tvu', aintinai_aimpatu: 'tvu', aintinai_elupatu: 'tvu', tinaimoli_aimpatu: 'tvu', tinaimalai: 'tvu', kainnilai: 'tvu', tirikatukam: 'tvu', acarakkovai: 'tvu', palamoli: 'tvu', sirupanchamulam: 'tvu', mudumoli_kanchi: 'tvu', elati: 'tvu' })[slug] + '">Full credits</a></p>';
   const esc = (s) => Th.esc(s == null ? '' : String(s));
   // a chip citing the Tolkāppiyam: chapter (iyal, 1–27) and sūtra, as /grammar numbers them
   const IYAL = { 19: 'Akattiṇaiyiyal', 20: 'Puṟattiṇaiyiyal', 26: 'Ceyyuḷiyal' };
@@ -84,9 +147,10 @@
     const idx = await Th.json('/data/' + slug + '/index.json');
     let cur = q.get('tinai') || 'all';
     const counts = {};
-    const key = (p) => (T.epic ? p.kantam : p.tinai) || '';
+    const key = (p) => (T.epic ? p.kantam : T.kind === 'songs' ? p.section : T.kk && T.kind !== 'akam' ? p.chapter : p.tinai) || '';
     idx.poems.forEach((p) => { counts[key(p)] = (counts[key(p)] || 0) + 1; });
-    const ids = T.kind === 'akam' ? AKAM.map((t) => t.id) : T.epic ? Object.keys(counts)
+    const ids = T.kind === 'akam' ? AKAM.map((t) => t.id) : T.epic || T.kind === 'songs' ? Object.keys(counts).filter((k) => k)
+      : T.kk ? (Object.keys(counts).filter((k) => k).length <= 12 ? Object.keys(counts).filter((k) => k) : [])
       : Object.keys(counts).filter((k) => k && counts[k] >= 3).sort((a, b) => counts[b] - counts[a]);
     const filters = document.getElementById('filters');
     const label = (id) => (tinai(id) ? '<span lang="ta">' + tinai(id).ta + '</span> ' + tinai(id).en : esc(id[0].toUpperCase() + id.slice(1)));
@@ -95,9 +159,9 @@
         (tinai(id) ? ' style="--c:' + tinai(id).color + '"' : '') + '>' + (id === 'all' ? 'All ' + idx.count : label(id) + ' <span class="muted">' + counts[id] + '</span>') + '</button>').join('');
       const rows = idx.poems.filter((p) => cur === 'all' || key(p) === cur);
       document.getElementById('rows').innerHTML =
-        '<div class="prow hd" aria-hidden="true"><span>' + (T.epic ? 'Kātai' : 'Poem') + '</span><span>' + (T.long ? 'Title' : 'First line') + '</span><span>' + (T.epic ? 'English' : 'Poet') + '</span><span>' + (T.epic ? 'Book' : 'Tiṇai') + '</span><span>' + (T.kind === 'akam' ? 'Speaker' : T.col || 'Theme (tuṟai)') + '</span></div>' +
-        rows.map((p) => '<a class="prow" href="/poem?t=' + slug + '&n=' + p.n + '"><span class="num">' + p.n + '</span><span lang="ta" class="first">' + esc(p.first) + '</span>' +
-          '<span class="muted">' + esc(T.epic ? p.title : p.poet) + '</span><span' + (T.epic ? ' class="muted small"' : '') + '>' + (T.epic ? esc(p.kantam) : chip(p.tinai)) + '</span><span class="muted">' + esc(T.kind === 'akam' ? p.speaker : p.turai) + '</span></a>').join('');
+        '<div class="prow hd" aria-hidden="true"><span>' + (T.epic ? { kātai: 'Kātai', patikam: 'Patikam', sarukkam: 'Sarukkam' }[T.part || 'kātai'] : T.kind === 'songs' ? 'Song' : 'Poem') + '</span><span>' + (T.long ? 'Title' : 'First line') + '</span><span>' + (T.epic ? 'English' : 'Poet') + '</span><span>' + (T.epic ? 'Book' : T.kind === 'songs' ? 'Section' : T.kk && T.kind !== 'akam' ? 'Chapter' : 'Tiṇai') + '</span><span>' + (T.kind === 'akam' ? 'Speaker' : T.col || 'Theme (tuṟai)') + '</span></div>' +
+        rows.map((p) => '<a class="prow" href="/poem?t=' + slug + '&n=' + p.n + '"><span class="num">' + p.n + '</span><span lang="ta" class="first">' + esc(p.title_ta || p.first) + '</span>' +
+          '<span class="muted">' + esc(T.epic ? p.title : p.poet) + '</span><span' + (T.epic ? ' class="muted small"' : '') + '>' + (T.epic ? esc(p.kantam || '') : T.kind === 'songs' ? '<span class="small">' + esc((p.section || '').split(' (')[0]) + '</span>' : T.kk && T.kind !== 'akam' ? '<span lang="ta" class="small">' + esc(p.chapter || '') + '</span>' : chip(p.tinai)) + '</span><span class="muted">' + esc(T.kind === 'akam' ? p.speaker : p.turai) + '</span></a>').join('');
     };
     filters.addEventListener('click', (e) => {
       const b = e.target.closest('button[data-id]');
@@ -116,7 +180,7 @@
     const q = new URLSearchParams(location.search), slug = TEXTS[q.get('t')] ? q.get('t') : 'kuruntokai', T = TEXTS[slug];
     const pn = parseInt(q.get('n') || '1', 10), sn = parseInt(q.get('s') || '1', 10);
     const n = T.long ? pn * 100 + sn : pn;
-    const part = (x) => (T.epic ? (x === 0 ? 'the patikam' : 'kātai ' + x) : 'poem ' + x);     // a long poem is read a section at a time: unit n × 100 + s
+    const part = (x) => (T.epic ? (x === 0 ? (slug === 'villibharatam' ? 'the pāyiram' : 'the patikam') : (T.part || 'kātai') + ' ' + x) : 'poem ' + x);     // a long poem is read a section at a time: unit n × 100 + s
     let p;
     try { p = await Th.json('/data/' + slug + '/' + n + '.json'); } catch (e) {
       document.getElementById('poem').innerHTML = '<p class="pending">There is no ' + (T.long ? 'section ' + sn + ' of ' + part(pn) : 'poem ' + n) + ' in ' + T.title + ' here.</p>'; return;
@@ -127,8 +191,8 @@
     if (T.long) {
       const secs = p.poem.sections, pos = idx.poems.findIndex((x) => x.n === pn);
       const pp = idx.poems[pos - 1], np = idx.poems[pos + 1];
-      prev = sn > 1 ? { href: href(pn, sn - 1), label: 'Previous section' } : pp ? { href: href(pp.n, pp.sections.length), label: (T.epic ? 'Previous kātai, ' : 'Previous poem, ') + pp.title } : null;
-      next = sn < secs.length ? { href: href(pn, sn + 1), label: 'Next section, ' + secs[sn].title } : np ? { href: href(np.n, 1), label: (T.epic ? 'Next kātai, ' : 'Next poem, ') + np.title } : null;
+      prev = sn > 1 ? { href: href(pn, sn - 1), label: 'Previous section' } : pp ? { href: href(pp.n, pp.sections.length), label: (T.epic ? 'Previous ' + (T.part || 'kātai') + ', ' : 'Previous poem, ') + pp.title } : null;
+      next = sn < secs.length ? { href: href(pn, sn + 1), label: 'Next section, ' + secs[sn].title } : np ? { href: href(np.n, 1), label: (T.epic ? 'Next ' + (T.part || 'kātai') + ', ' : 'Next poem, ') + np.title } : null;
       name = p.poem.title + ' · ' + p.title;
       Th.crumbs('<a href="/library">Library</a> › <a href="/anthology?t=' + slug + '">' + T.title + '</a> › <strong>' + esc(p.poem.title) + '</strong>');
     } else {
@@ -208,7 +272,7 @@
     const P = p.poem;
     return '<h1 lang="ta" style="font-size:clamp(26px,3.4vw,34px);margin:6px 0 0;color:#fff">' + esc(P.title_ta) + '</h1>' +
       '<p style="color:#BDBDB8;margin:2px 0 14px">' + esc(P.title) + ' · ' + P.lines + ' lines · ' + P.sections.length + ' sections</p>' +
-      '<nav class="secstrip" aria-label="Sections of the ' + (p.text === 'cilappatikaram' ? 'kātai' : 'poem') + '">' + P.sections.map((x) =>
+      '<nav class="secstrip" aria-label="Sections of the ' + (TEXTS[p.text] && TEXTS[p.text].part || 'poem') + '">' + P.sections.map((x) =>
         '<a href="' + href(P.n, x.s) + '" style="flex:' + (x.end - x.start + 1) + '"' + (x.s === p.s ? ' aria-current="page"' : '') +
         ' title="' + x.s + '. ' + esc(x.title) + ' (lines ' + x.start + '–' + x.end + ')"><span>' + x.s + '</span></a>').join('') + '</nav>' +
       '<p style="margin:12px 0 4px;font-size:18px;font-weight:600;color:#fff">' + p.s + ' · ' + esc(p.title) + '</p>' +
@@ -339,7 +403,7 @@
       '<ul class="checks">' + s.checks.map((c) => '<li><span aria-hidden="true">' + (c.ok ? '✓' : '·') + '</span> <b>' + esc(c.name) + ':</b> ' + esc(c.detail) + '</li>').join('') + '</ul>' +
       '<div style="display:flex;flex-direction:column;gap:8px;margin-top:10px">' + s.lines.map((ln, i) => '<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:baseline"><span class="small muted" style="width:52px">Line ' + (i + (p.start || 1)) + '</span>' +
         ln.map((f) => '<span class="foot"><span lang="ta">' + esc(f.text) + '</span><span class="small muted">' + esc(f.foot) + '</span></span>').join('') + '</div>').join('') + '</div>' +
-      (p.poem && p.text !== 'cilappatikaram' ? '<p class="small muted" style="margin-top:12px">The checks above are for the whole poem; the lines are this section\'s.</p>' : '') +
+      (p.poem && p.text === 'pattuppattu' ? '<p class="small muted" style="margin-top:12px">The checks above are for the whole poem; the lines are this section\'s.</p>' : '') +
       (p.text !== 'kuruntokai' ? '<p class="small muted" style="margin-top:12px">This text is printed word by word, so the division into feet is the scanner\'s best fit.</p>' : '');
   }
 
@@ -350,14 +414,34 @@
   function side(slug, T, p) {
     const c = p.colophon, t = tinai(c.tinai);
     if (T.epic) {
-      const r = [['Kātai', '<span lang="ta">' + esc(c.title_ta) + '</span><br><span class="small muted">' + esc(p.poem.title) + '</span>'],
+      const PART = { kātai: 'Kātai', patikam: 'Patikam', sarukkam: 'Sarukkam' }[T.part || 'kātai'];
+      const r = [[PART, '<span lang="ta">' + esc(c.title_ta) + '</span><br><span class="small muted">' + esc(p.poem.title) + '</span>'],
         ['Poet', esc(c.poet_tr) + '<br><span lang="ta" class="small">' + esc(c.poet_ta) + '</span>']];
       if (c.note_ta) r.push(['Editor\'s note', (c.note_en ? esc(c.note_en) + '<br>' : '') + '<span lang="ta" class="small">' + esc(c.note_ta) + '</span>']);
       return '<section class="card tinai-card">' +
-        '<p class="eyebrow">Book (kāṇṭam)</p><p lang="ta" style="font-size:28px;font-weight:700">' + esc(c.kantam_ta) + '</p>' +
-        '<p class="muted">' + esc(c.kantam) + '</p>' +
+        (c.kantam ? '<p class="eyebrow">Book (kāṇṭam)</p><p lang="ta" style="font-size:28px;font-weight:700">' + esc(c.kantam_ta) + '</p>' + '<p class="muted">' + esc(c.kantam) + '</p>'
+          : '<p class="eyebrow">' + esc(T.title) + '</p><p lang="ta" style="font-size:28px;font-weight:700">' + esc(T.ta) + '</p>') +
         '<dl class="facts">' + r.map(([k, v]) => '<div><dt>' + k + '</dt><dd>' + v + '</dd></div>').join('') + '</dl>' +
-        credit(slug, p) + '<div style="margin-top:6px"><a href="/anthology?t=' + slug + '">All the kātais →</a></div></section>';
+        credit(slug, p) + '<div style="margin-top:6px"><a href="/anthology?t=' + slug + '">All the ' + (T.part || 'kātai') + 's →</a></div></section>';
+    }
+    if (T.kind === 'songs') {
+      const r = [['Song', '<span lang="ta">' + esc(c.title_ta || '') + '</span>'], ['Section', esc(c.section || '')]];
+      if (c.notes && c.notes.length) r.push(['Notes', '<span lang="ta" class="small">' + c.notes.map(esc).join('<br>') + '</span>']);
+      r.push(['Poet', 'Subramania Bharati<br><span lang="ta" class="small">சுப்பிரமணிய பாரதியார்</span>']);
+      return '<section class="card tinai-card"><p class="eyebrow">Bhāratiyār</p><p lang="ta" style="font-size:24px;font-weight:700">' + esc(c.title_ta || '') + '</p>' +
+        '<dl class="facts">' + r.map(([k, v]) => '<div><dt>' + k + '</dt><dd>' + v + '</dd></div>').join('') + '</dl>' +
+        credit(slug, p) + '<div style="margin-top:6px"><a href="/anthology?t=' + slug + '">All the songs →</a></div></section>';
+    }
+    if (T.kk && !c.tinai) {
+      const r = [];
+      if (c.turai_ta) r.push(['Heading', '<span lang="ta">' + esc(c.turai_ta) + '</span>']);
+      if (c.poet_ta) r.push(['Poet', esc(c.poet_tr) + '<br><span lang="ta" class="small">' + esc(c.poet_ta) + '</span>']);
+      const ch = c.chapter && !/^\d/.test(c.chapter) ? c.chapter : '';
+      return '<section class="card tinai-card">' +
+        '<p class="eyebrow">' + (ch ? 'Chapter' : T.title) + '</p><p lang="ta" style="font-size:26px;font-weight:700">' + esc(ch || T.ta) + '</p>' +
+        '<p class="muted">Patiṉeṇkīḻkkaṇakku, the eighteen shorter works</p>' +
+        '<dl class="facts">' + r.map(([k, v]) => '<div><dt>' + k + '</dt><dd>' + v + '</dd></div>').join('') + '</dl>' +
+        credit(slug, p) + '<div style="margin-top:6px"><a href="/anthology?t=' + slug + '">All of ' + esc(T.title) + ' →</a></div></section>';
     }
     const rows = [];
     if (c.speaker_ta) rows.push(['Who speaks', (c.speaker_en ? esc(c.speaker_en[0].toUpperCase() + c.speaker_en.slice(1)) + '<br>' : '') + '<span lang="ta" class="small">' + esc(c.speaker_ta) + '</span>']);

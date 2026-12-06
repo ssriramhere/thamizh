@@ -43,7 +43,7 @@ module.exports = async (req, res) => {
     const day = new Date().toISOString().slice(0, 10);
     const [hits] = await redis([["INCR", `th:share:ip:${ip}`], ["EXPIRE", `th:share:ip:${ip}`, 3600]]);
     if (hits > PER_IP_PER_HOUR) return res.status(204).end();
-    const text = /^[a-z]+$/.test(b.text || "") ? b.text : "other";
+    const text = /^[a-z_]+$/.test(b.text || "") ? b.text : "other";
     await redis([
       ["INCR", `th:share:${voice}:${how}`],
       ["INCR", `th:share:day:${day}:${voice}:${how}`],

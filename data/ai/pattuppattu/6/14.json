@@ -201,16 +201,26 @@
   {
    "words": [
     {
-     "surface": "இளம்பல்",
+     "surface": "இளம்",
      "parts": [
       {
-       "text": "இளம்பல்",
-       "lemma": "இளம்பல்",
-       "gloss": ""
+       "text": "இளம்",
+       "lemma": "இளமை",
+       "gloss": "youth/tenderness"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "young/tender"
+    },
+    {
+     "surface": "பல்",
+     "parts": [
+      {
+       "text": "பல்",
+       "lemma": "பல்",
+       "gloss": "many"
+      }
+     ],
+     "gloss": "many"
     },
     {
      "surface": "செல்வர்",
@@ -218,38 +228,39 @@
       {
        "text": "செல்வர்",
        "lemma": "செல்வர்",
-       "gloss": ""
+       "gloss": "wealthy people"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "wealthy people"
     },
     {
      "surface": "வளந்தப",
      "parts": [
       {
-       "text": "வளந்தப",
-       "lemma": "வளந்தப",
-       "gloss": ""
+       "text": "வளம்",
+       "lemma": "வளம்",
+       "gloss": "wealth"
+      },
+      {
+       "text": "தப",
+       "lemma": "தப",
+       "gloss": "to perish/be exhausted"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "so that wealth is exhausted"
     },
     {
      "surface": "வாங்கி",
      "parts": [
       {
        "text": "வாங்கி",
-       "lemma": "வாங்கி",
-       "gloss": ""
+       "lemma": "வாங்கு",
+       "gloss": "having taken/deprived"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "having taken/deprived"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -501,23 +512,27 @@
       {
        "text": "கொழுங்குடிச்",
        "lemma": "கொழுங்குடிச்",
-       "gloss": ""
+       "gloss": "rich family"
       }
      ],
-     "gloss": "",
+     "gloss": "rich family",
      "split_unverified": true
     },
     {
      "surface": "செல்வரும்",
      "parts": [
       {
-       "text": "செல்வரும்",
-       "lemma": "செல்வரும்",
-       "gloss": ""
+       "text": "செல்வர்",
+       "lemma": "செல்வர்",
+       "gloss": "wealthy people"
+      },
+      {
+       "text": "உம்",
+       "lemma": "உம்",
+       "gloss": "and"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "and wealthy people"
     },
     {
      "surface": "பிறரு",
@@ -525,10 +540,10 @@
       {
        "text": "பிறரு",
        "lemma": "பிறரு",
-       "gloss": ""
+       "gloss": "and others"
       }
      ],
-     "gloss": "",
+     "gloss": "and others",
      "split_unverified": true
     },
     {
@@ -536,15 +551,13 @@
      "parts": [
       {
        "text": "மேஎய",
-       "lemma": "மேஎய",
-       "gloss": ""
+       "lemma": "மேவு",
+       "gloss": "who desired/approached"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "who desired/approached"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -2208,10 +2221,10 @@
       {
        "text": "திவவுமெய்ந்",
        "lemma": "திவவுமெய்ந்",
-       "gloss": ""
+       "gloss": "body of the lute-peg"
       }
      ],
-     "gloss": "",
+     "gloss": "body of the lute-peg",
      "split_unverified": true
     },
     {
@@ -2220,10 +2233,10 @@
       {
        "text": "நிறுத்துச்",
        "lemma": "நிறுத்துச்",
-       "gloss": ""
+       "gloss": "having established/tuned"
       }
      ],
-     "gloss": "",
+     "gloss": "having established/tuned",
      "split_unverified": true
     },
     {
@@ -2232,11 +2245,10 @@
       {
        "text": "செவ்வழி",
        "lemma": "செவ்வழி",
-       "gloss": ""
+       "gloss": "Cevvaḻi melody"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "Cevvaḻi melody"
     },
     {
      "surface": "பண்ணிக்",
@@ -2244,14 +2256,13 @@
       {
        "text": "பண்ணிக்",
        "lemma": "பண்ணிக்",
-       "gloss": ""
+       "gloss": "having tuned/made"
       }
      ],
-     "gloss": "",
+     "gloss": "having tuned/made",
      "split_unverified": true
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -2406,10 +2417,10 @@
       {
        "text": "ஒண்சுடர்",
        "lemma": "ஒண்சுடர்",
-       "gloss": ""
+       "gloss": "bright light"
       }
      ],
-     "gloss": "",
+     "gloss": "bright light",
      "split_unverified": true
     },
     {
@@ -2418,38 +2429,45 @@
       {
        "text": "விளக்க",
        "lemma": "விளக்க",
-       "gloss": ""
+       "gloss": "brightness/lamp"
       }
      ],
-     "gloss": "",
+     "gloss": "brightness/lamp",
      "split_unverified": true
     },
     {
      "surface": "முந்துற",
      "parts": [
       {
-       "text": "முந்துற",
-       "lemma": "முந்துற",
-       "gloss": ""
+       "text": "முந்து",
+       "lemma": "முந்து",
+       "gloss": "to precede"
+      },
+      {
+       "text": "உற",
+       "lemma": "உறு",
+       "gloss": "to experience/do"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "to go before/precede"
     },
     {
      "surface": "மடையடு",
      "parts": [
       {
-       "text": "மடையடு",
-       "lemma": "மடையடு",
-       "gloss": ""
+       "text": "மடை",
+       "lemma": "மடை",
+       "gloss": "offering/boiled rice"
+      },
+      {
+       "text": "அடு",
+       "lemma": "அடு",
+       "gloss": "to cook/prepare"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "cooked offering"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -2718,10 +2736,10 @@
       {
        "text": "அரிக்கூ",
        "lemma": "அரிக்கூ",
-       "gloss": ""
+       "gloss": "rattle/pebble-filled instrument"
       }
      ],
-     "gloss": "",
+     "gloss": "rattle/pebble-filled instrument",
      "split_unverified": true
     },
     {
@@ -2730,23 +2748,27 @@
       {
        "text": "டின்னியங்",
        "lemma": "டின்னியங்",
-       "gloss": ""
+       "gloss": "sweet musical instrument"
       }
      ],
-     "gloss": "",
+     "gloss": "sweet musical instrument",
      "split_unverified": true
     },
     {
      "surface": "கறங்கநேர்",
      "parts": [
       {
-       "text": "கறங்கநேர்",
-       "lemma": "கறங்கநேர்",
-       "gloss": ""
+       "text": "கறங்க",
+       "lemma": "கறங்கு",
+       "gloss": "to sound/resound"
+      },
+      {
+       "text": "நேர்",
+       "lemma": "நேர்",
+       "gloss": "straight/opposite"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "to sound straight ahead"
     },
     {
      "surface": "நிறுத்துக்",
@@ -2754,14 +2776,13 @@
       {
        "text": "நிறுத்துக்",
        "lemma": "நிறுத்துக்",
-       "gloss": ""
+       "gloss": "having established/stood"
       }
      ],
-     "gloss": "",
+     "gloss": "having established/stood",
      "split_unverified": true
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [

@@ -1,0 +1,10 @@
+{
+ "translation": "Since shortness and length are determined by phonetic measure, all words of continuous letters [toṭarmoḻi] behave like long letters [neṭṭeḻuttu].",
+ "explanation": "This rule states that words consisting of multiple letters are treated grammatically as having the weight or behavior of long letters. Since phonetic duration determines whether a sound is short or long, a sequence of multiple sounds naturally accumulates enough measure to align with long-letter rules. This classification helps govern how these words behave during morphophonemic changes.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "வரகு + யாது = வரகியாது",
+  "note": "The word 'varaku' is a multi-letter word or toṭarmoḻi. Because it is treated with the weight of a long letter, its final shortened 'u' sound undergoes a specific transformation to 'i' when joining with the word 'yātu'."
+ },
+ "model": "gemini-3.5-flash"
+}

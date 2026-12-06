@@ -1,0 +1,10 @@
+{
+ "translation": "When examined, the words eruvu [manure] and ceruvu [field or battlefield] are associated with the increment am and undergo modification; of these, the letter m of the increment am is lost in the case of ceruvu, and the following hard consonant doubles according to its nature.",
+ "explanation": "This sūtra governs the morphophonemic changes that occur when the nouns eruvu and ceruvu are followed by a hard consonant in a case-relation compound. Both words receive the inflectional increment am. However, they behave differently: in eruvu, the increment's final nasal remains and adapts to the following consonant, whereas in ceruvu, the nasal is deleted and the following plosive is doubled.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "எருவு + அம் + கடு = எருவங்கடு; செருவு + அம் + கடு = செருவக்கடு",
+  "note": "This demonstrates the rule where eruvu combined with kaṭu retains the nasal of the increment am (becoming ṅ before k), while ceruvu combined with kaṭu drops the m of am and doubles the incoming k to kk."
+ },
+ "model": "gemini-3.5-flash"
+}

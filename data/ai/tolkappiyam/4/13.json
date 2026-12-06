@@ -1,0 +1,10 @@
+{
+ "translation": "The 'a' sound of the sixth case suffix must be deleted when it occurs after a word ending in the letter 'a'.",
+ "explanation": "This rule governs the joining of the sixth case (genitive) suffix with nouns ending in the vowel 'a'. When the sixth case suffix 'a' is added to a noun that already ends in 'a', the suffix 'a' is dropped to avoid redundancy. This prevents the duplication of the final vowel sound while maintaining the grammatical meaning.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "விள + அ = விள",
+  "note": "The noun 'viḷa' ends in the vowel 'a'. When the sixth case plural suffix 'a' is appended, the suffix 'a' is deleted, leaving the combined form as 'viḷa' (of the wood-apple trees)."
+ },
+ "model": "gemini-3.5-flash"
+}

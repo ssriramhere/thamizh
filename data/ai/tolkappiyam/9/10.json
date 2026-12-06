@@ -1,0 +1,10 @@
+{
+ "translation": "For words that are names of trees, the inflectional increment [cāriyai] is 'am'.",
+ "explanation": "This rule specifies the sandhi behavior for tree names ending in the shortened 'u' (kuṟṟiyalukaram) when they combine with a following word. It states that the empty particle 'am' must be inserted as an increment between the tree name and the succeeding term. This insertion leads to subsequent nasalization or assimilation depending on the starting letter of the following word.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "தேக்கு + கோடு = தேக்கங்கோடு",
+  "note": "The word 'tēkku' (teak tree) ends in a shortened 'u'. When combined with 'kōṭu' (branch), the increment 'am' is inserted (tēkku + am + kōṭu), which after standard sandhi rules results in 'tēkkaṅkōṭu'."
+ },
+ "model": "gemini-3.5-flash"
+}

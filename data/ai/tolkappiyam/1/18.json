@@ -1,0 +1,10 @@
+{
+ "translation": "The state of the vowel [uyir] appearing is following the consonant [mey].",
+ "explanation": "This rule defines the phonetic sequence in a consonant-vowel compound character. It specifies that when a consonant and a vowel combine, the vowel sound is always pronounced after the consonant sound. This governs the phonetic realization of syllabic letters, ensuring that the consonant onset precedes the vocalic nucleus in speech.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "க் + அ = க",
+  "note": "In the syllabic letter 'ka' (க), the consonant sound 'k' (க்) is articulated first, and the vowel sound 'a' (அ) is produced immediately after it, showing the vowel following the path of the consonant."
+ },
+ "model": "gemini-3.5-flash"
+}

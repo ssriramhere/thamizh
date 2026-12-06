@@ -33,7 +33,11 @@ sys.path.insert(0, str(ROOT))
 
 from engine.yappu import rejoin  # noqa: E402
 
-TITLES = {"kuruntokai": "Kuṟuntokai", "purananuru": "Puṟanāṉūṟu", "narrinai": "Naṟṟiṇai", "ainkurunuru": "Aiṅkuṟunūṟu", "akananuru": "Akanāṉūṟu", "patirruppattu": "Patiṟṟuppattu", "kalittokai": "Kalittokai", "paripatal": "Paripāṭal", "pattuppattu": "Pattuppāṭṭu", "cilappatikaram": "Cilappatikāram"}
+TITLES = {"kuruntokai": "Kuṟuntokai", "purananuru": "Puṟanāṉūṟu", "narrinai": "Naṟṟiṇai", "ainkurunuru": "Aiṅkuṟunūṟu", "akananuru": "Akanāṉūṟu", "patirruppattu": "Patiṟṟuppattu", "kalittokai": "Kalittokai", "paripatal": "Paripāṭal", "pattuppattu": "Pattuppāṭṭu", "cilappatikaram": "Cilappatikāram", "manimekalai": "Maṇimēkalai", "tiruvacakam": "Tiruvācakam", "villibharatam": "Villi Bhāratam"}
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from import_tvu_lib import WORKS as _KK  # noqa: E402
+TITLES.update({k: v[1] for k, v in _KK.items()})
+TITLES["bharatiyar"] = "Subramania Bharati's songs"
 GAP = "…"
 
 WORD = {
@@ -111,6 +115,10 @@ def word_ok(w: dict) -> bool:
 
 def context(text: str, p: dict) -> str:
     bits = [p.get("label") or f"{TITLES[text]} {p['n']}"]
+    if text == "bharatiyar":
+        bits = [f"Subramania Bharati (1882–1921), the song {p['title_ta']}, from {p.get('section', '')}; a modern Tamil song, not a classical poem"]
+    if p.get("chapter") and not p["chapter"][:1].isdigit():
+        bits.append(f"chapter: {p['chapter']}")
     if p.get("tinai_ta"):
         bits.append(f"tiṇai: {p['tinai_ta']}")
     if p.get("speaker_ta"):

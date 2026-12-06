@@ -1,0 +1,10 @@
+{
+ "translation": "The vowels u [உ] and ū [ஊ] do not occur in combination with the consonants n [ந] and v [வ].",
+ "explanation": "This rule governs the phonotactics of word-initial sounds in Tamil. It states that the vowels 'u' and 'ū' cannot combine with the consonants 'n' (dental) and 'v' at the beginning of a word. Therefore, words in Tamil cannot begin with the syllables 'nu', 'nū', 'vu', or 'vū'.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "வு, வூ, நு, நூ",
+  "note": "These four syllable combinations, formed by joining the vowels 'u' and 'ū' with the consonants 'v' and 'n', are prohibited from occurring at the beginning of a word."
+ },
+ "model": "gemini-3.5-flash"
+}

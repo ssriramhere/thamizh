@@ -1,0 +1,10 @@
+{
+ "translation": "Words denoting months and stars [ending in -ai] are as declared before.",
+ "explanation": "This rule governs nouns ending in the vowel -ai that represent months or asterisms. It specifies that their sandhi behavior when combining with subsequent words is identical to the rules previously laid down for months and stars ending in the vowel -i.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "சித்திரை + கொண்டான் = சித்திரைகொண்டான்",
+  "note": "The month 'Cittirai' (ending in -ai) combines with 'koṇṭāṉ' to form 'Cittiraikkoṇṭāṉ' (or 'Cittiraiyiṟkoṇṭāṉ' with the increment 'iṉ'), behaving exactly like month-names ending in -i."
+ },
+ "model": "gemini-3.5-flash"
+}

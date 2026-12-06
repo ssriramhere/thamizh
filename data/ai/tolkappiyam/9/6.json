@@ -1,0 +1,10 @@
+{
+ "translation": "When two-letter words and vowel-sequence words [ending in shortened u] enter into a case relation, their medial consonant doubles, and the following hard consonant also doubles.",
+ "explanation": "This rule governs the sandhi changes for two-letter words and vowel-sequence words ending in the shortened 'u' (kuṟṟiyalukaram), specifically those with 'ṭu' or 'ṟu'. When they combine with a following word starting with a hard consonant in a case relation (vēṟṟumai), the medial consonant doubles, and the incoming hard consonant is also doubled.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "ஆடு + கால் = ஆட்டுக்கால்",
+  "note": "In this case relation meaning 'leg of a goat', the two-letter word 'āṭu' doubles its medial consonant 'ṭ' to 'ṭṭ' (becoming 'āṭṭu'), and the incoming hard consonant 'k' of 'kāl' doubles to 'kk', resulting in 'āṭṭukkāl'."
+ },
+ "model": "gemini-3.5-flash"
+}

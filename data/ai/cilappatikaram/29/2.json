@@ -952,11 +952,11 @@
      "parts": [
       {
        "text": "கற்புக்",
-       "lemma": "கற்புக்",
-       "gloss": ""
+       "lemma": "கற்பு",
+       "gloss": "chastity"
       }
      ],
-     "gloss": "",
+     "gloss": "chastity",
      "split_unverified": true
     },
     {
@@ -964,11 +964,11 @@
      "parts": [
       {
        "text": "கடம்பூண்டு",
-       "lemma": "கடம்பூண்டு",
-       "gloss": ""
+       "lemma": "கடம்பூணுதல்",
+       "gloss": "having undertaken as a duty"
       }
      ],
-     "gloss": "",
+     "gloss": "having undertaken as a duty",
      "split_unverified": true
     },
     {
@@ -977,10 +977,10 @@
       {
        "text": "காதலன்",
        "lemma": "காதலன்",
-       "gloss": ""
+       "gloss": "husband"
       }
      ],
-     "gloss": "",
+     "gloss": "husband",
      "split_unverified": true
     },
     {
@@ -988,11 +988,11 @@
      "parts": [
       {
        "text": "பின்போந்த",
-       "lemma": "பின்போந்த",
-       "gloss": ""
+       "lemma": "பின்போதல்",
+       "gloss": "who followed"
       }
      ],
-     "gloss": "",
+     "gloss": "who followed",
      "split_unverified": true
     }
    ],
@@ -1414,50 +1414,66 @@
       {
        "text": "அவ்வை",
        "lemma": "அவ்வை",
-       "gloss": ""
+       "gloss": "mother"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "mother"
     },
     {
-     "surface": "யுயிர்வீவுங்",
+     "surface": "உயிர்",
      "parts": [
       {
-       "text": "யுயிர்வீவுங்",
-       "lemma": "யுயிர்வீவுங்",
-       "gloss": ""
+       "text": "உயிர்",
+       "lemma": "உயிர்",
+       "gloss": "life"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "life"
+    },
+    {
+     "surface": "வீவும்",
+     "parts": [
+      {
+       "text": "வீவு",
+       "lemma": "வீவு",
+       "gloss": "death"
+      },
+      {
+       "text": "உம்",
+       "lemma": "உம்",
+       "gloss": "and"
+      }
+     ],
+     "gloss": "and the death"
     },
     {
      "surface": "கேட்டாயோ",
      "parts": [
       {
-       "text": "கேட்டாயோ",
-       "lemma": "கேட்டாயோ",
-       "gloss": ""
+       "text": "கேட்டாய்",
+       "lemma": "கேள்",
+       "gloss": "you heard"
+      },
+      {
+       "text": "ஓ",
+       "lemma": "ஓ",
+       "gloss": "interrogative particle"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "did you hear?"
     },
     {
      "surface": "தோழீ",
      "parts": [
       {
        "text": "தோழீ",
-       "lemma": "தோழீ",
-       "gloss": ""
+       "lemma": "தோழி",
+       "gloss": "O friend"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "O friend!"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -1467,50 +1483,67 @@
       {
        "text": "அம்மாமி",
        "lemma": "அம்மாமி",
-       "gloss": ""
+       "gloss": "that mother-in-law"
       }
      ],
-     "gloss": "",
+     "gloss": "that mother-in-law",
      "split_unverified": true
     },
     {
-     "surface": "தன்வீவுங்",
+     "surface": "தன்",
      "parts": [
       {
-       "text": "தன்வீவுங்",
-       "lemma": "தன்வீவுங்",
-       "gloss": ""
+       "text": "தன்",
+       "lemma": "தான்",
+       "gloss": "her"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "her"
+    },
+    {
+     "surface": "வீவும்",
+     "parts": [
+      {
+       "text": "வீவு",
+       "lemma": "வீவு",
+       "gloss": "death"
+      },
+      {
+       "text": "உம்",
+       "lemma": "உம்",
+       "gloss": "and"
+      }
+     ],
+     "gloss": "and the death"
     },
     {
      "surface": "கேட்டாயோ",
      "parts": [
       {
-       "text": "கேட்டாயோ",
-       "lemma": "கேட்டாயோ",
-       "gloss": ""
+       "text": "கேட்டாய்",
+       "lemma": "கேள்",
+       "gloss": "you heard"
+      },
+      {
+       "text": "ஓ",
+       "lemma": "ஓ",
+       "gloss": "interrogative particle"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "did you hear?"
     },
     {
      "surface": "தோழீ",
      "parts": [
       {
        "text": "தோழீ",
-       "lemma": "தோழீ",
-       "gloss": ""
+       "lemma": "தோழி",
+       "gloss": "O friend"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "O friend!"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -2189,103 +2222,124 @@
       {
        "text": "மாதவி",
        "lemma": "மாதவி",
-       "gloss": ""
+       "gloss": "Madhavi"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "Madhavi"
     },
     {
-     "surface": "தன்றுறவுங்",
+     "surface": "தன்",
      "parts": [
       {
-       "text": "தன்றுறவுங்",
-       "lemma": "தன்றுறவுங்",
-       "gloss": ""
+       "text": "தன்",
+       "lemma": "தான்",
+       "gloss": "her"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "her"
+    },
+    {
+     "surface": "துறவும்",
+     "parts": [
+      {
+       "text": "துறவு",
+       "lemma": "துறவு",
+       "gloss": "renunciation"
+      },
+      {
+       "text": "உம்",
+       "lemma": "உம்",
+       "gloss": "and"
+      }
+     ],
+     "gloss": "and the renunciation"
     },
     {
      "surface": "கேட்டாயோ",
      "parts": [
       {
-       "text": "கேட்டாயோ",
-       "lemma": "கேட்டாயோ",
-       "gloss": ""
+       "text": "கேட்டாய்",
+       "lemma": "கேள்",
+       "gloss": "you heard"
+      },
+      {
+       "text": "ஓ",
+       "lemma": "ஓ",
+       "gloss": "interrogative particle"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "did you hear?"
     },
     {
      "surface": "தோழீ",
      "parts": [
       {
        "text": "தோழீ",
-       "lemma": "தோழீ",
-       "gloss": ""
+       "lemma": "தோழி",
+       "gloss": "O friend"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "O friend!"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
     {
-     "surface": "மணிமே",
+     "surface": "மணிமேகலை",
      "parts": [
       {
-       "text": "மணிமே",
-       "lemma": "மணிமே",
-       "gloss": ""
+       "text": "மணிமேகலை",
+       "lemma": "மணிமேகலை",
+       "gloss": "Manimekalai"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "Manimekalai"
     },
     {
-     "surface": "கலைதுறவுங்",
+     "surface": "துறவும்",
      "parts": [
       {
-       "text": "கலைதுறவுங்",
-       "lemma": "கலைதுறவுங்",
-       "gloss": ""
+       "text": "துறவு",
+       "lemma": "துறவு",
+       "gloss": "renunciation"
+      },
+      {
+       "text": "உம்",
+       "lemma": "உம்",
+       "gloss": "and"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "and the renunciation"
     },
     {
      "surface": "கேட்டாயோ",
      "parts": [
       {
-       "text": "கேட்டாயோ",
-       "lemma": "கேட்டாயோ",
-       "gloss": ""
+       "text": "கேட்டாய்",
+       "lemma": "கேள்",
+       "gloss": "you heard"
+      },
+      {
+       "text": "ஓ",
+       "lemma": "ஓ",
+       "gloss": "interrogative particle"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "did you hear?"
     },
     {
      "surface": "தோழீ",
      "parts": [
       {
        "text": "தோழீ",
-       "lemma": "தோழீ",
-       "gloss": ""
+       "lemma": "தோழி",
+       "gloss": "O friend"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "O friend!"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -2564,55 +2618,71 @@
   {
    "words": [
     {
-     "surface": "வையெயிற்",
+     "surface": "வை",
      "parts": [
       {
-       "text": "வையெயிற்",
-       "lemma": "வையெயிற்",
-       "gloss": ""
+       "text": "வை",
+       "lemma": "வை",
+       "gloss": "sharp"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "sharp"
     },
     {
-     "surface": "றையையைக்",
+     "surface": "எயிற்று",
      "parts": [
       {
-       "text": "றையையைக்",
-       "lemma": "றையையைக்",
-       "gloss": ""
+       "text": "எயிற்று",
+       "lemma": "எயிறு",
+       "gloss": "tooth"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "tooth"
+    },
+    {
+     "surface": "ஐயையை",
+     "parts": [
+      {
+       "text": "ஐயை",
+       "lemma": "ஐயை",
+       "gloss": "Aiyai"
+      },
+      {
+       "text": "ஐ",
+       "lemma": "ஐ",
+       "gloss": "accusative marker"
+      }
+     ],
+     "gloss": "Aiyai (accusative)"
     },
     {
      "surface": "கண்டாயோ",
      "parts": [
       {
-       "text": "கண்டாயோ",
-       "lemma": "கண்டாயோ",
-       "gloss": ""
+       "text": "கண்டாய்",
+       "lemma": "காண்",
+       "gloss": "you saw"
+      },
+      {
+       "text": "ஓ",
+       "lemma": "ஓ",
+       "gloss": "interrogative particle"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "did you see?"
     },
     {
      "surface": "தோழீ",
      "parts": [
       {
        "text": "தோழீ",
-       "lemma": "தோழீ",
-       "gloss": ""
+       "lemma": "தோழி",
+       "gloss": "O friend"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "O friend!"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -2622,50 +2692,67 @@
       {
        "text": "மாமி",
        "lemma": "மாமி",
-       "gloss": ""
+       "gloss": "mother-in-law"
       }
      ],
-     "gloss": "",
+     "gloss": "mother-in-law"
+    },
+    {
+     "surface": "மட",
+     "parts": [
+      {
+       "text": "மட",
+       "lemma": "மட",
+       "gloss": "innocent"
+      }
+     ],
+     "gloss": "innocent",
      "split_unverified": true
     },
     {
-     "surface": "மடமகளைக்",
+     "surface": "மகளை",
      "parts": [
       {
-       "text": "மடமகளைக்",
-       "lemma": "மடமகளைக்",
-       "gloss": ""
+       "text": "மகள்",
+       "lemma": "மகள்",
+       "gloss": "daughter"
+      },
+      {
+       "text": "ஐ",
+       "lemma": "ஐ",
+       "gloss": "accusative marker"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "daughter (accusative)"
     },
     {
      "surface": "கண்டாயோ",
      "parts": [
       {
-       "text": "கண்டாயோ",
-       "lemma": "கண்டாயோ",
-       "gloss": ""
+       "text": "கண்டாய்",
+       "lemma": "காண்",
+       "gloss": "you saw"
+      },
+      {
+       "text": "ஓ",
+       "lemma": "ஓ",
+       "gloss": "interrogative particle"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "did you see?"
     },
     {
      "surface": "தோழீ",
      "parts": [
       {
        "text": "தோழீ",
-       "lemma": "தோழீ",
-       "gloss": ""
+       "lemma": "தோழி",
+       "gloss": "O friend"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "O friend!"
     }
-   ],
-   "as_printed": true
+   ]
   }
  ],
  "literal": "Devandhi speaks / The crowned kings three protecting and cherishing divine / Northern great Himalaya mountain born / Swift-flowing Ganges water bathed and came / To the ring-bangle-shouldered one, her friend I am, behold! / To the Chola country's puppet, her friend I am, behold! / The foster-mother speaks / The innocence-possessing graceful Madhavi herself / Forest not-entering, beloved husband's hand holding / Cottage not-entering, well-filled cruel forest went / To the wide great-eyed one, her mother I am, behold! / To the cool Puhar's puppet, her mother I am, behold! / The maid-servant speaks / To her who gave birth to her, there is none; herself protecting / To me who gave birth to her, and to me, one word is not / Chastity's duty undertaking, beloved behind went / To the golden-ringed lady, her friend I am, behold! / To the flower-like Puhar's puppet, her friend I am, behold! / Devandhi laments / Done penance not-having, bad dream heard day / To happen without-realizing I remained, alas, what did I do? / Dense-haired young woman's breast-combat heard day / Mother's life-ending did you hear, O friend? / Dear mother-in-law's ending did you hear, O friend? / The foster-mother laments / Kovalan himself, low-born man's plot committing / The protector his life gave up indeed, hearing and grieving / Dying indeed / Is life, saying, charity many doing / Masattuvan's renunciation did you hear, O mother? / Manaikan's renunciation did you hear, O mother? / The maid-servant laments / Beloved's death and beloved wife you suffered / Strangers they speaking reproachful words hearing and grieving / Under the Bodhi tree, before great ascetics, meritorious charity performed / Madhavi's renunciation did you hear, O friend? / Manimekalai's renunciation did you hear, O friend? / Devandhi, pointing out Aiyai, lamented / Doubt-cleared wisdom's refuge protecting and cherishing / Unable, I obtained delusion, saying, life gave up / Mother's daughter she indeed, beautiful marriage not-attained / Sharp-toothed Aiyai did you see, O friend? / Mother-in-law's innocent daughter did you see, O friend?",

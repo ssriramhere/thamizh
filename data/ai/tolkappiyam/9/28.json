@@ -1,0 +1,10 @@
+{
+ "translation": "When any of the numbers from one to eight stands before the word 'pattu' (ten), the final short 'u' [kuṟṟiyalukaram] along with its preceding consonant is deleted, except in the case of the number 'iraṇṭu' (two) where the increment 'iṉ' fully appears.",
+ "explanation": "This rule governs the compounding of the numbers one through eight when they precede the word 'pattu' (ten) to form multiples of ten. In these combinations, the final syllable of the preceding number—comprising the short 'u' and its consonant—is dropped. The number 'iraṇṭu' (two) is excluded from this deletion process and instead takes the increment 'iṉ' during the transition.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "மூன்று + பத்து = முப்பது",
+  "note": "When the number 'mūṉṟu' (three) precedes 'pattu' (ten), its final syllable 'ṟu' (the consonant 'ṟ' and the short 'u') is deleted according to this rule, leaving 'mūṉ', which then undergoes further changes to become 'muppatu' (thirty)."
+ },
+ "model": "gemini-3.5-flash"
+}

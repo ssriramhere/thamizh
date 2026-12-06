@@ -1,0 +1,10 @@
+{
+ "translation": "Even in case relations [vēṟṟumai], when it is not a hard consonant [valleḻuttu] that follows, the natural state [iyarkai] mentioned above applies in those places.",
+ "explanation": "This rule governs the behavior of the final consonants ṇ and ṉ when they are followed by another word in a case-relation compound. It specifies that if the incoming word begins with any letter other than a hard consonant—such as a soft consonant, a medial consonant, or a vowel—the final consonant remains unchanged. This restricts the sandhi modifications of these final consonants in case relations solely to instances where they are followed by a hard consonant.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "பொன் + மணி = பொன்மணி",
+  "note": "In this case-relation compound meaning 'bead of gold', the standing word 'poṉ' ends in 'ṉ' and the incoming word 'maṇi' begins with the soft consonant 'm'. Because the following letter is not a hard consonant, the final 'ṉ' undergoes no change and remains in its natural state."
+ },
+ "model": "gemini-3.5-flash"
+}

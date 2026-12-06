@@ -1,0 +1,10 @@
+{
+ "translation": "For the three nouns, namely pūl [a species of tree], vēl [the babool tree], and āl [the banyan tree], the increment am occurs in the middle.",
+ "explanation": "This rule specifies the sandhi behavior for three specific tree names ending in the consonant -l when they are followed by a hard consonant. Instead of the usual transformation of the final -l, the inflectional increment -am- is inserted between the words. This results in the final -l combining with the vowel of the increment, followed by the nasalization of the increment's final consonant to match the succeeding hard consonant.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "ஆல் + காடு = ஆலங்காடு",
+  "note": "When the noun āl (banyan tree) is followed by kāṭu (forest), the increment am is inserted. The final -l of āl combines with the vowel 'a' of the increment to form 'la', and the 'm' of the increment assimilates to the class of the following hard consonant 'k', becoming 'ṅ', resulting in ālaṅkāṭu."
+ },
+ "model": "gemini-3.5-flash"
+}

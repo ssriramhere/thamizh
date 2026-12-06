@@ -1,0 +1,10 @@
+{
+ "translation": "Before any noun, when a hard letter [valleḻuttu] follows, the final of the increment akku [akkiṉ iṟuti] is lost along with the consonant it stands upon, and the shortened u [kuṟṟiyalukaram] does not appear at all.",
+ "explanation": "This rule governs the behavior of the inflectional increment 'akku' when a word beginning with a hard consonant (k, c, t, p) follows it. It specifies that the final syllable 'ku' of the increment—consisting of the consonant 'k' and the shortened 'u'—is completely dropped, leaving only the vowel 'a' to join with the following word. This prevents the shortened 'u' from being pronounced in the combined form.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "குன்று + அக்கு + கோடு = குன்றக்கோடு",
+  "note": "In this combination of 'kuṉṟu' (hill) and 'kōṭu' (peak) with the increment 'akku', the final 'ku' of 'akku' is lost before the hard consonant 'k', resulting in 'kuṉṟakkōṭu'."
+ },
+ "model": "gemini-3.5-flash"
+}

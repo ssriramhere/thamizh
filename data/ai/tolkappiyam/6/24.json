@@ -1,0 +1,10 @@
+{
+ "translation": "The consonant following a long letter [vowel] will appear doubled; those classes of words [behave in this manner] in non-case relations [al-vaḻi] as well.",
+ "explanation": "This rule applies to words ending in a shortened 'u' (kuṟṟiyalukaram) that have a long vowel in their first syllable, such as 'kāṭu' (forest). When case suffixes are attached to these words, the consonant preceding the 'u' doubles to form the inflectional base. The sūtra notes that this doubling also occurs when these words form non-case relations (al-vaḻi), such as in certain compounds.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "காடு + ஐ = காட்டை",
+  "note": "The word 'kāṭu' (forest) ends in a shortened 'u' preceded by a long syllable. When the accusative case suffix 'ai' is added, the consonant 'ṭ' doubles, resulting in 'kāṭṭai'."
+ },
+ "model": "gemini-3.5-flash"
+}

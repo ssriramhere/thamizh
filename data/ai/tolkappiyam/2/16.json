@@ -1,0 +1,10 @@
+{
+ "translation": "Among those, the letters r [rakāra] and ḻ [ḻakāra] do not become consonants after a short vowel [to allow a double consonant cluster].",
+ "explanation": "This rule qualifies the preceding sūtra, which allows the consonants y, r, and ḻ to be followed by a doubled consonant. It specifies that for r and ḻ, this doubling of the succeeding consonant cannot happen if the vowel preceding them is short. Consequently, a double consonant cluster after r or ḻ is only permissible when preceded by a long vowel.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "கர் + சிலை = கர்சிலை",
+  "note": "In this combination, because the vowel 'a' in 'kar' is short, the following consonant 'c' does not double into 'cc' after 'r'. If the preceding vowel were long, doubling would be allowed."
+ },
+ "model": "gemini-3.5-flash"
+}

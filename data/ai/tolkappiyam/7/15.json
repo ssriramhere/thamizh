@@ -1,0 +1,10 @@
+{
+ "translation": "The word that is the name of a tree will have a nasal consonant [melleḻuttu] inserted.",
+ "explanation": "This rule governs the sandhi behavior of nouns that are names of trees ending in the vowel 'a'. When such a word is followed by a plosive in a case-relation compound, a homorganic nasal consonant is inserted at the boundary instead of the plosive doubling.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "விள + கோடு = விளங்கோடு",
+  "note": "The tree name 'viḷa' (wood-apple) ends in the short vowel 'a'. When combined with 'kōḍu' (branch), the nasal 'ṅ' is inserted before the plosive 'k', resulting in 'viḷaṅkōḍu'."
+ },
+ "model": "gemini-3.5-flash"
+}

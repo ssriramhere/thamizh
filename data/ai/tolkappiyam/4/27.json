@@ -1,0 +1,10 @@
+{
+ "translation": "When the plosives ka, ca, or ta follow, the final consonant of the increment am [-m] transforms and becomes the corresponding nasals ṅa, ña, or na respectively.",
+ "explanation": "This rule describes the sandhi behavior of the inflectional increment am when it is followed by words starting with the plosives k, c, or t. The final nasal -m of the increment changes into the homorganic nasal that matches the class of the incoming plosive, becoming ṅ, ñ, or n respectively.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "புளி + அம் + கோடு = புளியங்கோடு",
+  "note": "Here, the noun puḷi (tamarind) takes the increment am before the word kōṭu (branch). The final -m of the increment am changes to ṅ before the incoming plosive k, resulting in puḷiyaṅkōṭu."
+ },
+ "model": "gemini-3.5-flash"
+}

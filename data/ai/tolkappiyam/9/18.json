@@ -1,0 +1,10 @@
+{
+ "translation": "When a vowel comes next, the āytam [a special character written as three dots] dot must remain in non-case relations.",
+ "explanation": "This rule governs the combination of demonstrative pronouns ending in a short 'u' preceded by an āytam letter, such as 'ahtu' (that) or 'ihtu' (this), in non-case relations. It specifies that when the following word begins with a vowel, the final short 'u' is dropped as usual, but the preceding āytam character must be preserved. This maintains the phonetic integrity of the demonstrative base during sandhi.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "அஃது + அரிது = அஃதரிது",
+  "note": "When the demonstrative pronoun 'ahtu' (that) combines with 'aritu' (difficult) in a non-case relation, the final short 'u' is elided before the vowel 'a', but the āytam letter (ஃ) is preserved, yielding 'ahtaritu'."
+ },
+ "model": "gemini-3.5-flash"
+}

@@ -1,0 +1,10 @@
+{
+ "translation": "If other [letters] follow, the preceding [word] remains in its natural state.",
+ "explanation": "This sūtra governs the sandhi behavior of words ending in the vowel 'ā' that are preceded by a demonstrative prefix. While preceding rules dictate that following plosives double in these contexts, this rule clarifies that if any other class of letter (such as nasals or medials) follows, no such change occurs and the standing word remains in its natural form.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "அவ்வா + மணி = அவ்வா மணி",
+  "note": "When the word 'avvā' (that cow), which ends in 'ā' and has a demonstrative prefix, is followed by 'maṇi' (bell) starting with the nasal 'm', no doubling of the consonant occurs, and the words combine in their natural state."
+ },
+ "model": "gemini-3.5-flash"
+}

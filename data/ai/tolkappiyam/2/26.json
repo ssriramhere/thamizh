@@ -1,0 +1,10 @@
+{
+ "translation": "All twelve vowels [uyir] can occur at the beginning [mutal] of a word [moḻi].",
+ "explanation": "This rule defines the phonotactic constraints for the beginning of Tamil words. It declares that any of the twelve vowels, from 'a' to 'au', can serve as the initial letter of a word. Subsequent rules will qualify this by discussing consonants and consonant-vowel combinations.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "அணில், ஆடு, இலை",
+  "note": "These words begin with the vowels 'a' (அ), 'ā' (ஆ), and 'i' (இ) respectively, illustrating how vowels can stand at the beginning of a word."
+ },
+ "model": "gemini-3.5-flash"
+}

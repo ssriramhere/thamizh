@@ -1,0 +1,10 @@
+{
+ "translation": "The first two are iyal-acai [natural metrical units]; the remaining ones are uri-acai [qualifying metrical units].",
+ "explanation": "This rule classifies the four types of metrical units or syllables used in Tamil prosody. The first two types, ner and nirai, are designated as basic or natural units. The other two types, nerpu and niraipu, which are formed by adding a shortened u sound to the basic units, are designated as secondary or qualifying units.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "நேர், நிரை (இயலசை) / நேர்பு, நிரைபு (உரியசை)",
+  "note": "This shows the classification where the primary metrical units ner and nirai are grouped as iyal-acai, and the extended units nerpu and niraipu are grouped as uri-acai."
+ },
+ "model": "gemini-3.5-flash"
+}

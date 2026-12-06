@@ -1,0 +1,10 @@
+{
+ "translation": "The vowel 'a' [akaram] of the increment 'attu' [attin] is absent [illai] when it occurs after a word ending in the vowel 'a' [akara muṉai].",
+ "explanation": "This rule governs the behavior of the inflectional increment 'attu' when it is appended to a noun ending in the short vowel 'a'. It states that the initial 'a' of the increment is elided to prevent two short 'a' sounds from coming together at the word boundary. This ensures a smooth transition where only the consonant cluster 'ttu' of the increment remains visible in the combined form.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "மக + அத்து + கை = மகத்துக்கை",
+  "note": "When the increment 'attu' is added to the noun 'maka' (child) which ends in the vowel 'a', the initial 'a' of the increment is dropped, resulting in 'makattu' rather than 'maka-attu'."
+ },
+ "model": "gemini-3.5-flash"
+}

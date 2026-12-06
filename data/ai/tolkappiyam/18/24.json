@@ -1,0 +1,10 @@
+{
+ "translation": "All compounds [tokai] have the behavior of a single word.",
+ "explanation": "This rule states that any compound word, regardless of its internal semantic structure, functions syntactically as a single unit. Grammatical operations, such as the addition of case suffixes, apply to the compound as a whole rather than to its individual constituent words.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "மரம் + அடி = மரவடி",
+  "note": "The compound 'maravaṭi' (wooden sandal) is formed from two words but behaves as a single noun, taking case endings only at the very end of the compound, as in 'maravaṭiyai' (the wooden sandal - accusative)."
+ },
+ "model": "gemini-3.5-flash"
+}

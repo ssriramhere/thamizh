@@ -1,0 +1,10 @@
+{
+ "translation": "There are also words where a nasal consonant [melleḻuttu] alternates.",
+ "explanation": "This rule introduces flexibility in the sandhi of certain words ending in the consonant -ṉ. It specifies that instead of a single mandatory sound change when followed by a plosive, some words allow an alternation between retaining the nasal character and changing into a plosive. This governs optional variations in word-joining rules.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "மின் + கடிது = மின்கடிது / மிற்கடிது",
+  "note": "Here, the word 'miṉ' (lightning) combines with 'kaṭitu' (is swift); the final -ṉ can either remain as a nasal in 'miṉkaṭitu' or alternate and change into the plosive -ṟ in 'miṟkaṭitu'."
+ },
+ "model": "gemini-3.5-flash"
+}

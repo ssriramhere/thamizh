@@ -1,0 +1,10 @@
+{
+ "translation": "When one considers a single word of many meanings whose verb does not differ, it functions in the manner it is expressed according to context.",
+ "explanation": "This rule governs homonyms, which are single words that possess multiple distinct meanings. When such a word is used with a verb that does not morphologically change to distinguish between these meanings, the intended sense must be understood from the context of the sentence. The rule ensures that syntactic ambiguity is resolved by looking at the semantic environment of the utterance.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "மா பூத்தது",
+  "note": "The word 'mā' can mean a mango tree, an animal, or a beetle. In this phrase, because the verb 'pūttatu' means 'bloomed', the context immediately clarifies that 'mā' refers to the mango tree, demonstrating how the homonym's meaning is resolved without changing the verb."
+ },
+ "model": "gemini-3.5-flash"
+}

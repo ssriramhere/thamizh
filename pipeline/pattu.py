@@ -22,12 +22,41 @@ CIL = ["Patikam", "Maṅkala vāḻttup pāṭal", "Maṉaiyaṟam paṭutta kā
        "Tuṉpa mālai", "Ūrcūḻ vari", "Vaḻakkurai kātai", "Vañciṉa mālai", "Aḻaṟpaṭu kātai", "Kaṭṭurai kātai",
        "Kuṉṟak kuravai", "Kāṭcik kātai", "Kālkōṭ kātai", "Nīrppaṭaik kātai", "Naṭukaṟ kātai", "Vāḻttuk kātai",
        "Varantaru kātai"]
+MANI = ["Patikam", "Viḻāvaṟai kātai", "Ūralar uraitta kātai", "Malarvaṉam pukka kātai", "Paḷikkaṟai pukka kātai",
+        "Maṇimēkalā teyvam vantu tōṉṟiya kātai", "Cakkaravāḷak kōṭṭam uraitta kātai", "Tuyileḻuppiya kātai",
+        "Maṇipallavattut tuyaruṟṟa kātai", "Paḻampiṟappu uṇarnta kātai", "Mantiram koṭutta kātai", "Pāttiram peṟṟa kātai",
+        "Aṟavaṇart toḻuta kātai", "Āputtiraṉ tiṟam aṟivitta kātai", "Āputtiraṉ kai pāttiram eytiya kātai",
+        "Pāttiram koṇṭu piccai pukka kātai", "Ātirai piccaiyiṭṭa kātai", "Ulaka aṟavi pukka kātai",
+        "Utayakumaraṉ ampalam pukka kātai", "Ciṟaikkōṭṭam aṟakkōṭṭam ākkiya kātai", "Utayakumaraṉaik Kāñcaṉaṉ vāḷāl eṟinta kātai",
+        "Kantiṟpāvai varuvatu uraitta kātai", "Ciṟai cey kātai", "Ciṟai viṭu kātai", "Āputtiraṉ nāṭu aṭainta kātai",
+        "Āputtiraṉōṭu Maṇipallavam aṭainta kātai", "Vañci mānakar pukka kātai", "Camayak kaṇakkar tam tiṟam kēṭṭa kātai",
+        "Kacci mānakar pukka kātai", "Tavattiṟam pūṇṭu tarumam kēṭṭa kātai", "Pavattiṟam aṟukeṉap pāvai nōṟṟa kātai"]
 KANTAM = {1: "Pukārk kāṇṭam", 2: "Maturaik kāṇṭam", 3: "Vañcik kāṇṭam"}
 LONG = {
     "pattuppattu": {"title": "Pattuppāṭṭu", "ta": "பத்துப்பாட்டு", "en": EN, "part": "poem"},
+    "manimekalai": {"title": "Maṇimēkalai", "ta": "மணிமேகலை", "en": dict(enumerate(MANI)), "part": "kātai",
+                    "poet_ta": "சீத்தலைச் சாத்தனார்"},
+    "tiruvacakam": {"title": "Tiruvācakam", "ta": "திருவாசகம்", "en": {}, "part": "patikam", "poet_ta": "மாணிக்கவாசகர்"},
+    "villibharatam": {"title": "Villi Bhāratam", "ta": "வில்லி பாரதம்", "en": {}, "part": "sarukkam", "poet_ta": "வில்லிபுத்தூரார்"},
     "cilappatikaram": {"title": "Cilappatikāram", "ta": "சிலப்பதிகாரம்", "en": dict(enumerate(CIL)), "part": "kātai",
                        "poet_ta": "இளங்கோ அடிகள்"},
 }
+
+
+def _names() -> None:
+    """English (transliterated) names for the works whose part titles are only in Tamil."""
+    import sys
+    sys.path.insert(0, str(ROOT))
+    from engine.tamil import translit
+    for text in ("tiruvacakam", "villibharatam"):
+        f = ROOT / f"data/build/{text}.json"
+        if f.exists():
+            for p in json.loads(f.read_text()):
+                t = translit(p["title_ta"].split(" - ")[0]).strip()
+                LONG[text]["en"][p["n"]] = t[:1].upper() + t[1:]
+
+
+_names()
 
 
 def poems(text: str = "pattuppattu") -> list[dict]:

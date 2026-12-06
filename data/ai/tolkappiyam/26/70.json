@@ -1,0 +1,10 @@
+{
+ "translation": "They say that [the final foot] naturally ends by taking [the metrical units] nirai [two syllables] or niraipu [two syllables with a final short u], if [the preceding foot is] a natural foot ending in nēr [a single syllable].",
+ "explanation": "This rule specifies the metrical requirement for the final foot of a veṇpā verse based on the foot preceding it. If the penultimate foot is a natural foot ending in a nēr syllable (such as tēmā or puḷimā), the final foot must be either a nirai or a niraipu unit. This rule preserves the fundamental linkage rule of veṇpā meter, which requires a nēr ending to be followed by a nirai beginning.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "தேமா + மலர்",
+  "note": "In this metrical sequence at the end of a veṇpā, the penultimate foot 'tēmā' is a natural foot ending in nēr, which correctly forces the final single-unit foot to be 'malar', which is of the category nirai."
+ },
+ "model": "gemini-3.5-flash"
+}

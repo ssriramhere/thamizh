@@ -1,0 +1,10 @@
+{
+ "translation": "For words of the hard-consonant-following class and the soft-consonant-following class, the consonant of an incoming plosive is doubled in between; for the soft-consonant-following class, all the soft consonants become the corresponding hard consonants of their own group.",
+ "explanation": "This rule describes how words ending in a shortened 'u' (kuṟṟiyalukaram) of the hard-consonant-following (vandroṭar) and soft-consonant-following (mandroṭar) types combine with a following word starting with a plosive. In both types, the incoming plosive consonant is doubled at the junction. Additionally, in the soft-consonant-following words, the nasal consonant before the final syllable is converted into its corresponding homorganic plosive.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "குரங்கு + குட்டி = குரக்குக்குட்டி",
+  "note": "In this combination of the soft-consonant-following word 'kuranku' (monkey) with 'kutti' (young one), the nasal 'ṅ' changes to the plosive 'k', and the incoming plosive 'k' is doubled to form 'kurakkukkutti'."
+ },
+ "model": "gemini-3.5-flash"
+}

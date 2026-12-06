@@ -1,0 +1,10 @@
+{
+ "translation": "Words beginning with the consonants ñ, n, m, y, and v, as well as words beginning with a vowel, all remain natural [iyalpu] in all contexts when they follow a standing word.",
+ "explanation": "This rule defines the general sandhi behavior for incoming words that start with the consonants ñ, n, m, y, v, or any vowel. When these words follow a preceding word, they do not undergo modifications like doubling or substitution, regardless of whether the connection is case-based or non-case-based. They simply combine in their natural form, though glide insertion may occur for vowel-initial words.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "விள + நூல் = விளநூல்",
+  "note": "Here, the standing word 'விள' (viḷa) is followed by 'நூல்' (nūl), which begins with the nasal 'ந' (n). In accordance with the rule, they combine naturally as 'விளநூல்' (viḷanūl) without any doubling or alteration of the initial consonant."
+ },
+ "model": "gemini-3.5-flash"
+}

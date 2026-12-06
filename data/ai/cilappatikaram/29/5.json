@@ -400,55 +400,66 @@
   {
    "words": [
     {
-     "surface": "ஓரைவ",
+     "surface": "ஓர்",
      "parts": [
       {
-       "text": "ஓரைவ",
-       "lemma": "ஓரைவ",
-       "gloss": ""
+       "text": "ஓர்",
+       "lemma": "ஓர்",
+       "gloss": "one"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "one"
     },
     {
-     "surface": "ரீரைம்",
+     "surface": "ஐவர்",
      "parts": [
       {
-       "text": "ரீரைம்",
-       "lemma": "ரீரைம்",
-       "gloss": ""
+       "text": "ஐவர்",
+       "lemma": "ஐவர்",
+       "gloss": "five persons"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "five persons (Pandavas)"
     },
     {
-     "surface": "பதின்மர்",
+     "surface": "ஈரைம்பதின்மர்",
      "parts": [
       {
-       "text": "பதின்மர்",
-       "lemma": "பதின்மர்",
-       "gloss": ""
+       "text": "ஈர்",
+       "lemma": "இரண்டு",
+       "gloss": "two"
+      },
+      {
+       "text": "ஐம்பதின்மர்",
+       "lemma": "ஐம்பதின்மர்",
+       "gloss": "fifty persons"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "one hundred persons (Kauravas)"
     },
     {
-     "surface": "உடன்றெழுந்த",
+     "surface": "உடன்று",
      "parts": [
       {
-       "text": "உடன்றெழுந்த",
-       "lemma": "உடன்றெழுந்த",
-       "gloss": ""
+       "text": "உடன்று",
+       "lemma": "உடலுதல்",
+       "gloss": "having raged"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "having raged"
+    },
+    {
+     "surface": "எழுந்த",
+     "parts": [
+      {
+       "text": "எழுந்த",
+       "lemma": "எழுதல்",
+       "gloss": "that rose"
+      }
+     ],
+     "gloss": "that rose"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -662,40 +673,64 @@
   {
    "words": [
     {
-     "surface": "கடம்பெறிந்த",
+     "surface": "கடம்பு",
      "parts": [
       {
-       "text": "கடம்பெறிந்த",
-       "lemma": "கடம்பெறிந்த",
-       "gloss": ""
+       "text": "கடம்பு",
+       "lemma": "கடம்பு",
+       "gloss": "kadamba tree"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "kadamba tree"
     },
     {
-     "surface": "வாபாடி",
+     "surface": "எறிந்த",
      "parts": [
       {
-       "text": "வாபாடி",
-       "lemma": "வாபாடி",
-       "gloss": ""
+       "text": "எறிந்த",
+       "lemma": "எறிதல்",
+       "gloss": "that cut down"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "that cut down"
+    },
+    {
+     "surface": "வா",
+     "parts": [
+      {
+       "text": "வா",
+       "lemma": "வாறு",
+       "gloss": "manner"
+      }
+     ],
+     "gloss": "manner"
+    },
+    {
+     "surface": "பாடி",
+     "parts": [
+      {
+       "text": "பாடி",
+       "lemma": "பாடுதல்",
+       "gloss": "having sung"
+      }
+     ],
+     "gloss": "having sung"
     },
     {
      "surface": "ஆடாமோ",
      "parts": [
       {
-       "text": "ஆடாமோ",
-       "lemma": "ஆடாமோ",
-       "gloss": ""
+       "text": "ஆடாம்",
+       "lemma": "ஆடுதல்",
+       "gloss": "shall we swing"
+      },
+      {
+       "text": "ஓ",
+       "lemma": "ஓ",
+       "gloss": "interrogative particle"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "shall we not swing"
     },
     {
      "surface": "ஊசல்",
@@ -703,14 +738,12 @@
       {
        "text": "ஊசல்",
        "lemma": "ஊசல்",
-       "gloss": ""
+       "gloss": "swing"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "on the swing"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -1586,13 +1619,17 @@
      "surface": "வானவர்கோன்",
      "parts": [
       {
-       "text": "வானவர்கோன்",
-       "lemma": "வானவர்கோன்",
-       "gloss": ""
+       "text": "வானவர்",
+       "lemma": "வானவர்",
+       "gloss": "celestials"
+      },
+      {
+       "text": "கோன்",
+       "lemma": "கோன்",
+       "gloss": "king"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "king of the celestials"
     },
     {
      "surface": "ஆரம்",
@@ -1600,38 +1637,44 @@
       {
        "text": "ஆரம்",
        "lemma": "ஆரம்",
-       "gloss": ""
+       "gloss": "garland"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "garland"
     },
     {
-     "surface": "வயங்கியதோட்",
+     "surface": "வயங்கியதோள்",
      "parts": [
       {
-       "text": "வயங்கியதோட்",
-       "lemma": "வயங்கியதோட்",
-       "gloss": ""
+       "text": "வயங்கிய",
+       "lemma": "வயங்கு",
+       "gloss": "shining"
+      },
+      {
+       "text": "தோள்",
+       "lemma": "தோள்",
+       "gloss": "shoulder"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "shining shoulders"
     },
     {
      "surface": "பஞ்சவன்றன்",
      "parts": [
       {
-       "text": "பஞ்சவன்றன்",
-       "lemma": "பஞ்சவன்றன்",
-       "gloss": ""
+       "text": "பஞ்சவன்",
+       "lemma": "பஞ்சவன்",
+       "gloss": "Pandya king"
+      },
+      {
+       "text": "தன்",
+       "lemma": "தான்",
+       "gloss": "his"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "of the Pandya king"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [

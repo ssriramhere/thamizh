@@ -1,0 +1,10 @@
+{
+ "translation": "The word 'tamiḻ' [Tamil] is also of the same nature.",
+ "explanation": "This rule governs the sandhi behavior of the word 'tamiḻ' when it is followed by another word. It declares that it behaves like 'tāḻ' from the previous rule, meaning it receives the increment 'akku' during combination.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "தமிழ் + பிள்ளை = தமிழப்பிள்ளை",
+  "note": "Here, the noun 'tamiḻ' combines with 'piḷḷai' (child) with the insertion of the augment 'akku', resulting in 'tamiḻappiḷḷai'."
+ },
+ "model": "gemini-3.5-flash"
+}

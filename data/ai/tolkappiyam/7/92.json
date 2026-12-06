@@ -1,0 +1,10 @@
+{
+ "translation": "There are also words that stand in the manner of case-markers [urupu]; in those instances, the following hard consonant [valleḻuttu] remains in its natural state.",
+ "explanation": "This rule describes how certain vowel-ending words that function like case-markers behave in sandhi. When these words are followed by a word starting with a hard consonant, the initial hard consonant does not double but remains unchanged. This maintains the natural phonological transition typical of case-marker combinations.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "அவனொடு + கொண்டான் = அவனொடுகொண்டான்",
+  "note": "The third-case suffix 'oṭu' ends in the vowel 'u'. When combined with 'koṇṭāṉ' (which starts with the hard consonant 'k'), the 'k' does not double, demonstrating the natural state rule."
+ },
+ "model": "gemini-3.5-flash"
+}

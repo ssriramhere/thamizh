@@ -1,0 +1,10 @@
+{
+ "translation": "If ya [ய] or va [வ] come before, the consonant v [வகரம்] is inserted.",
+ "explanation": "This rule specifies the sandhi behavior when a word starting with the letters 'ya' or 'va' follows a demonstrative prefix such as 'a', 'i', or 'u'. In these cases, the consonant 'v' is inserted as a doubling sound between the demonstrative vowel and the following word. This rule extends the pattern of consonant insertion after demonstratives established in the preceding sūtras.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "அ + யாழ் = அவ்யாழ்",
+  "note": "When the demonstrative prefix 'a' is combined with the word 'yāḻ' starting with 'y', the consonant 'v' is inserted in between, resulting in 'avyāḻ'."
+ },
+ "model": "gemini-3.5-flash"
+}

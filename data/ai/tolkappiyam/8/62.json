@@ -1,0 +1,10 @@
+{
+ "translation": "When a word ending in the letter 'y' [yakaram] is followed by a hard consonant [valleḻuttu] in a case-relation [vēṟṟumai], that hard consonant is doubled.",
+ "explanation": "This rule describes the sandhi behavior of nouns ending in the consonant 'y' when they enter into a case-relation with a succeeding word. If the succeeding word begins with one of the four hard consonants—k, c, t, or p—that consonant is doubled at the boundary. This serves as the general rule for 'y'-ending words before subsequent sūtras introduce specific exceptions.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "வேய் + குறை = வேய்க்குறை",
+  "note": "The noun 'vēy' (bamboo) ends in the consonant 'y'. When combined with 'kuṟai' (piece) in a case relation, the initial hard consonant 'k' doubles, resulting in 'vēykkuṟai'."
+ },
+ "model": "gemini-3.5-flash"
+}

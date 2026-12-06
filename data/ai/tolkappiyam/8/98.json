@@ -1,0 +1,10 @@
+{
+ "translation": "The endings that appear as ai, am, and pal in numerals that are not nouns will also remain in that same state.",
+ "explanation": "This rule governs the behavior of specific numeral endings—namely ai, am, and pal—when they function as qualifiers or non-nouns rather than independent nouns. It specifies that these forms retain their established grammatical behavior and sandhi modifications under these conditions. This maintains consistency in how adjectival numerals combine with subsequent words.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "ஐ + நூறு = ஐந்நூறு",
+  "note": "The numeral 'aintu' (five) takes the shortened adjectival form 'ai' before 'nūṟu' (hundred) to form 'ainnūṟu' (five hundred), showing the stable behavior of the 'ai' ending in non-noun numeral contexts."
+ },
+ "model": "gemini-3.5-flash"
+}

@@ -1,0 +1,10 @@
+{
+ "translation": "The five short letters [kuṟṟeḻuttu] do not have the capacity to stand alone as a complete word [moḻi].",
+ "explanation": "This rule specifies that the five short vowels in Tamil cannot function as single-letter words on their own. It stands in contrast to the preceding rule which allows the seven long vowels to form single-letter words. Consequently, any word containing a short vowel must consist of at least two letters to be complete.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "அ (a)",
+  "note": "The short vowel 'a' cannot stand alone as a meaningful word in Tamil, whereas its long counterpart 'ā' (ஆ) can function as a complete word meaning 'cow'."
+ },
+ "model": "gemini-3.5-flash"
+}

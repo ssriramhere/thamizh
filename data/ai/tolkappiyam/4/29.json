@@ -1,0 +1,10 @@
+{
+ "translation": "For the case suffix [vēṟṟumai urupu] that comes as 'iṉ', the absence of the inflectional increment [cāriyai] 'iṉ' is required.",
+ "explanation": "This rule prevents the redundant doubling of the 'iṉ' sound during noun declension. It specifies that when the fifth case suffix 'iṉ' is appended to a noun, the common inflectional increment 'iṉ' must not be inserted between the noun stem and the suffix. This ensures the word does not end up with a repetitive 'iṉ-iṉ' ending.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "வண்டு + இன் = வண்டின்",
+  "note": "When the fifth case suffix 'iṉ' (meaning 'from' or 'than') is added to the noun 'vaṇṭu' (bee), the inflectional increment 'iṉ' is omitted, resulting in 'vaṇṭiṉ' rather than 'vaṇṭiṉiṉ'."
+ },
+ "model": "gemini-3.5-flash"
+}

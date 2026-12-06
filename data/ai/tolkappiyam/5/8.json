@@ -1,0 +1,10 @@
+{
+ "translation": "Before the consonants ṇ [ண] and ḷ [ள], [the following t and n] will appear as ṭ [ட] and ṇ [ண] respectively.",
+ "explanation": "This rule governs the sound changes that occur when a word ending in the retroflex consonants ṇ or ḷ is followed by a word starting with the dental consonants t or n. Under this rule, the incoming dental consonants t and n are transformed into their retroflex counterparts, ṭ and ṇ. This ensures phonetic harmony by maintaining the retroflex position of articulation across the word boundary.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "மண் + தீது = மண்டீது",
+  "note": "In this compound, the word 'மண்' (maṇ) ending in the consonant 'ண்' (ṇ) is followed by 'தீது' (tītu) starting with 'த்' (t). The dental 'த்' (t) changes to the retroflex 'ட்' (ṭ) to match the preceding retroflex sound, yielding 'மண்டீது' (maṇṭītu)."
+ },
+ "model": "gemini-3.5-flash"
+}

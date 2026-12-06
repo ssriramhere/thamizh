@@ -9,7 +9,7 @@ const crypto = require("crypto");
 const URL_ = process.env.UPSTASH_REDIS_REST_URL || process.env.KV_REST_API_URL;
 const TOKEN = process.env.UPSTASH_REDIS_REST_TOKEN || process.env.KV_REST_API_TOKEN;
 const PER_IP_PER_HOUR = 60;
-const KEY = /^[a-z]+-\d{1,4}$/;
+const KEY = /^[a-z_]+-\d{1,4}$/;
 
 async function redis(commands) {
   const r = await fetch(`${URL_}/pipeline`, {

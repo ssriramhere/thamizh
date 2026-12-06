@@ -1,0 +1,10 @@
+{
+ "translation": "For the word denoting the tamarind tree [puḷi], the inflectional increment [cāriyai] is 'am'.",
+ "explanation": "This rule specifies the sandhi behavior of the word 'puḷi' when it refers specifically to the tamarind tree. When such a word is followed by another noun in a compound, the increment 'am' is inserted between them. This rule distinguishes the tree name from other meanings of 'puḷi' like sourness, which follow different rules.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "புளி + கோடு = புளியங்கோடு",
+  "note": "Here, the word 'puḷi' (tamarind tree) combines with 'kōṭu' (branch). The increment 'am' is inserted, resulting in 'puḷi-am-kōṭu', which yields 'puளியங்கோடு' (puḷiyaṅkōṭu) after natural sound changes."
+ },
+ "model": "gemini-3.5-flash"
+}

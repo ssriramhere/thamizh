@@ -1,0 +1,10 @@
+{
+ "translation": "Among those, words with two consecutive consonants [īr oṟṟut toṭarmoḻi] do not become medial-consonant-following words [iṭaittoṭar].",
+ "explanation": "This rule qualifies the classification of words ending in the shortened u (kuṟṟiyalukaram) established in the preceding sūtra. It specifies that if a word contains two consecutive consonants before the final shortened u, it cannot be classified as a medial-consonant-following word. Instead, its classification is determined by the consonant immediately preceding the final syllable, which is typically a hard consonant.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "பார்த்து",
+  "note": "In the word 'pārttu', two consonants (r and t) appear before the final shortened 'u' (tu). Because 't' is a hard consonant, the word is classified as a hard-consonant-following word (vaṉṟoṭar) rather than a medial-consonant-following word (iṭaittoṭar) despite the presence of the medial consonant 'r'."
+ },
+ "model": "gemini-3.5-flash"
+}

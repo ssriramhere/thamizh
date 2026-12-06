@@ -1,0 +1,10 @@
+{
+ "translation": "The word 'maḻai' [rain] stands in the nature of the word 'vaḷi' [wind].",
+ "explanation": "This rule specifies that the noun 'maḻai' (rain), which ends in the vowel 'ai', behaves in sandhi exactly like the word 'vaḷi' (wind). When followed by a hard consonant in a case-relation compound, the expected doubling of the initial plosive of the coming word does not occur.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "மழை + கொண்டான் = மழைகொண்டான்",
+  "note": "When 'மழை' (rain) is followed by 'கொண்டான்' (took) in a case relation, the initial plosive does not double, resulting in 'மழைகொண்டான்' (maḻaikoṇṭāṉ). This matches how 'வளி' (wind) combines to form 'வளிகொண்டான்' (vaḷikoṇṭāṉ)."
+ },
+ "model": "gemini-3.5-flash"
+}

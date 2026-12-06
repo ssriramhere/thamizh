@@ -1,0 +1,10 @@
+{
+ "translation": "For [words ending in 'ā'] preceded by a short syllable, and for single-letter words, the sound 'a' [akaram] will visibly appear [in case relations].",
+ "explanation": "This rule describes the inflectional increment added to certain nouns ending in the long vowel 'ā' during case-relation sandhi. Specifically, nouns where 'ā' is preceded by a short syllable and monosyllabic nouns consisting of just 'ā' receive the increment 'a' before the following hard consonant. This increment causes the preceding long 'ā' to shorten or merge, and the following plosive to double.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "பலா + கோடு = பலவக்கோடு",
+  "note": "Here, the noun 'palā' (jackfruit tree) ends in 'ā' preceded by the short syllable 'pa'. When combined with 'kōṭu' (branch) in a genitive case relation, the increment 'a' is added, yielding 'palavakkōṭu' (the branch of the jackfruit tree)."
+ },
+ "model": "gemini-3.5-flash"
+}

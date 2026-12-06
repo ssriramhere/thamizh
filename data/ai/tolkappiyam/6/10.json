@@ -1,0 +1,10 @@
+{
+ "translation": "For the consonants [puḷḷi] ñ [ஞ] and n [ந], iṉ [இன்] is the inflectional increment [cāriyai].",
+ "explanation": "This rule specifies the inflectional increment to be used when nouns ending in the consonants 'ñ' or 'n' are followed by case suffixes. It dictates that the increment 'iṉ' must be inserted between the noun stem and the case ending. This ensures proper morphophonemic joining during declension.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "உறிஞ் + ஐ = உறிஞ்சினை",
+  "note": "The noun 'uṟiñ' ends in the consonant 'ñ'. When the accusative case suffix 'ai' is added, the inflectional increment 'iṉ' is inserted between them according to this rule, yielding 'uṟiñciṉai'."
+ },
+ "model": "gemini-3.5-flash"
+}

@@ -1,0 +1,10 @@
+{
+ "translation": "Before [the suffix or increment] ai also, that same rule stands.",
+ "explanation": "This rule specifies that when the vowel-initial suffix or increment 'ai' follows a word, the sandhi rules governing vowel-junctions apply in the same manner as they do before other vowels. This ensures that processes like the insertion of a glide consonant to prevent hiatus occur consistently when encountering 'ai'.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "மணி + ஐ = மணியை",
+  "note": "When the noun 'maṇi' (gem) is followed by the accusative case suffix 'ai', the glide 'y' (ய்) is inserted to join them, demonstrating that the standard vowel-junction rules apply before 'ai'."
+ },
+ "model": "gemini-3.5-flash"
+}

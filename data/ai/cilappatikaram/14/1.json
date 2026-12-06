@@ -349,13 +349,17 @@
      "surface": "ஒங்குயர்",
      "parts": [
       {
-       "text": "ஒங்குயர்",
-       "lemma": "ஒங்குயர்",
-       "gloss": ""
+       "text": "ஒங்கு",
+       "lemma": "ஓங்கு",
+       "gloss": "to rise"
+      },
+      {
+       "text": "உயர்",
+       "lemma": "உயர்",
+       "gloss": "to be high"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "high-rising"
     },
     {
      "surface": "கூடல்",
@@ -363,38 +367,39 @@
       {
        "text": "கூடல்",
        "lemma": "கூடல்",
-       "gloss": ""
+       "gloss": "Madurai city"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "Madurai"
     },
     {
-     "surface": "ஊர்துயி",
+     "surface": "ஊர்துயில்",
      "parts": [
       {
-       "text": "ஊர்துயி",
-       "lemma": "ஊர்துயி",
-       "gloss": ""
+       "text": "ஊர்",
+       "lemma": "ஊர்",
+       "gloss": "city"
+      },
+      {
+       "text": "துயில்",
+       "lemma": "துயில்",
+       "gloss": "sleep"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "city's sleep"
     },
     {
-     "surface": "லெடுப்ப",
+     "surface": "எடுப்ப",
      "parts": [
       {
-       "text": "லெடுப்ப",
-       "lemma": "லெடுப்ப",
-       "gloss": ""
+       "text": "எடுப்ப",
+       "lemma": "எடு",
+       "gloss": "to wake up"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "to wake up"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -792,55 +797,77 @@
   {
    "words": [
     {
-     "surface": "வால்வெண்",
+     "surface": "வால்",
      "parts": [
       {
-       "text": "வால்வெண்",
-       "lemma": "வால்வெண்",
-       "gloss": ""
+       "text": "வால்",
+       "lemma": "வால்",
+       "gloss": "pure"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "pure"
+    },
+    {
+     "surface": "வெண்",
+     "parts": [
+      {
+       "text": "வெண்",
+       "lemma": "வெண்மை",
+       "gloss": "white"
+      }
+     ],
+     "gloss": "white"
     },
     {
      "surface": "சங்கொடு",
      "parts": [
       {
-       "text": "சங்கொடு",
-       "lemma": "சங்கொடு",
-       "gloss": ""
+       "text": "சங்கு",
+       "lemma": "சங்கு",
+       "gloss": "conch"
+      },
+      {
+       "text": "ஒடு",
+       "lemma": "ஒடு",
+       "gloss": "with"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "with the conch"
     },
     {
-     "surface": "வகைபெற்",
+     "surface": "வகை",
      "parts": [
       {
-       "text": "வகைபெற்",
-       "lemma": "வகைபெற்",
-       "gloss": ""
+       "text": "வகை",
+       "lemma": "வகை",
+       "gloss": "manner"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "manner"
     },
     {
-     "surface": "றோங்கிய",
+     "surface": "பெற்று",
      "parts": [
       {
-       "text": "றோங்கிய",
-       "lemma": "றோங்கிய",
-       "gloss": ""
+       "text": "பெற்று",
+       "lemma": "பெறு",
+       "gloss": "having obtained"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "having obtained"
+    },
+    {
+     "surface": "ஓங்கிய",
+     "parts": [
+      {
+       "text": "ஓங்கிய",
+       "lemma": "ஓங்கு",
+       "gloss": "having excelled"
+      }
+     ],
+     "gloss": "which excelled"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -967,51 +994,62 @@
      "parts": [
       {
        "text": "காவுந்தி",
-       "lemma": "காவுந்தி",
-       "gloss": ""
+       "lemma": "கவுந்தி",
+       "gloss": "Kavunthi"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "Kavunthi (the Jain nun)"
     },
     {
-     "surface": "ஐயையைக்",
+     "surface": "ஐயையை",
      "parts": [
       {
-       "text": "ஐயையைக்",
-       "lemma": "ஐயையைக்",
-       "gloss": ""
+       "text": "ஐயை",
+       "lemma": "ஐயை",
+       "gloss": "reverend lady"
+      },
+      {
+       "text": "ஐ",
+       "lemma": "ஐ",
+       "gloss": "accusative marker"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "the reverend lady"
     },
     {
-     "surface": "கைதொழு",
+     "surface": "கை",
      "parts": [
       {
-       "text": "கைதொழு",
-       "lemma": "கைதொழு",
-       "gloss": ""
+       "text": "கை",
+       "lemma": "கை",
+       "gloss": "hand"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "hands"
     },
     {
-     "surface": "தேத்தி",
+     "surface": "தொழுது",
      "parts": [
       {
-       "text": "தேத்தி",
-       "lemma": "தேத்தி",
-       "gloss": ""
+       "text": "தொழுது",
+       "lemma": "தொழு",
+       "gloss": "having worshipped"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "having worshipped"
+    },
+    {
+     "surface": "ஏத்தி",
+     "parts": [
+      {
+       "text": "ஏத்தி",
+       "lemma": "ஏத்து",
+       "gloss": "having praised"
+      }
+     ],
+     "gloss": "having praised"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -1164,55 +1202,61 @@
   {
    "words": [
     {
-     "surface": "அறியாத்",
+     "surface": "அறியா",
      "parts": [
       {
-       "text": "அறியாத்",
-       "lemma": "அறியாத்",
-       "gloss": ""
+       "text": "அறியா",
+       "lemma": "அறி",
+       "gloss": "unknown"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "unknown"
     },
     {
-     "surface": "தேயத்",
+     "surface": "தேயத்து",
      "parts": [
       {
-       "text": "தேயத்",
-       "lemma": "தேயத்",
-       "gloss": ""
+       "text": "தேயத்து",
+       "lemma": "தேயம்",
+       "gloss": "country"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "of the country"
     },
     {
-     "surface": "தாரிடை",
+     "surface": "ஆர்",
      "parts": [
       {
-       "text": "தாரிடை",
-       "lemma": "தாரிடை",
-       "gloss": ""
+       "text": "ஆர்",
+       "lemma": "ஆர்",
+       "gloss": "difficult"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "difficult"
     },
     {
-     "surface": "யுழந்து",
+     "surface": "இடை",
      "parts": [
       {
-       "text": "யுழந்து",
-       "lemma": "யுழந்து",
-       "gloss": ""
+       "text": "இடை",
+       "lemma": "இடை",
+       "gloss": "way"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "path"
+    },
+    {
+     "surface": "உழந்து",
+     "parts": [
+      {
+       "text": "உழந்து",
+       "lemma": "உழல்",
+       "gloss": "having suffered"
+      }
+     ],
+     "gloss": "having suffered"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -1442,28 +1486,31 @@
   {
    "words": [
     {
-     "surface": "பாதக்",
+     "surface": "பாத",
      "parts": [
       {
-       "text": "பாதக்",
-       "lemma": "பாதக்",
-       "gloss": ""
+       "text": "பாத",
+       "lemma": "பாதம்",
+       "gloss": "foot"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "foot"
     },
     {
      "surface": "காப்பினள்",
      "parts": [
       {
-       "text": "காப்பினள்",
-       "lemma": "காப்பினள்",
-       "gloss": ""
+       "text": "காப்பு",
+       "lemma": "காப்பு",
+       "gloss": "protection / anklet"
+      },
+      {
+       "text": "இனள்",
+       "lemma": "இவள்",
+       "gloss": "she who has"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "she who wears anklets"
     },
     {
      "surface": "பைந்தொடி",
@@ -1471,26 +1518,24 @@
       {
        "text": "பைந்தொடி",
        "lemma": "பைந்தொடி",
-       "gloss": ""
+       "gloss": "she of the fresh bracelets (Kannaki)"
       }
      ],
-     "gloss": "",
+     "gloss": "she of the fresh bracelets (Kannaki)",
      "split_unverified": true
     },
     {
-     "surface": "யாகலின்",
+     "surface": "ஆகலின்",
      "parts": [
       {
-       "text": "யாகலின்",
-       "lemma": "யாகலின்",
-       "gloss": ""
+       "text": "ஆகலின்",
+       "lemma": "ஆகு",
+       "gloss": "since she is"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "since she is"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -1703,10 +1748,10 @@
       {
        "text": "மறத்துறை",
        "lemma": "மறத்துறை",
-       "gloss": ""
+       "gloss": "path of vice"
       }
      ],
-     "gloss": "",
+     "gloss": "path of vice",
      "split_unverified": true
     },
     {
@@ -1715,10 +1760,10 @@
       {
        "text": "நீங்குமின்",
        "lemma": "நீங்குமின்",
-       "gloss": ""
+       "gloss": "avoid (you all)"
       }
      ],
-     "gloss": "",
+     "gloss": "avoid (you all)",
      "split_unverified": true
     },
     {
@@ -1727,10 +1772,10 @@
       {
        "text": "வல்வினை",
        "lemma": "வல்வினை",
-       "gloss": ""
+       "gloss": "strong karma"
       }
      ],
-     "gloss": "",
+     "gloss": "strong karma",
      "split_unverified": true
     },
     {
@@ -1738,11 +1783,11 @@
      "parts": [
       {
        "text": "யூட்டுமென்",
-       "lemma": "யூட்டுமென்",
-       "gloss": ""
+       "lemma": "ஊட்டுமென்று",
+       "gloss": "saying 'it will make you experience [its fruits]'"
       }
      ],
-     "gloss": "",
+     "gloss": "saying 'it will make you experience [its fruits]'",
      "split_unverified": true
     }
    ],
@@ -1755,11 +1800,11 @@
      "parts": [
       {
        "text": "றறந்துறை",
-       "lemma": "றறந்துறை",
-       "gloss": ""
+       "lemma": "அறத்துறை",
+       "gloss": "path of virtue"
       }
      ],
-     "gloss": "",
+     "gloss": "path of virtue",
      "split_unverified": true
     },
     {
@@ -1768,10 +1813,10 @@
       {
        "text": "மாக்கள்",
        "lemma": "மாக்கள்",
-       "gloss": ""
+       "gloss": "people"
       }
      ],
-     "gloss": "",
+     "gloss": "people",
      "split_unverified": true
     },
     {
@@ -1779,11 +1824,11 @@
      "parts": [
       {
        "text": "திறத்திற்",
-       "lemma": "திறத்திற்",
-       "gloss": ""
+       "lemma": "திறத்து",
+       "gloss": "concerning"
       }
      ],
-     "gloss": "",
+     "gloss": "concerning",
      "split_unverified": true
     },
     {
@@ -1791,11 +1836,11 @@
      "parts": [
       {
        "text": "சாற்றி",
-       "lemma": "சாற்றி",
-       "gloss": ""
+       "lemma": "சாற்று",
+       "gloss": "having proclaimed"
       }
      ],
-     "gloss": "",
+     "gloss": "having proclaimed",
      "split_unverified": true
     }
    ],
@@ -1953,16 +1998,26 @@
   {
    "words": [
     {
-     "surface": "தீதுடை",
+     "surface": "தீது",
      "parts": [
       {
-       "text": "தீதுடை",
-       "lemma": "தீதுடை",
-       "gloss": ""
+       "text": "தீது",
+       "lemma": "தீது",
+       "gloss": "evil"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "evil"
+    },
+    {
+     "surface": "உடை",
+     "parts": [
+      {
+       "text": "உடை",
+       "lemma": "உடை",
+       "gloss": "having"
+      }
+     ],
+     "gloss": "having"
     },
     {
      "surface": "வெவ்வினை",
@@ -1970,38 +2025,35 @@
       {
        "text": "வெவ்வினை",
        "lemma": "வெவ்வினை",
-       "gloss": ""
+       "gloss": "cruel karma"
       }
      ],
-     "gloss": "",
+     "gloss": "cruel karma",
      "split_unverified": true
     },
     {
-     "surface": "யுருத்த",
+     "surface": "உருத்த",
      "parts": [
       {
-       "text": "யுருத்த",
-       "lemma": "யுருத்த",
-       "gloss": ""
+       "text": "உருத்த",
+       "lemma": "உருத்து",
+       "gloss": "having manifested"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "having manifested"
     },
     {
-     "surface": "காலைப்",
+     "surface": "காலை",
      "parts": [
       {
-       "text": "காலைப்",
-       "lemma": "காலைப்",
-       "gloss": ""
+       "text": "காலை",
+       "lemma": "காலை",
+       "gloss": "time"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "at the time"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -2340,55 +2392,62 @@
   {
    "words": [
     {
-     "surface": "புரிகுழல்",
+     "surface": "புரி",
      "parts": [
       {
-       "text": "புரிகுழல்",
-       "lemma": "புரிகுழல்",
-       "gloss": ""
+       "text": "புரி",
+       "lemma": "புரி",
+       "gloss": "curled"
       }
      ],
-     "gloss": "",
+     "gloss": "curled"
+    },
+    {
+     "surface": "குழல்",
+     "parts": [
+      {
+       "text": "குழல்",
+       "lemma": "குழல்",
+       "gloss": "hair"
+      }
+     ],
+     "gloss": "hair"
+    },
+    {
+     "surface": "மாதர்",
+     "parts": [
+      {
+       "text": "மாதர்",
+       "lemma": "மாதர்",
+       "gloss": "women"
+      }
+     ],
+     "gloss": "women"
+    },
+    {
+     "surface": "புணந்தோர்க்கு",
+     "parts": [
+      {
+       "text": "புணந்தோர்க்கு",
+       "lemma": "புணந்தோர்க்கு",
+       "gloss": "to those who united"
+      }
+     ],
+     "gloss": "to those who united",
      "split_unverified": true
     },
     {
-     "surface": "மாதர்ப்",
+     "surface": "அல்லது",
      "parts": [
       {
-       "text": "மாதர்ப்",
-       "lemma": "மாதர்ப்",
-       "gloss": ""
+       "text": "அல்லது",
+       "lemma": "அல்",
+       "gloss": "except"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
-    },
-    {
-     "surface": "புணந்தோர்க்",
-     "parts": [
-      {
-       "text": "புணந்தோர்க்",
-       "lemma": "புணந்தோர்க்",
-       "gloss": ""
-      }
-     ],
-     "gloss": "",
-     "split_unverified": true
-    },
-    {
-     "surface": "கல்லது",
-     "parts": [
-      {
-       "text": "கல்லது",
-       "lemma": "கல்லது",
-       "gloss": ""
-      }
-     ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "except"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -3913,52 +3972,68 @@
      "surface": "பொருந்துழி",
      "parts": [
       {
-       "text": "பொருந்துழி",
-       "lemma": "பொருந்துழி",
-       "gloss": ""
+       "text": "பொருந்து",
+       "lemma": "பொருந்து",
+       "gloss": "to fit"
+      },
+      {
+       "text": "உழி",
+       "lemma": "உழி",
+       "gloss": "place"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "at the fitting place"
     },
     {
-     "surface": "யறிந்து",
+     "surface": "அறிந்து",
      "parts": [
       {
-       "text": "யறிந்து",
-       "lemma": "யறிந்து",
-       "gloss": ""
+       "text": "அறிந்து",
+       "lemma": "அறி",
+       "gloss": "having known"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "having known"
     },
     {
-     "surface": "போதீங்",
+     "surface": "போது",
      "parts": [
       {
-       "text": "போதீங்",
-       "lemma": "போதீங்",
-       "gloss": ""
+       "text": "போது",
+       "lemma": "போது",
+       "gloss": "go (imperative)"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "go"
     },
     {
-     "surface": "கென்றலும்",
+     "surface": "ஈங்கு",
      "parts": [
       {
-       "text": "கென்றலும்",
-       "lemma": "கென்றலும்",
-       "gloss": ""
+       "text": "ஈங்கு",
+       "lemma": "ஈங்கு",
+       "gloss": "here"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "from here"
+    },
+    {
+     "surface": "என்றலும்",
+     "parts": [
+      {
+       "text": "என்றல்",
+       "lemma": "என்றல்",
+       "gloss": "saying"
+      },
+      {
+       "text": "உம்",
+       "lemma": "உம்",
+       "gloss": "as soon as"
+      }
+     ],
+     "gloss": "as soon as she said"
     }
-   ],
-   "as_printed": true
+   ]
   }
  ],
  "literal": "The groves of the outer boundary and the fields of shining water / and the fields of drooping ears of grain, as birds rose up and chirped, / at the dawn of daybreak, the pond's lotus / buds unfolding, the world-worshipped sun / making kings tremble, the holder of the raised sword, Chezhiyan's / lofty, high Madurai town woke up from sleep. / The temple of the Lord with the eye on his forehead, / and the temple of Him who raised the eagle banner, / and the white temple of Him who raised the plough, / and the temple of Him with the rooster banner, / and the monastery of the righteous ones who shone in the path of virtue, / and the palace of the king who shone in the path of valor, / as the morning drum, which rose with distinction along with the pure white conch, / sounded with a deep voice, / Kovalan went, and to Kavunthi Aiyai who was in her state of penance, / bowed with hands and praised, / 'O one of great penance! I, having strayed from the right path, / my sweet-flowered wife suffering trembling distress, / wandering through the difficult paths of an unknown country, / have attained misery. / In the ancient city, to the descendants of the kings, / having made my state known, until I return, / she has only her feet as protection, she of the green bangles, / so is there any harm here, O revered one?' when he asked, / Kavunthi said: 'With your beloved wife, / O you who suffered solitary grief in a place devoid of penance! / \"Leave the path of sin, for powerful fate will feed you its fruits,\" / thus, to the people of the path of virtue, in their way, declaring, / even if one beats the drum of the mouth with the tongue as a drumstick, / people bound by worldly ties do not take it as their nature. / When evil, painful fate manifests itself, / taking ignorance as their support, they suffer great confusion. / When eating the unescapable fruits of past deeds, / learned, wise people do not lose their way in despair. / The sorrow of separation and the sorrow of union, / and the sorrow inflicted by the formless god of love, / except for those who are united with women of braided hair, / do not exist for strong-willed people of solitary life. / Women and food are pleasure, so thinking, in this world, / the unbearable sorrow that those who take them experience, / having seen, the gods themselves, who prescribed / desire as their support, suffered out of love, / and attained misery that has no protection. / Not just today, but those of the past who died are many, / since this is an ancient way that comes from olden times. / By his father's command, going with his lady, / and suffering severe grief when his beloved was separated, / He who gave birth to the creator of the Vedas (Rama)— / did you not know this? Is it not a famous story? / Losing his earthly kingdom in a game of dice, / and entering the hot forest with his gentle wife, / he (Nala) was not separated from his beloved because of lack of love, / nor was his beloved a mean woman who fell into evil. / In the dense forest, she of choice jewels, / leaving her in the middle of the dark night, / was it not powerful fate? Can you say it was the lady's fault? / You are not like them; with your wife of choice jewels, / you have obtained a life without separation, have you not? / Do not grieve, go to the king's Madurai, / find a suitable place, and then come back here,' she said.",

@@ -1,0 +1,10 @@
+{
+ "translation": "The consonant of the numeral five [aintu] becomes a nasal [melleḻuttu].",
+ "explanation": "This rule describes the sandhi change that occurs when the numeral five ('aintu') is followed by another word. The consonant of 'aintu' transforms into the homorganic nasal corresponding to the class of the incoming plosive consonant. This ensures phonetic harmony between the numeral and the following noun.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "ஐந்து + கலம் = ஐங்கலம்",
+  "note": "When the word 'kalam' follows the numeral 'aintu', the final syllable 'tu' is dropped, and the consonant of 'aintu' becomes the velar nasal 'ṅ' to match the following velar plosive 'k'."
+ },
+ "model": "gemini-3.5-flash"
+}

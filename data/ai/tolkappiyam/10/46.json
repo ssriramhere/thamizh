@@ -1,0 +1,10 @@
+{
+ "translation": "They do not express with a single verb [oru viṉai] those actions that are distinct [vēṟu viṉai], even when referring to them with a common word [potuc col].",
+ "explanation": "This rule states that when two or more nouns require different verbs to describe their respective actions, they must not be grouped under a single verb. Each noun must be paired with its appropriate verb rather than using a single verb that is semantically incompatible with one of the nouns.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "சோறு தின்று பால் குடித்தான்",
+  "note": "This shows the rule because 'coṟu' (rice) must be paired with 'tiṉ' (eat) and 'pāl' (milk) with 'kuṭi' (drink); combining them under a single verb 'kuṭittāṉ' (drank) as in 'coṟum pālum kuṭittāṉ' is incorrect."
+ },
+ "model": "gemini-3.5-flash"
+}

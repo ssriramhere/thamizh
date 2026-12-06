@@ -1,0 +1,10 @@
+{
+ "translation": "The sound 'u' [ukaram] must stand [in place of 'ū'] after a short letter, and also in a single-letter word.",
+ "explanation": "This rule governs the sandhi behavior of words ending in the long vowel 'ū'. It states that the long 'ū' shortens to the short vowel 'u' in two environments: when it occurs after a short letter in a word, and in monosyllabic single-letter words. This change occurs before they combine with a following word.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "tū + kuṟitu = tukuṟitu",
+  "note": "The single-letter word 'tū' (meaning white or pure) ends in the long vowel 'ū'. According to this rule, the long vowel shortens to 'u' during combination, resulting in 'tukuṟitu' (it is pure/white)."
+ },
+ "model": "gemini-3.5-flash"
+}

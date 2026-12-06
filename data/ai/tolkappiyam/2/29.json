@@ -1,0 +1,10 @@
+{
+ "translation": "The letter c [ca] is also of the same nature, except with the three vowels a, ai, and au.",
+ "explanation": "This rule defines which vowels can combine with the consonant c at the beginning of a word. While the previous rule allows the consonants k, t, n, p, and m to pair with all twelve vowels at the start of a word, this rule restricts c from starting a word when combined with the vowels a, ai, and au.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "சித்திரை (cittirai)",
+  "note": "This shows the consonant c combining with the vowel i to form the word-initial syllable ci in the word 'cittirai' (the name of a month). This is allowed under the rule, which only forbids c from beginning a word with the vowels a, ai, and au."
+ },
+ "model": "gemini-3.5-flash"
+}

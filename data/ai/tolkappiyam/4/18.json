@@ -1,0 +1,10 @@
+{
+ "translation": "Among those, the vowel 'i' of the increment 'iṉ' [an inflectional increment] is also optionally elided when it occurs after a word ending in the vowel 'ā'.",
+ "explanation": "This rule describes a specific morphophonemic change involving the inflectional increment 'iṉ' when it is appended to a noun ending in the long vowel 'ā'. It states that the initial vowel 'i' of 'iṉ' can be optionally dropped in this environment, leaving only the consonant 'ṉ'. This results in alternative sandhi forms depending on whether the elision takes place.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "ஆ + இன் + கோடு = ஆன்கோடு",
+  "note": "Here, the noun 'ā' (cow) is followed by the increment 'iṉ' and the word 'kōṭu' (horn). The vowel 'i' of 'iṉ' is elided, resulting in 'āṉkōṭu' (cow's horn) instead of 'āviṉkōṭu'."
+ },
+ "model": "gemini-3.5-flash"
+}

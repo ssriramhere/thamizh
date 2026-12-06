@@ -1,0 +1,10 @@
+{
+ "translation": "The word that is an incomplete verb requiring a noun [peyareñcukilavi] terminates with a noun [peyar].",
+ "explanation": "This rule defines the syntactic resolution of the relative participle, which is an incomplete verb form. It specifies that such a word must always be followed by and resolve its meaning through a noun. This ensures grammatical completeness in sentences where adjectival participles are used.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "வந்த மனிதன்",
+  "note": "Here, the incomplete verb form 'vanta' (that came), which is a peyareñcukilavi, completes its meaning by joining with the noun 'maṉitaṉ' (man)."
+ },
+ "model": "gemini-3.5-flash"
+}

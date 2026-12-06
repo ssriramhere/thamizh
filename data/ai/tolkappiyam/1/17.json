@@ -1,0 +1,10 @@
+{
+ "translation": "All consonants without a dot [puḷḷi] are sounded in two ways: either retaining their basic shape when sounding with the vowel 'a' [akaram], or changing their shape when sounding with other vowels.",
+ "explanation": "This rule describes the orthographic and phonetic representation of consonant-vowel combinations. A pure consonant is written with a dot, which is removed when it combines with the vowel 'a', leaving the letter in its basic shape. When combining with any other vowel, the consonant's shape is modified to indicate the specific vowel sound.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "க் + அ = க, க் + ஆ = கா",
+  "note": "The pure consonant 'k' (க்) loses its dot to become 'ka' (க) when combined with 'a', retaining its basic shape. When combined with 'ā', its shape is modified to 'kā' (கா) by adding a secondary symbol."
+ },
+ "model": "gemini-3.5-flash"
+}

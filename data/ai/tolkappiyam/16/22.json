@@ -1,0 +1,10 @@
+{
+ "translation": "The word 'ār' [ஆரை] occurring after a natural name [இயற்பெயர்] ends with a verb of plural character.",
+ "explanation": "This rule governs the syntactic agreement of the particle 'ār' when it is appended to a natural name. It specifies that the resulting form must be resolved with a verb that has a plural or honorific plural ending. This ensures proper grammatical agreement when expressing respect or plurality.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "சாத்தன் + ஆர் = சாத்தனார் வந்தார்",
+  "note": "The singular name 'Cāttaṉ' is suffixed with the particle 'ār' to form 'Cāttaṉār', which then must agree with the plural/honorific verb 'vantār' (came) rather than a singular verb."
+ },
+ "model": "gemini-3.5-flash"
+}

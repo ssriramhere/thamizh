@@ -1,0 +1,10 @@
+{
+ "translation": "Even when the consonants ñ [ஞ], n [ந], m [ம], and v [வ] join, the vowel u [உ] will remain.",
+ "explanation": "This rule extends the behavior of verbal nouns ending in the consonant ñ when they are followed by words starting with specific consonants. While the previous rule established that the enunciative vowel u is inserted before hard consonants, this rule states that the same vowel u is also inserted when the following word begins with the consonants ñ, n, m, or v.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "உரிஞ் + மாண்டது = உரிஞுமாண்டது",
+  "note": "Here, the verbal noun uriñ (ending in ñ) is followed by māṇṭatu (beginning with m). As prescribed by the rule, the vowel u is inserted after the final consonant of the first word, forming uriñu-."
+ },
+ "model": "gemini-3.5-flash"
+}

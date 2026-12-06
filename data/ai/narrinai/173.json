@@ -274,37 +274,59 @@
      "surface": "கண்ணினும்",
      "parts": [
       {
-       "text": "கண்ணினும்",
-       "lemma": "கண்ணினும்",
-       "gloss": ""
+       "text": "கண்",
+       "lemma": "கண்",
+       "gloss": "eye"
+      },
+      {
+       "text": "இன்",
+       "lemma": "இன்",
+       "gloss": "oblique"
+      },
+      {
+       "text": "உம்",
+       "lemma": "உம்",
+       "gloss": "even"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "even in the eye"
     },
     {
      "surface": "கனவினும்",
      "parts": [
       {
-       "text": "கனவினும்",
-       "lemma": "கனவினும்",
-       "gloss": ""
+       "text": "கனவு",
+       "lemma": "கனவு",
+       "gloss": "dream"
+      },
+      {
+       "text": "இன்",
+       "lemma": "இன்",
+       "gloss": "oblique"
+      },
+      {
+       "text": "உம்",
+       "lemma": "உம்",
+       "gloss": "even"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "even in dream"
     },
     {
      "surface": "காட்டி",
      "parts": [
       {
-       "text": "காட்டி",
-       "lemma": "காட்டி",
-       "gloss": ""
+       "text": "காட்டு",
+       "lemma": "காட்டு",
+       "gloss": "show"
+      },
+      {
+       "text": "இ",
+       "lemma": "இ",
+       "gloss": "having"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "having shown"
     },
     {
      "surface": "இந்",
@@ -312,10 +334,10 @@
       {
        "text": "இந்",
        "lemma": "இந்",
-       "gloss": ""
+       "gloss": "this"
       }
      ],
-     "gloss": "",
+     "gloss": "this",
      "split_unverified": true
     },
     {
@@ -324,14 +346,12 @@
       {
        "text": "நோய்",
        "lemma": "நோய்",
-       "gloss": ""
+       "gloss": "affliction"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "affliction"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -404,11 +424,10 @@
       {
        "text": "அம்",
        "lemma": "அம்",
-       "gloss": ""
+       "gloss": "beautiful"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "beautiful"
     },
     {
      "surface": "மலை",
@@ -416,11 +435,10 @@
       {
        "text": "மலை",
        "lemma": "மலை",
-       "gloss": ""
+       "gloss": "mountain"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "mountain"
     },
     {
      "surface": "கிழவோன்",
@@ -428,23 +446,26 @@
       {
        "text": "கிழவோன்",
        "lemma": "கிழவோன்",
-       "gloss": ""
+       "gloss": "lord"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "lord"
     },
     {
      "surface": "செய்தனன்",
      "parts": [
       {
-       "text": "செய்தனன்",
-       "lemma": "செய்தனன்",
-       "gloss": ""
+       "text": "செய்",
+       "lemma": "செய்",
+       "gloss": "do"
+      },
+      {
+       "text": "தனன்",
+       "lemma": "தான்",
+       "gloss": "he"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "he did"
     },
     {
      "surface": "இது",
@@ -452,26 +473,28 @@
       {
        "text": "இது",
        "lemma": "இது",
-       "gloss": ""
+       "gloss": "this"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "this"
     },
     {
      "surface": "எனின்",
      "parts": [
       {
-       "text": "எனின்",
-       "lemma": "எனின்",
-       "gloss": ""
+       "text": "என்",
+       "lemma": "என்",
+       "gloss": "say"
+      },
+      {
+       "text": "இன்",
+       "lemma": "இன்",
+       "gloss": "if"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "if one says"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -481,11 +504,10 @@
       {
        "text": "படு",
        "lemma": "படு",
-       "gloss": ""
+       "gloss": "make sound"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "making sound"
     },
     {
      "surface": "வண்டு",
@@ -493,23 +515,26 @@
       {
        "text": "வண்டு",
        "lemma": "வண்டு",
-       "gloss": ""
+       "gloss": "bee"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "bee"
     },
     {
      "surface": "ஆர்க்கும்",
      "parts": [
       {
-       "text": "ஆர்க்கும்",
-       "lemma": "ஆர்க்கும்",
-       "gloss": ""
+       "text": "ஆர்",
+       "lemma": "ஆர்",
+       "gloss": "roar"
+      },
+      {
+       "text": "க்கும்",
+       "lemma": "உம்",
+       "gloss": "relative participle suffix"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "buzzing"
     },
     {
      "surface": "பைந்",
@@ -517,10 +542,10 @@
       {
        "text": "பைந்",
        "lemma": "பைந்",
-       "gloss": ""
+       "gloss": "fresh"
       }
      ],
-     "gloss": "",
+     "gloss": "fresh",
      "split_unverified": true
     },
     {
@@ -529,26 +554,28 @@
       {
        "text": "தார்",
        "lemma": "தார்",
-       "gloss": ""
+       "gloss": "garland"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "garland"
     },
     {
      "surface": "மார்பின்",
      "parts": [
       {
-       "text": "மார்பின்",
-       "lemma": "மார்பின்",
-       "gloss": ""
+       "text": "மார்பு",
+       "lemma": "மார்பு",
+       "gloss": "chest"
+      },
+      {
+       "text": "இன்",
+       "lemma": "இன்",
+       "gloss": "of"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "of the chest"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [

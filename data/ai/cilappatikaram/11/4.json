@@ -255,55 +255,71 @@
   {
    "words": [
     {
-     "surface": "நிலம்பக",
+     "surface": "நிலம்",
      "parts": [
       {
-       "text": "நிலம்பக",
-       "lemma": "நிலம்பக",
-       "gloss": ""
+       "text": "நிலம்",
+       "lemma": "நிலம்",
+       "gloss": "ground"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "ground"
+    },
+    {
+     "surface": "பக",
+     "parts": [
+      {
+       "text": "பக",
+       "lemma": "பகு",
+       "gloss": "to split"
+      }
+     ],
+     "gloss": "to split"
     },
     {
      "surface": "வீழ்ந்த",
      "parts": [
       {
        "text": "வீழ்ந்த",
-       "lemma": "வீழ்ந்த",
-       "gloss": ""
+       "lemma": "வீழ்",
+       "gloss": "fallen"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "fallen"
     },
     {
-     "surface": "சிலம்பாற்",
+     "surface": "சிலம்பாற்று",
      "parts": [
       {
-       "text": "சிலம்பாற்",
-       "lemma": "சிலம்பாற்",
-       "gloss": ""
+       "text": "சிலம்பு",
+       "lemma": "சிலம்பு",
+       "gloss": "mountain"
+      },
+      {
+       "text": "ஆற்று",
+       "lemma": "ஆறு",
+       "gloss": "river (oblique)"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "of the mountain stream"
     },
     {
-     "surface": "றகன்றலைப்",
+     "surface": "அகன்றலை",
      "parts": [
       {
-       "text": "றகன்றலைப்",
-       "lemma": "றகன்றலைப்",
-       "gloss": ""
+       "text": "அகன்",
+       "lemma": "அகன்",
+       "gloss": "wide"
+      },
+      {
+       "text": "தலை",
+       "lemma": "தலை",
+       "gloss": "place"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "wide place"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -921,50 +937,61 @@
       {
        "text": "புதவம்",
        "lemma": "புதவம்",
-       "gloss": ""
+       "gloss": "door"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "doors"
     },
     {
-     "surface": "பலவுள",
+     "surface": "பல",
      "parts": [
       {
-       "text": "பலவுள",
-       "lemma": "பலவுள",
-       "gloss": ""
+       "text": "பல",
+       "lemma": "பல",
+       "gloss": "many"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "many"
+    },
+    {
+     "surface": "உள",
+     "parts": [
+      {
+       "text": "உள",
+       "lemma": "உள்",
+       "gloss": "exist"
+      }
+     ],
+     "gloss": "are there"
     },
     {
      "surface": "போகிடை",
      "parts": [
       {
-       "text": "போகிடை",
-       "lemma": "போகிடை",
-       "gloss": ""
+       "text": "போகு",
+       "lemma": "போகு",
+       "gloss": "go"
+      },
+      {
+       "text": "இடை",
+       "lemma": "இடை",
+       "gloss": "space"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "transit passage"
     },
     {
      "surface": "கழியன",
      "parts": [
       {
        "text": "கழியன",
-       "lemma": "கழியன",
-       "gloss": ""
+       "lemma": "கழி",
+       "gloss": "those to be passed through"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "corridors to be crossed"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -1641,55 +1668,70 @@
   {
    "words": [
     {
-     "surface": "வேண்டிய",
+     "surface": "வேண்டியது",
      "parts": [
       {
-       "text": "வேண்டிய",
-       "lemma": "வேண்டிய",
-       "gloss": ""
+       "text": "வேண்டியது",
+       "lemma": "வேண்டியது",
+       "gloss": "that which is desired"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "that which is desired"
     },
     {
-     "surface": "தொன்றின்",
+     "surface": "ஒன்றின்",
      "parts": [
       {
-       "text": "தொன்றின்",
-       "lemma": "தொன்றின்",
-       "gloss": ""
+       "text": "ஒன்று",
+       "lemma": "ஒன்று",
+       "gloss": "one"
+      },
+      {
+       "text": "இன்",
+       "lemma": "இன்",
+       "gloss": "locative suffix"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "in one"
     },
     {
-     "surface": "விரும்பினி",
+     "surface": "விரும்பினிர்",
      "parts": [
       {
-       "text": "விரும்பினி",
-       "lemma": "விரும்பினி",
-       "gloss": ""
+       "text": "விரும்பு",
+       "lemma": "விரும்பு",
+       "gloss": "desire"
+      },
+      {
+       "text": "இன்",
+       "lemma": "இன்",
+       "gloss": "past tense marker"
+      },
+      {
+       "text": "இர்",
+       "lemma": "இர்",
+       "gloss": "you (plural)"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "you desired"
     },
     {
-     "surface": "ராடிற்",
+     "surface": "ஆடின்",
      "parts": [
       {
-       "text": "ராடிற்",
-       "lemma": "ராடிற்",
-       "gloss": ""
+       "text": "ஆடு",
+       "lemma": "ஆடு",
+       "gloss": "bathe"
+      },
+      {
+       "text": "இன்",
+       "lemma": "இன்",
+       "gloss": "if"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "if you bathe"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -1697,37 +1739,39 @@
      "surface": "காண்டகு",
      "parts": [
       {
-       "text": "காண்டகு",
-       "lemma": "காண்டகு",
-       "gloss": ""
+       "text": "காண்",
+       "lemma": "காண்",
+       "gloss": "see"
+      },
+      {
+       "text": "தகு",
+       "lemma": "தகு",
+       "gloss": "fit"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "fit to be seen"
     },
     {
      "surface": "மரபின",
      "parts": [
       {
        "text": "மரபின",
-       "lemma": "மரபின",
-       "gloss": ""
+       "lemma": "மரபு",
+       "gloss": "of the nature"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "of such nature"
     },
     {
-     "surface": "வல்ல",
+     "surface": "அல்ல",
      "parts": [
       {
-       "text": "வல்ல",
-       "lemma": "வல்ல",
-       "gloss": ""
+       "text": "அல்ல",
+       "lemma": "அல்",
+       "gloss": "not"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "they are not"
     },
     {
      "surface": "மற்றவை",
@@ -1735,14 +1779,12 @@
       {
        "text": "மற்றவை",
        "lemma": "மற்றவை",
-       "gloss": ""
+       "gloss": "others"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "those other things"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -2188,25 +2230,28 @@
      "surface": "காண்டகு",
      "parts": [
       {
-       "text": "காண்டகு",
-       "lemma": "காண்டகு",
-       "gloss": ""
+       "text": "காண்",
+       "lemma": "காண்",
+       "gloss": "see"
+      },
+      {
+       "text": "தகு",
+       "lemma": "தகு",
+       "gloss": "fit"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "fit to be seen"
     },
     {
      "surface": "பிலத்தின்",
      "parts": [
       {
        "text": "பிலத்தின்",
-       "lemma": "பிலத்தின்",
-       "gloss": ""
+       "lemma": "பிலம்",
+       "gloss": "cave"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "of the cave"
     },
     {
      "surface": "காட்சி",
@@ -2214,26 +2259,34 @@
       {
        "text": "காட்சி",
        "lemma": "காட்சி",
-       "gloss": ""
+       "gloss": "sight"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "sight"
     },
     {
-     "surface": "யீதாங்கு",
+     "surface": "ஈது",
      "parts": [
       {
-       "text": "யீதாங்கு",
-       "lemma": "யீதாங்கு",
-       "gloss": ""
+       "text": "ஈது",
+       "lemma": "ஈது",
+       "gloss": "this"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "this"
+    },
+    {
+     "surface": "ஆங்கு",
+     "parts": [
+      {
+       "text": "ஆங்கு",
+       "lemma": "ஆங்கு",
+       "gloss": "there"
+      }
+     ],
+     "gloss": "there"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [

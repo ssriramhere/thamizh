@@ -1,0 +1,10 @@
+{
+ "translation": "Those other [letters] which do not [normally] occur initially will occur initially when they are their own names.",
+ "explanation": "This rule provides an exception to the general restrictions on which letters can begin a Tamil word. It states that any letter, even one normally forbidden from the word-initial position, can stand at the beginning of a word when that word is the name of the letter itself. This allows for the naming and discussion of all individual sounds in grammatical contexts.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "டகரம்",
+  "note": "The retroflex consonant 'ṭ' (ட) is normally forbidden from starting a Tamil word, but it appears initially here because the word is the name of the letter itself ('ṭakaram')."
+ },
+ "model": "gemini-3.5-flash"
+}

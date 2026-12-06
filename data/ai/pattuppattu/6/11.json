@@ -141,25 +141,28 @@
      "surface": "கண்பொரு",
      "parts": [
       {
-       "text": "கண்பொரு",
-       "lemma": "கண்பொரு",
-       "gloss": ""
+       "text": "கண்",
+       "lemma": "கண்",
+       "gloss": "eye"
+      },
+      {
+       "text": "பொரு",
+       "lemma": "பொரு",
+       "gloss": "clash/dazzle"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "eye-dazzling"
     },
     {
      "surface": "புகூஉம்",
      "parts": [
       {
        "text": "புகூஉம்",
-       "lemma": "புகூஉம்",
-       "gloss": ""
+       "lemma": "புகு",
+       "gloss": "entering"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "entering"
     },
     {
      "surface": "ஒண்பூங்",
@@ -167,10 +170,10 @@
       {
        "text": "ஒண்பூங்",
        "lemma": "ஒண்பூங்",
-       "gloss": ""
+       "gloss": "bright flower"
       }
      ],
-     "gloss": "",
+     "gloss": "bright flower",
      "split_unverified": true
     },
     {
@@ -179,14 +182,12 @@
       {
        "text": "கலிங்கம்",
        "lemma": "கலிங்கம்",
-       "gloss": ""
+       "gloss": "garment"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "garment"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -390,25 +391,28 @@
      "surface": "மொய்ம்பிறந்து",
      "parts": [
       {
-       "text": "மொய்ம்பிறந்து",
-       "lemma": "மொய்ம்பிறந்து",
-       "gloss": ""
+       "text": "மொய்ம்பு",
+       "lemma": "மொய்ம்பு",
+       "gloss": "strength"
+      },
+      {
+       "text": "இறந்து",
+       "lemma": "இற",
+       "gloss": "exceeding"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "exceeding in strength"
     },
     {
      "surface": "திரிதரும்",
      "parts": [
       {
        "text": "திரிதரும்",
-       "lemma": "திரிதரும்",
-       "gloss": ""
+       "lemma": "திரிதரு",
+       "gloss": "wandering"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "wandering"
     },
     {
      "surface": "ஒருபெருந்",
@@ -416,10 +420,10 @@
       {
        "text": "ஒருபெருந்",
        "lemma": "ஒருபெருந்",
-       "gloss": ""
+       "gloss": "unique great"
       }
      ],
-     "gloss": "",
+     "gloss": "unique great",
      "split_unverified": true
     },
     {
@@ -428,14 +432,12 @@
       {
        "text": "தெரியல்",
        "lemma": "தெரியல்",
-       "gloss": ""
+       "gloss": "garland"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "garland"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -445,10 +447,10 @@
       {
        "text": "மணிதொடர்ந்",
        "lemma": "மணிதொடர்ந்",
-       "gloss": ""
+       "gloss": "strung with gems"
       }
      ],
-     "gloss": "",
+     "gloss": "strung with gems",
      "split_unverified": true
     },
     {
@@ -457,10 +459,10 @@
       {
        "text": "தன்ன",
        "lemma": "தன்ன",
-       "gloss": ""
+       "gloss": "like"
       }
      ],
-     "gloss": "",
+     "gloss": "like",
      "split_unverified": true
     },
     {
@@ -469,10 +471,10 @@
       {
        "text": "வொண்பூங்",
        "lemma": "வொண்பூங்",
-       "gloss": ""
+       "gloss": "bright flower"
       }
      ],
-     "gloss": "",
+     "gloss": "bright flower",
      "split_unverified": true
     },
     {
@@ -481,14 +483,12 @@
       {
        "text": "கோதை",
        "lemma": "கோதை",
-       "gloss": ""
+       "gloss": "garland"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "garland"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -568,55 +568,66 @@
   {
    "words": [
     {
-     "surface": "காலியக்",
+     "surface": "கால்",
      "parts": [
       {
-       "text": "காலியக்",
-       "lemma": "காலியக்",
-       "gloss": ""
+       "text": "கால்",
+       "lemma": "கால்",
+       "gloss": "wind"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "wind"
     },
     {
-     "surface": "கன்ன",
+     "surface": "இயக்கன்ன",
      "parts": [
       {
-       "text": "கன்ன",
-       "lemma": "கன்ன",
-       "gloss": ""
+       "text": "இயக்கு",
+       "lemma": "இயக்கு",
+       "gloss": "movement"
+      },
+      {
+       "text": "அன்ன",
+       "lemma": "அன்ன",
+       "gloss": "like"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "like the movement"
     },
     {
-     "surface": "கதழ்பரி",
+     "surface": "கதழ்",
      "parts": [
       {
-       "text": "கதழ்பரி",
-       "lemma": "கதழ்பரி",
-       "gloss": ""
+       "text": "கதழ்",
+       "lemma": "கதழ்",
+       "gloss": "speedy"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "speedy"
     },
     {
-     "surface": "கடைஇக்",
+     "surface": "பரி",
      "parts": [
       {
-       "text": "கடைஇக்",
-       "lemma": "கடைஇக்",
-       "gloss": ""
+       "text": "பரி",
+       "lemma": "பரி",
+       "gloss": "gallop"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "gallop"
+    },
+    {
+     "surface": "கடைஇ",
+     "parts": [
+      {
+       "text": "கடைஇ",
+       "lemma": "கடைஇ",
+       "gloss": "driving"
+      }
+     ],
+     "gloss": "driving"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -901,55 +912,83 @@
   {
    "words": [
     {
-     "surface": "தாவற",
+     "surface": "தா",
      "parts": [
       {
-       "text": "தாவற",
-       "lemma": "தாவற",
-       "gloss": ""
+       "text": "தா",
+       "lemma": "தா",
+       "gloss": "fault"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "fault"
+    },
+    {
+     "surface": "அற",
+     "parts": [
+      {
+       "text": "அற",
+       "lemma": "அறு",
+       "gloss": "without"
+      }
+     ],
+     "gloss": "without"
     },
     {
      "surface": "விளங்கிய",
      "parts": [
       {
        "text": "விளங்கிய",
-       "lemma": "விளங்கிய",
-       "gloss": ""
+       "lemma": "விளங்கு",
+       "gloss": "shining"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "shining"
     },
     {
-     "surface": "வாய்பொன்",
+     "surface": "வாய்",
      "parts": [
       {
-       "text": "வாய்பொன்",
-       "lemma": "வாய்பொன்",
-       "gloss": ""
+       "text": "வாய்",
+       "lemma": "வாய்",
+       "gloss": "pure"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "pure"
     },
     {
-     "surface": "னவிரிழை",
+     "surface": "பொன்",
      "parts": [
       {
-       "text": "னவிரிழை",
-       "lemma": "னவிரிழை",
-       "gloss": ""
+       "text": "பொன்",
+       "lemma": "பொன்",
+       "gloss": "gold"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "gold"
+    },
+    {
+     "surface": "அவிர்",
+     "parts": [
+      {
+       "text": "அவிர்",
+       "lemma": "அவிர்",
+       "gloss": "shining"
+      }
+     ],
+     "gloss": "shining"
+    },
+    {
+     "surface": "இழை",
+     "parts": [
+      {
+       "text": "இழை",
+       "lemma": "இழை",
+       "gloss": "jewel"
+      }
+     ],
+     "gloss": "jewel"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -957,13 +996,17 @@
      "surface": "அணங்குவீழ்",
      "parts": [
       {
-       "text": "அணங்குவீழ்",
-       "lemma": "அணங்குவீழ்",
-       "gloss": ""
+       "text": "அணங்கு",
+       "lemma": "அணங்கு",
+       "gloss": "goddess"
+      },
+      {
+       "text": "வீழ்",
+       "lemma": "வீழ்",
+       "gloss": "descent"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "goddess-descending"
     },
     {
      "surface": "வன்ன",
@@ -971,10 +1014,10 @@
       {
        "text": "வன்ன",
        "lemma": "வன்ன",
-       "gloss": ""
+       "gloss": "like"
       }
      ],
-     "gloss": "",
+     "gloss": "like",
      "split_unverified": true
     },
     {
@@ -983,10 +1026,10 @@
       {
        "text": "பூந்தொடி",
        "lemma": "பூந்தொடி",
-       "gloss": ""
+       "gloss": "golden bracelets"
       }
      ],
-     "gloss": "",
+     "gloss": "golden bracelets",
      "split_unverified": true
     },
     {
@@ -995,67 +1038,76 @@
       {
        "text": "மகளிர்",
        "lemma": "மகளிர்",
-       "gloss": ""
+       "gloss": "women"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "women"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
     {
-     "surface": "மணங்கமழ்",
+     "surface": "மணம்",
      "parts": [
       {
-       "text": "மணங்கமழ்",
-       "lemma": "மணங்கமழ்",
-       "gloss": ""
+       "text": "மணம்",
+       "lemma": "மணம்",
+       "gloss": "fragrance"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "fragrance"
     },
     {
-     "surface": "நாற்றந்",
+     "surface": "கமழ்",
      "parts": [
       {
-       "text": "நாற்றந்",
-       "lemma": "நாற்றந்",
-       "gloss": ""
+       "text": "கமழ்",
+       "lemma": "கமழ்",
+       "gloss": "spreading fragrance"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "spreading fragrance"
+    },
+    {
+     "surface": "நாற்றம்",
+     "parts": [
+      {
+       "text": "நாற்றம்",
+       "lemma": "நாற்றம்",
+       "gloss": "scent"
+      }
+     ],
+     "gloss": "scent"
     },
     {
      "surface": "தெருவுடன்",
      "parts": [
       {
-       "text": "தெருவுடன்",
-       "lemma": "தெருவுடன்",
-       "gloss": ""
+       "text": "தெரு",
+       "lemma": "தெரு",
+       "gloss": "street"
+      },
+      {
+       "text": "உடன்",
+       "lemma": "உடன்",
+       "gloss": "with"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "along with the street"
     },
     {
      "surface": "கமழ",
      "parts": [
       {
        "text": "கமழ",
-       "lemma": "கமழ",
-       "gloss": ""
+       "lemma": "கமழ்",
+       "gloss": "to spread fragrance"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "to spread fragrance"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -1065,10 +1117,10 @@
       {
        "text": "ஒண்குழை",
        "lemma": "ஒண்குழை",
-       "gloss": ""
+       "gloss": "bright earrings"
       }
      ],
-     "gloss": "",
+     "gloss": "bright earrings",
      "split_unverified": true
     },
     {
@@ -1076,24 +1128,27 @@
      "parts": [
       {
        "text": "திகழும்",
-       "lemma": "திகழும்",
-       "gloss": ""
+       "lemma": "திகழ்",
+       "gloss": "shining"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "shining"
     },
     {
      "surface": "ஒளிகெழு",
      "parts": [
       {
-       "text": "ஒளிகெழு",
-       "lemma": "ஒளிகெழு",
-       "gloss": ""
+       "text": "ஒளி",
+       "lemma": "ஒளி",
+       "gloss": "brightness"
+      },
+      {
+       "text": "கெழு",
+       "lemma": "கெழு",
+       "gloss": "having"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "bright"
     },
     {
      "surface": "திருமுகந்",
@@ -1101,14 +1156,13 @@
       {
        "text": "திருமுகந்",
        "lemma": "திருமுகந்",
-       "gloss": ""
+       "gloss": "beautiful face"
       }
      ],
-     "gloss": "",
+     "gloss": "beautiful face",
      "split_unverified": true
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -1116,37 +1170,44 @@
      "surface": "திண்காழ்",
      "parts": [
       {
-       "text": "திண்காழ்",
-       "lemma": "திண்காழ்",
-       "gloss": ""
+       "text": "திண்",
+       "lemma": "திண்",
+       "gloss": "strong"
+      },
+      {
+       "text": "காழ்",
+       "lemma": "காழ்",
+       "gloss": "staff"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "strong staff"
     },
     {
      "surface": "ஏற்ற",
      "parts": [
       {
        "text": "ஏற்ற",
-       "lemma": "ஏற்ற",
-       "gloss": ""
+       "lemma": "ஏற்று",
+       "gloss": "raised"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "raised"
     },
     {
      "surface": "வியலிரு",
      "parts": [
       {
-       "text": "வியலிரு",
-       "lemma": "வியலிரு",
-       "gloss": ""
+       "text": "வியல்",
+       "lemma": "வியல்",
+       "gloss": "wide"
+      },
+      {
+       "text": "இரு",
+       "lemma": "இரு",
+       "gloss": "great"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "wide and great"
     },
     {
      "surface": "விலோதந்",
@@ -1154,14 +1215,13 @@
       {
        "text": "விலோதந்",
        "lemma": "விலோதந்",
-       "gloss": ""
+       "gloss": "banner"
       }
      ],
-     "gloss": "",
+     "gloss": "banner",
      "split_unverified": true
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -1171,10 +1231,10 @@
       {
        "text": "தெண்கடற்",
        "lemma": "தெண்கடற்",
-       "gloss": ""
+       "gloss": "clear sea"
       }
      ],
-     "gloss": "",
+     "gloss": "clear sea",
      "split_unverified": true
     },
     {
@@ -1183,76 +1243,87 @@
       {
        "text": "றிரையின்",
        "lemma": "றிரையின்",
-       "gloss": ""
+       "gloss": "like the waves"
       }
      ],
-     "gloss": "",
+     "gloss": "like the waves",
      "split_unverified": true
     },
     {
      "surface": "அசைவளி",
      "parts": [
       {
-       "text": "அசைவளி",
-       "lemma": "அசைவளி",
-       "gloss": ""
+       "text": "அசை",
+       "lemma": "அசை",
+       "gloss": "moving"
+      },
+      {
+       "text": "வளி",
+       "lemma": "வளி",
+       "gloss": "wind"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "moving wind"
     },
     {
      "surface": "புடைப்ப",
      "parts": [
       {
        "text": "புடைப்ப",
-       "lemma": "புடைப்ப",
-       "gloss": ""
+       "lemma": "புடை",
+       "gloss": "blowing"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "blowing"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
     {
-     "surface": "நிரைநிலை",
+     "surface": "நிரை",
      "parts": [
       {
-       "text": "நிரைநிலை",
-       "lemma": "நிரைநிலை",
-       "gloss": ""
+       "text": "நிரை",
+       "lemma": "நிரை",
+       "gloss": "row"
       }
      ],
-     "gloss": "",
+     "gloss": "row"
+    },
+    {
+     "surface": "நிலை",
+     "parts": [
+      {
+       "text": "நிலை",
+       "lemma": "நிலை",
+       "gloss": "storey"
+      }
+     ],
+     "gloss": "storey"
+    },
+    {
+     "surface": "மாடத்து",
+     "parts": [
+      {
+       "text": "மாடத்து",
+       "lemma": "மாடத்து",
+       "gloss": "of the mansion"
+      }
+     ],
+     "gloss": "of the mansion",
      "split_unverified": true
     },
     {
-     "surface": "மாடத்",
+     "surface": "அரமியம்",
      "parts": [
       {
-       "text": "மாடத்",
-       "lemma": "மாடத்",
-       "gloss": ""
+       "text": "அரமியம்",
+       "lemma": "அரமியம்",
+       "gloss": "open terrace"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
-    },
-    {
-     "surface": "தரமியந்",
-     "parts": [
-      {
-       "text": "தரமியந்",
-       "lemma": "தரமியந்",
-       "gloss": ""
-      }
-     ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "open terrace"
     },
     {
      "surface": "தோறும்",
@@ -1260,14 +1331,12 @@
       {
        "text": "தோறும்",
        "lemma": "தோறும்",
-       "gloss": ""
+       "gloss": "every"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "every"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -1439,50 +1508,61 @@
       {
        "text": "மாக",
        "lemma": "மாக",
-       "gloss": ""
+       "gloss": "great"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "great"
     },
     {
-     "surface": "விசும்போ",
+     "surface": "விசும்போடு",
      "parts": [
       {
-       "text": "விசும்போ",
-       "lemma": "விசும்போ",
-       "gloss": ""
+       "text": "விசும்பு",
+       "lemma": "விசும்பு",
+       "gloss": "sky"
+      },
+      {
+       "text": "ஓடு",
+       "lemma": "ஓடு",
+       "gloss": "with"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "with the sky"
     },
     {
-     "surface": "டைந்துட",
+     "surface": "ஐந்து",
      "parts": [
       {
-       "text": "டைந்துட",
-       "lemma": "டைந்துட",
-       "gloss": ""
+       "text": "ஐந்து",
+       "lemma": "ஐந்து",
+       "gloss": "five"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "five"
     },
     {
-     "surface": "னியற்றிய",
+     "surface": "உடன்",
      "parts": [
       {
-       "text": "னியற்றிய",
-       "lemma": "னியற்றிய",
-       "gloss": ""
+       "text": "உடன்",
+       "lemma": "உடன்",
+       "gloss": "together"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "together"
+    },
+    {
+     "surface": "இயற்றிய",
+     "parts": [
+      {
+       "text": "இயற்றிய",
+       "lemma": "இயற்று",
+       "gloss": "created"
+      }
+     ],
+     "gloss": "created"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -1492,10 +1572,10 @@
       {
        "text": "மழுவா",
        "lemma": "மழுவா",
-       "gloss": ""
+       "gloss": "battle-axe"
       }
      ],
-     "gloss": "",
+     "gloss": "battle-axe",
      "split_unverified": true
     },
     {
@@ -1504,10 +1584,10 @@
       {
        "text": "ணெடியோன்",
        "lemma": "ணெடியோன்",
-       "gloss": ""
+       "gloss": "Lord Shiva"
       }
      ],
-     "gloss": "",
+     "gloss": "Lord Shiva",
      "split_unverified": true
     },
     {
@@ -1516,10 +1596,10 @@
       {
        "text": "றலைவ",
        "lemma": "றலைவ",
-       "gloss": ""
+       "gloss": "leader"
       }
      ],
-     "gloss": "",
+     "gloss": "leader",
      "split_unverified": true
     },
     {
@@ -1528,14 +1608,13 @@
       {
        "text": "னாக",
        "lemma": "னாக",
-       "gloss": ""
+       "gloss": "as"
       }
      ],
-     "gloss": "",
+     "gloss": "as",
      "split_unverified": true
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -1543,37 +1622,39 @@
      "surface": "மாசற",
      "parts": [
       {
-       "text": "மாசற",
-       "lemma": "மாசற",
-       "gloss": ""
+       "text": "மாசு",
+       "lemma": "மாசு",
+       "gloss": "blemish"
+      },
+      {
+       "text": "அற",
+       "lemma": "அற",
+       "gloss": "to be removed"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "faultlessly"
     },
     {
      "surface": "விளங்கிய",
      "parts": [
       {
        "text": "விளங்கிய",
-       "lemma": "விளங்கிய",
-       "gloss": ""
+       "lemma": "விளங்கு",
+       "gloss": "shining"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "shining"
     },
     {
      "surface": "யாக்கையர்",
      "parts": [
       {
        "text": "யாக்கையர்",
-       "lemma": "யாக்கையர்",
-       "gloss": ""
+       "lemma": "யாக்கை",
+       "gloss": "having bodies"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "having bodies"
     },
     {
      "surface": "சூழ்சூடர்",
@@ -1581,14 +1662,13 @@
       {
        "text": "சூழ்சூடர்",
        "lemma": "சூழ்சூடர்",
-       "gloss": ""
+       "gloss": "surrounding halo"
       }
      ],
-     "gloss": "",
+     "gloss": "surrounding halo",
      "split_unverified": true
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -1668,50 +1748,61 @@
       {
        "text": "நாற்ற",
        "lemma": "நாற்ற",
-       "gloss": ""
+       "gloss": "fragrant"
       }
      ],
-     "gloss": "",
+     "gloss": "fragrant",
      "split_unverified": true
     },
     {
      "surface": "உணவின்",
      "parts": [
       {
-       "text": "உணவின்",
-       "lemma": "உணவின்",
-       "gloss": ""
+       "text": "உணவு",
+       "lemma": "உணவு",
+       "gloss": "food"
+      },
+      {
+       "text": "இன்",
+       "lemma": "இன்",
+       "gloss": "of"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "of food"
     },
     {
      "surface": "உருகெழு",
      "parts": [
       {
-       "text": "உருகெழு",
-       "lemma": "உருகெழு",
-       "gloss": ""
+       "text": "உரு",
+       "lemma": "உரு",
+       "gloss": "dread/beauty"
+      },
+      {
+       "text": "கெழு",
+       "lemma": "கெழு",
+       "gloss": "having"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "having dread/beauty"
     },
     {
      "surface": "பெரியோர்க்கு",
      "parts": [
       {
-       "text": "பெரியோர்க்கு",
-       "lemma": "பெரியோர்க்கு",
-       "gloss": ""
+       "text": "பெரியோர்",
+       "lemma": "பெரியோர்",
+       "gloss": "great ones"
+      },
+      {
+       "text": "கு",
+       "lemma": "கு",
+       "gloss": "to"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "to the great ones"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -1859,13 +1950,17 @@
      "surface": "திண்கதிர்",
      "parts": [
       {
-       "text": "திண்கதிர்",
-       "lemma": "திண்கதிர்",
-       "gloss": ""
+       "text": "திண்",
+       "lemma": "திண்",
+       "gloss": "strong"
+      },
+      {
+       "text": "கதிர்",
+       "lemma": "கதிர்",
+       "gloss": "ray"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "strong rays"
     },
     {
      "surface": "மதாணி",
@@ -1873,11 +1968,10 @@
       {
        "text": "மதாணி",
        "lemma": "மதாணி",
-       "gloss": ""
+       "gloss": "chest ornament"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "chest ornament"
     },
     {
      "surface": "யண்குறு",
@@ -1885,26 +1979,29 @@
       {
        "text": "யண்குறு",
        "lemma": "யண்குறு",
-       "gloss": ""
+       "gloss": "who are near"
       }
      ],
-     "gloss": "",
+     "gloss": "who are near",
      "split_unverified": true
     },
     {
      "surface": "மாக்களை",
      "parts": [
       {
-       "text": "மாக்களை",
-       "lemma": "மாக்களை",
-       "gloss": ""
+       "text": "மாக்கள்",
+       "lemma": "மாக்கள்",
+       "gloss": "children/people"
+      },
+      {
+       "text": "ஐ",
+       "lemma": "ஐ",
+       "gloss": "accusative"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "children"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -2219,12 +2316,11 @@
      "parts": [
       {
        "text": "சிறந்து",
-       "lemma": "சிறந்து",
-       "gloss": ""
+       "lemma": "சிற",
+       "gloss": "excelling"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "excelling"
     },
     {
      "surface": "புறங்காக்குங்",
@@ -2232,10 +2328,10 @@
       {
        "text": "புறங்காக்குங்",
        "lemma": "புறங்காக்குங்",
-       "gloss": ""
+       "gloss": "protecting"
       }
      ],
-     "gloss": "",
+     "gloss": "protecting",
      "split_unverified": true
     },
     {
@@ -2244,10 +2340,10 @@
       {
        "text": "கடவுட்",
        "lemma": "கடவுட்",
-       "gloss": ""
+       "gloss": "deity"
       }
      ],
-     "gloss": "",
+     "gloss": "deity",
      "split_unverified": true
     },
     {
@@ -2256,14 +2352,13 @@
       {
        "text": "பள்ளியுஞ்",
        "lemma": "பள்ளியுஞ்",
-       "gloss": ""
+       "gloss": "and the temple"
       }
      ],
-     "gloss": "",
+     "gloss": "and the temple",
      "split_unverified": true
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -2526,55 +2621,77 @@
   {
    "words": [
     {
-     "surface": "அறநெறி",
+     "surface": "அறம்",
      "parts": [
       {
-       "text": "அறநெறி",
-       "lemma": "அறநெறி",
-       "gloss": ""
+       "text": "அறம்",
+       "lemma": "அறம்",
+       "gloss": "virtue"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "virtue"
+    },
+    {
+     "surface": "நெறி",
+     "parts": [
+      {
+       "text": "நெறி",
+       "lemma": "நெறி",
+       "gloss": "path"
+      }
+     ],
+     "gloss": "path"
     },
     {
      "surface": "பிழையா",
      "parts": [
       {
        "text": "பிழையா",
-       "lemma": "பிழையா",
-       "gloss": ""
+       "lemma": "பிழை",
+       "gloss": "unfailing"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "unfailing"
     },
     {
-     "surface": "அன்புடை",
+     "surface": "அன்பு",
      "parts": [
       {
-       "text": "அன்புடை",
-       "lemma": "அன்புடை",
-       "gloss": ""
+       "text": "அன்பு",
+       "lemma": "அன்பு",
+       "gloss": "love"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "love"
     },
     {
-     "surface": "நெஞ்சிற்",
+     "surface": "உடை",
      "parts": [
       {
-       "text": "நெஞ்சிற்",
-       "lemma": "நெஞ்சிற்",
-       "gloss": ""
+       "text": "உடை",
+       "lemma": "உடை",
+       "gloss": "possessing"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "possessing"
+    },
+    {
+     "surface": "நெஞ்சின்",
+     "parts": [
+      {
+       "text": "நெஞ்சு",
+       "lemma": "நெஞ்சு",
+       "gloss": "heart"
+      },
+      {
+       "text": "இன்",
+       "lemma": "இன்",
+       "gloss": "of"
+      }
+     ],
+     "gloss": "of the heart"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -2584,23 +2701,21 @@
       {
        "text": "பெரியோர்",
        "lemma": "பெரியோர்",
-       "gloss": ""
+       "gloss": "great people"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "great people"
     },
     {
      "surface": "மேஎ",
      "parts": [
       {
        "text": "மேஎ",
-       "lemma": "மேஎ",
-       "gloss": ""
+       "lemma": "மேவு",
+       "gloss": "dwelling"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "dwelling"
     },
     {
      "surface": "யினிதி",
@@ -2608,10 +2723,10 @@
       {
        "text": "யினிதி",
        "lemma": "யினிதி",
-       "gloss": ""
+       "gloss": "pleasantly"
       }
      ],
-     "gloss": "",
+     "gloss": "pleasantly",
      "split_unverified": true
     },
     {
@@ -2620,40 +2735,42 @@
       {
        "text": "னுறையுங்",
        "lemma": "னுறையுங்",
-       "gloss": ""
+       "gloss": "dwelling"
       }
      ],
-     "gloss": "",
+     "gloss": "dwelling",
      "split_unverified": true
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
     {
-     "surface": "குன்றுகுயின்",
+     "surface": "குன்று",
      "parts": [
       {
-       "text": "குன்றுகுயின்",
-       "lemma": "குன்றுகுயின்",
-       "gloss": ""
+       "text": "குன்று",
+       "lemma": "குன்று",
+       "gloss": "hill"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "hill"
     },
     {
-     "surface": "றன்ன",
+     "surface": "குயின்றன்ன",
      "parts": [
       {
-       "text": "றன்ன",
-       "lemma": "றன்ன",
-       "gloss": ""
+       "text": "குயின்று",
+       "lemma": "குயின்று",
+       "gloss": "carved"
+      },
+      {
+       "text": "அன்ன",
+       "lemma": "அன்ன",
+       "gloss": "like"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "like carved"
     },
     {
      "surface": "அந்தணர்",
@@ -2661,26 +2778,28 @@
       {
        "text": "அந்தணர்",
        "lemma": "அந்தணர்",
-       "gloss": ""
+       "gloss": "sages"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "sages"
     },
     {
      "surface": "பள்ளியும்",
      "parts": [
       {
-       "text": "பள்ளியும்",
-       "lemma": "பள்ளியும்",
-       "gloss": ""
+       "text": "பள்ளி",
+       "lemma": "பள்ளி",
+       "gloss": "hermitage"
+      },
+      {
+       "text": "உம்",
+       "lemma": "உம்",
+       "gloss": "and"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "and the hermitage"
     }
-   ],
-   "as_printed": true
+   ]
   }
  ],
  "literal": "Sun with dimmed rays and spreading intense heat / Red twilight-like reddened and fading form / Dazzling the eyes, fine garments of bright flowers / Splendidly binding with gold-adorned swords / Hem of garments rolling on the strong chariots' cane whips / Perfect feet with swaying warrior anklets chafed by leather straps / Wandering with great strength, wearing unique great garlands / Garlands of bright flowers like strung gems / Mingling with pearl necklaces on their beautiful chests / Driving swift horses with the speed of the wind / Speeding away like the wind as footguards protect them / Wealthy men of sky-like generous hands and great riches / In order to see their morning assembly of joy, with ornaments / Clear-pebbled golden anklets tinkling, like bright fire / Flawless, shining, pure gold glittering ornaments / Women with beautiful bangles like descending celestial maidens / Fragrance of sweet scents spreading along with the streets / Beautiful faces shining with bright ear ornaments / Wide dark banners raised on strong staffs / Flapped by the moving wind like the waves of the clear sea / On every open terrace of the multi-tiered mansions / Appearing and disappearing like the moon hiding in the clouds / Water, earth, fire, wind / Together with the great sky, these five created / With the battle-axe wielding tall Lord Śiva as the leader / Surrounded by pure-bodied devas with halos of light / With unfading flowers and unblinking eyes / To the awesome great gods who feed on fragrance / In order to give high offerings of unalterable tradition / As musical instruments sound in the evening festival / Children wearing bright-rayed chest ornaments / Embraced and hugged closely by their protective parents / Like holding a pollen-adorned lotus bud / They and the children shining alike together / Desirable, beautiful, great young mothers / Holding flowers and incense, worshipping and praising / And the temples of the gods excellently guarded / Singing so that the sacred Vedas shine clearly / United with conduct of great excellence / Becoming unique themselves in this earth-dwelling world / Attaining the high-state heaven from right here / With loving hearts that do not swerve from the path of virtue / Sages dwelling happily and desiring / And the hermitages of the Brahmins like carved hills.",

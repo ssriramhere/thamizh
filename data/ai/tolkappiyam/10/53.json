@@ -1,0 +1,10 @@
+{
+ "translation": "Among those, the single word of multiple meanings where the verb differs [vinai vēṟupaṭūum pala poruḷ oru col] is of a nature where its meaning is clearly understood through the differing verb [vēṟupaṭu vinai], through association [inam], or through context [cārpu].",
+ "explanation": "This rule explains how to resolve the ambiguity of homonyms whose meanings are distinguished by the verbs they take. The correct meaning of such a word is determined by the specific verb associated with it, by other related words in its group, or by the overall context of the sentence. This prevents confusion when a single word has multiple distinct referents.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "மா பூத்தது / மா ஓடியது",
+  "note": "The homonym 'mā' can mean either a mango tree or a horse. The meaning is resolved by the differing verbs: 'pūttatu' (blossomed) restricts 'mā' to the tree, while 'ōṭiyatu' (ran) restricts it to the horse."
+ },
+ "model": "gemini-3.5-flash"
+}

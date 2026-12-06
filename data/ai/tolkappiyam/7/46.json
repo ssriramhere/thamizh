@@ -1,0 +1,10 @@
+{
+ "translation": "If [a verb of action] comes after [a word denoting] a month, the increment [cāriyai] is 'ik'.",
+ "explanation": "This rule specifies the sandhi behavior when a word denoting a month (which ends in a vowel) is followed by a verb of action. In such cases, the inflectional increment 'ik' (realized as 'ikku') is inserted between the two words. This construction typically denotes the time at which the action took place.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "சித்திரை + கொண்டான் = சித்திரைக்குக் கொண்டான்",
+  "note": "The month-name 'Cittirai' ends in the vowel 'ai'. When the verb 'koṇṭāṉ' (he took/celebrated) follows it, the increment 'ik' (as 'ikku') is inserted, forming 'Cittiraikkuk koṇṭāṉ' (he celebrated in the month of Cittirai)."
+ },
+ "model": "gemini-3.5-flash"
+}

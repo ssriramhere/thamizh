@@ -1,0 +1,10 @@
+{
+ "translation": "There is no single letter [eḻuttu] that is pronounced with a measure [aḷapu] of three units.",
+ "explanation": "This rule establishes the maximum duration or metrical quantity of an individual letter in Tamil. It states that while letters can be short with one measure or long with two measures, no single letter naturally possesses a duration of three measures. Any longer duration required in speech or poetry must be achieved by combining letters rather than using a single character.",
+ "example": {
+  "kind": "illustration",
+  "tamil": "ஆஅ",
+  "note": "To represent a sound of three measures, such as in elongated speech, the long vowel 'ஆ' (two measures) is combined with its corresponding short vowel 'அ' (one measure) because no single letter exists with a three-measure duration."
+ },
+ "model": "gemini-3.5-flash"
+}
