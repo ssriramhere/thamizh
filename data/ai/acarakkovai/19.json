@@ -1,0 +1,196 @@
+{
+ "lines": [
+  {
+   "words": [
+    {
+     "surface": "காலின்",
+     "parts": [
+      {
+       "text": "கால்",
+       "lemma": "கால்",
+       "gloss": "foot"
+      },
+      {
+       "text": "இன்",
+       "lemma": "இன்",
+       "gloss": "on"
+      }
+     ],
+     "gloss": "on the feet"
+    },
+    {
+     "surface": "நீர்",
+     "parts": [
+      {
+       "text": "நீர்",
+       "lemma": "நீர்",
+       "gloss": "water"
+      }
+     ],
+     "gloss": "water"
+    },
+    {
+     "surface": "நீங்காமை",
+     "parts": [
+      {
+       "text": "நீங்கு",
+       "lemma": "நீங்கு",
+       "gloss": "leave"
+      },
+      {
+       "text": "ஆமை",
+       "lemma": "ஆமை",
+       "gloss": "without"
+      }
+     ],
+     "gloss": "without leaving (while still wet)"
+    },
+    {
+     "surface": "உண்டிடுக",
+     "parts": [
+      {
+       "text": "உண்டிடுக",
+       "lemma": "உண்டிடுக",
+       "gloss": "may you eat"
+      }
+     ],
+     "gloss": "may you eat",
+     "split_unverified": true
+    },
+    {
+     "surface": "பள்ளியும்",
+     "parts": [
+      {
+       "text": "பள்ளி",
+       "lemma": "பள்ளி",
+       "gloss": "bed"
+      },
+      {
+       "text": "உம்",
+       "lemma": "உம்",
+       "gloss": "and"
+      }
+     ],
+     "gloss": "and to bed"
+    }
+   ]
+  },
+  {
+   "words": [
+    {
+     "surface": "ஈரம்",
+     "parts": [
+      {
+       "text": "ஈரம்",
+       "lemma": "ஈரம்",
+       "gloss": "wetness"
+      }
+     ],
+     "gloss": "wetness"
+    },
+    {
+     "surface": "புலராமை",
+     "parts": [
+      {
+       "text": "புலரு",
+       "lemma": "புலரு",
+       "gloss": "dry up"
+      },
+      {
+       "text": "ஆமை",
+       "lemma": "ஆமை",
+       "gloss": "without"
+      }
+     ],
+     "gloss": "without drying"
+    },
+    {
+     "surface": "ஏறற்க",
+     "parts": [
+      {
+       "text": "ஏறு",
+       "lemma": "ஏறு",
+       "gloss": "climb"
+      },
+      {
+       "text": "அற்க",
+       "lemma": "அற்க",
+       "gloss": "should not"
+      }
+     ],
+     "gloss": "one should not climb"
+    },
+    {
+     "surface": "என்பதே",
+     "parts": [
+      {
+       "text": "என்",
+       "lemma": "என்",
+       "gloss": "say"
+      },
+      {
+       "text": "பது",
+       "lemma": "பது",
+       "gloss": "that which"
+      },
+      {
+       "text": "ஏ",
+       "lemma": "ஏ",
+       "gloss": "emphasis"
+      }
+     ],
+     "gloss": "is indeed that which is said"
+    }
+   ]
+  },
+  {
+   "words": [
+    {
+     "surface": "பேர்",
+     "parts": [
+      {
+       "text": "பேர்",
+       "lemma": "பேர்",
+       "gloss": "great"
+      }
+     ],
+     "gloss": "great",
+     "split_unverified": true
+    },
+    {
+     "surface": "அறிவாளர்",
+     "parts": [
+      {
+       "text": "அறிவு",
+       "lemma": "அறிவு",
+       "gloss": "wisdom"
+      },
+      {
+       "text": "ஆளர்",
+       "lemma": "ஆளர்",
+       "gloss": "those who possess"
+      }
+     ],
+     "gloss": "wise people"
+    },
+    {
+     "surface": "துணிவு",
+     "parts": [
+      {
+       "text": "துணிவு",
+       "lemma": "துணிவு",
+       "gloss": "conviction"
+      }
+     ],
+     "gloss": "conviction"
+    }
+   ]
+  }
+ ],
+ "literal": "On the feet water without leaving, may one eat; and to bed / wetness without drying, do not climb; is indeed / the conviction of those of great wisdom.",
+ "translation": "One should eat while the water washed on the feet has not dried. But one should not climb onto the bed while that wetness has not dried. This is the firm conviction of people of great wisdom.",
+ "modern": "கால்களில் கழுவிய நீர் உலருவதற்குள் உணவு உண்ண வேண்டும்; ஆனால் கால்களில் உள்ள ஈரம் காய்வதற்குள் படுக்கையில் ஏறக் கூடாது; இதுவே மிகுந்த அறிவுடையோரின் துணிவான கருத்து ஆகும்.",
+ "explanation": "This poem is from Ācārakkōvai, a post-Caṅkam didactic work written by Peruvāyiṉ Muḷḷiyār, which outlines rules of daily conduct and hygiene. The poet advises that one should sit down to eat immediately after washing their feet, while the feet are still wet, as it is considered healthy and respectful. Conversely, one must never go to bed with wet feet; the moisture must be completely dry before climbing onto the bed to maintain cleanliness and health. The poet emphasizes that these practices are not mere superstitions but are the deliberate convictions (tuṇivu) of highly wise and learned people (pēr aṟivāḷar).",
+ "model": "gemini-3.5-flash",
+ "generated": "2026-12-06"
+}

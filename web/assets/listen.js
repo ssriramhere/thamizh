@@ -137,6 +137,7 @@
   function letter(L, el) {
     const f = letterFile(L);
     if (!f) return false;
+    token += 1;
     stopShort();
     short.src = Th.AUDIO + 'letters/' + f + '-' + voice() + '.mp3';
     rate(short);
@@ -146,5 +147,43 @@
   }
   const src = (n, base, v) => url(n, v, base);
 
-  window.ThListen = { letter, letterFile, stopShort, src,  bar, playAll, wrap, paint, voice, voiceSwitch, speed, speedSwitch };
+  // ---- one word, said on its own (pipeline/tts_words.py): words/<voice>/<first 16 hex of SHA-1 of the word in NFC>.mp3
+  async function wordKey(w) {
+    const b = await crypto.subtle.digest('SHA-1', new TextEncoder().encode(w.normalize('NFC')));
+    return [...new Uint8Array(b)].map((x) => x.toString(16).padStart(2, '0')).join('').slice(0, 16);
+  }
+  let token = 0;
+  // Play one word's file; then() runs when it ends (or can't be played). tok guards against a newer request.
+  async function play(w, el, tok, then) {
+    const k = await wordKey(w);
+    if (tok !== token) return;
+    short.onended = short.onerror = null;
+    short.pause();
+    short.src = Th.AUDIO + 'words/' + voice() + '/' + k + '.mp3';
+    rate(short);
+    light(el);
+    const fin = () => { short.onended = short.onerror = null; light(null); if (tok === token && then) then(); };
+    short.onended = fin;
+    short.onerror = fin;
+    short.play().catch(fin);
+  }
+  function sayWord(w, el) { token += 1; play(w, el, token, null); }
+  // Every word in turn, with a short pause between; returns a function that stops it.
+  function sayWords(ws, els, done) {
+    token += 1;
+    const tok = token;
+    let i = 0;
+    const next = () => {
+      if (tok !== token) return;
+      if (i >= ws.length) { if (done) done(); return; }
+      const k = i++;
+      setTimeout(() => play(ws[k], els[k], tok, next), k ? 250 / speed() : 0);
+    };
+    next();
+    return () => { if (tok === token) { token += 1; short.pause(); light(null); if (done) done(); } };
+  }
+
+  // Word recordings go live when every word has been recorded (pipeline/tts_words.py).
+  const wordsReady = false;
+  window.ThListen = { wordsReady, letter, letterFile, stopShort, src, sayWord, sayWords,  bar, playAll, wrap, paint, voice, voiceSwitch, speed, speedSwitch };
 })();

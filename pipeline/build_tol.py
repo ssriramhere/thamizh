@@ -24,8 +24,14 @@ def main() -> None:
     rows = []
     for x in iyals:
         head = {k: x[k] for k in ("iyal", "book", "book_ta", "book_tr", "book_en", "n", "ta", "tr", "en")}
-        sutras = [{"n": s["n"], "lines": s["lines"], "tr": [translit(l) for l in s["lines"]], **({"note": s["note"]} if s.get("note") else {})}
-                  for s in x["sutras"]]
+        def ai(n):
+            f = ROOT / f"data/ai/tolkappiyam/{x['iyal']}/{n}.json"
+            if not f.exists():
+                return {}
+            d = json.loads(f.read_text())
+            return {"ai": {k: d.get(k) for k in ("translation", "explanation", "example", "model") if d.get(k)}}
+        sutras = [{"n": s["n"], "lines": s["lines"], "tr": [translit(l) for l in s["lines"]], **({"note": s["note"]} if s.get("note") else {}),
+                   **ai(s["n"])} for s in x["sutras"]]
         (out / f"{x['iyal']}.json").write_text(json.dumps({**head, "sutras": sutras}, ensure_ascii=False, separators=(",", ":")))
         rows.append({**head, "count": len(sutras), "first": sutras[0]["lines"][0] if sutras else ""})
     (out / "index.json").write_text(json.dumps({"iyals": rows, "count": sum(r["count"] for r in rows)}, ensure_ascii=False, separators=(",", ":")))

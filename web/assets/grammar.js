@@ -38,6 +38,11 @@
         '<section class="sutra" id="s' + s.n + '"><a class="snum" href="#s' + s.n + '" aria-label="Sūtra ' + s.n + '">' + s.n + '</a><div>' +
         s.lines.map((l, k) => '<p lang="ta" class="sl">' + esc(l) + '</p><p class="small muted str">' + esc(s.tr[k]) + '</p>').join('') +
         (s.note ? '<p class="small" style="margin-top:6px">Note: ' + esc(s.note) + '</p>' : '') +
+        (s.ai ? '<div class="sai">' +
+          '<p class="lbl">Translation</p><p>' + esc(s.ai.translation) + '</p>' +
+          (s.ai.explanation ? '<p class="lbl">What it says</p><p class="muted">' + esc(s.ai.explanation) + '</p>' : '') +
+          (s.ai.example ? '<div class="sex"><p class="lbl">Example <span class="tag">illustration</span></p><p lang="ta" class="ta">' + esc(s.ai.example.tamil) + '</p><p>' + esc(s.ai.example.note) + '</p></div>' : '') +
+          '<p class="small muted">AI translation, explanation and example (' + esc(s.ai.model || 'Gemini') + ') · <a href="mailto:' + ['sriram', 'sriramhere.com'].join('@') + '?subject=' + encodeURIComponent('Tolkāppiyam ' + x.tr + ' ' + s.n) + '">Suggest a correction</a></p></div>' : '') +
         '</div></section>').join('') + '</div>' +
       '<div style="display:flex;justify-content:space-between;gap:12px;margin-top:28px;flex-wrap:wrap">' +
       (a ? '<a href="/grammar?i=' + a.iyal + '">‹ ' + esc(a.tr) + '</a>' : '<span></span>') +
