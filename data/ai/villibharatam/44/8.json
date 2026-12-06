@@ -51,10 +51,10 @@
       {
        "text": "மேலிட",
        "lemma": "மேலிடு",
-       "gloss": "to overflow"
+       "gloss": "to increase"
       }
      ],
-     "gloss": "to overflow"
+     "gloss": "to increase"
     },
     {
      "surface": "வரு",
@@ -73,10 +73,10 @@
       {
        "text": "பணைக்",
        "lemma": "பணைக்",
-       "gloss": "drum-like"
+       "gloss": "large/strong"
       }
      ],
-     "gloss": "drum-like",
+     "gloss": "large/strong",
      "split_unverified": true
     },
     {
@@ -93,7 +93,7 @@
        "gloss": "like"
       }
      ],
-     "gloss": "like the elephant"
+     "gloss": "like an elephant"
     }
    ]
   },
@@ -126,11 +126,12 @@
      "parts": [
       {
        "text": "சாயக",
-       "lemma": "சாயகம்",
+       "lemma": "சாயக",
        "gloss": "arrow"
       }
      ],
-     "gloss": "arrow"
+     "gloss": "arrow",
+     "split_unverified": true
     },
     {
      "surface": "வில்லி",
@@ -193,10 +194,10 @@
       {
        "text": "அடு",
        "lemma": "அடு",
-       "gloss": "killing"
+       "gloss": "to kill/fierce"
       }
      ],
-     "gloss": "killing"
+     "gloss": "fierce"
     },
     {
      "surface": "போர்",
@@ -204,10 +205,10 @@
       {
        "text": "போர்",
        "lemma": "போர்",
-       "gloss": "war"
+       "gloss": "battle"
       }
      ],
-     "gloss": "war"
+     "gloss": "battle"
     }
    ]
   },
@@ -274,10 +275,10 @@
       {
        "text": "சொல்லும்",
        "lemma": "சொல்",
-       "gloss": "praised"
+       "gloss": "praising/calling"
       }
      ],
-     "gloss": "praised"
+     "gloss": "praising"
     },
     {
      "surface": "வில்லி",
@@ -331,9 +332,14 @@
      "surface": "மார்பினில்",
      "parts": [
       {
-       "text": "மார்பினில்",
+       "text": "மார்பு",
        "lemma": "மார்பு",
-       "gloss": "in the chest"
+       "gloss": "chest"
+      },
+      {
+       "text": "இனில்",
+       "lemma": "இல்",
+       "gloss": "in"
       }
      ],
      "gloss": "in the chest"
@@ -392,10 +398,10 @@
       {
        "text": "அருண",
        "lemma": "அருணன்",
-       "gloss": "red dawn"
+       "gloss": "red/sun"
       }
      ],
-     "gloss": "red dawn"
+     "gloss": "red"
     },
     {
      "surface": "வெங்",
@@ -426,21 +432,22 @@
       {
        "text": "ஆயிரத்தவன்",
        "lemma": "ஆயிரத்தவன்",
-       "gloss": "he of thousand rays"
+       "gloss": "he of the thousand rays (Sun)"
       }
      ],
-     "gloss": "he of thousand rays"
+     "gloss": "he of the thousand rays (Sun)"
     },
     {
      "surface": "அன்பினால்",
      "parts": [
       {
        "text": "அன்பினால்",
-       "lemma": "அன்பு",
-       "gloss": "out of love"
+       "lemma": "அன்பினால்",
+       "gloss": "by love"
       }
      ],
-     "gloss": "out of love"
+     "gloss": "by love",
+     "split_unverified": true
     },
     {
      "surface": "உதவும்",
@@ -448,10 +455,10 @@
       {
        "text": "உதவும்",
        "lemma": "உதவு",
-       "gloss": "begotten"
+       "gloss": "giving/born of"
       }
      ],
-     "gloss": "begotten"
+     "gloss": "born of"
     }
    ]
   },
@@ -490,10 +497,10 @@
       {
        "text": "பகழி",
        "lemma": "பகழி",
-       "gloss": "arrows"
+       "gloss": "arrow"
       }
      ],
-     "gloss": "arrows"
+     "gloss": "arrow"
     },
     {
      "surface": "ஓர்",
@@ -501,7 +508,7 @@
       {
        "text": "ஓர்",
        "lemma": "ஓர்",
-       "gloss": "one"
+       "gloss": "one/unique"
       }
      ],
      "gloss": "one"
@@ -522,20 +529,24 @@
      "parts": [
       {
        "text": "கண்ணர்",
-       "lemma": "கண்ணர்",
-       "gloss": "the lotus-eyed one"
+       "lemma": "கண்",
+       "gloss": "eyes-having-one"
       }
      ],
-     "gloss": "the lotus-eyed one",
-     "split_unverified": true
+     "gloss": "two-eyed warrior"
     },
     {
      "surface": "மார்பில்",
      "parts": [
       {
-       "text": "மார்பில்",
+       "text": "மார்பு",
        "lemma": "மார்பு",
-       "gloss": "in the chest"
+       "gloss": "chest"
+      },
+      {
+       "text": "இல்",
+       "lemma": "இல்",
+       "gloss": "in"
       }
      ],
      "gloss": "in the chest"
@@ -546,10 +557,10 @@
       {
        "text": "விடா",
        "lemma": "விடு",
-       "gloss": "having shot"
+       "gloss": "without shooting"
       }
      ],
-     "gloss": "having shot"
+     "gloss": "without shooting"
     }
    ]
   },
@@ -559,20 +570,30 @@
      "surface": "வருணமும்",
      "parts": [
       {
-       "text": "வருணமும்",
+       "text": "வருணம்",
        "lemma": "வருணம்",
-       "gloss": "caste/lineage"
+       "gloss": "color"
+      },
+      {
+       "text": "உம்",
+       "lemma": "உம்",
+       "gloss": "and"
       }
      ],
-     "gloss": "caste also"
+     "gloss": "color also"
     },
     {
      "surface": "பெயரும்",
      "parts": [
       {
-       "text": "பெயரும்",
+       "text": "பெயர்",
        "lemma": "பெயர்",
        "gloss": "name"
+      },
+      {
+       "text": "உம்",
+       "lemma": "உம்",
+       "gloss": "and"
       }
      ],
      "gloss": "name also"
@@ -582,24 +603,22 @@
      "parts": [
       {
        "text": "பிறிந்திலர்",
-       "lemma": "பிறிந்திலர்",
-       "gloss": "are not different"
+       "lemma": "பிறி",
+       "gloss": "they did not separate"
       }
      ],
-     "gloss": "are not different",
-     "split_unverified": true
+     "gloss": "they did not separate"
     },
     {
      "surface": "மனனும்",
      "parts": [
       {
        "text": "மனனும்",
-       "lemma": "மனனும்",
+       "lemma": "மனம்",
        "gloss": "mind also"
       }
      ],
-     "gloss": "mind also",
-     "split_unverified": true
+     "gloss": "mind also"
     },
     {
      "surface": "ஒன்று",
@@ -618,10 +637,10 @@
       {
        "text": "எனவே",
        "lemma": "எனவே",
-       "gloss": "thus"
+       "gloss": "as if"
       }
      ],
-     "gloss": "thus"
+     "gloss": "as if"
     }
    ]
   },
@@ -688,7 +707,7 @@
       {
        "text": "உரை",
        "lemma": "உரை",
-       "gloss": "words"
+       "gloss": "speech"
       },
       {
        "text": "தந்து",
@@ -702,12 +721,17 @@
      "surface": "போயினனே",
      "parts": [
       {
-       "text": "போயினனே",
+       "text": "போயினன்",
        "lemma": "போ",
-       "gloss": "he went away indeed"
+       "gloss": "he went"
+      },
+      {
+       "text": "ஏ",
+       "lemma": "ஏ",
+       "gloss": "indeed"
       }
      ],
-     "gloss": "he went away indeed"
+     "gloss": "he went indeed"
     }
    ]
   },
@@ -741,18 +765,23 @@
       {
        "text": "புரி",
        "lemma": "புரி",
-       "gloss": "doing"
+       "gloss": "did"
       }
      ],
-     "gloss": "doing"
+     "gloss": "did"
     },
     {
      "surface": "சேனையின்",
      "parts": [
       {
-       "text": "சேனையின்",
+       "text": "சேனை",
        "lemma": "சேனை",
-       "gloss": "of the army"
+       "gloss": "army"
+      },
+      {
+       "text": "இன்",
+       "lemma": "இன்",
+       "gloss": "of"
       }
      ],
      "gloss": "of the army"
@@ -761,20 +790,30 @@
      "surface": "பதியான",
      "parts": [
       {
-       "text": "பதியான",
+       "text": "பதி",
        "lemma": "பதி",
-       "gloss": "who is chief"
+       "gloss": "lord"
+      },
+      {
+       "text": "ஆன",
+       "lemma": "ஆன",
+       "gloss": "who became"
       }
      ],
-     "gloss": "who is chief"
+     "gloss": "who is the lord"
     },
     {
      "surface": "வீரனை",
      "parts": [
       {
-       "text": "வீரனை",
+       "text": "வீரன்",
        "lemma": "வீரன்",
-       "gloss": "the hero"
+       "gloss": "hero"
+      },
+      {
+       "text": "ஐ",
+       "lemma": "ஐ",
+       "gloss": "accusative"
       }
      ],
      "gloss": "the hero"
@@ -866,18 +905,23 @@
       {
        "text": "இனிது",
        "lemma": "இனிது",
-       "gloss": "sweetly"
+       "gloss": "pleasantly"
       }
      ],
-     "gloss": "sweetly"
+     "gloss": "pleasantly"
     },
     {
      "surface": "இயம்பினனால்",
      "parts": [
       {
-       "text": "இயம்பினனால்",
+       "text": "இயம்பினன்",
        "lemma": "இயம்பு",
-       "gloss": "he spoke indeed"
+       "gloss": "he spoke"
+      },
+      {
+       "text": "ஆல்",
+       "lemma": "ஆல்",
+       "gloss": "indeed"
       }
      ],
      "gloss": "he spoke indeed"
@@ -903,7 +947,7 @@
       {
        "text": "கூர்",
        "lemma": "கூர்",
-       "gloss": "abundant"
+       "gloss": "abundance/sharpness"
       }
      ],
      "gloss": "abundant"
@@ -914,22 +958,21 @@
       {
        "text": "வரி",
        "lemma": "வரி",
-       "gloss": "striped"
+       "gloss": "curved/lined"
       }
      ],
-     "gloss": "striped"
+     "gloss": "curved"
     },
     {
      "surface": "வின்மையால்",
      "parts": [
       {
        "text": "வின்மையால்",
-       "lemma": "வின்மையால்",
-       "gloss": "by archery skill"
+       "lemma": "வில்மை",
+       "gloss": "due to skill in archery"
       }
      ],
-     "gloss": "by archery skill",
-     "split_unverified": true
+     "gloss": "due to skill in archery"
     },
     {
      "surface": "அடல்",
@@ -937,10 +980,10 @@
       {
        "text": "அடல்",
        "lemma": "அடல்",
-       "gloss": "killing"
+       "gloss": "killing/strength"
       }
      ],
-     "gloss": "killing"
+     "gloss": "strong"
     },
     {
      "surface": "வெவ்",
@@ -958,9 +1001,14 @@
      "surface": "அரக்கரை",
      "parts": [
       {
-       "text": "அரக்கரை",
+       "text": "அரக்கர்",
        "lemma": "அரக்கர்",
        "gloss": "demons"
+      },
+      {
+       "text": "ஐ",
+       "lemma": "ஐ",
+       "gloss": "accusative"
       }
      ],
      "gloss": "demons"
@@ -971,10 +1019,10 @@
       {
        "text": "முன்",
        "lemma": "முன்",
-       "gloss": "formerly"
+       "gloss": "previously"
       }
      ],
-     "gloss": "formerly"
+     "gloss": "previously"
     }
    ]
   },
@@ -986,28 +1034,33 @@
       {
        "text": "கொன்ற",
        "lemma": "கொல்",
-       "gloss": "who killed"
+       "gloss": "that killed"
       }
      ],
-     "gloss": "who killed"
+     "gloss": "that killed"
     },
     {
      "surface": "காளையை",
      "parts": [
       {
-       "text": "காளையை",
+       "text": "காளை",
        "lemma": "காளை",
-       "gloss": "the bull-like hero"
+       "gloss": "bull/young hero"
+      },
+      {
+       "text": "ஐ",
+       "lemma": "ஐ",
+       "gloss": "accusative"
       }
      ],
-     "gloss": "the bull-like hero"
+     "gloss": "the young hero"
     },
     {
      "surface": "ஒத்த",
      "parts": [
       {
        "text": "ஒத்த",
-       "lemma": "ஒத்த",
+       "lemma": "ஒப்பு",
        "gloss": "resembling"
       }
      ],
@@ -1050,12 +1103,17 @@
      "surface": "ஆண்மையினான்",
      "parts": [
       {
-       "text": "ஆண்மையினான்",
-       "lemma": "ஆண்மையினன்",
-       "gloss": "he of valor"
+       "text": "ஆண்மை",
+       "lemma": "ஆண்மை",
+       "gloss": "masculinity"
+      },
+      {
+       "text": "இனான்",
+       "lemma": "இனான்",
+       "gloss": "he who has"
       }
      ],
-     "gloss": "he of valor"
+     "gloss": "he of masculinity"
     }
    ]
   },
@@ -1067,10 +1125,10 @@
       {
        "text": "அல்லி",
        "lemma": "அல்லி",
-       "gloss": "lily"
+       "gloss": "lily/petal"
       }
      ],
-     "gloss": "lily"
+     "gloss": "petal"
     },
     {
      "surface": "அம்புயம்",
@@ -1089,18 +1147,23 @@
       {
        "text": "அனைய",
        "lemma": "அனைய",
-       "gloss": "like"
+       "gloss": "resembling"
       }
      ],
-     "gloss": "like"
+     "gloss": "resembling"
     },
     {
      "surface": "கண்ணினன்",
      "parts": [
       {
-       "text": "கண்ணினன்",
-       "lemma": "கண்ணினன்",
-       "gloss": "he of the eyes"
+       "text": "கண்",
+       "lemma": "கண்",
+       "gloss": "eye"
+      },
+      {
+       "text": "இனன்",
+       "lemma": "இனன்",
+       "gloss": "he who has"
       }
      ],
      "gloss": "he of the eyes"
@@ -1186,10 +1249,10 @@
       {
        "text": "விளங்கிய",
        "lemma": "விளங்கு",
-       "gloss": "who shone"
+       "gloss": "shone"
       }
      ],
-     "gloss": "who shone"
+     "gloss": "shone"
     },
     {
      "surface": "தானை",
@@ -1226,9 +1289,14 @@
      "surface": "பல்லியங்கள்",
      "parts": [
       {
-       "text": "பல்லியங்கள்",
+       "text": "பல்லியம்",
        "lemma": "பல்லியம்",
        "gloss": "musical instruments"
+      },
+      {
+       "text": "கள்",
+       "lemma": "கள்",
+       "gloss": "plural"
       }
      ],
      "gloss": "musical instruments"
@@ -1239,10 +1307,10 @@
       {
        "text": "துவைப்ப",
        "lemma": "துவை",
-       "gloss": "to sound loudly"
+       "gloss": "to sound"
       }
      ],
-     "gloss": "to sound loudly"
+     "gloss": "to sound"
     },
     {
      "surface": "நீடு",
@@ -1250,38 +1318,32 @@
       {
        "text": "நீடு",
        "lemma": "நீடு",
-       "gloss": "great"
+       "gloss": "large/long"
       }
      ],
-     "gloss": "great"
+     "gloss": "large"
     },
     {
-     "surface": "பணைப்",
+     "surface": "பணை",
      "parts": [
       {
-       "text": "பணைப்",
-       "lemma": "பணைப்",
-       "gloss": "drum-like"
+       "text": "பணை",
+       "lemma": "பணை",
+       "gloss": "strong/bamboo-like"
       }
      ],
-     "gloss": "drum-like",
-     "split_unverified": true
+     "gloss": "strong"
     },
     {
      "surface": "பகட்டுடனே",
      "parts": [
       {
-       "text": "பகட்டுடன்",
+       "text": "பகட்டுடனே",
        "lemma": "பகடு",
-       "gloss": "with male elephants"
-      },
-      {
-       "text": "ஏ",
-       "lemma": "ஏ",
-       "gloss": "indeed"
+       "gloss": "with the male elephant"
       }
      ],
-     "gloss": "with male elephants indeed"
+     "gloss": "with the male elephant"
     }
    ]
   },
@@ -1303,50 +1365,55 @@
      "parts": [
       {
        "text": "பொருமாறு",
-       "lemma": "பொருமாறு",
-       "gloss": "clashing"
-      }
-     ],
-     "gloss": "clashing"
-    },
-    {
-     "surface": "எனப்",
-     "parts": [
-      {
-       "text": "எனப்",
-       "lemma": "எனப்",
-       "gloss": "like"
-      }
-     ],
-     "gloss": "like",
-     "split_unverified": true
-    },
-    {
-     "surface": "பொர",
-     "parts": [
-      {
-       "text": "பொர",
-       "lemma": "பொர",
+       "lemma": "பொரு",
        "gloss": "to fight"
       }
      ],
      "gloss": "to fight"
     },
     {
-     "surface": "மாறுஇலார்",
+     "surface": "என",
+     "parts": [
+      {
+       "text": "என",
+       "lemma": "என",
+       "gloss": "like"
+      }
+     ],
+     "gloss": "like"
+    },
+    {
+     "surface": "பொர",
+     "parts": [
+      {
+       "text": "பொர",
+       "lemma": "பொரு",
+       "gloss": "to clash"
+      }
+     ],
+     "gloss": "to clash"
+    },
+    {
+     "surface": "மாறு",
      "parts": [
       {
        "text": "மாறு",
        "lemma": "மாறு",
-       "gloss": "equal"
-      },
+       "gloss": "equal/opposition"
+      }
+     ],
+     "gloss": "equal"
+    },
+    {
+     "surface": "இலார்",
+     "parts": [
       {
        "text": "இலார்",
-       "lemma": "இலார்",
+       "lemma": "இலர்",
        "gloss": "those who do not have"
       }
      ],
-     "gloss": "those without equal"
+     "gloss": "those who do not have"
     },
     {
      "surface": "ஒரு",
@@ -1378,9 +1445,14 @@
      "surface": "மாரனுக்கு",
      "parts": [
       {
-       "text": "மாரனுக்கு",
+       "text": "மாரன்",
        "lemma": "மாரன்",
-       "gloss": "to Kama"
+       "gloss": "Kama"
+      },
+      {
+       "text": "உக்கு",
+       "lemma": "உக்கு",
+       "gloss": "to"
       }
      ],
      "gloss": "to Kama"
@@ -1400,12 +1472,17 @@
      "surface": "அம்பையை",
      "parts": [
       {
-       "text": "அம்பையை",
+       "text": "அம்பை",
        "lemma": "அம்பை",
-       "gloss": "Amba / arrows"
+       "gloss": "arrow/Amba"
+      },
+      {
+       "text": "ஐ",
+       "lemma": "ஐ",
+       "gloss": "accusative"
       }
      ],
-     "gloss": "Amba / arrows"
+     "gloss": "arrows"
     },
     {
      "surface": "மா",
@@ -1423,11 +1500,12 @@
      "parts": [
       {
        "text": "தவத்து",
-       "lemma": "தவம்",
-       "gloss": "of penance"
+       "lemma": "தவத்து",
+       "gloss": "penance"
       }
      ],
-     "gloss": "of penance"
+     "gloss": "penance",
+     "split_unverified": true
     },
     {
      "surface": "விடும்",
@@ -1448,12 +1526,17 @@
      "surface": "தீரனுக்கும்",
      "parts": [
       {
-       "text": "தீரனுக்கும்",
+       "text": "தீரன்",
        "lemma": "தீரன்",
-       "gloss": "to the brave warrior"
+       "gloss": "brave warrior"
+      },
+      {
+       "text": "உக்கும்",
+       "lemma": "உம்",
+       "gloss": "also-to"
       }
      ],
-     "gloss": "to the brave warrior"
+     "gloss": "to the brave warrior also"
     },
     {
      "surface": "ஒர்",
@@ -1464,8 +1547,7 @@
        "gloss": "one"
       }
      ],
-     "gloss": "one",
-     "split_unverified": true
+     "gloss": "one"
     },
     {
      "surface": "ஆழி",
@@ -1504,12 +1586,17 @@
      "surface": "தேருடை",
      "parts": [
       {
-       "text": "தேருடை",
+       "text": "தேர்",
        "lemma": "தேர்",
-       "gloss": "having chariot"
+       "gloss": "chariot"
+      },
+      {
+       "text": "உடை",
+       "lemma": "உடை",
+       "gloss": "having"
       }
      ],
-     "gloss": "having chariot"
+     "gloss": "having a chariot"
     },
     {
      "surface": "வெஞ்",
@@ -1531,9 +1618,14 @@
      "surface": "சூரனுக்கு",
      "parts": [
       {
-       "text": "சூரனுக்கு",
+       "text": "சூரன்",
        "lemma": "சூரன்",
-       "gloss": "to the hero"
+       "gloss": "hero"
+      },
+      {
+       "text": "உக்கு",
+       "lemma": "உக்கு",
+       "gloss": "to"
       }
      ],
      "gloss": "to the hero"
@@ -1544,10 +1636,10 @@
       {
        "text": "எதிராகி",
        "lemma": "எதிர்",
-       "gloss": "having opposed"
+       "gloss": "opposing"
       }
      ],
-     "gloss": "having opposed"
+     "gloss": "opposing"
     },
     {
      "surface": "மேனி",
@@ -1577,10 +1669,10 @@
       {
        "text": "சேரன்",
        "lemma": "சேரன்",
-       "gloss": "Cheran"
+       "gloss": "Chera king"
       }
      ],
-     "gloss": "Cheran"
+     "gloss": "Chera"
     },
     {
      "surface": "எனும்",
@@ -1601,12 +1693,17 @@
      "surface": "வீரனுக்கும்",
      "parts": [
       {
-       "text": "வீரனுக்கும்",
+       "text": "வீரன்",
        "lemma": "வீரன்",
-       "gloss": "to the hero"
+       "gloss": "hero"
+      },
+      {
+       "text": "உக்கும்",
+       "lemma": "உம்",
+       "gloss": "also-to"
       }
      ],
-     "gloss": "to the hero"
+     "gloss": "to the hero also"
     },
     {
      "surface": "மிகுத்த",
@@ -1658,10 +1755,10 @@
       {
        "text": "வேறு",
        "lemma": "வேறு",
-       "gloss": "other"
+       "gloss": "another"
       }
      ],
-     "gloss": "other"
+     "gloss": "another"
     },
     {
      "surface": "ஒரு",
@@ -1688,10 +1785,10 @@
    ]
   }
  ],
- "literal": "Like a large elephant with rising musth coming upon a lion, / the archer with poison-tipped arrows went, bent his bow, and before starting the killing war, / that archer praised by many who held bows, / shot two selected arrows into his strong chest. / Karna, begotten out of love by the sun of a thousand hot red rays, / also shot some arrows into the chest of the one with two eyes, / and saying 'We are not different in caste or name, and our minds are one', / smiled so that young bright moonlight rose, spoke words, and went away. / 'You, the hero who is the chief of the army fighting in the war today, / go today and come tomorrow,' he sweetly said. / He of great fame and masculinity resembling the bull-like hero who formerly killed / the fierce, strong demons with his victorious, striped bow-skill. / On one side, the younger brother of the one with lotus-like eyes, and the king of the army / who shone with the name of Shalya, / with various instruments sounding loudly, along with large, drum-legged male elephants, / fought like tigers clashing, without any equal. / On another side, between the brave warrior who, without yielding to Kama, discharged arrows of great penance, / and the fierce hero who drives a chariot with a single wheel, / opposing whom, the hero called Cheran whose body shone, / a great battle arose for that hero on another side.",
- "translation": "Like a massive elephant in musth charging at a lion, the archer with poison-tipped arrows advanced, bent his bow, and before the deadly battle could begin, he selected and shot two arrows into the strong chest of that archer praised by many bowmen. Karna, born of the love of the sun with a thousand hot red rays, also shot some arrows into the chest of the lotus-eyed king. Then, smiling so radiantly that it seemed like young moonlight was rising, he said, 'We are not different in lineage or name, and our minds are one,' and spared him. With the great fame and valor of Rama, who once slew fierce demons with his victorious striped bow, Karna sweetly told the commander of the opposing army, 'Go today, and return tomorrow.' On one side, the younger brother of the lotus-eyed king and King Shalya, the commander of the army, fought like clashing tigers without equal, amidst the loud roar of drums and the presence of massive war-elephants. On another side, a fierce battle raged between the brave warrior who, unyielding to Kama, discharged arrows of great penance, and the Chera king with a shining body, who opposed the fierce hero driving a single-wheeled chariot.",
- "modern": "சிங்கத்தின் மேல் மதம் கொண்டு பாயும் பெரிய யானையைப் போல, விஷம் தோய்ந்த அம்புகளை உடைய வில்வீரன் சென்று, தன் வில்லை வளைத்துக் கொலை செய்யும் போரைத் தொடங்குவதற்கு முன்னால், பல வில்வீரர்களால் புகழப்படும் அந்த வீரனின் வலிமையான மார்பில் இரண்டு சிறந்த அம்புகளைத் தொடுத்தான். ஆயிரம் வெப்பக் கதிர்களை உடைய சூரியனின் அன்பால் பிறந்த கர்ணனும், தாமரை போன்ற கண்களை உடைய தருமனின் மார்பில் சில அம்புகளை எய்தான். பின்னர், இளமையான ஒளிவீசும் நிலவு தோன்றுவது போலப் புன்னகைத்து, 'நாமிருவரும் குலத்தாலும் பெயராலும் வேறுபட்டவர்கள் அல்லர்; நம் மனமும் ஒன்றே' என்று கூறி, 'இன்று போர்க்களத்தில் படைத்தலைவனாக இருக்கும் வீரனே! நீ இன்று போய் நாளை வா' என்று இனிமையாகக் கூறினான். முன்பு தன் வெற்றிகரமான வில்லால் கொடிய அரக்கர்களைக் கொன்ற இராமபிரானைப் போன்ற பெரும் புகழும் ஆண்மையும் கொண்ட கர்ணன் அவ்வாறு கூறினான். ஒரு பக்கத்தில், தாமரைக் கண்ணனின் தம்பியும், சல்லியன் என்னும் புகழ்பெற்ற படைத்தலைவனும், பல வாத்தியங்கள் முழங்க, பெரிய யானைகளுடன் ஒப்பற்ற புலிகள் மோதிக்கொள்வது போலப் போரிட்டனர். மற்றொரு பக்கத்தில், மன்மதனுக்குத் தோற்காமல் சிறந்த தவ வலிமையால் அம்புகளை எய்யும் வீரனுக்கும், ஒற்றைச் சக்கரத் தேரைச் செலுத்தும் சூரியனைப் போன்ற கொடிய வீரனை எதிர்த்துப் போரிடும் பிரகாசமான உடலைக் கொண்ட சேரன் என்னும் வீரனுக்கும் இடையே பெரும் போர் நிகழ்ந்தது.",
- "explanation": "This section of Villi Bhāratam is set during the 16th day of the Kurukshetra war (Patiṉāṟām pōrc carukkam), where Karna serves as the commander-in-chief of the Kaurava army. In this specific episode (verses 36–40), Yudhisthira (Dharmaputra) confronts Karna in a fierce duel. Yudhisthira strikes Karna first, but Karna quickly overpowers him. Demonstrating extraordinary magnanimity and remembering his secret brotherly bond with Yudhisthira, Karna smiles and spares his life, echoing Rama's famous words to Ravana: 'Go today, and return tomorrow' (iṉṟu pōy nāḷai vā). Meanwhile, the narrative shifts to other parts of the battlefield, describing the intense duel between Yudhisthira's younger brother (Sahadeva) and King Shalya, as well as a clash involving the Chera king. The poet beautifully employs classical similes, comparing the warriors to musth elephants, clashing tigers, and legendary heroes of the Ramayana, capturing both the heroic valor (vīram) and the tragic undertones of the great epic.",
+ "literal": "Like a strong elephant with rising musth on a lion / the poison-like arrow-wielding archer went, bent his bow, and before starting the fierce fight / he who is called the archer by many who held bows / shot two selected arrows into his strong chest. / Karna, who was given with love by the one with a thousand hot red rays (the Sun), / without shooting some arrows into the chest of the two-eyed one, / did not differ in color or name, and with a single mind, / smiling like the rising of the young bright moonlight, spoke and went away. / 'You, the hero who is the lord of the army that fought on that day, / go today, and come tomorrow,' he said pleasantly. / Resembling the young bull (Rama) who previously killed the fierce, cruel demons / with his victorious, curved, strong bow, he of great fame and masculinity, / the younger brother of the lotus-eyed one, and the king of the army / who shone with the name of Shalya, with bent bows, / as musical instruments sounded, along with large, strong elephants, / fought like tigers clashing, on one side, without any equals. / Without yielding to Kama, releasing arrows with great penance, / against the brave one (Bhishma) who drives a chariot with a single wheel, / opposing the fierce hero, the hero named Cheran with a shining body, / for him also, a great battle arose on another side.",
+ "translation": "Like a mighty elephant in musth mounting a lion, the archer with poison-tipped arrows advanced, bent his bow, and before the fierce battle could begin, he—whom many bowmen hailed as the supreme archer—selected and shot two arrows into his strong chest. Karna, born of the love of the thousand-rayed Sun, did not shoot arrows back into the chest of the two-eyed warrior; instead, as though they shared one mind, undivided in form and name, he smiled like the rising of the young, bright moon, spoke, and departed. To the hero who was the commander of the army that fought that day, he gently said, 'Go today, and return tomorrow.' On one side, the younger brother of the lotus-eyed one and King Shalya, renowned for his army, clashed with bent bows like tigers fighting, amidst the roar of instruments and the presence of massive elephants, resembling the famous, masculine Rama who once slew the fierce demons with his victorious bow. On another side, a great battle raged for the shining Chera hero, who stood against the fierce warrior driving a single-wheeled chariot, releasing arrows with great penance without yielding to Kama.",
+ "modern": "சிங்கத்தின் மேல் ஏறி வரும் மதம் கொண்ட யானையைப் போல, நஞ்சு போன்ற அம்புகளை உடைய வில்வீரன் சென்று தன் வில்லை வளைத்துப் போர் தொடங்குவதற்கு முன்னரே, வில் ஏந்திய பலராலும் சிறந்த வில்லி என்று போற்றப்படும் அவன், அவனுடைய வலிமையான மார்பில் இரண்டு அம்புகளைத் தெரிந்தெடுத்து எய்தான். ஆயிரம் கதிர்களை உடைய சூரியனின் அன்பினால் பிறந்த கர்ணனும், இரண்டு கண்களை உடைய அவனது மார்பில் அம்புகளை எய்து வருத்தாமல், நிறத்தாலும் பெயராலும் வேறுபடாதவர் போலவும், இருவர் மனமும் ஒன்றே என்பது போலவும், இளமையான ஒளி வீசும் நிலவு தோன்றுவது போலப் புன்னகைத்து, அவனிடம் பேசிவிட்டுச் சென்றான். 'அன்று போர் புரிந்த சேனையின் தலைவனாகிய வீரனே! நீ இன்று போய் நாளை வா' என்று கர்ணன் இனிமையாகக் கூறினான். வெற்றி பொருந்திய வில்லை வளைத்து முன்பு கொடிய அரக்கர்களைக் கொன்ற இராமனைப் போன்ற புகழும் ஆண்மையும் கொண்ட, தாமரை போன்ற கண்ணனாகிய கண்ணனின் தம்பியும், சல்லியன் என்னும் பெயருடைய சேனைத் தலைவனும், வாத்தியங்கள் ஒலிக்க, பெரிய யானைகளுடன் புலிகள் போரிடுவது போல ஒப்பற்ற முறையில் ஒரு பக்கத்தில் போரிட்டனர். மன்மதனுக்குத் தோற்காமல், சிறந்த தவ வலிமையோடு அம்புகளை எய்கின்ற வீமனுக்கும், ஒற்றைச் சக்கரத் தேரைச் செலுத்தும் கொடிய சூரனுக்கும் எதிராக, உடல் விளங்கும் சேரன் என்னும் வீரனுக்கும் மற்றொரு பக்கத்தில் பெரிய போர் நிகழ்ந்தது.",
+ "explanation": "This section of Villi Bhāratam occurs during the sixteenth day of the Kurukshetra war in the 'Patiṉāṟām pōrc carukkam'. It depicts the intense encounters between various warriors on the battlefield, highlighting the famous moment where Karna magnanimously spares a defeated opponent, echoing Rama's famous words to Ravana: 'Go today, and return tomorrow' ('இன்று போய் நாளை வா'). The verses describe the clash of mighty heroes like Shalya and Krishna's younger brother (Satyaki), comparing their fierce combat to tigers fighting. The poet uses vivid imagery, such as comparing a warrior to an elephant in musth and a smile to the rising of the young moon, to elevate the heroic tone of the epic. Key words like 'மடங்கல்' (lion), 'கரி' (elephant), and 'வில்லி' (archer) emphasize the strength and martial skill of the combatants.",
  "model": "gemini-3.5-flash",
  "generated": "2026-12-06"
 }

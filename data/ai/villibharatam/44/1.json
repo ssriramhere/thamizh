@@ -28,13 +28,17 @@
      "surface": "போர்ச்",
      "parts": [
       {
-       "text": "போர்ச்",
-       "lemma": "போர்ச்",
+       "text": "போர்",
+       "lemma": "போர்",
        "gloss": "war"
+      },
+      {
+       "text": "ச்",
+       "lemma": "ச்",
+       "gloss": "increment"
       }
      ],
-     "gloss": "war",
-     "split_unverified": true
+     "gloss": "war"
     },
     {
      "surface": "சருக்கம்",
@@ -73,7 +77,7 @@
       {
        "text": "உம்",
        "lemma": "உம்",
-       "gloss": "even though"
+       "gloss": "even though/and"
       }
      ],
      "gloss": "even though being"
@@ -84,7 +88,7 @@
       {
        "text": "ஏதிலன்",
        "lemma": "ஏதிலன்",
-       "gloss": "enemy"
+       "gloss": "stranger/enemy"
       }
      ],
      "gloss": "enemy"
@@ -93,17 +97,12 @@
      "surface": "ஆகிய",
      "parts": [
       {
-       "text": "ஆகி",
+       "text": "ஆகிய",
        "lemma": "ஆகு",
-       "gloss": "having become"
-      },
-      {
-       "text": "அ",
-       "lemma": "அ",
-       "gloss": "who"
+       "gloss": "who became"
       }
      ],
-     "gloss": "who became"
+     "gloss": "who was"
     },
     {
      "surface": "வஞ்சன்",
@@ -111,10 +110,10 @@
       {
        "text": "வஞ்சன்",
        "lemma": "வஞ்சன்",
-       "gloss": "deceiver"
+       "gloss": "deceitful person"
       }
      ],
-     "gloss": "deceiver"
+     "gloss": "deceitful person"
     },
     {
      "surface": "கஞ்சன்",
@@ -132,7 +131,7 @@
      "parts": [
       {
        "text": "வர",
-       "lemma": "வா",
+       "lemma": "வரு",
        "gloss": "to come"
       },
       {
@@ -141,7 +140,7 @@
        "gloss": "sent"
       }
      ],
-     "gloss": "sent"
+     "gloss": "sent to come"
     }
    ]
   },
@@ -158,7 +157,7 @@
       {
        "text": "தன்",
        "lemma": "தன்",
-       "gloss": "her"
+       "gloss": "her/oblique pronoun"
       }
      ],
      "gloss": "Putana's"
@@ -191,10 +190,10 @@
       {
        "text": "பொழி",
        "lemma": "பொழி",
-       "gloss": "pouring"
+       "gloss": "flowing/pouring"
       }
      ],
-     "gloss": "pouring"
+     "gloss": "flowing"
     },
     {
      "surface": "பாலொடு",
@@ -218,10 +217,10 @@
       {
        "text": "போதர",
        "lemma": "போதர",
-       "gloss": "to come out"
+       "gloss": "to come out/depart"
       }
      ],
-     "gloss": "to come out"
+     "gloss": "to depart"
     },
     {
      "surface": "உண்ட",
@@ -229,10 +228,10 @@
       {
        "text": "உண்ட",
        "lemma": "உண்",
-       "gloss": "drank"
+       "gloss": "drank/consumed"
       }
      ],
-     "gloss": "drank"
+     "gloss": "who consumed"
     },
     {
      "surface": "புயல்",
@@ -240,22 +239,21 @@
       {
        "text": "புயல்",
        "lemma": "புயல்",
-       "gloss": "cloud"
+       "gloss": "raincloud"
       }
      ],
-     "gloss": "cloud"
+     "gloss": "raincloud"
     },
     {
      "surface": "வண்ணா",
      "parts": [
       {
        "text": "வண்ணா",
-       "lemma": "வண்ணா",
-       "gloss": "O cloud-colored one!"
+       "lemma": "வண்ணன்",
+       "gloss": "O one of the color of"
       }
      ],
-     "gloss": "O cloud-colored one!",
-     "split_unverified": true
+     "gloss": "O cloud-colored one!"
     }
    ]
   },
@@ -267,7 +265,7 @@
       {
        "text": "மாதவ",
        "lemma": "மாதவன்",
-       "gloss": "O Madhava"
+       "gloss": "O Madhava (husband of Lakshmi)"
       }
      ],
      "gloss": "O Madhava!"
@@ -278,7 +276,7 @@
       {
        "text": "யாதவ",
        "lemma": "யாதவன்",
-       "gloss": "O Yadava"
+       "gloss": "O Yadava (descendant of Yadu)"
       }
      ],
      "gloss": "O Yadava!"
@@ -289,10 +287,10 @@
       {
        "text": "வாசவ",
        "lemma": "வாசவன்",
-       "gloss": "O Vasava"
+       "gloss": "O Vasudeva's son / O Vasava's lord"
       }
      ],
-     "gloss": "O Vasava!"
+     "gloss": "O Vasava/Vasudeva!"
     },
     {
      "surface": "கேசவ",
@@ -300,7 +298,7 @@
       {
        "text": "கேசவ",
        "lemma": "கேசவன்",
-       "gloss": "O Keshava"
+       "gloss": "O Keshava (with beautiful hair)"
       }
      ],
      "gloss": "O Keshava!"
@@ -311,10 +309,10 @@
       {
        "text": "மாயா",
        "lemma": "மாயன்",
-       "gloss": "O Lord of illusion"
+       "gloss": "O mysterious/illusory one"
       }
      ],
-     "gloss": "O Lord of illusion!"
+     "gloss": "O Maya!"
     },
     {
      "surface": "ஆயா",
@@ -332,11 +330,11 @@
      "parts": [
       {
        "text": "மதுசூதா",
-       "lemma": "மதுசூதன்",
+       "lemma": "மதுசூதனன்",
        "gloss": "O slayer of Madhu"
       }
      ],
-     "gloss": "O slayer of Madhu!"
+     "gloss": "O Madhusudhana!"
     }
    ]
   },
@@ -356,7 +354,7 @@
        "gloss": "and"
       }
      ],
-     "gloss": "beginning and"
+     "gloss": "the beginning and"
     },
     {
      "surface": "அந்தமும்",
@@ -372,23 +370,18 @@
        "gloss": "and"
       }
      ],
-     "gloss": "end and"
+     "gloss": "the end"
     },
     {
      "surface": "ஆகிய",
      "parts": [
       {
-       "text": "ஆகி",
+       "text": "ஆகிய",
        "lemma": "ஆகு",
-       "gloss": "having become"
-      },
-      {
-       "text": "அ",
-       "lemma": "அ",
-       "gloss": "who"
+       "gloss": "which is"
       }
      ],
-     "gloss": "who is"
+     "gloss": "which is"
     },
     {
      "surface": "நின்",
@@ -407,7 +400,7 @@
       {
        "text": "புகழ்",
        "lemma": "புகழ்",
-       "gloss": "glory"
+       "gloss": "glory/praise"
       }
      ],
      "gloss": "glory"
@@ -418,23 +411,18 @@
       {
        "text": "அல்லாது",
        "lemma": "அல்",
-       "gloss": "other than"
+       "gloss": "other than/except"
       }
      ],
-     "gloss": "other than"
+     "gloss": "except"
     },
     {
      "surface": "உரையேன்",
      "parts": [
       {
-       "text": "உரை",
+       "text": "உரையேன்",
        "lemma": "உரை",
-       "gloss": "speak"
-      },
-      {
-       "text": "யேன்",
-       "lemma": "ஏன்",
-       "gloss": "I will not"
+       "gloss": "I will not speak"
       }
      ],
      "gloss": "I will not speak"
@@ -445,12 +433,12 @@
       {
        "text": "அடியேன்",
        "lemma": "அடியேன்",
-       "gloss": "humble servant"
+       "gloss": "I, your humble servant"
       },
       {
        "text": "ஏ",
        "lemma": "ஏ",
-       "gloss": "indeed"
+       "gloss": "indeed/emphasis"
       }
      ],
      "gloss": "I, your humble servant"
@@ -468,7 +456,7 @@
        "gloss": "Ganga"
       }
      ],
-     "gloss": "Ganga"
+     "gloss": "Ganga's"
     },
     {
      "surface": "மகன்",
@@ -476,10 +464,10 @@
       {
        "text": "மகன்",
        "lemma": "மகன்",
-       "gloss": "son"
+       "gloss": "son (Bhishma)"
       }
      ],
-     "gloss": "son (Bhishma)"
+     "gloss": "son"
     },
     {
      "surface": "சிலையின்",
@@ -490,9 +478,9 @@
        "gloss": "bow"
       },
       {
-       "text": "இன்",
+       "text": "யின்",
        "lemma": "இன்",
-       "gloss": "with"
+       "gloss": "with/by"
       }
      ],
      "gloss": "with the bow"
@@ -503,23 +491,18 @@
       {
        "text": "குரு",
        "lemma": "குரு",
-       "gloss": "teacher"
+       "gloss": "teacher (Drona)"
       }
      ],
-     "gloss": "teacher (Drona)"
+     "gloss": "the Guru"
     },
     {
      "surface": "என்பவர்",
      "parts": [
       {
-       "text": "என்",
+       "text": "என்பவர்",
        "lemma": "என்",
-       "gloss": "to say"
-      },
-      {
-       "text": "பவர்",
-       "lemma": "பவர்",
-       "gloss": "those who are"
+       "gloss": "those who are called"
       }
      ],
      "gloss": "those who are called"
@@ -530,7 +513,7 @@
       {
        "text": "காதி",
        "lemma": "காது",
-       "gloss": "having fought"
+       "gloss": "having fought/slain"
       }
      ],
      "gloss": "having fought"
@@ -549,7 +532,7 @@
        "gloss": "indeed"
       }
      ],
-     "gloss": "having battled indeed"
+     "gloss": "having battled"
     },
     {
      "surface": "கையற்றார்",
@@ -557,15 +540,15 @@
       {
        "text": "கை",
        "lemma": "கை",
-       "gloss": "means/hand"
+       "gloss": "hand/means"
       },
       {
        "text": "அற்றார்",
        "lemma": "அறு",
-       "gloss": "they lost"
+       "gloss": "lost/perished"
       }
      ],
-     "gloss": "became helpless"
+     "gloss": "became helpless/perished"
     }
    ]
   },
@@ -598,7 +581,7 @@
      "parts": [
       {
        "text": "என்",
-       "lemma": "யான்",
+       "lemma": "என்",
        "gloss": "my"
       }
      ],
@@ -619,17 +602,12 @@
      "surface": "நண்பனை",
      "parts": [
       {
-       "text": "நண்பன்",
+       "text": "நண்பனை",
        "lemma": "நண்பன்",
-       "gloss": "friend"
-      },
-      {
-       "text": "ஐ",
-       "lemma": "ஐ",
-       "gloss": "accusative"
+       "gloss": "friend (Karna)"
       }
      ],
-     "gloss": "friend (Karna)"
+     "gloss": "friend"
     },
     {
      "surface": "அல்லது",
@@ -637,10 +615,10 @@
       {
        "text": "அல்லது",
        "lemma": "அல்",
-       "gloss": "other than"
+       "gloss": "except/other than"
       }
      ],
-     "gloss": "other than"
+     "gloss": "except"
     },
     {
      "surface": "வெல்ல",
@@ -658,7 +636,7 @@
      "parts": [
       {
        "text": "வல்லோர்",
-       "lemma": "வல்லோன்",
+       "lemma": "வல்லோர்",
        "gloss": "capable ones"
       }
      ],
@@ -673,11 +651,11 @@
      "parts": [
       {
        "text": "இலர்",
-       "lemma": "இல்",
-       "gloss": "do not exist"
+       "lemma": "இலர்",
+       "gloss": "they are not"
       }
      ],
-     "gloss": "do not exist"
+     "gloss": "are none"
     },
     {
      "surface": "என்றே",
@@ -685,7 +663,7 @@
       {
        "text": "என்று",
        "lemma": "என்",
-       "gloss": "saying"
+       "gloss": "saying/thinking"
       },
       {
        "text": "ஏ",
@@ -693,7 +671,7 @@
        "gloss": "indeed"
       }
      ],
-     "gloss": "thus saying indeed"
+     "gloss": "thus thinking"
     }
    ]
   },
@@ -705,26 +683,21 @@
       {
        "text": "அங்கர்",
        "lemma": "அங்கர்",
-       "gloss": "people of Anga"
+       "gloss": "Anga people"
       }
      ],
-     "gloss": "of Anga country"
+     "gloss": "of the Angas"
     },
     {
      "surface": "பிரானை",
      "parts": [
       {
-       "text": "பிரான்",
+       "text": "பிரானை",
        "lemma": "பிரான்",
-       "gloss": "lord"
-      },
-      {
-       "text": "ஐ",
-       "lemma": "ஐ",
-       "gloss": "accusative"
+       "gloss": "lord (Karna)"
       }
      ],
-     "gloss": "lord (Karna)"
+     "gloss": "the lord"
     },
     {
      "surface": "வரூதினியின்",
@@ -735,9 +708,9 @@
        "gloss": "army"
       },
       {
-       "text": "இன்",
+       "text": "யின்",
        "lemma": "இன்",
-       "gloss": "genitive"
+       "gloss": "of"
       }
      ],
      "gloss": "of the army"
@@ -748,10 +721,10 @@
       {
        "text": "பதி",
        "lemma": "பதி",
-       "gloss": "chief"
+       "gloss": "commander/lord"
       }
      ],
-     "gloss": "chief"
+     "gloss": "commander"
     },
     {
      "surface": "ஆக",
@@ -762,7 +735,7 @@
        "gloss": "to become"
       }
      ],
-     "gloss": "to become"
+     "gloss": "to be"
     },
     {
      "surface": "என்று",
@@ -770,10 +743,10 @@
       {
        "text": "என்று",
        "lemma": "என்",
-       "gloss": "saying"
+       "gloss": "thus"
       }
      ],
-     "gloss": "saying"
+     "gloss": "thus"
     },
     {
      "surface": "அருள்செய்து",
@@ -786,10 +759,10 @@
       {
        "text": "செய்து",
        "lemma": "செய்",
-       "gloss": "having done"
+       "gloss": "having made"
       }
      ],
-     "gloss": "having graciously appointed"
+     "gloss": "having appointed/graced"
     }
    ]
   },
@@ -799,14 +772,14 @@
      "surface": "அவனோடும்",
      "parts": [
       {
-       "text": "அவன்",
+       "text": "அவனோடு",
        "lemma": "அவன்",
-       "gloss": "he"
+       "gloss": "with him"
       },
       {
-       "text": "ஓடும்",
-       "lemma": "ஓடு",
-       "gloss": "along with"
+       "text": "உம்",
+       "lemma": "உம்",
+       "gloss": "and"
       }
      ],
      "gloss": "along with him"
@@ -816,15 +789,16 @@
   {
    "words": [
     {
-     "surface": "வெம்",
+     "surface": "வெங்",
      "parts": [
       {
-       "text": "வெம்",
-       "lemma": "வெம்மை",
+       "text": "வெங்",
+       "lemma": "வெங்",
        "gloss": "fierce"
       }
      ],
-     "gloss": "fierce"
+     "gloss": "fierce",
+     "split_unverified": true
     },
     {
      "surface": "களம்",
@@ -865,7 +839,7 @@
       {
        "text": "உமிழும்",
        "lemma": "உமிழ்",
-       "gloss": "spitting"
+       "gloss": "spitting/emitting"
       }
      ],
      "gloss": "spitting"
@@ -887,29 +861,23 @@
       {
        "text": "வேக",
        "lemma": "வேகம்",
-       "gloss": "swift"
+       "gloss": "speedy/fierce"
       }
      ],
      "gloss": "swift"
     },
     {
-     "surface": "நாக",
+     "surface": "நாகவிறலோனே",
      "parts": [
       {
        "text": "நாக",
        "lemma": "நாகம்",
        "gloss": "serpent"
-      }
-     ],
-     "gloss": "serpent"
-    },
-    {
-     "surface": "விறலோனே",
-     "parts": [
+      },
       {
        "text": "விறலோன்",
        "lemma": "விறலோன்",
-       "gloss": "victorious one"
+       "gloss": "mighty one (Duryodhana)"
       },
       {
        "text": "ஏ",
@@ -917,7 +885,7 @@
        "gloss": "indeed"
       }
      ],
-     "gloss": "the victorious one (Duryodhana)"
+     "gloss": "the mighty one with the serpent banner"
     }
    ]
   },
@@ -940,7 +908,7 @@
       {
        "text": "தவறாத",
        "lemma": "தவறு",
-       "gloss": "unfailing"
+       "gloss": "not failing"
       }
      ],
      "gloss": "unfailing"
@@ -949,14 +917,9 @@
      "surface": "துரோணனை",
      "parts": [
       {
-       "text": "துரோணன்",
+       "text": "துரோணனை",
        "lemma": "துரோணன்",
        "gloss": "Drona"
-      },
-      {
-       "text": "ஐ",
-       "lemma": "ஐ",
-       "gloss": "accusative"
       }
      ],
      "gloss": "Drona"
@@ -967,7 +930,7 @@
       {
        "text": "மௌலி",
        "lemma": "மௌலி",
-       "gloss": "head"
+       "gloss": "head/crown"
       }
      ],
      "gloss": "head"
@@ -981,7 +944,7 @@
        "gloss": "severed"
       }
      ],
-     "gloss": "severed"
+     "gloss": "who severed"
     },
     {
      "surface": "திட்டத்துய்மன்னும்",
@@ -994,7 +957,7 @@
       {
        "text": "உம்",
        "lemma": "உம்",
-       "gloss": "also"
+       "gloss": "and"
       }
      ],
      "gloss": "Dhrishtadyumna also"
@@ -1020,15 +983,15 @@
       {
        "text": "ஐவர்",
        "lemma": "ஐவர்",
-       "gloss": "five persons"
+       "gloss": "five persons (Pandavas)"
       },
       {
        "text": "உம்",
        "lemma": "உம்",
-       "gloss": "also"
+       "gloss": "and"
       }
      ],
-     "gloss": "the five (Pandavas) also"
+     "gloss": "the five also"
     },
     {
      "surface": "மற்று",
@@ -1063,7 +1026,7 @@
       {
        "text": "உம்",
        "lemma": "உம்",
-       "gloss": "also"
+       "gloss": "and"
       }
      ],
      "gloss": "kings also"
@@ -1072,13 +1035,17 @@
      "surface": "வைனதேயக்",
      "parts": [
       {
-       "text": "வைனதேயக்",
-       "lemma": "வைனதேயக்",
-       "gloss": "Garuda"
+       "text": "வைனதேய",
+       "lemma": "வைனதேய",
+       "gloss": "Garuda-like/Garuda's"
+      },
+      {
+       "text": "க்",
+       "lemma": "க்",
+       "gloss": "increment"
       }
      ],
-     "gloss": "Garuda",
-     "split_unverified": true
+     "gloss": "Garuda-bannered (Krishna)"
     },
     {
      "surface": "கொடியோனும்",
@@ -1086,15 +1053,15 @@
       {
        "text": "கொடியோன்",
        "lemma": "கொடியோன்",
-       "gloss": "one with banner"
+       "gloss": "one with the banner"
       },
       {
        "text": "உம்",
        "lemma": "உம்",
-       "gloss": "also"
+       "gloss": "and"
       }
      ],
-     "gloss": "he who has the Garuda banner also (Krishna)"
+     "gloss": "and the one with the banner"
     }
    ]
   },
@@ -1106,10 +1073,10 @@
       {
        "text": "உற்று",
        "lemma": "உறு",
-       "gloss": "closely"
+       "gloss": "having gathered/risen"
       }
      ],
-     "gloss": "closely"
+     "gloss": "rising"
     },
     {
      "surface": "எழு",
@@ -1117,10 +1084,10 @@
       {
        "text": "எழு",
        "lemma": "எழு",
-       "gloss": "rising"
+       "gloss": "rising up"
       }
      ],
-     "gloss": "rising"
+     "gloss": "surging"
     },
     {
      "surface": "கச",
@@ -1131,7 +1098,7 @@
        "gloss": "elephant"
       }
      ],
-     "gloss": "elephant"
+     "gloss": "elephants"
     },
     {
      "surface": "ரத",
@@ -1142,7 +1109,7 @@
        "gloss": "chariot"
       }
      ],
-     "gloss": "chariot"
+     "gloss": "chariots"
     },
     {
      "surface": "துரக",
@@ -1153,7 +1120,7 @@
        "gloss": "horse"
       }
      ],
-     "gloss": "horse"
+     "gloss": "horses"
     },
     {
      "surface": "பதாதிகள்",
@@ -1175,7 +1142,7 @@
        "gloss": "which became"
       }
      ],
-     "gloss": "which became"
+     "gloss": "consisting of"
     },
     {
      "surface": "சேனையுடனே",
@@ -1186,12 +1153,12 @@
        "gloss": "army"
       },
       {
-       "text": "உடனே",
+       "text": "யுடனே",
        "lemma": "உடன்",
-       "gloss": "along with indeed"
+       "gloss": "along with"
       }
      ],
-     "gloss": "along with the army indeed"
+     "gloss": "along with the army"
     },
     {
      "surface": "சென்று",
@@ -1202,7 +1169,7 @@
        "gloss": "having gone"
       }
      ],
-     "gloss": "having gone"
+     "gloss": "going"
     }
    ]
   },
@@ -1213,7 +1180,7 @@
      "parts": [
       {
        "text": "இற்றை",
-       "lemma": "இன்று",
+       "lemma": "இற்றை",
        "gloss": "today's"
       }
      ],
@@ -1223,13 +1190,17 @@
      "surface": "அருஞ்",
      "parts": [
       {
-       "text": "அருஞ்",
-       "lemma": "அருஞ்",
-       "gloss": "difficult"
+       "text": "அரு",
+       "lemma": "அருமை",
+       "gloss": "rare/difficult"
+      },
+      {
+       "text": "ஞ்",
+       "lemma": "ஞ்",
+       "gloss": "nasal increment"
       }
      ],
-     "gloss": "difficult",
-     "split_unverified": true
+     "gloss": "difficult"
     },
     {
      "surface": "சமம்",
@@ -1248,17 +1219,17 @@
       {
        "text": "வெல்லுதல்",
        "lemma": "வெல்",
-       "gloss": "conquering"
+       "gloss": "winning"
       }
      ],
-     "gloss": "conquering"
+     "gloss": "winning"
     },
     {
      "surface": "எம்",
      "parts": [
       {
        "text": "எம்",
-       "lemma": "யாம்",
+       "lemma": "எம்",
        "gloss": "our"
       }
      ],
@@ -1281,10 +1252,10 @@
       {
        "text": "என்று",
        "lemma": "என்",
-       "gloss": "saying"
+       "gloss": "thus saying"
       }
      ],
-     "gloss": "saying"
+     "gloss": "thus saying"
     },
     {
      "surface": "துன்றி",
@@ -1292,7 +1263,7 @@
       {
        "text": "துன்றி",
        "lemma": "துன்று",
-       "gloss": "crowding"
+       "gloss": "crowding/pressing close"
       }
      ],
      "gloss": "crowding"
@@ -1307,10 +1278,10 @@
       {
        "text": "எதிர்",
        "lemma": "எதிர்",
-       "gloss": "opposite"
+       "gloss": "against/opposite"
       }
      ],
-     "gloss": "opposite"
+     "gloss": "opposed"
     },
     {
      "surface": "கொண்டார்",
@@ -1318,7 +1289,7 @@
       {
        "text": "கொண்டார்",
        "lemma": "கொள்",
-       "gloss": "they confronted"
+       "gloss": "they took/did"
       }
      ],
      "gloss": "they confronted"
@@ -1338,10 +1309,10 @@
       {
        "text": "உம்",
        "lemma": "உம்",
-       "gloss": "also"
+       "gloss": "and"
       }
      ],
-     "gloss": "horses also"
+     "gloss": "horses and"
     },
     {
      "surface": "வண்டுஇனம்",
@@ -1365,10 +1336,10 @@
       {
        "text": "மொய்க்க",
        "lemma": "மொய்",
-       "gloss": "to crowd"
+       "gloss": "to swarm/crowd"
       }
      ],
-     "gloss": "to crowd"
+     "gloss": "to swarm"
     },
     {
      "surface": "மதம்",
@@ -1376,10 +1347,10 @@
       {
        "text": "மதம்",
        "lemma": "மதம்",
-       "gloss": "rut"
+       "gloss": "musth/ichor"
       }
      ],
-     "gloss": "rut"
+     "gloss": "ichor"
     },
     {
      "surface": "பொழி",
@@ -1403,10 +1374,10 @@
       {
        "text": "உம்",
        "lemma": "உம்",
-       "gloss": "also"
+       "gloss": "and"
       }
      ],
-     "gloss": "elephants also"
+     "gloss": "elephants and"
     }
    ]
   },
@@ -1423,10 +1394,10 @@
       {
        "text": "உம்",
        "lemma": "உம்",
-       "gloss": "also"
+       "gloss": "and"
       }
      ],
-     "gloss": "chariots also"
+     "gloss": "chariots and"
     },
     {
      "surface": "காலாளும்",
@@ -1434,15 +1405,15 @@
       {
        "text": "காலாள்",
        "lemma": "காலாள்",
-       "gloss": "foot soldier"
+       "gloss": "infantryman"
       },
       {
        "text": "உம்",
        "lemma": "உம்",
-       "gloss": "also"
+       "gloss": "and"
       }
      ],
-     "gloss": "foot soldiers also"
+     "gloss": "infantrymen"
     }
    ]
   },
@@ -1471,10 +1442,10 @@
       {
        "text": "உம்",
        "lemma": "உம்",
-       "gloss": "also"
+       "gloss": "and"
       }
      ],
-     "gloss": "banners also"
+     "gloss": "banners and"
     },
     {
      "surface": "குடை",
@@ -1493,15 +1464,15 @@
       {
        "text": "வர்க்கம்",
        "lemma": "வர்க்கம்",
-       "gloss": "groups"
+       "gloss": "groups/types"
       },
       {
        "text": "உம்",
        "lemma": "உம்",
-       "gloss": "also"
+       "gloss": "and"
       }
      ],
-     "gloss": "groups also"
+     "gloss": "groups and"
     },
     {
      "surface": "மாலையும்",
@@ -1514,10 +1485,10 @@
       {
        "text": "உம்",
        "lemma": "உம்",
-       "gloss": "also"
+       "gloss": "and"
       }
      ],
-     "gloss": "garlands also"
+     "gloss": "garlands and"
     },
     {
      "surface": "ஒன்னார்",
@@ -1540,7 +1511,7 @@
       {
        "text": "எண்ணும்",
        "lemma": "எண்",
-       "gloss": "esteemed"
+       "gloss": "esteemed/counted"
       }
      ],
      "gloss": "esteemed"
@@ -1550,7 +1521,7 @@
      "parts": [
       {
        "text": "பூபாலர்",
-       "lemma": "பூபாலன்",
+       "lemma": "பூபாலர்",
        "gloss": "kings"
       }
      ],
@@ -1577,7 +1548,7 @@
       {
        "text": "நிலம்",
        "lemma": "நிலம்",
-       "gloss": "ground"
+       "gloss": "ground/place"
       },
       {
        "text": "தொறும்",
@@ -1585,7 +1556,7 @@
        "gloss": "every"
       }
      ],
-     "gloss": "in every ground"
+     "gloss": "in every place"
     },
     {
      "surface": "நிற்கும்",
@@ -1604,7 +1575,7 @@
       {
        "text": "நிலம்",
        "lemma": "நிலம்",
-       "gloss": "ground"
+       "gloss": "ground/place"
       },
       {
        "text": "தொறும்",
@@ -1612,7 +1583,7 @@
        "gloss": "every"
       }
      ],
-     "gloss": "in every ground"
+     "gloss": "in every place"
     },
     {
      "surface": "நின்று",
@@ -1646,10 +1617,10 @@
       {
        "text": "வினை",
        "lemma": "வினை",
-       "gloss": "action/battle"
+       "gloss": "action/battle-work"
       }
      ],
-     "gloss": "battle"
+     "gloss": "battle-work"
     },
     {
      "surface": "செய்ய",
@@ -1657,7 +1628,7 @@
       {
        "text": "செய்ய",
        "lemma": "செய்",
-       "gloss": "to perform"
+       "gloss": "to do"
       }
      ],
      "gloss": "to perform"
@@ -1672,10 +1643,10 @@
       {
        "text": "மல்",
        "lemma": "மல்",
-       "gloss": "wrestling strength"
+       "gloss": "strength"
       }
      ],
-     "gloss": "wrestling strength"
+     "gloss": "strength"
     },
     {
      "surface": "கெழு",
@@ -1683,10 +1654,10 @@
       {
        "text": "கெழு",
        "lemma": "கெழு",
-       "gloss": "possessing"
+       "gloss": "having"
       }
      ],
-     "gloss": "possessing"
+     "gloss": "having"
     },
     {
      "surface": "திண்",
@@ -1704,12 +1675,11 @@
      "parts": [
       {
        "text": "புய",
-       "lemma": "புய",
-       "gloss": "shoulders"
+       "lemma": "புயம்",
+       "gloss": "shoulder"
       }
      ],
-     "gloss": "shoulders",
-     "split_unverified": true
+     "gloss": "shoulders"
     },
     {
      "surface": "அர்க்கன்",
@@ -1717,10 +1687,10 @@
       {
        "text": "அர்க்கன்",
        "lemma": "அர்க்கன்",
-       "gloss": "Sun"
+       "gloss": "Sun god"
       }
      ],
-     "gloss": "Sun's"
+     "gloss": "of the Sun"
     },
     {
      "surface": "மகன்",
@@ -1728,10 +1698,10 @@
       {
        "text": "மகன்",
        "lemma": "மகன்",
-       "gloss": "son"
+       "gloss": "son (Karna)"
       }
      ],
-     "gloss": "son (Karna)"
+     "gloss": "the son"
     },
     {
      "surface": "பெரு",
@@ -1748,12 +1718,17 @@
      "surface": "மகரவியூகம்",
      "parts": [
       {
-       "text": "மகரவியூகம்",
-       "lemma": "மகரவியூகம்",
-       "gloss": "Makara formation"
+       "text": "மகர",
+       "lemma": "மகரம்",
+       "gloss": "shark/makara"
+      },
+      {
+       "text": "வியூகம்",
+       "lemma": "வியூகம்",
+       "gloss": "battle formation"
       }
      ],
-     "gloss": "Makara formation"
+     "gloss": "makara (shark) formation"
     }
    ]
   },
@@ -1773,7 +1748,7 @@
        "gloss": "indeed"
       }
      ],
-     "gloss": "he arranged indeed"
+     "gloss": "he arranged"
     }
    ]
   },
@@ -1788,7 +1763,7 @@
        "gloss": "Sun"
       },
       {
-       "text": "இன்",
+       "text": "வின்",
        "lemma": "இன்",
        "gloss": "of"
       }
@@ -1801,10 +1776,10 @@
       {
        "text": "மைந்தன்",
        "lemma": "மைந்தன்",
-       "gloss": "son"
+       "gloss": "son (Karna)"
       }
      ],
-     "gloss": "son (Karna)"
+     "gloss": "the son"
     },
     {
      "surface": "முனைந்து",
@@ -1812,10 +1787,10 @@
       {
        "text": "முனைந்து",
        "lemma": "முனை",
-       "gloss": "having striven"
+       "gloss": "having exerted/come forward"
       }
      ],
-     "gloss": "having striven"
+     "gloss": "having come forward"
     },
     {
      "surface": "மகீபதி",
@@ -1823,10 +1798,10 @@
       {
        "text": "மகீபதி",
        "lemma": "மகீபதி",
-       "gloss": "king"
+       "gloss": "king (Duryodhana)"
       }
      ],
-     "gloss": "king's"
+     "gloss": "the king's"
     },
     {
      "surface": "மைந்தன்",
@@ -1834,10 +1809,10 @@
       {
        "text": "மைந்தன்",
        "lemma": "மைந்தன்",
-       "gloss": "son"
+       "gloss": "son/warrior"
       }
      ],
-     "gloss": "son (Duryodhana)"
+     "gloss": "mighty warrior"
     },
     {
      "surface": "சேனாபதி",
@@ -1845,10 +1820,10 @@
       {
        "text": "சேனாபதி",
        "lemma": "சேனாபதி",
-       "gloss": "commander"
+       "gloss": "commander-in-chief"
       }
      ],
-     "gloss": "commander"
+     "gloss": "commander-in-chief"
     },
     {
      "surface": "ஆனான்",
@@ -1859,7 +1834,7 @@
        "gloss": "he became"
       }
      ],
-     "gloss": "he became"
+     "gloss": "became"
     }
    ]
   },
@@ -1871,7 +1846,7 @@
       {
        "text": "போன",
        "lemma": "போ",
-       "gloss": "past"
+       "gloss": "past/gone"
       }
      ],
      "gloss": "past"
@@ -1880,13 +1855,17 @@
      "surface": "அருஞ்",
      "parts": [
       {
-       "text": "அருஞ்",
-       "lemma": "அருஞ்",
-       "gloss": "difficult"
+       "text": "அரு",
+       "lemma": "அருமை",
+       "gloss": "rare/difficult"
+      },
+      {
+       "text": "ஞ்",
+       "lemma": "ஞ்",
+       "gloss": "nasal increment"
       }
      ],
-     "gloss": "difficult",
-     "split_unverified": true
+     "gloss": "difficult"
     },
     {
      "surface": "சமர்",
@@ -1894,7 +1873,7 @@
       {
        "text": "சமர்",
        "lemma": "சமர்",
-       "gloss": "battles"
+       "gloss": "battle"
       }
      ],
      "gloss": "battles"
@@ -1905,10 +1884,10 @@
       {
        "text": "போக",
        "lemma": "போ",
-       "gloss": "let go"
+       "gloss": "letting go"
       }
      ],
-     "gloss": "letting go"
+     "gloss": "aside"
     },
     {
      "surface": "தனித்தனி",
@@ -1938,7 +1917,7 @@
       {
        "text": "வேறு",
        "lemma": "வேறு",
-       "gloss": "distinct"
+       "gloss": "different/separate"
       },
       {
        "text": "உம்",
@@ -1946,7 +1925,7 @@
        "gloss": "also"
       }
      ],
-     "gloss": "distinct also"
+     "gloss": "separately also"
     },
     {
      "surface": "போர்",
@@ -1973,7 +1952,7 @@
        "gloss": "indeed"
       }
      ],
-     "gloss": "saying indeed"
+     "gloss": "declaring"
     }
    ]
   },
@@ -1988,7 +1967,7 @@
        "gloss": "army"
       },
       {
-       "text": "இன்",
+       "text": "யின்",
        "lemma": "இன்",
        "gloss": "of"
       }
@@ -2000,7 +1979,7 @@
      "parts": [
       {
        "text": "மன்னவர்",
-       "lemma": "மன்னவன்",
+       "lemma": "மன்னவர்",
        "gloss": "kings"
       }
      ],
@@ -2012,7 +1991,7 @@
       {
        "text": "யாவர்",
        "lemma": "யாவர்",
-       "gloss": "whoever"
+       "gloss": "all"
       },
       {
        "text": "உம்",
@@ -2028,7 +2007,7 @@
       {
        "text": "வெம்",
        "lemma": "வெம்மை",
-       "gloss": "swift"
+       "gloss": "fierce/swift"
       }
      ],
      "gloss": "swift"
@@ -2042,17 +2021,17 @@
        "gloss": "horse"
       },
       {
-       "text": "இன்",
+       "text": "வின்",
        "lemma": "இன்",
-       "gloss": "oblique"
+       "gloss": "of"
       },
       {
        "text": "மேலும்",
        "lemma": "மேல்",
-       "gloss": "upon also"
+       "gloss": "upon"
       }
      ],
-     "gloss": "on the horses also"
+     "gloss": "upon horses and"
     },
     {
      "surface": "தேர்மேலும்",
@@ -2065,10 +2044,10 @@
       {
        "text": "மேலும்",
        "lemma": "மேல்",
-       "gloss": "upon also"
+       "gloss": "upon"
       }
      ],
-     "gloss": "on the chariots also"
+     "gloss": "upon chariots and"
     }
    ]
   },
@@ -2083,17 +2062,17 @@
        "gloss": "elephant"
       },
       {
-       "text": "இன்",
+       "text": "யின்",
        "lemma": "இன்",
-       "gloss": "oblique"
+       "gloss": "of"
       },
       {
        "text": "மேலும்",
        "lemma": "மேல்",
-       "gloss": "upon also"
+       "gloss": "upon"
       }
      ],
-     "gloss": "on the elephants also"
+     "gloss": "upon elephants"
     },
     {
      "surface": "இருந்தவர்",
@@ -2104,7 +2083,7 @@
        "gloss": "those who were"
       }
      ],
-     "gloss": "those who were"
+     "gloss": "those who were seated"
     },
     {
      "surface": "அவ்வவர்",
@@ -2121,14 +2100,9 @@
      "surface": "தம்மோடு",
      "parts": [
       {
-       "text": "தம்",
-       "lemma": "தான்",
-       "gloss": "their"
-      },
-      {
-       "text": "ஓடு",
-       "lemma": "ஓடு",
-       "gloss": "with"
+       "text": "தம்மோடு",
+       "lemma": "தாம்",
+       "gloss": "with themselves"
       }
      ],
      "gloss": "with each other"
@@ -2143,7 +2117,7 @@
       {
        "text": "அம்ம",
        "lemma": "அம்ம",
-       "gloss": "lo!"
+       "gloss": "lo/behold"
       }
      ],
      "gloss": "lo!"
@@ -2159,7 +2133,7 @@
       {
        "text": "உற்றார்",
        "lemma": "உறு",
-       "gloss": "they experienced"
+       "gloss": "they engaged in"
       }
      ],
      "gloss": "they engaged in battle"
@@ -2167,10 +2141,10 @@
    ]
   }
  ],
- "literal": "44 Sixteenth War Chapter / Although being maternal uncle, he who became a stranger, the deceitful Kamsa, sent / Putana's life, along with milk pouring from her breast, to come out, O cloud-colored one who drank! / O Madhava! O Yadava! O Vasava! O Keshava! O Maya! O Aya! O Madhusudhana! / Your glory, which is the beginning and the end, other than that, I, your servant, will not speak. / The son of Ganga, and the teacher of the bow, those who are called, having fought and battled, became helpless / Here, hereafter, other than my life-friend, those who are capable of conquering / do not exist, thus saying, / having graciously appointed the Lord of Anga to be the chief of the army, / along with him, / he reached the fierce battlefield, he who has the victorious banner of the swift, poison-spitting serpent. / Dhrishtadyumna also, who severed the head of Drona who never failed his word, / the five victorious kings, the other kings who were there, and he who has the Garuda banner, / went along with the army consisting of closely rising elephants, chariots, horses, and foot soldiers, / saying, \"To conquer today's difficult battle is our duty,\" and crowding together, / they confronted them. / Horses, and elephants pouring rut where swarms of bees crowd, / chariots, and foot soldiers, / golden banners, groups of umbrellas, garlands, and the enemies' / esteemed kings, / in every ground where they stood, in every ground where they stood, standing and standing, / to perform battle, / the son of the Sun who has strong shoulders filled with wrestling strength, a great Makara formation / arranged indeed. / The son of the Sun having striven, he became the commander-in-chief of the king's son. / Saying, \"Let the past difficult battles go, fighting individually, this is a different battle,\" / all the kings of the army, those who were on swift horses, on chariots, / and on elephants, with their respective opponents, / lo! they engaged in battle.",
- "translation": "Chapter 44: The Sixteenth Day of War.\nO cloud-hued Lord! You drank the life of Putana along with the milk pouring from her breast, sent by the deceitful Kamsa who, though her maternal uncle, acted as a deadly foe. O Madhava, Yadava, Vasava, Keshava, Maya, Aya, Madhusudhana! I, your humble servant, shall sing of nothing but your glory, which is both the beginning and the end.\nDuryodhana, whose banner bears the swift, poison-spitting serpent, entered the fierce battlefield with Karna. He declared, 'The son of Ganga (Bhishma) and the master of the bow (Drona) have fought and perished. Hereafter, there is none capable of winning this war except my dear life-friend.' Thus saying, he graciously appointed the Lord of Anga (Karna) as the commander-in-chief of his army.\nDhrishtadyumna, who severed the head of Drona who never failed his word, the five victorious Pandavas, the other allied kings, and Krishna who has the Garuda banner, marched forward with their rising army of elephants, chariots, horses, and infantry. Crowding together, they confronted the enemy, saying, 'To win today's difficult battle is our duty.'\nWith horses, rut-pouring elephants swarmed by bees, chariots, infantry, golden banners, umbrellas, garlands, and the esteemed kings of the enemy standing firm on every inch of the ground to do battle, the mighty-shouldered son of the Sun (Karna) arranged his forces in a great Makara (crocodile) formation.\nThe son of the Sun eagerly took charge as the commander-in-chief of Duryodhana. Declaring, 'Let the past battles go; this is a different war of individual combats,' all the kings of the army—mounted on swift horses, chariots, and elephants—clashed fiercely with their respective rivals.",
- "modern": "அத்தியாயம் 44: பதினாறாம் போர்ச் சருக்கம்.\nதாய்மாமனாக இருந்தும் பகைவனாக மாறிய வஞ்சகக் கஞ்சன் அனுப்பிய பூதனையின் முலைப்பாலோடு அவளது உயிரையும் சேர்த்து உறிஞ்சி உண்ட மேகவண்ணனே! மாதவா, யாதவா, வாசவா, கேசவா, மாயவனே, ஆயனே, மதுசூதனா! ஆதியும் அந்தமுமாக விளங்கும் உன்னுடைய புகழைத் தவிர வேறு எதையும் இந்த அடியேன் பாடமாட்டேன்.\nநஞ்சு உமிழும் வேகமான பாம்புக் கொடியை உடைய துரியோதனன், 'கங்கையின் மகனான பீஷ்மரும், வில்லாசிரியரான துரோணரும் போரிட்டு மடிந்தனர். இனி என் உயிர் நண்பனான கர்ணனைத் தவிர வேறு யாரும் வெல்லக்கூடியவர்கள் இல்லை' என்று கூறி, அங்க நாட்டின் தலைவனான கர்ணனைத் தன் சேனைக்குத் தலைவனாக்கினான். அவனுடன் கொடிய போர்க்களத்திற்கு வந்தான்.\nசொல் தவறாத துரோகரின் தலையைத் துண்டித்த திட்டத்துய்மனும், வெற்றி பொருந்திய பாண்டவர் ஐவரும், மற்ற அரசர்களும், கருடக் கொடியோனான கண்ணனும், யானை, தேர், குதிரை, காலாள் ஆகிய நால்வகைச் சேனைகளுடன் சென்று, 'இன்றைய அரிய போரை வெல்வது நமது கடமை' என்று நெருங்கி எதிர்த்தனர்.\nகுதிரைகளும், வண்டுகள் மொய்க்கும் மதநீர் பொழியும் யானைகளும், தேர்களும், காலாட்களும், பொற்கொடிகளும், குடைகளும், மாலைகளும் கொண்டு, பகை நாட்டு அரசர்கள் நின்ற இடமெல்லாம் நின்று போர் செய்ய, மற்போர் வல்ல வலிமையான தோள்களை உடைய சூரியன் மகனான கர்ணன் பெரிய மகர வியூகத்தை அமைத்தான்.\nசூரியன் மகனான கர்ணன் துரியோதனனின் தளபதியாகிப் போரிடத் தொடங்கினான். 'கடந்த போர்கள் போகட்டும், இனி தனித்தனியாகப் போரிடும் புதிய போர் இது' என்று கூறி, குதிரை, தேர், யானை ஆகியவற்றின் மீது இருந்த அரசர்கள் அனைவரும் தங்களுக்கு இணையான எதிரிகளுடன் போரிடத் தொடங்கினர்.",
- "explanation": "This section opens the 44th chapter of Villiputturar's Villi Bharatam, titled 'Patiṉāṟām pōrc carukkam' (The Sixteenth Day of War). In the grand narrative of the Mahabharata, this section marks the critical transition of command on the Kaurava side following the death of Drona on the fifteenth day. Duryodhana, devastated by the loss of Bhishma and Drona, places his ultimate trust in his loyal friend Karna, crowning him the commander-in-chief. The poem begins with a beautiful devotional invocation to Krishna, highlighting his childhood exploits and cosmic glory. It then describes the Pandavas marching to the field with determination, Karna organizing the Kaurava forces into the formidable Makara (crocodile) formation, and the commencement of intense individual combats. Key terms include 'புயல் வண்ணா' (cloud-colored Lord), 'நண்பனை' (friend, referring to Karna), and 'மகரவியூகம்' (Makara formation).",
+ "literal": "44 Sixteenth Battle Chapter / Maternal uncle even though being, enemy who was, deceitful person Kamsa sent to come / Putana's life breast flowing along with milk to depart who consumed, O cloud-colored one! / O Madhava! O Yadava! O Vasava! O Keshava! O Maya! O cowherd! O Madhusudhana! / Beginning and end and which is your glory except I will not speak, I your humble servant! / Ganga's son with the bow, the Guru those who are called, having fought having battled became helpless / Here hereafter my life friend except to conquer capable ones / are none thus thinking / Anga's lord of the army commander to be thus having appointed / along with him / fierce battlefield reached, poison spitting banner swift serpent-mighty-one / Word unfailing Drona's head severed Dhrishtadyumna also / victorious kings five also and other existing kings also and Garuda-bannered and the one with the banner / rising surging elephants chariots horses infantry consisting of along with the army going / today's difficult battle winning our duty thus saying crowding / opposed they confronted / horses and swarms of bees to swarm ichor pouring elephants and / chariots and infantrymen / golden banners and umbrellas groups and garlands and enemies / esteemed kings / standing in every place standing in every place standing standing / battle-work to perform / strength having strong shoulders Sun's son great makara formation / arranged / Sun's son having come forward king's mighty warrior commander-in-chief became / past difficult battles aside individually fighting separately also battle declaring / of the army kings all swift horses upon and chariots upon / elephants upon those who were seated respective ones with each other / lo! they engaged in battle",
+ "translation": "Chapter 44: The Sixteenth Day of Battle.\nO cloud-hued Lord, who sucked away the life of Putana along with the milk flowing from her breast when she was sent by the deceitful Kamsa, who though your maternal uncle acted as a deadly foe! O Madhava, Yadava, Vasava, Keshava, Maya, cowherd, and Madhusudhana! I, your humble servant, shall sing of nothing but your glory, which is both the beginning and the end of all things.\nThinking that since Bhishma, the son of Ganga, and Drona, the Guru, had both fought with their bows and perished, there was now no one capable of conquering the enemy except his own dear life-friend Karna, Duryodhana, who bears the banner of the venom-spitting swift serpent, appointed the lord of Anga as the commander-in-chief of his army and entered the fierce battlefield along with him.\nDhrishtadyumna, who severed the head of the unfailing Drona, the five victorious Pandavas, the other allied kings, and Krishna, who bears the Garuda banner, marched forward with their surging army of elephants, chariots, horses, and infantry, declaring, 'It is our duty to win today's difficult battle!' and confronted the enemy.\nAs the esteemed kings of the enemy forces stood in every single place to perform their battle-deeds, Karna, the son of the Sun with mighty shoulders of great strength, arranged his army in the great Makara (shark) formation.\nThus, the son of the Sun came forward and became the commander-in-chief of Duryodhana's forces. Putting aside the past days of difficult battle, declaring that they would fight individual duels and separate combats, all the kings of the army, mounted on swift horses, chariots, and elephants, engaged in fierce combat with their respective rivals.",
+ "modern": "அத்தியாயம் 44: பதினாறாம் போர்ச் சருக்கம்.\nதமக்குத் தாய்மாமனாக இருந்தும் பகைவனாய் விளங்கிய வஞ்சகக் கஞ்சன் ஏவிய பூதனையின் முலைப்பாலோடு அவளது உயிரையும் உறிஞ்சி உண்ட மேகவண்ணனே! மாதவனே, யாதவனே, வாசவனே, கேசவனே, மாயனே, ஆயனே, மதுசூதனே! உனது அடியவனாகிய நான் ஆதியும் அந்தமுமாகிய உனது புகழைத் தவிர வேறு எதையும் பாடமாட்டேன்.\nகங்கையின் மைந்தனாகிய வீஷ்மரும், வில்லாசிரியராகிய துரோணரும் போரிட்டு மடிந்த பிறகு, தன் உயிர் நண்பனாகிய கர்ணனைத் தவிர வேறு எவராலும் பாண்டவர்களை வெல்ல முடியாது என்று கருதி, நஞ்சு உமிழும் பாம்புக் கொடியை உடைய துரியோதனன், அங்க நாட்டின் தலைவனான கர்ணனைத் தன் சேனாதிபதியாக நியமித்து அவனுடன் போர்க்களத்திற்கு வந்தான்.\nசொல் தவறாத துரோணனின் தலையைத் துண்டித்த திட்டத்துய்மனும், வெற்றி பொருந்திய பாண்டவர் ஐவரும், மற்ற அரசர்களும், கருடக் கொடியோனாகிய கண்ணனும், 'இன்றைய அரிய போரை வெல்வது நமது கடமை' என்று கூறி, யானை, தேர், குதிரை, காலாள் படைகளுடன் திரண்டு வந்து எதிர்த்தனர்.\nபகை நாட்டு அரசர்கள் ஆங்காங்கே நின்று போரிட, வலிமை மிக்க தோள்களை உடைய சூரியனின் மகனாகிய கர்ணன் தன் படைகளை மகர வியூகமாக (சுறா மீன் வடிவில்) வகுத்தான்.\nசூரியனின் மைந்தனாகிய கர்ணன் துரியோதனனின் சேனாதிபதியாகிப் போர்க்களத்தில் நின்றான். கடந்த காலப் போர்களை விடுத்து, தனித்தனியாகவும் வெவ்வேறாகவும் போரிடுவோம் என்று முழங்கி, குதிரைகள், தேர்கள், யானைகள் மீது அமர்ந்திருந்த இருதரப்பு மன்னர்களும் தங்களுக்குரிய எதிரிகளோடு தீவிரமாகப் போரிடத் தொடங்கினர்.",
+ "explanation": "This section opens the 44th chapter (Patiṉāṟām pōrc carukkam) of Villiputtūrār's Villi Bhāratam, which describes the sixteenth day of the Kurukshetra war. Following the death of Drona on the fifteenth day, Duryodhana appoints Karna as the commander-in-chief of the Kaurava forces. The section begins with a traditional devotional invocation to Lord Krishna, praising his childhood exploits like slaying the demoness Putana and seeking his grace to narrate the epic. It then describes Duryodhana's decision to crown Karna as his general, the Pandavas' counter-march led by Dhrishtadyumna and Krishna, and Karna's strategic arrangement of his forces in the formidable Makara (shark) formation. The key words include 'அங்கர் பிரான்' (Karna, the lord of Anga), 'நாகவிறலோன்' (Duryodhana, with the serpent banner), and 'மகரவியூகம்' (the shark battle formation).",
  "model": "gemini-3.5-flash",
  "generated": "2026-12-06"
 }

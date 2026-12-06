@@ -19,7 +19,7 @@
       {
        "text": "மடி",
        "lemma": "மடி",
-       "gloss": "die"
+       "gloss": "to die"
       },
       {
        "text": "ந்த",
@@ -40,7 +40,7 @@
       {
        "text": "இல்",
        "lemma": "இல்",
-       "gloss": "locative suffix"
+       "gloss": "at (locative)"
       }
      ],
      "gloss": "at the time"
@@ -56,10 +56,10 @@
       {
        "text": "உம்",
        "lemma": "உம்",
-       "gloss": "and"
+       "gloss": "also"
       }
      ],
-     "gloss": "and Dhrishtadyumna"
+     "gloss": "Dhrishtadyumna also"
     },
     {
      "surface": "வெகுண்டு",
@@ -83,18 +83,23 @@
       {
        "text": "உளம்",
        "lemma": "உளம்",
-       "gloss": "heart"
+       "gloss": "mind/heart"
       }
      ],
-     "gloss": "heart"
+     "gloss": "mind"
     },
     {
      "surface": "சுட",
      "parts": [
       {
-       "text": "சுட",
+       "text": "சுடு",
        "lemma": "சுடு",
        "gloss": "to burn"
+      },
+      {
+       "text": "அ",
+       "lemma": "அ",
+       "gloss": "infinitive suffix"
       }
      ],
      "gloss": "to burn"
@@ -104,11 +109,12 @@
      "parts": [
       {
        "text": "போய்",
-       "lemma": "போ",
+       "lemma": "போய்",
        "gloss": "having gone"
       }
      ],
-     "gloss": "having gone"
+     "gloss": "having gone",
+     "split_unverified": true
     }
    ]
   },
@@ -141,7 +147,7 @@
      "parts": [
       {
        "text": "அரசர்",
-       "lemma": "அரசன்",
+       "lemma": "அரசர்",
        "gloss": "kings"
       }
      ],
@@ -156,7 +162,7 @@
        "gloss": "crown"
       }
      ],
-     "gloss": "crown"
+     "gloss": "crowns"
     },
     {
      "surface": "கமழ்",
@@ -164,23 +170,23 @@
       {
        "text": "கமழ்",
        "lemma": "கமழ்",
-       "gloss": "be fragrant"
+       "gloss": "to be fragrant"
       }
      ],
-     "gloss": "be fragrant"
+     "gloss": "fragrant"
     },
     {
      "surface": "முனியை",
      "parts": [
       {
        "text": "முனி",
-       "lemma": "முனிவன்",
+       "lemma": "முனி",
        "gloss": "sage"
       },
       {
        "text": "ஐ",
        "lemma": "ஐ",
-       "gloss": "accusative suffix"
+       "gloss": "accusative case marker"
       }
      ],
      "gloss": "the sage"
@@ -191,10 +197,10 @@
       {
        "text": "ஏன்று",
        "lemma": "ஏன்று",
-       "gloss": "having confronted"
+       "gloss": "confronting"
       }
      ],
-     "gloss": "having confronted",
+     "gloss": "confronting",
      "split_unverified": true
     },
     {
@@ -218,12 +224,12 @@
       {
        "text": "எடு",
        "lemma": "எடு",
-       "gloss": "take"
+       "gloss": "to take/utter"
       },
       {
        "text": "த்து",
        "lemma": "த்து",
-       "gloss": "past participle suffix"
+       "gloss": "verbal participle suffix"
       }
      ],
      "gloss": "having taken"
@@ -234,17 +240,17 @@
       {
        "text": "உரை",
        "lemma": "உரை",
-       "gloss": "speak"
+       "gloss": "to speak"
       },
       {
-       "text": "த்",
-       "lemma": "த்",
+       "text": "த்த்",
+       "lemma": "த்த்",
        "gloss": "past tense marker"
       },
       {
        "text": "ஆன்",
        "lemma": "ஆன்",
-       "gloss": "third person masculine singular suffix"
+       "gloss": "he (third person masculine singular suffix)"
       }
      ],
      "gloss": "he spoke"
@@ -259,7 +265,7 @@
       {
        "text": "பொரு",
        "lemma": "பொரு",
-       "gloss": "fight"
+       "gloss": "to fight"
       }
      ],
      "gloss": "fighting"
@@ -270,7 +276,7 @@
       {
        "text": "பகை",
        "lemma": "பகை",
-       "gloss": "enemy"
+       "gloss": "enmity/enemy"
       }
      ],
      "gloss": "enemy"
@@ -286,7 +292,7 @@
       {
        "text": "இல்",
        "lemma": "இல்",
-       "gloss": "locative suffix"
+       "gloss": "in (locative)"
       }
      ],
      "gloss": "in the battlefront"
@@ -302,7 +308,7 @@
       {
        "text": "ஐ",
        "lemma": "ஐ",
-       "gloss": "accusative suffix"
+       "gloss": "accusative case marker"
       }
      ],
      "gloss": "my father"
@@ -333,17 +339,13 @@
      "surface": "பொன்றுவித்தனை",
      "parts": [
       {
-       "text": "பொன்றுவி",
-       "lemma": "பொன்றுவி",
-       "gloss": "cause to die"
-      },
-      {
-       "text": "த்தனை",
-       "lemma": "த்தனை",
-       "gloss": "second person singular past suffix"
+       "text": "பொன்றுவித்தனை",
+       "lemma": "பொன்றுவித்தனை",
+       "gloss": "you caused to die"
       }
      ],
-     "gloss": "you caused to die"
+     "gloss": "you caused to die",
+     "split_unverified": true
     }
    ]
   },
@@ -354,7 +356,7 @@
      "parts": [
       {
        "text": "உனை",
-       "lemma": "உன்னை",
+       "lemma": "உனை",
        "gloss": "you"
       }
      ],
@@ -386,7 +388,7 @@
       {
        "text": "தம்",
        "lemma": "தம்",
-       "gloss": "oblique plural marker"
+       "gloss": "their/oblique plural marker"
       }
      ],
      "gloss": "of the kings"
@@ -402,7 +404,7 @@
       {
        "text": "ஏ",
        "lemma": "ஏ",
-       "gloss": "emphasis marker"
+       "gloss": "clitic of emphasis"
       }
      ],
      "gloss": "in front of"
@@ -433,9 +435,14 @@
      "surface": "காண",
      "parts": [
       {
-       "text": "காண",
+       "text": "காண்",
        "lemma": "காண்",
        "gloss": "to see"
+      },
+      {
+       "text": "அ",
+       "lemma": "அ",
+       "gloss": "infinitive suffix"
       }
      ],
      "gloss": "to see"
@@ -468,17 +475,12 @@
       {
        "text": "அகற்று",
        "lemma": "அகற்று",
-       "gloss": "remove"
+       "gloss": "to remove"
       },
       {
-       "text": "வ்",
-       "lemma": "வ்",
-       "gloss": "future tense marker"
-      },
-      {
-       "text": "அன்",
-       "lemma": "அன்",
-       "gloss": "first person singular suffix"
+       "text": "வன்",
+       "lemma": "வன்",
+       "gloss": "I will (first person singular future suffix)"
       }
      ],
      "gloss": "I will remove"
@@ -491,17 +493,22 @@
      "surface": "என்றே",
      "parts": [
       {
-       "text": "என்று",
-       "lemma": "என்று",
-       "gloss": "thus"
+       "text": "என்",
+       "lemma": "என்",
+       "gloss": "to say"
+      },
+      {
+       "text": "து",
+       "lemma": "து",
+       "gloss": "verbal participle suffix"
       },
       {
        "text": "ஏ",
        "lemma": "ஏ",
-       "gloss": "emphasis marker"
+       "gloss": "clitic of emphasis"
       }
      ],
-     "gloss": "thus"
+     "gloss": "thus saying"
     }
    ]
   },
@@ -518,7 +525,7 @@
       {
        "text": "ஐ",
        "lemma": "ஐ",
-       "gloss": "accusative suffix"
+       "gloss": "accusative case marker"
       }
      ],
      "gloss": "uncle"
@@ -540,11 +547,11 @@
       {
        "text": "துணி",
        "lemma": "துணி",
-       "gloss": "cut"
+       "gloss": "to cut"
       },
       {
        "text": "த்த்",
-       "lemma": "த்",
+       "lemma": "த்த்",
        "gloss": "past tense marker"
       },
       {
@@ -558,7 +565,7 @@
        "gloss": "third person masculine singular suffix"
       }
      ],
-     "gloss": "he cut"
+     "gloss": "he cut off"
     },
     {
      "surface": "எவரும்",
@@ -566,7 +573,7 @@
       {
        "text": "எவர்",
        "lemma": "எவர்",
-       "gloss": "who"
+       "gloss": "whoever"
       },
       {
        "text": "உம்",
@@ -582,10 +589,10 @@
       {
        "text": "வணங்கு",
        "lemma": "வணங்கு",
-       "gloss": "worship"
+       "gloss": "to worship"
       }
      ],
-     "gloss": "worship"
+     "gloss": "worshipping"
     },
     {
      "surface": "தாள்",
@@ -603,7 +610,7 @@
      "parts": [
       {
        "text": "முனி",
-       "lemma": "முனிவன்",
+       "lemma": "முனி",
        "gloss": "sage"
       }
      ],
@@ -619,10 +626,10 @@
       {
        "text": "என",
        "lemma": "என",
-       "gloss": "thus"
+       "gloss": "saying/thinking"
       }
      ],
-     "gloss": "thus"
+     "gloss": "thinking"
     },
     {
      "surface": "வயிர்த்து",
@@ -630,10 +637,10 @@
       {
        "text": "வயிர்த்து",
        "lemma": "வயிர்த்து",
-       "gloss": "having resolved"
+       "gloss": "having opposed/mistaken"
       }
      ],
-     "gloss": "having resolved"
+     "gloss": "having opposed"
     }
    ]
   },
@@ -643,61 +650,81 @@
      "surface": "காமனை",
      "parts": [
       {
-       "text": "காமனை",
-       "lemma": "காமனை",
-       "gloss": ""
+       "text": "காமன்",
+       "lemma": "காமன்",
+       "gloss": "Kama"
+      },
+      {
+       "text": "ஐ",
+       "lemma": "ஐ",
+       "gloss": "accusative case marker"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "Kama's"
     },
     {
      "surface": "அழகும்",
      "parts": [
       {
-       "text": "அழகும்",
-       "lemma": "அழகும்",
-       "gloss": ""
+       "text": "அழகு",
+       "lemma": "அழகு",
+       "gloss": "beauty"
+      },
+      {
+       "text": "உம்",
+       "lemma": "உம்",
+       "gloss": "also"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "beauty also"
     },
     {
      "surface": "கந்தனை",
      "parts": [
       {
-       "text": "கந்தனை",
-       "lemma": "கந்தனை",
-       "gloss": ""
+       "text": "கந்தன்",
+       "lemma": "கந்தன்",
+       "gloss": "Skanda"
+      },
+      {
+       "text": "ஐ",
+       "lemma": "ஐ",
+       "gloss": "accusative case marker"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "Skanda's"
     },
     {
      "surface": "விறலும்",
      "parts": [
       {
-       "text": "விறலும்",
-       "lemma": "விறலும்",
-       "gloss": ""
+       "text": "விறல்",
+       "lemma": "விறல்",
+       "gloss": "valor"
+      },
+      {
+       "text": "உம்",
+       "lemma": "உம்",
+       "gloss": "also"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "valor also"
     },
     {
      "surface": "கவர்ந்த",
      "parts": [
       {
-       "text": "கவர்ந்த",
-       "lemma": "கவர்ந்த",
-       "gloss": ""
+       "text": "கவர்",
+       "lemma": "கவர்",
+       "gloss": "to capture/surpass"
+      },
+      {
+       "text": "ந்த",
+       "lemma": "ந்த",
+       "gloss": "relative participle suffix"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "which surpassed"
     },
     {
      "surface": "வெங்",
@@ -705,14 +732,13 @@
       {
        "text": "வெங்",
        "lemma": "வெங்",
-       "gloss": ""
+       "gloss": "fierce"
       }
      ],
-     "gloss": "",
+     "gloss": "fierce",
      "split_unverified": true
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -722,10 +748,10 @@
       {
        "text": "கார்முக",
        "lemma": "கார்முக",
-       "gloss": "bow"
+       "gloss": "bow-wielding"
       }
      ],
-     "gloss": "bow",
+     "gloss": "bow-wielding",
      "split_unverified": true
     },
     {
@@ -754,10 +780,10 @@
       {
        "text": "ஐ",
        "lemma": "ஐ",
-       "gloss": "accusative suffix"
+       "gloss": "accusative case marker"
       }
      ],
-     "gloss": "moon"
+     "gloss": "the moon"
     },
     {
      "surface": "வகிர்செய்தனைய",
@@ -770,10 +796,10 @@
       {
        "text": "செய்தனைய",
        "lemma": "செய்தனைய",
-       "gloss": "like that which is made"
+       "gloss": "which are like having made"
       }
      ],
-     "gloss": "like a slice of"
+     "gloss": "which are like sliced"
     },
     {
      "surface": "வெம்",
@@ -781,10 +807,10 @@
       {
        "text": "வெம்",
        "lemma": "வெம்மை",
-       "gloss": "hot/sharp"
+       "gloss": "sharp"
       }
      ],
-     "gloss": "hot"
+     "gloss": "sharp"
     },
     {
      "surface": "முனைய",
@@ -800,7 +826,7 @@
        "gloss": "adjectival suffix"
       }
      ],
-     "gloss": "pointed"
+     "gloss": "having points"
     },
     {
      "surface": "தொடைகளால்",
@@ -808,12 +834,17 @@
       {
        "text": "தொடை",
        "lemma": "தொடை",
-       "gloss": "arrow/shooting"
+       "gloss": "arrow"
       },
       {
-       "text": "களால்",
-       "lemma": "களால்",
-       "gloss": "plural instrumental suffix"
+       "text": "கள்",
+       "lemma": "கள்",
+       "gloss": "plural marker"
+      },
+      {
+       "text": "ஆல்",
+       "lemma": "ஆல்",
+       "gloss": "instrumental case marker"
       }
      ],
      "gloss": "with arrows"
@@ -828,11 +859,10 @@
       {
        "text": "சுரும்பு",
        "lemma": "சுரும்பு",
-       "gloss": ""
+       "gloss": "bees"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "bees"
     },
     {
      "surface": "சூழ்",
@@ -840,11 +870,10 @@
       {
        "text": "சூழ்",
        "lemma": "சூழ்",
-       "gloss": ""
+       "gloss": "surrounding"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "surrounding"
     },
     {
      "surface": "கமலத்",
@@ -852,14 +881,13 @@
       {
        "text": "கமலத்",
        "lemma": "கமலத்",
-       "gloss": ""
+       "gloss": "lotus"
       }
      ],
-     "gloss": "",
+     "gloss": "lotus",
      "split_unverified": true
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -869,15 +897,15 @@
       {
        "text": "தாமன்",
        "lemma": "தாமன்",
-       "gloss": "one who wears a garland"
+       "gloss": "one with a garland"
       },
       {
        "text": "ஐ",
        "lemma": "ஐ",
-       "gloss": "accusative suffix"
+       "gloss": "accusative case marker"
       }
      ],
-     "gloss": "Drona"
+     "gloss": "the garlanded one"
     },
     {
      "surface": "முதுகு",
@@ -908,10 +936,10 @@
       {
        "text": "முன்னம்",
        "lemma": "முன்னம்",
-       "gloss": "before"
+       "gloss": "formerly"
       }
      ],
-     "gloss": "before"
+     "gloss": "formerly"
     },
     {
      "surface": "தயித்தியர்",
@@ -942,7 +970,7 @@
        "gloss": "to place/turn"
       }
      ],
-     "gloss": "to turn back"
+     "gloss": "to retreat"
     },
     {
      "surface": "தக்கோன்",
@@ -950,10 +978,10 @@
       {
        "text": "தக்கோன்",
        "lemma": "தக்கோன்",
-       "gloss": "he who is fit"
+       "gloss": "the worthy one"
       }
      ],
-     "gloss": "he who is fit",
+     "gloss": "the worthy one",
      "split_unverified": true
     }
    ]
@@ -964,37 +992,49 @@
      "surface": "பூத்து",
      "parts": [
       {
-       "text": "பூத்து",
-       "lemma": "பூத்து",
-       "gloss": ""
+       "text": "பூ",
+       "lemma": "பூ",
+       "gloss": "to blossom/shine"
+      },
+      {
+       "text": "த்து",
+       "lemma": "த்து",
+       "gloss": "verbal participle suffix"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "having shone"
     },
     {
      "surface": "அகிக்",
      "parts": [
       {
-       "text": "அகிக்",
-       "lemma": "அகிக்",
-       "gloss": ""
+       "text": "அகி",
+       "lemma": "அகி",
+       "gloss": "serpent"
+      },
+      {
+       "text": "க்",
+       "lemma": "க்",
+       "gloss": "sandhi"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "serpent's"
     },
     {
      "surface": "குலமும்",
      "parts": [
       {
-       "text": "குலமும்",
-       "lemma": "குலமும்",
-       "gloss": ""
+       "text": "குலம்",
+       "lemma": "குலம்",
+       "gloss": "clan"
+      },
+      {
+       "text": "உம்",
+       "lemma": "உம்",
+       "gloss": "also"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "clan also"
     },
     {
      "surface": "மால்",
@@ -1002,35 +1042,42 @@
       {
        "text": "மால்",
        "lemma": "மால்",
-       "gloss": ""
+       "gloss": "great"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "great"
     },
     {
      "surface": "வரைக்",
      "parts": [
       {
-       "text": "வரைக்",
-       "lemma": "வரைக்",
-       "gloss": ""
+       "text": "வரை",
+       "lemma": "வரை",
+       "gloss": "mountain"
+      },
+      {
+       "text": "க்",
+       "lemma": "க்",
+       "gloss": "sandhi"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "mountain's"
     },
     {
      "surface": "குலமும்",
      "parts": [
       {
-       "text": "குலமும்",
-       "lemma": "குலமும்",
-       "gloss": ""
+       "text": "குலம்",
+       "lemma": "குலம்",
+       "gloss": "clan"
+      },
+      {
+       "text": "உம்",
+       "lemma": "உம்",
+       "gloss": "also"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "clan also"
     },
     {
      "surface": "புகர்",
@@ -1038,11 +1085,10 @@
       {
        "text": "புகர்",
        "lemma": "புகர்",
-       "gloss": ""
+       "gloss": "spotted"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "spotted"
     },
     {
      "surface": "இபக்",
@@ -1050,14 +1096,13 @@
       {
        "text": "இபக்",
        "lemma": "இபக்",
-       "gloss": ""
+       "gloss": "elephant's"
       }
      ],
-     "gloss": "",
+     "gloss": "elephant's",
      "split_unverified": true
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -1067,7 +1112,7 @@
       {
        "text": "குலம்",
        "lemma": "குலம்",
-       "gloss": "group"
+       "gloss": "clan"
       },
       {
        "text": "கள்",
@@ -1077,18 +1122,23 @@
       {
        "text": "உம்",
        "lemma": "உம்",
-       "gloss": "and"
+       "gloss": "also"
       }
      ],
-     "gloss": "and the herds"
+     "gloss": "clans also"
     },
     {
-     "surface": "புகழ",
+     "surface": "புகழக்",
      "parts": [
       {
        "text": "புகழ",
        "lemma": "புகழ்",
        "gloss": "to praise"
+      },
+      {
+       "text": "க்",
+       "lemma": "க்",
+       "gloss": "sandhi"
       }
      ],
      "gloss": "to praise"
@@ -1103,12 +1153,12 @@
       {
        "text": "கா",
        "lemma": "கா",
-       "gloss": "protect"
+       "gloss": "to protect"
       },
       {
        "text": "த்து",
        "lemma": "த்து",
-       "gloss": "past participle suffix"
+       "gloss": "verbal participle suffix"
       }
      ],
      "gloss": "having protected"
@@ -1124,10 +1174,10 @@
       {
        "text": "உம்",
        "lemma": "உம்",
-       "gloss": "and"
+       "gloss": "also"
       }
      ],
-     "gloss": "the whole world"
+     "gloss": "the whole world also"
     },
     {
      "surface": "தன்",
@@ -1168,12 +1218,12 @@
       {
        "text": "படுத்து",
        "lemma": "படுத்து",
-       "gloss": "bring under"
+       "gloss": "to bring under"
       },
       {
        "text": "உம்",
        "lemma": "உம்",
-       "gloss": "adjectival participle suffix"
+       "gloss": "and/relative participle suffix"
       }
      ],
      "gloss": "bringing under"
@@ -1194,7 +1244,7 @@
   {
    "words": [
     {
-     "surface": "நீதியை",
+     "surface": "நீதியைக்",
      "parts": [
       {
        "text": "நீதி",
@@ -1204,7 +1254,12 @@
       {
        "text": "ஐ",
        "lemma": "ஐ",
-       "gloss": "accusative suffix"
+       "gloss": "accusative case marker"
+      },
+      {
+       "text": "க்",
+       "lemma": "க்",
+       "gloss": "sandhi"
       }
      ],
      "gloss": "justice"
@@ -1229,9 +1284,14 @@
      "surface": "சேத்து",
      "parts": [
       {
-       "text": "சேத்து",
-       "lemma": "சேத்து",
+       "text": "சே",
+       "lemma": "சே",
        "gloss": "red"
+      },
+      {
+       "text": "த்து",
+       "lemma": "த்து",
+       "gloss": "inflectional increment"
       }
      ],
      "gloss": "red"
@@ -1242,10 +1302,10 @@
       {
        "text": "அகில்",
        "lemma": "அகில்",
-       "gloss": "eaglewood"
+       "gloss": "agarwood"
       }
      ],
-     "gloss": "eaglewood"
+     "gloss": "agarwood"
     },
     {
      "surface": "புழுகு",
@@ -1275,12 +1335,12 @@
       {
        "text": "கமழ்",
        "lemma": "கமழ்",
-       "gloss": "be fragrant"
+       "gloss": "to be fragrant"
       },
       {
        "text": "உம்",
        "lemma": "உம்",
-       "gloss": "adjectival participle suffix"
+       "gloss": "relative participle suffix"
       }
      ],
      "gloss": "fragrant"
@@ -1291,10 +1351,10 @@
       {
        "text": "திருப்புயத்து",
        "lemma": "திருப்புயத்து",
-       "gloss": "on the sacred shoulders"
+       "gloss": "sacred shoulders"
       }
      ],
-     "gloss": "on the sacred shoulders",
+     "gloss": "sacred shoulders",
      "split_unverified": true
     }
    ]
@@ -1307,12 +1367,12 @@
       {
        "text": "அணி",
        "lemma": "அணி",
-       "gloss": "wear"
+       "gloss": "to wear"
       },
       {
        "text": "தரும்",
        "lemma": "தரு",
-       "gloss": "give/bring"
+       "gloss": "giving/wearing"
       }
      ],
      "gloss": "wearing"
@@ -1329,12 +1389,17 @@
      "gloss": "sacred"
     },
     {
-     "surface": "தார்",
+     "surface": "தார்ச்",
      "parts": [
       {
        "text": "தார்",
        "lemma": "தார்",
        "gloss": "garland"
+      },
+      {
+       "text": "ச்",
+       "lemma": "ச்",
+       "gloss": "sandhi"
       }
      ],
      "gloss": "garland"
@@ -1355,12 +1420,17 @@
      "gloss": "Satyaki"
     },
     {
-     "surface": "முனை",
+     "surface": "முனைச்",
      "parts": [
       {
        "text": "முனை",
        "lemma": "முனை",
        "gloss": "battlefront"
+      },
+      {
+       "text": "ச்",
+       "lemma": "ச்",
+       "gloss": "sandhi"
       }
      ],
      "gloss": "battlefront"
@@ -1397,12 +1467,12 @@
        "gloss": "battlefront"
       },
       {
-       "text": "கு",
-       "lemma": "கு",
-       "gloss": "dative suffix"
+       "text": "க்கு",
+       "lemma": "க்கு",
+       "gloss": "to (dative)"
       }
      ],
-     "gloss": "to the battlefront"
+     "gloss": "to that battlefront"
     },
     {
      "surface": "ஆற்றாது",
@@ -1410,15 +1480,15 @@
       {
        "text": "ஆற்று",
        "lemma": "ஆற்று",
-       "gloss": "bear"
+       "gloss": "to bear/withstand"
       },
       {
        "text": "ஆது",
        "lemma": "ஆது",
-       "gloss": "negative participle suffix"
+       "gloss": "negative verbal participle suffix"
       }
      ],
-     "gloss": "unable to bear"
+     "gloss": "unable to withstand"
     },
     {
      "surface": "அரி",
@@ -1441,10 +1511,10 @@
       {
        "text": "எதிர்",
        "lemma": "எதிர்",
-       "gloss": "opposing"
+       "gloss": "opposite/before"
       }
      ],
-     "gloss": "opposing"
+     "gloss": "before"
     },
     {
      "surface": "கரி",
@@ -1458,12 +1528,17 @@
      "gloss": "elephant"
     },
     {
-     "surface": "என",
+     "surface": "எனத்",
      "parts": [
       {
        "text": "என",
        "lemma": "என",
        "gloss": "like"
+      },
+      {
+       "text": "த்",
+       "lemma": "த்",
+       "gloss": "sandhi"
       }
      ],
      "gloss": "like"
@@ -1472,13 +1547,22 @@
      "surface": "தளர்ந்தான்",
      "parts": [
       {
-       "text": "தளர்ந்தான்",
-       "lemma": "தளர்ந்தான்",
-       "gloss": "he grew weary"
+       "text": "தளர்",
+       "lemma": "தளர்",
+       "gloss": "to grow weary"
+      },
+      {
+       "text": "ந்த்",
+       "lemma": "ந்த்",
+       "gloss": "past tense marker"
+      },
+      {
+       "text": "ஆன்",
+       "lemma": "ஆன்",
+       "gloss": "he (third person masculine singular suffix)"
       }
      ],
-     "gloss": "he grew weary",
-     "split_unverified": true
+     "gloss": "he grew weary"
     }
    ]
   },
@@ -1514,7 +1598,7 @@
        "gloss": "like"
       }
      ],
-     "gloss": "like a single person"
+     "gloss": "like one person"
     },
     {
      "surface": "உடைந்து",
@@ -1522,15 +1606,15 @@
       {
        "text": "உடை",
        "lemma": "உடை",
-       "gloss": "break"
+       "gloss": "to break/scatter"
       },
       {
        "text": "ந்து",
        "lemma": "ந்து",
-       "gloss": "past participle suffix"
+       "gloss": "verbal participle suffix"
       }
      ],
-     "gloss": "having broken"
+     "gloss": "having scattered"
     },
     {
      "surface": "அவனி",
@@ -1549,12 +1633,12 @@
       {
        "text": "ஆள்",
        "lemma": "ஆள்",
-       "gloss": "rule"
+       "gloss": "to rule"
       },
       {
        "text": "உடை",
        "lemma": "உடை",
-       "gloss": "possessing"
+       "gloss": "having"
       }
      ],
      "gloss": "ruling"
@@ -1574,7 +1658,7 @@
       {
        "text": "ஓடு",
        "lemma": "ஓடு",
-       "gloss": "with"
+       "gloss": "with (sociative)"
       }
      ],
      "gloss": "with the king"
@@ -1590,10 +1674,10 @@
       {
        "text": "இல்",
        "lemma": "இல்",
-       "gloss": "locative suffix"
+       "gloss": "in (locative)"
       }
      ],
-     "gloss": "in battle"
+     "gloss": "in the battle"
     }
    ]
   },
@@ -1622,15 +1706,16 @@
      "gloss": "coming"
     },
     {
-     "surface": "தடம்",
+     "surface": "தடந்",
      "parts": [
       {
-       "text": "தடம்",
-       "lemma": "தடம்",
+       "text": "தடந்",
+       "lemma": "தடந்",
        "gloss": "large"
       }
      ],
-     "gloss": "large"
+     "gloss": "large",
+     "split_unverified": true
     },
     {
      "surface": "தேர்",
@@ -1641,7 +1726,7 @@
        "gloss": "chariot"
       }
      ],
-     "gloss": "chariots"
+     "gloss": "chariot"
     },
     {
      "surface": "துரகதம்",
@@ -1652,7 +1737,7 @@
        "gloss": "horse"
       }
      ],
-     "gloss": "horses"
+     "gloss": "horse"
     },
     {
      "surface": "களிறு",
@@ -1660,18 +1745,23 @@
       {
        "text": "களிறு",
        "lemma": "களிறு",
-       "gloss": "elephant"
+       "gloss": "male elephant"
       }
      ],
-     "gloss": "elephants"
+     "gloss": "male elephant"
     },
     {
      "surface": "முதலிய",
      "parts": [
       {
-       "text": "முதலிய",
-       "lemma": "முதலிய",
-       "gloss": "etcetera"
+       "text": "முதல்",
+       "lemma": "முதல்",
+       "gloss": "beginning/etcetera"
+      },
+      {
+       "text": "இய",
+       "lemma": "இய",
+       "gloss": "adjectival suffix"
       }
      ],
      "gloss": "etcetera"
@@ -1694,7 +1784,7 @@
        "gloss": "all"
       }
      ],
-     "gloss": "all"
+     "gloss": "all things"
     },
     {
      "surface": "தோற்று",
@@ -1702,12 +1792,12 @@
       {
        "text": "தோல்",
        "lemma": "தோல்",
-       "gloss": "lose"
+       "gloss": "to lose"
       },
       {
        "text": "து",
        "lemma": "து",
-       "gloss": "past participle suffix"
+       "gloss": "verbal participle suffix"
       }
      ],
      "gloss": "having lost"
@@ -1742,12 +1832,17 @@
      "surface": "விறலோர்",
      "parts": [
       {
-       "text": "விறலோர்",
-       "lemma": "விறலோர்",
-       "gloss": "mighty warriors"
+       "text": "விறல்",
+       "lemma": "விறல்",
+       "gloss": "valor"
+      },
+      {
+       "text": "ஓர்",
+       "lemma": "ஓர்",
+       "gloss": "those who have"
       }
      ],
-     "gloss": "mighty warriors"
+     "gloss": "valorous ones"
     },
     {
      "surface": "தனித்தனி",
@@ -1771,12 +1866,12 @@
       {
        "text": "நெருக்கு",
        "lemma": "நெருக்கு",
-       "gloss": "press/crowd"
+       "gloss": "to press/crowd"
       },
       {
        "text": "இ",
        "lemma": "இ",
-       "gloss": "past participle suffix"
+       "gloss": "verbal participle suffix"
       }
      ],
      "gloss": "having pressed"
@@ -1803,26 +1898,39 @@
       {
        "text": "நின்றுழித்",
        "lemma": "நின்றுழித்",
-       "gloss": ""
+       "gloss": "where they stood"
       }
      ],
-     "gloss": "",
+     "gloss": "where they stood",
      "split_unverified": true
     },
     {
      "surface": "துரக்க",
      "parts": [
       {
-       "text": "துரக்க",
-       "lemma": "துரக்க",
-       "gloss": ""
+       "text": "துர",
+       "lemma": "துர",
+       "gloss": "to chase"
+      },
+      {
+       "text": "அ",
+       "lemma": "அ",
+       "gloss": "infinitive suffix"
+      },
+      {
+       "text": "க்",
+       "lemma": "க்",
+       "gloss": "sandhi"
+      },
+      {
+       "text": "அ",
+       "lemma": "அ",
+       "gloss": "infinitive suffix"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "to chase"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -1843,15 +1951,16 @@
      "gloss": "everyone"
     },
     {
-     "surface": "கழல்",
+     "surface": "கழற்",
      "parts": [
       {
-       "text": "கழல்",
-       "lemma": "கழல்",
-       "gloss": "anklet"
+       "text": "கழற்",
+       "lemma": "கழற்",
+       "gloss": "ankleted"
       }
      ],
-     "gloss": "anklet"
+     "gloss": "ankleted",
+     "split_unverified": true
     },
     {
      "surface": "கால்",
@@ -1859,10 +1968,10 @@
       {
        "text": "கால்",
        "lemma": "கால்",
-       "gloss": "feet"
+       "gloss": "foot"
       }
      ],
-     "gloss": "feet"
+     "gloss": "foot"
     },
     {
      "surface": "கொப்புளம்",
@@ -1873,29 +1982,35 @@
        "gloss": "blister"
       }
      ],
-     "gloss": "blisters"
+     "gloss": "blister"
     },
     {
      "surface": "அரும்ப",
      "parts": [
       {
-       "text": "அரும்ப",
+       "text": "அரும்பு",
        "lemma": "அரும்பு",
        "gloss": "to bud/appear"
+      },
+      {
+       "text": "அ",
+       "lemma": "அ",
+       "gloss": "infinitive suffix"
       }
      ],
-     "gloss": "to appear"
+     "gloss": "to bud"
     },
     {
-     "surface": "ஆசறை",
+     "surface": "ஆசறைப்",
      "parts": [
       {
-       "text": "ஆசறை",
-       "lemma": "ஆசறை",
-       "gloss": "camp/quarters"
+       "text": "ஆசறைப்",
+       "lemma": "ஆசறைப்",
+       "gloss": "refuge"
       }
      ],
-     "gloss": "camp"
+     "gloss": "refuge",
+     "split_unverified": true
     }
    ]
   },
@@ -1918,17 +2033,17 @@
       {
        "text": "அடை",
        "lemma": "அடை",
-       "gloss": "reach"
+       "gloss": "to reach"
       },
       {
-       "text": "ந்த",
-       "lemma": "ந்த",
+       "text": "ந்த்",
+       "lemma": "ந்த்",
        "gloss": "past tense marker"
       },
       {
        "text": "ஆர்",
        "lemma": "ஆர்",
-       "gloss": "third person plural suffix"
+       "gloss": "they (third person plural suffix)"
       }
      ],
      "gloss": "they reached"
@@ -1938,15 +2053,16 @@
   {
    "words": [
     {
-     "surface": "முன்",
+     "surface": "முற்",
      "parts": [
       {
-       "text": "முன்",
-       "lemma": "முன்",
-       "gloss": "former"
+       "text": "முற்",
+       "lemma": "முற்",
+       "gloss": "earlier"
       }
      ],
-     "gloss": "former"
+     "gloss": "earlier",
+     "split_unverified": true
     },
     {
      "surface": "பொழுது",
@@ -1992,10 +2108,10 @@
       {
        "text": "ஆல்",
        "lemma": "ஆல்",
-       "gloss": "instrumental suffix"
+       "gloss": "with (instrumental)"
       }
      ],
-     "gloss": "by the discus"
+     "gloss": "with the discus"
     },
     {
      "surface": "மறைந்த",
@@ -2003,12 +2119,12 @@
       {
        "text": "மறை",
        "lemma": "மறை",
-       "gloss": "hide"
+       "gloss": "to hide"
       },
       {
        "text": "ந்த",
        "lemma": "ந்த",
-       "gloss": "past relative participle suffix"
+       "gloss": "relative participle suffix"
       }
      ],
      "gloss": "which was hidden"
@@ -2019,18 +2135,23 @@
       {
        "text": "தாழ்வு",
        "lemma": "தாழ்வு",
-       "gloss": "lowliness/disgrace"
+       "gloss": "lowering/humiliation"
       }
      ],
-     "gloss": "disgrace"
+     "gloss": "humiliation"
     },
     {
      "surface": "அற",
      "parts": [
       {
-       "text": "அற",
+       "text": "அறு",
        "lemma": "அறு",
-       "gloss": "to remove/cease"
+       "gloss": "to remove"
+      },
+      {
+       "text": "அ",
+       "lemma": "அ",
+       "gloss": "infinitive suffix"
       }
      ],
      "gloss": "to remove"
@@ -2045,7 +2166,7 @@
       {
        "text": "மூள்",
        "lemma": "மூள்",
-       "gloss": "rage/kindle"
+       "gloss": "to rage/kindle"
       }
      ],
      "gloss": "raging"
@@ -2067,10 +2188,10 @@
       {
        "text": "முகத்தில்",
        "lemma": "முகத்தில்",
-       "gloss": "in the face of"
+       "gloss": "in the face"
       }
      ],
-     "gloss": "in the face of",
+     "gloss": "in the face",
      "split_unverified": true
     }
    ]
@@ -2078,15 +2199,16 @@
   {
    "words": [
     {
-     "surface": "அல்",
+     "surface": "அற்",
      "parts": [
       {
-       "text": "அல்",
-       "lemma": "அல்",
-       "gloss": "night/sunset"
+       "text": "அற்",
+       "lemma": "அற்",
+       "gloss": "night"
       }
      ],
-     "gloss": "night"
+     "gloss": "night",
+     "split_unverified": true
     },
     {
      "surface": "பொழுது",
@@ -2105,12 +2227,12 @@
       {
        "text": "அடை",
        "lemma": "அடை",
-       "gloss": "reach"
+       "gloss": "to reach"
       },
       {
        "text": "ந்த",
        "lemma": "ந்த",
-       "gloss": "past relative participle suffix"
+       "gloss": "relative participle suffix"
       }
      ],
      "gloss": "which reached"
@@ -2137,10 +2259,10 @@
       {
        "text": "உம்",
        "lemma": "உம்",
-       "gloss": "and"
+       "gloss": "also"
       }
      ],
-     "gloss": "rays"
+     "gloss": "rays also"
     },
     {
      "surface": "அநேக",
@@ -2161,9 +2283,14 @@
      "surface": "நூறாயிரம்",
      "parts": [
       {
-       "text": "நூறாயிரம்",
-       "lemma": "நூறாயிரம்",
-       "gloss": "hundred thousand"
+       "text": "நூறு",
+       "lemma": "நூறு",
+       "gloss": "hundred"
+      },
+      {
+       "text": "ஆயிரம்",
+       "lemma": "ஆயிரம்",
+       "gloss": "thousand"
       }
      ],
      "gloss": "hundred thousand"
@@ -2184,7 +2311,7 @@
      "parts": [
       {
        "text": "ஆய்",
-       "lemma": "ஆகு",
+       "lemma": "ஆய்",
        "gloss": "becoming"
       }
      ],
@@ -2195,15 +2322,16 @@
   {
    "words": [
     {
-     "surface": "நல்",
+     "surface": "நற்",
      "parts": [
       {
-       "text": "நல்",
-       "lemma": "நல்",
+       "text": "நற்",
+       "lemma": "நற்",
        "gloss": "good"
       }
      ],
-     "gloss": "good"
+     "gloss": "good",
+     "split_unverified": true
     },
     {
      "surface": "பொழுது",
@@ -2231,12 +2359,17 @@
      "surface": "என்று",
      "parts": [
       {
-       "text": "என்று",
-       "lemma": "என்று",
-       "gloss": "thus"
+       "text": "என்",
+       "lemma": "என்",
+       "gloss": "to say"
+      },
+      {
+       "text": "து",
+       "lemma": "து",
+       "gloss": "verbal participle suffix"
       }
      ],
-     "gloss": "thus"
+     "gloss": "saying"
     },
     {
      "surface": "யாவரும்",
@@ -2258,12 +2391,22 @@
      "surface": "வியப்ப",
      "parts": [
       {
-       "text": "வியப்ப",
+       "text": "விய",
        "lemma": "விய",
-       "gloss": "to marvel"
+       "gloss": "to wonder"
+      },
+      {
+       "text": "ப்ப்",
+       "lemma": "ப்ப்",
+       "gloss": "future marker"
+      },
+      {
+       "text": "அ",
+       "lemma": "அ",
+       "gloss": "infinitive suffix"
       }
      ],
-     "gloss": "to marvel"
+     "gloss": "to wonder"
     },
     {
      "surface": "நாகர்",
@@ -2289,7 +2432,7 @@
        "gloss": "temple/abode"
       }
      ],
-     "gloss": "temple"
+     "gloss": "abode"
     },
     {
      "surface": "வலம்",
@@ -2308,12 +2451,12 @@
       {
        "text": "புரி",
        "lemma": "புரி",
-       "gloss": "do"
+       "gloss": "to do"
       },
       {
        "text": "ந்து",
        "lemma": "ந்து",
-       "gloss": "past participle suffix"
+       "gloss": "verbal participle suffix"
       }
      ],
      "gloss": "having done"
@@ -2323,15 +2466,16 @@
   {
    "words": [
     {
-     "surface": "பின்",
+     "surface": "பிற்",
      "parts": [
       {
-       "text": "பின்",
-       "lemma": "பின்",
+       "text": "பிற்",
+       "lemma": "பிற்",
        "gloss": "later"
       }
      ],
-     "gloss": "later"
+     "gloss": "later",
+     "split_unverified": true
     },
     {
      "surface": "பொழுது",
@@ -2362,15 +2506,15 @@
       {
        "text": "கவர்",
        "lemma": "கவர்",
-       "gloss": "seize"
+       "gloss": "to seize/withdraw"
       },
       {
        "text": "ந்து",
        "lemma": "ந்து",
-       "gloss": "past participle suffix"
+       "gloss": "verbal participle suffix"
       }
      ],
-     "gloss": "having seized"
+     "gloss": "having withdrawn"
     },
     {
      "surface": "சென்று",
@@ -2389,11 +2533,12 @@
      "parts": [
       {
        "text": "உதய",
-       "lemma": "உதயம்",
+       "lemma": "உதய",
        "gloss": "rising"
       }
      ],
-     "gloss": "rising"
+     "gloss": "rising",
+     "split_unverified": true
     },
     {
      "surface": "பிறங்கலில்",
@@ -2406,7 +2551,7 @@
       {
        "text": "இல்",
        "lemma": "இல்",
-       "gloss": "locative suffix"
+       "gloss": "on (locative)"
       }
      ],
      "gloss": "on the mountain"
@@ -2421,17 +2566,12 @@
       {
        "text": "பிறங்கு",
        "lemma": "பிறங்கு",
-       "gloss": "shine"
+       "gloss": "to shine"
       },
       {
-       "text": "இன்",
-       "lemma": "இன்",
-       "gloss": "past tense marker"
-      },
-      {
-       "text": "அன்",
-       "lemma": "அன்",
-       "gloss": "third person masculine singular suffix"
+       "text": "இனன்",
+       "lemma": "இனன்",
+       "gloss": "past third person masculine singular suffix"
       }
      ],
      "gloss": "he shone"
@@ -2442,19 +2582,18 @@
       {
        "text": "பெரியோன்",
        "lemma": "பெரியோன்",
-       "gloss": "the great one"
+       "gloss": "the great one (the Sun)"
       }
      ],
-     "gloss": "the great one",
-     "split_unverified": true
+     "gloss": "the great one"
     }
    ]
   }
  ],
- "literal": "At the limit when Drupada died, Dhrishtadyumna also having become angry / having gone as his heart burned / having confronted the sage whose feet are fragrant with the crowns of kings of two feet, a vow / he took and spoke: / 'In the fighting enemy battlefront, you caused my father to die before me; / you tomorrow, / in front of the kings, while your son watches, I will remove your long life!' / thus saying, / he cut the crown of his uncle, thinking 'this is the sage whose feet everyone worships', / having suspected, / the fierce dark-bowed hero who captured the beauty of Kama and the valor of Skanda, / with hot pointed arrows like a slice of the moon, / saw the back of Drona who wears a lotus garland surrounded by bees, who was fit to make the demons retreat before; / he who transgressed justice, protecting the whole world and bringing it under the shade of his umbrella, praised by the groups of blossoming eaglewood, the groups of great mountains, and the herds of spotted elephants, / Satyaki, having gone to the battlefront, unable to bear that battlefront, like an elephant opposing a lion, grew weary; / everyone, breaking like a single person, in the battle with the king who rules the earth, / having lost all, including the fast-coming large chariots, horses, elephants, etcetera, / while the mighty warriors of rare thought drove them away, pressing them individually where they stood, / everyone, with blisters budding on their ankleted feet, reached the military camp; / to remove the disgrace of being hidden by a golden discus in the former time, / in the face of the raging fire, / the thousand rays that reached the night-time becoming many hundred thousand rays, / while everyone marveled saying 'this is a good time', the celestials / having circumambulated the temple, / in the later time, having seized them and gone, on the rising mountain, the great one shone.",
- "translation": "When Drupada fell on the battlefield, Dhrishtadyumna, burning with rage, confronted the sage Drona, whose feet are honored by the crowned heads of kings. He made a fierce vow: 'You killed my father before my eyes on this battlefield. Tomorrow, in front of all the kings and while your own son watches, I will take your life!' Meanwhile, the dark-bowed hero (Karna), whose beauty excels Kama's and whose valor surpasses Skanda's, mistook Śakuni for Drona and severed his crown. With sharp arrows shaped like crescent moons, he forced Drona—who once made even the demons retreat—to turn his back. Satyaki, whose shoulders are fragrant with red eaglewood, civet, and sandalwood, and who had brought the world under his righteous umbrella, went to the front but grew weary, like an elephant facing a lion. The Pandava forces broke and fled as one before Duryodhana. Losing their swift chariots, horses, and elephants, and pursued relentlessly by mighty warriors, they retreated to their camp, their ankleted feet blistered from the flight. Finally, as if to make amends for being hidden by the golden discus (Krishna's weapon) earlier, the sun's thousand rays blazed like a raging fire into hundreds of thousands of rays. As everyone marveled at the beautiful sunset, the great sun circumambulated the heavens and set behind the western mountains, only to rise again in splendor on the eastern peak.",
- "modern": "துருபதன் இறந்தபோது, திட்டத்துய்மன் கோபமடைந்து, தன் நெஞ்சம் எரியுமாறு சென்று, அரசர்களின் முடிகள் வணங்கும் பாதங்களை உடைய துரோணரை எதிர்த்துச் சபதம் செய்தான்: 'என் தந்தையை என் கண் முன்னாலேயே போர்க்களத்தில் கொன்றாய். நாளைக்கு எல்லா அரசர்களுக்கும் முன்னால், உன் மகன் பார்த்துக் கொண்டிருக்கும்போதே உன் உயிரைப் போக்குவேன்!' என்று கூறினான். காமனின் அழகையும் முருகனின் வீரத்தையும் கொண்ட கர்ணன், சகுனியைத் துரோணர் என்று தவறாக நினைத்து அவனது கிரீடத்தை அறுத்தெறிந்தான். வண்டுகள் சூழ்ந்த தாமரை மாலையை அணிந்த துரோணரைத் தன் பிறைவடிவ அம்புகளால் முதுகுகாட்டி ஓடச் செய்தான். அகிலும் சந்தனமும் பூசிய தோள்களை உடைய சாத்தகி, சிங்கத்தை எதிர்த்த யானையைப் போலப் போர்க்களத்தில் சோர்ந்து போனான். பாண்டவ வீரர்கள் அனைவரும் துரியோதனனோடு போரிட்டுத் தோற்று, தங்கள் தேர், குதிரை, யானை முதலியவற்றை இழந்து, கால்களில் கொப்புளங்கள் உண்டாகுமாறு ஓடித் தங்கள் பாசறையை அடைந்தார்கள். முன்பு கிருஷ்ணனின் சக்கரத்தால் மறைக்கப்பட்ட அவமானம் நீங்குமாறு, சூரியன் தன் கதிர்களைப் பலமடங்காகப் பெருக்கி, அனைவரும் வியக்குமாறு மேற்கு மலையில் மறைந்து, பின்பு உதயகிரியில் மீண்டும் பிரகாசித்தான்.",
- "explanation": "This section marks the grand conclusion of the 14th day of the Kurukshetra war in Villiputtūrār's Villi Bhāratam (Patiṉāṉkām pōrc carukkam). Following the death of King Drupada, his son Dhrishtadyumna makes a solemn vow to slay Drona in front of his son Ashwatthama. The narrative describes the chaotic retreat of the Pandava forces, including Satyaki, who are utterly routed by Duryodhana's army and forced to flee back to their camp with blistered feet. The poem concludes with a magnificent description of the sunset, comparing the sun's brilliant rays to a blazing fire that seeks to erase the memory of the day's earlier eclipse caused by Krishna's discus. This dramatic transition sets the stage for the next phase of the epic battle.",
+ "literal": "At the place where Drupada died, Dhrishtadyumna also became angry / and went with his heart burning. / Confronting the sage whose feet are fragrant with the crowns of kings of two feet, a vow / he took and spoke: / 'In the fighting enemy front, you caused my father to die before my eyes. / You, tomorrow, / in front of the kings, while your son watches, I will remove your long life!' / Thus saying, / thinking he was the sage whose feet everyone worships, he cut off the crown of the uncle. / Having mistaken, / the fierce bow-wielding hero who surpassed Kama in beauty and Skanda in valor, / with sharp-tipped arrows that were like sliced pieces of the moon, / saw the back of the garlanded one (Drona), who formerly made the demons / retreat, as is worthy of him. / While the clan of serpents, the clan of great mountains, and the clans of spotted elephants praised, / the protector who brought the whole world under the shade of his umbrella, / transgressed justice. / Satyaki, whose sacred shoulders are fragrant with red agarwood, civet, and sandalwood, / and who wears a beautiful sacred garland, went to the battlefront, and unable to withstand that front, / like an elephant before a lion, grew weary. / Everyone, like a single person, broke and scattered, and in the battle with the king who rules the earth, / losing all their fast-moving large chariots, horses, male elephants, and other things, / while the valorous ones of unimaginable strength pressed and drove them away from where they stood, / everyone, with blisters budding on their ankleted feet, reached the refuge of their military camp. / To remove the humiliation of being hidden earlier by a golden discus, / in the mouth of the raging fire, / the thousand rays that reached the night became many hundred thousand rays, / and while everyone wondered saying 'This is a good time!', having circumambulated the abode of the celestials, / later, having withdrawn those rays, the great one (the Sun) shone on the rising mountain.",
+ "translation": "When Drupada fell on the battlefield, Dhrishtadyumna was consumed with rage. With a burning heart, he confronted Drona—the sage whose feet are adorned with the fragrant crowns of kings—and made a solemn vow: 'You caused my father to die before my eyes on this battlefield. Tomorrow, in front of all the kings and while your son watches, I shall take your life!' Mistaking him for the revered sage, he cut off the crown of his uncle. The fierce, bow-wielding hero, whose beauty surpassed Kama's and whose valor surpassed Skanda's, showered sharp arrows like sliced crescents of the moon, forcing Drona—who had once made even the demons retreat—to turn his back. Meanwhile, Duryodhana, the ruler who had brought the entire world under his single umbrella to the praise of serpents, mountains, and elephants, transgressed all codes of justice. Satyaki, adorned with fragrant garlands on his shoulders scented with red agarwood, civet, and sandalwood, charged into the fray but was overwhelmed, faltering like an elephant before a lion. The Pandava forces broke and scattered as one. In their clash with the ruling king, they lost their swift chariots, horses, and war elephants. Driven relentlessly from every position by warriors of unimaginable strength, they retreated to their camp, their ankleted feet blistered from the flight. Finally, the great Sun, as if to make amends for being hidden earlier by Krishna's golden discus, blazed like a raging fire. His thousand rays multiplied into hundreds of thousands, filling everyone with wonder. After circumambulating the heavens, he withdrew his light and set upon the western mountain, bringing an end to the fourteenth day of the great war.",
+ "modern": "துருபதன் இறந்தவுடன் திட்டத்துய்மன் மிகுந்த கோபமடைந்து, நெஞ்சம் கொதிக்கச் சென்றான். அரசர்களின் முடிகள் பணியும் பாதங்களை உடைய துரோணரை எதிர்த்து, 'என் கண் முன்னாலேயே என் தந்தையைக் கொன்றாய். நாளைக்கு எல்லா அரசர்களுக்கும் முன்னிலையில், உன் மகன் பார்த்துக் கொண்டிருக்கும்போதே உன் உயிரைப் போக்குவேன்' என்று சபதம் செய்தான். அனைவரும் வணங்கும் பாதங்களை உடைய முனிவர் என்று நினைத்து, தன் மாமனின் முடியைத் துண்டித்தான். மன்மதனை விட அழகும், முருகனை விட வீரமும் கொண்ட அந்த வில்வீரன், சந்திரன் போன்ற கூர்மையான அம்புகளால் தாக்கினான். முன்பு அசுரர்களை ஓடச் செய்த துரோணர் இதனால் பின்வாங்கினார். உலகம் முழுவதையும் தன் குடை நிழலில் காத்து, நாகர்களும் மலைகளும் யானைகளும் புகழ ஆட்சி செய்த துரியோதனன், அறநெறியைக் கடந்து போரிட்டான். அகில், புழுகு, சந்தனம் கமழும் தோள்களில் மாலை அணிந்த சாத்தகி போர்க்களத்திற்குச் சென்று, பகைவரின் தாக்குதலைத் தாங்க முடியாமல், சிங்கத்தின் முன் நின்ற யானை போலத் தளர்ந்தான். பாண்டவ வீரர்கள் அனைவரும் ஒன்றாகச் சிதறி ஓடினர். துரியோதனனுடன் போரிட்டுத் தங்கள் தேர்கள், குதிரைகள், யானைகள் அனைத்தையும் இழந்தனர். அளவற்ற வலிமை கொண்ட கௌரவ வீரர்கள் அவர்களைத் துரத்த, கால்களில் கொப்புளங்கள் ஏற்பட அவர்கள் தங்கள் பாசறையை அடைந்தனர். முன்பு கிருஷ்ணனின் சக்கரத்தால் சூரியன் மறைக்கப்பட்ட அவமானம் நீங்குமாறு, மாலை நேரத்தில் சூரியன் தன் ஆயிரம் கதிர்களைப் பல நூறாயிரம் கதிர்களாகப் பரப்பி, அனைவரும் வியக்கும்படி வானை வலம் வந்து, பின்னர் தன் கதிர்களை ஒடுக்கி அஸ்தமன மலையை அடைந்தான்.",
+ "explanation": "This section of forty lines marks the grand conclusion of the fourteenth day of the great Mahabharata war (Patiṉāṉkām pōrc carukkam) in Villiputtūrār's Villi Bhāratam. Following the death of King Drupada, his son Dhrishtadyumna vows to slay Drona on the battlefield the next day, setting the stage for Drona's eventual demise. The narrative describes the fierce combat where Satyaki is overwhelmed by Duryodhana's forces, leading to a chaotic retreat of the Pandava army back to their camp with blistered feet. The poet masterfully concludes the day's battle with a vivid description of the sunset. He notes that the Sun shone with redoubled splendor, as if to compensate for the humiliation of being prematurely hidden earlier in the day by Krishna's discus (which had facilitated Jayadratha's death). Key words like 'வஞ்சினம்' (vow), 'முதுகு கண்டனன்' (saw the back/forced to retreat), and 'பாசறை' (military camp) highlight the intense emotions and shifting fortunes of the epic battle.",
  "model": "gemini-3.5-flash",
  "generated": "2026-12-06"
 }

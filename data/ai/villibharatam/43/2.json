@@ -28,14 +28,9 @@
      "surface": "முகமும்",
      "parts": [
       {
-       "text": "முகம்",
+       "text": "முகமும்",
        "lemma": "முகம்",
-       "gloss": "direction"
-      },
-      {
-       "text": "உம்",
-       "lemma": "உம்",
-       "gloss": "and"
+       "gloss": "direction-and"
       }
      ],
      "gloss": "and directions"
@@ -56,19 +51,18 @@
      "parts": [
       {
        "text": "எதிர்ந்த",
-       "lemma": "எதிர்ந்த",
-       "gloss": "confronted"
+       "lemma": "எதிர்",
+       "gloss": "opposed"
       }
      ],
-     "gloss": "confronted",
-     "split_unverified": true
+     "gloss": "who opposed"
     },
     {
      "surface": "வீரர்",
      "parts": [
       {
        "text": "வீரர்",
-       "lemma": "வீரன்",
+       "lemma": "வீரர்",
        "gloss": "warriors"
       }
      ],
@@ -78,14 +72,9 @@
      "surface": "சேனைகள்",
      "parts": [
       {
-       "text": "சேனை",
+       "text": "சேனைகள்",
        "lemma": "சேனை",
-       "gloss": "army"
-      },
-      {
-       "text": "கள்",
-       "lemma": "கள்",
-       "gloss": "plural suffix"
+       "gloss": "armies"
       }
      ],
      "gloss": "armies"
@@ -109,17 +98,12 @@
      "surface": "இரண்டும்",
      "parts": [
       {
-       "text": "இரண்டு",
+       "text": "இரண்டும்",
        "lemma": "இரண்டு",
-       "gloss": "two"
-      },
-      {
-       "text": "உம்",
-       "lemma": "உம்",
-       "gloss": "and"
+       "gloss": "two-and"
       }
      ],
-     "gloss": "and the two"
+     "gloss": "and two"
     },
     {
      "surface": "வேறு",
@@ -155,17 +139,12 @@
      "gloss": "having split"
     },
     {
-     "surface": "வென்னிட",
+     "surface": "வென்னிடப்",
      "parts": [
       {
-       "text": "வென்",
-       "lemma": "வென்",
-       "gloss": "back"
-      },
-      {
-       "text": "இட",
-       "lemma": "இடல்",
-       "gloss": "to show"
+       "text": "வென்னிடப்",
+       "lemma": "வென்னிட",
+       "gloss": "to retreat"
       }
      ],
      "gloss": "to retreat"
@@ -174,14 +153,9 @@
      "surface": "புடைத்து",
      "parts": [
       {
-       "text": "புடை",
+       "text": "புடைத்து",
        "lemma": "புடை",
-       "gloss": "beat"
-      },
-      {
-       "text": "த்து",
-       "lemma": "த்து",
-       "gloss": "having"
+       "gloss": "having beaten"
       }
      ],
      "gloss": "having beaten"
@@ -227,17 +201,12 @@
      "surface": "தொடையில்",
      "parts": [
       {
-       "text": "தொடை",
+       "text": "தொடையில்",
        "lemma": "தொடை",
-       "gloss": "bowstring release"
-      },
-      {
-       "text": "இல்",
-       "lemma": "இல்",
-       "gloss": "in"
+       "gloss": "shot"
       }
      ],
-     "gloss": "in one release"
+     "gloss": "in one shot"
     },
     {
      "surface": "வாளி",
@@ -248,7 +217,7 @@
        "gloss": "arrow"
       }
      ],
-     "gloss": "arrow"
+     "gloss": "arrows"
     },
     {
      "surface": "ஏவி",
@@ -287,22 +256,12 @@
      "surface": "செய்தான்",
      "parts": [
       {
-       "text": "செய்",
+       "text": "செய்தான்",
        "lemma": "செய்",
-       "gloss": "do"
-      },
-      {
-       "text": "த்",
-       "lemma": "த்",
-       "gloss": "past tense marker"
-      },
-      {
-       "text": "ஆன்",
-       "lemma": "ஆன்",
-       "gloss": "he"
+       "gloss": "he did"
       }
      ],
-     "gloss": "he did"
+     "gloss": "he fought"
     }
    ]
   },
@@ -324,25 +283,19 @@
      "parts": [
       {
        "text": "இரண்ஐ",
-       "lemma": "இரண்ஐ",
-       "gloss": "two and five"
+       "lemma": "இரண்டு-ஐந்து",
+       "gloss": "two-five"
       }
      ],
-     "gloss": "two and five",
-     "split_unverified": true
+     "gloss": "two and five"
     },
     {
      "surface": "இரண்டும்",
      "parts": [
       {
-       "text": "இரண்டு",
+       "text": "இரண்டும்",
        "lemma": "இரண்டு",
-       "gloss": "two"
-      },
-      {
-       "text": "உம்",
-       "lemma": "உம்",
-       "gloss": "and"
+       "gloss": "two-and"
       }
      ],
      "gloss": "and two"
@@ -367,28 +320,18 @@
        "gloss": "science"
       }
      ],
-     "gloss": "skills"
+     "gloss": "sciences"
     },
     {
      "surface": "எய்தினான்",
      "parts": [
       {
-       "text": "எய்து",
+       "text": "எய்தினான்",
        "lemma": "எய்து",
-       "gloss": "attain"
-      },
-      {
-       "text": "இன்",
-       "lemma": "இன்",
-       "gloss": "past tense marker"
-      },
-      {
-       "text": "ஆன்",
-       "lemma": "ஆன்",
-       "gloss": "he"
+       "gloss": "he attained"
       }
      ],
-     "gloss": "he attained"
+     "gloss": "he mastered"
     }
    ]
   },
@@ -420,14 +363,9 @@
      "surface": "துரோணனுக்கு",
      "parts": [
       {
-       "text": "துரோணன்",
+       "text": "துரோணனுக்கு",
        "lemma": "துரோணன்",
-       "gloss": "Drona"
-      },
-      {
-       "text": "உக்கு",
-       "lemma": "உக்கு",
-       "gloss": "to"
+       "gloss": "to Drona"
       }
      ],
      "gloss": "to Drona"
@@ -436,14 +374,9 @@
      "surface": "யாவரும்",
      "parts": [
       {
-       "text": "யாவர்",
+       "text": "யாவரும்",
        "lemma": "யாவர்",
        "gloss": "everyone"
-      },
-      {
-       "text": "உம்",
-       "lemma": "உம்",
-       "gloss": "and"
       }
      ],
      "gloss": "everyone"
@@ -452,17 +385,12 @@
      "surface": "புறந்தர",
      "parts": [
       {
-       "text": "புறம்",
-       "lemma": "புறம்",
-       "gloss": "back"
-      },
-      {
-       "text": "தர",
-       "lemma": "தரல்",
-       "gloss": "to give"
+       "text": "புறந்தர",
+       "lemma": "புறந்தர",
+       "gloss": "to retreat"
       }
      ],
-     "gloss": "to retreat"
+     "gloss": "retreating"
     }
    ]
   },
@@ -499,7 +427,7 @@
        "gloss": "without"
       }
      ],
-     "gloss": "without"
+     "gloss": "countless"
     },
     {
      "surface": "ஆயிரம்",
@@ -510,25 +438,15 @@
        "gloss": "thousand"
       }
      ],
-     "gloss": "thousand"
+     "gloss": "thousands"
     },
     {
      "surface": "குறித்த",
      "parts": [
       {
-       "text": "குறி",
+       "text": "குறித்த",
        "lemma": "குறி",
-       "gloss": "intend"
-      },
-      {
-       "text": "த்த்",
-       "lemma": "த்த்",
-       "gloss": "past tense marker"
-      },
-      {
-       "text": "அ",
-       "lemma": "அ",
-       "gloss": "relative participle suffix"
+       "gloss": "designated"
       }
      ],
      "gloss": "designated"
@@ -537,19 +455,9 @@
      "surface": "தேர்களோடு",
      "parts": [
       {
-       "text": "தேர்",
+       "text": "தேர்களோடு",
        "lemma": "தேர்",
-       "gloss": "chariot"
-      },
-      {
-       "text": "கள்",
-       "lemma": "கள்",
-       "gloss": "plural suffix"
-      },
-      {
-       "text": "ஓடு",
-       "lemma": "ஓடு",
-       "gloss": "with"
+       "gloss": "with chariots"
       }
      ],
      "gloss": "with chariots"
@@ -567,7 +475,7 @@
        "gloss": "having driven"
       }
      ],
-     "gloss": "having driven"
+     "gloss": "driving forward"
     },
     {
      "surface": "மீள",
@@ -586,10 +494,10 @@
       {
        "text": "முடுகி",
        "lemma": "முடுகு",
-       "gloss": "having hastened"
+       "gloss": "having rushed"
       }
      ],
-     "gloss": "having hastened"
+     "gloss": "rushing"
     },
     {
      "surface": "அந்த",
@@ -606,14 +514,9 @@
      "surface": "முனிவனோடு",
      "parts": [
       {
-       "text": "முனிவன்",
+       "text": "முனிவனோடு",
        "lemma": "முனிவன்",
-       "gloss": "sage"
-      },
-      {
-       "text": "ஓடு",
-       "lemma": "ஓடு",
-       "gloss": "with"
+       "gloss": "with the sage"
       }
      ],
      "gloss": "with the sage"
@@ -622,17 +525,12 @@
      "surface": "உடன்ற",
      "parts": [
       {
-       "text": "உடன்று",
+       "text": "உடன்ற",
        "lemma": "உடலு",
-       "gloss": "clashed"
-      },
-      {
-       "text": "அ",
-       "lemma": "அ",
-       "gloss": "relative participle suffix"
+       "gloss": "fought"
       }
      ],
-     "gloss": "clashed"
+     "gloss": "who fought"
     },
     {
      "surface": "போது",
@@ -658,7 +556,7 @@
        "gloss": "twilight"
       }
      ],
-     "gloss": "twilight"
+     "gloss": "evening"
     },
     {
      "surface": "வானம்",
@@ -675,14 +573,9 @@
      "surface": "ஒத்தது",
      "parts": [
       {
-       "text": "ஒத்த",
-       "lemma": "ஒத்தல்",
+       "text": "ஒத்தது",
+       "lemma": "ஒப்பு",
        "gloss": "resembled"
-      },
-      {
-       "text": "அது",
-       "lemma": "அது",
-       "gloss": "it"
       }
      ],
      "gloss": "resembled"
@@ -713,22 +606,12 @@
      "surface": "புரிந்த",
      "parts": [
       {
-       "text": "புரி",
+       "text": "புரிந்த",
        "lemma": "புரி",
-       "gloss": "perform"
-      },
-      {
-       "text": "ந்த்",
-       "lemma": "ந்த்",
-       "gloss": "past tense marker"
-      },
-      {
-       "text": "அ",
-       "lemma": "அ",
-       "gloss": "relative participle suffix"
+       "gloss": "done"
       }
      ],
-     "gloss": "performed"
+     "gloss": "fought"
     },
     {
      "surface": "ஆகவம்",
@@ -749,14 +632,9 @@
      "surface": "குருவொடு",
      "parts": [
       {
-       "text": "குரு",
+       "text": "குருவொடு",
        "lemma": "குரு",
-       "gloss": "teacher"
-      },
-      {
-       "text": "ஒடு",
-       "lemma": "ஒடு",
-       "gloss": "with"
+       "gloss": "with the Guru"
       }
      ],
      "gloss": "with the Guru"
@@ -770,7 +648,7 @@
        "gloss": "having approached"
       }
      ],
-     "gloss": "closely"
+     "gloss": "approaching"
     },
     {
      "surface": "அடர்ந்து",
@@ -778,10 +656,10 @@
       {
        "text": "அடர்ந்து",
        "lemma": "அடர்",
-       "gloss": "having pressed"
+       "gloss": "having attacked"
       }
      ],
-     "gloss": "having pressed"
+     "gloss": "attacking"
     },
     {
      "surface": "குந்திபோசன்",
@@ -809,19 +687,9 @@
      "surface": "குனிக்கவே",
      "parts": [
       {
-       "text": "குனி",
+       "text": "குனிக்கவே",
        "lemma": "குனி",
-       "gloss": "bend"
-      },
-      {
-       "text": "க்க",
-       "lemma": "க்க",
-       "gloss": "infinitive suffix"
-      },
-      {
-       "text": "ஏ",
-       "lemma": "ஏ",
-       "gloss": "emphasis"
+       "gloss": "to bend"
       }
      ],
      "gloss": "as he bent"
@@ -858,17 +726,17 @@
       {
        "text": "மத்திரன்",
        "lemma": "மத்திரன்",
-       "gloss": "King of Madra"
+       "gloss": "king of Madra"
       }
      ],
-     "gloss": "King of Madra"
+     "gloss": "the king of Madra"
     },
     {
      "surface": "தன்",
      "parts": [
       {
        "text": "தன்",
-       "lemma": "தான்",
+       "lemma": "தன்",
        "gloss": "his"
       }
      ],
@@ -878,38 +746,23 @@
      "surface": "மருகனோடு",
      "parts": [
       {
-       "text": "மருகன்",
+       "text": "மருகனோடு",
        "lemma": "மருகன்",
-       "gloss": "nephew"
-      },
-      {
-       "text": "ஓடு",
-       "lemma": "ஓடு",
-       "gloss": "with"
+       "gloss": "with nephew"
       }
      ],
-     "gloss": "with nephew"
+     "gloss": "with his nephew"
     },
     {
      "surface": "முடுகினான்",
      "parts": [
       {
-       "text": "முடுகு",
+       "text": "முடுகினான்",
        "lemma": "முடுகு",
-       "gloss": "hasten"
-      },
-      {
-       "text": "இன்",
-       "lemma": "இன்",
-       "gloss": "past tense marker"
-      },
-      {
-       "text": "ஆன்",
-       "lemma": "ஆன்",
-       "gloss": "he"
+       "gloss": "he rushed"
       }
      ],
-     "gloss": "hastened"
+     "gloss": "rushed"
     }
    ]
   },
@@ -930,22 +783,12 @@
      "surface": "மிகுத்த",
      "parts": [
       {
-       "text": "மிகு",
+       "text": "மிகுத்த",
        "lemma": "மிகு",
-       "gloss": "increase"
-      },
-      {
-       "text": "த்த்",
-       "lemma": "த்த்",
-       "gloss": "past tense marker"
-      },
-      {
-       "text": "அ",
-       "lemma": "அ",
-       "gloss": "relative participle suffix"
+       "gloss": "increased"
       }
      ],
-     "gloss": "great"
+     "gloss": "intense"
     },
     {
      "surface": "கோப",
@@ -956,7 +799,7 @@
        "gloss": "anger"
       }
      ],
-     "gloss": "anger"
+     "gloss": "angry"
     },
     {
      "surface": "அங்கி",
@@ -975,23 +818,18 @@
       {
        "text": "மூள",
        "lemma": "மூள்",
-       "gloss": "to kindle"
+       "gloss": "to flare up"
       }
      ],
-     "gloss": "to kindle"
+     "gloss": "flaring up"
     },
     {
      "surface": "வந்த",
      "parts": [
       {
-       "text": "வந்து",
+       "text": "வந்த",
        "lemma": "வரு",
-       "gloss": "come"
-      },
-      {
-       "text": "அ",
-       "lemma": "அ",
-       "gloss": "relative participle suffix"
+       "gloss": "who came"
       }
      ],
      "gloss": "who came"
@@ -1002,10 +840,10 @@
       {
        "text": "மாளவன்",
        "lemma": "மாளவன்",
-       "gloss": "King of Malava"
+       "gloss": "king of Malava"
       }
      ],
-     "gloss": "King of Malava"
+     "gloss": "the king of Malava"
     }
    ]
   },
@@ -1016,7 +854,7 @@
      "parts": [
       {
        "text": "கரு",
-       "lemma": "கருமை",
+       "lemma": "கரு",
        "gloss": "dark"
       }
      ],
@@ -1027,12 +865,11 @@
      "parts": [
       {
        "text": "நிறத்து",
-       "lemma": "நிறத்து",
-       "gloss": "of color"
+       "lemma": "நிறம்",
+       "gloss": "color"
       }
      ],
-     "gloss": "of color",
-     "split_unverified": true
+     "gloss": "colored"
     },
     {
      "surface": "அனந்தசாயி",
@@ -1043,20 +880,15 @@
        "gloss": "Vishnu"
       }
      ],
-     "gloss": "Vishnu"
+     "gloss": "Lord Krishna"
     },
     {
      "surface": "இளவலோடு",
      "parts": [
       {
-       "text": "இளவல்",
+       "text": "இளவலோடு",
        "lemma": "இளவல்",
-       "gloss": "younger brother"
-      },
-      {
-       "text": "ஓடு",
-       "lemma": "ஓடு",
-       "gloss": "with"
+       "gloss": "with younger brother"
       }
      ],
      "gloss": "with younger brother"
@@ -1065,22 +897,12 @@
      "surface": "கடுகினான்",
      "parts": [
       {
-       "text": "கடுகு",
+       "text": "கடுகினான்",
        "lemma": "கடுகு",
-       "gloss": "hasten"
-      },
-      {
-       "text": "இன்",
-       "lemma": "இன்",
-       "gloss": "past tense marker"
-      },
-      {
-       "text": "ஆன்",
-       "lemma": "ஆன்",
-       "gloss": "he"
+       "gloss": "he rushed"
       }
      ],
-     "gloss": "hastened"
+     "gloss": "rushed"
     }
    ]
   },
@@ -1095,7 +917,7 @@
        "gloss": "sage"
       }
      ],
-     "gloss": "sage's"
+     "gloss": "the sage's"
     },
     {
      "surface": "மைந்தன்",
@@ -1112,14 +934,9 @@
      "surface": "இந்திரன்தன்",
      "parts": [
       {
-       "text": "இந்திரன்",
+       "text": "இந்திரன்தன்",
        "lemma": "இந்திரன்",
-       "gloss": "Indra"
-      },
-      {
-       "text": "தன்",
-       "lemma": "தன்",
-       "gloss": "oblique suffix"
+       "gloss": "Indra's"
       }
      ],
      "gloss": "Indra's"
@@ -1128,14 +945,9 @@
      "surface": "மைந்தனோடு",
      "parts": [
       {
-       "text": "மைந்தன்",
+       "text": "மைந்தனோடு",
        "lemma": "மைந்தன்",
-       "gloss": "son"
-      },
-      {
-       "text": "ஓடு",
-       "lemma": "ஓடு",
-       "gloss": "with"
+       "gloss": "with son"
       }
      ],
      "gloss": "with son"
@@ -1144,22 +956,12 @@
      "surface": "முடுகினான்",
      "parts": [
       {
-       "text": "முடுகு",
+       "text": "முடுகினான்",
        "lemma": "முடுகு",
-       "gloss": "hasten"
-      },
-      {
-       "text": "இன்",
-       "lemma": "இன்",
-       "gloss": "past tense marker"
-      },
-      {
-       "text": "ஆன்",
-       "lemma": "ஆன்",
-       "gloss": "he"
+       "gloss": "he rushed"
       }
      ],
-     "gloss": "hastened"
+     "gloss": "rushed"
     }
    ]
   },
@@ -1169,17 +971,12 @@
      "surface": "தினகரன்தன்",
      "parts": [
       {
-       "text": "தினகரன்",
+       "text": "தினகரன்தன்",
        "lemma": "தினகரன்",
-       "gloss": "Sun"
-      },
-      {
-       "text": "தன்",
-       "lemma": "தன்",
-       "gloss": "oblique suffix"
+       "gloss": "Sun's"
       }
      ],
-     "gloss": "Sun's"
+     "gloss": "the Sun's"
     },
     {
      "surface": "மதலை",
@@ -1196,30 +993,20 @@
      "surface": "காலின்",
      "parts": [
       {
-       "text": "கால்",
+       "text": "காலின்",
        "lemma": "கால்",
-       "gloss": "wind"
-      },
-      {
-       "text": "இன்",
-       "lemma": "இன்",
-       "gloss": "oblique suffix"
+       "gloss": "Wind's"
       }
      ],
-     "gloss": "Wind's"
+     "gloss": "the Wind's"
     },
     {
      "surface": "மைந்தனோடு",
      "parts": [
       {
-       "text": "மைந்தன்",
+       "text": "மைந்தனோடு",
        "lemma": "மைந்தன்",
-       "gloss": "son"
-      },
-      {
-       "text": "ஓடு",
-       "lemma": "ஓடு",
-       "gloss": "with"
+       "gloss": "with son"
       }
      ],
      "gloss": "with son"
@@ -1228,19 +1015,9 @@
      "surface": "சீறினான்",
      "parts": [
       {
-       "text": "சீறு",
+       "text": "சீறினான்",
        "lemma": "சீறு",
-       "gloss": "rage"
-      },
-      {
-       "text": "இன்",
-       "lemma": "இன்",
-       "gloss": "past tense marker"
-      },
-      {
-       "text": "ஆன்",
-       "lemma": "ஆன்",
-       "gloss": "he"
+       "gloss": "he raged"
       }
      ],
      "gloss": "raged"
@@ -1253,14 +1030,9 @@
      "surface": "தனுவின்",
      "parts": [
       {
-       "text": "தனு",
+       "text": "தனுவின்",
        "lemma": "தனு",
        "gloss": "bow"
-      },
-      {
-       "text": "இன்",
-       "lemma": "இன்",
-       "gloss": "in"
       }
      ],
      "gloss": "in archery"
@@ -1271,7 +1043,7 @@
       {
        "text": "விஞ்சு",
        "lemma": "விஞ்சு",
-       "gloss": "excel"
+       "gloss": "excelled"
       }
      ],
      "gloss": "excelling"
@@ -1280,17 +1052,12 @@
      "surface": "தென்னனோடு",
      "parts": [
       {
-       "text": "தென்னன்",
+       "text": "தென்னனோடு",
        "lemma": "தென்னன்",
-       "gloss": "Southern King"
-      },
-      {
-       "text": "ஓடு",
-       "lemma": "ஓடு",
-       "gloss": "with"
+       "gloss": "with southern king"
       }
      ],
-     "gloss": "with the Southern King"
+     "gloss": "with the Pandya king"
     },
     {
      "surface": "சகுனி",
@@ -1318,22 +1085,12 @@
      "surface": "தொடங்கினான்",
      "parts": [
       {
-       "text": "தொடங்கு",
+       "text": "தொடங்கினான்",
        "lemma": "தொடங்கு",
-       "gloss": "begin"
-      },
-      {
-       "text": "இன்",
-       "lemma": "இன்",
-       "gloss": "past tense marker"
-      },
-      {
-       "text": "ஆன்",
-       "lemma": "ஆன்",
-       "gloss": "he"
+       "gloss": "he started"
       }
      ],
-     "gloss": "began"
+     "gloss": "started"
     }
    ]
   },
@@ -1345,23 +1102,18 @@
       {
        "text": "இனி",
        "lemma": "இனி",
-       "gloss": "hereafter"
+       "gloss": "now"
       }
      ],
-     "gloss": "hereafter"
+     "gloss": "now"
     },
     {
      "surface": "அகண்டமும்",
      "parts": [
       {
-       "text": "அகண்டம்",
+       "text": "அகண்டமும்",
        "lemma": "அகண்டம்",
-       "gloss": "universe"
-      },
-      {
-       "text": "உம்",
-       "lemma": "உம்",
-       "gloss": "and"
+       "gloss": "universe-and"
       }
      ],
      "gloss": "the entire universe"
@@ -1370,14 +1122,9 @@
      "surface": "சிதைக்கும்",
      "parts": [
       {
-       "text": "சிதை",
+       "text": "சிதைக்கும்",
        "lemma": "சிதை",
-       "gloss": "destroy"
-      },
-      {
-       "text": "க்கும்",
-       "lemma": "க்கும்",
-       "gloss": "future relative participle"
+       "gloss": "destroys"
       }
      ],
      "gloss": "destroying"
@@ -1388,10 +1135,10 @@
       {
        "text": "இறுதி",
        "lemma": "இறுதி",
-       "gloss": "end"
+       "gloss": "final"
       }
      ],
-     "gloss": "end"
+     "gloss": "final"
     },
     {
      "surface": "காலம்",
@@ -1408,14 +1155,9 @@
      "surface": "என்னவே",
      "parts": [
       {
-       "text": "என்ன",
+       "text": "என்னவே",
        "lemma": "என்",
        "gloss": "as if"
-      },
-      {
-       "text": "ஏ",
-       "lemma": "ஏ",
-       "gloss": "emphasis"
       }
      ],
      "gloss": "as if"
@@ -1451,7 +1193,7 @@
      "parts": [
       {
        "text": "மன்னர்",
-       "lemma": "மன்னன்",
+       "lemma": "மன்னர்",
        "gloss": "kings"
       }
      ],
@@ -1461,14 +1203,9 @@
      "surface": "தம்மில்",
      "parts": [
       {
-       "text": "தம்",
-       "lemma": "தான்",
-       "gloss": "themselves"
-      },
-      {
-       "text": "இல்",
-       "lemma": "இல்",
-       "gloss": "among"
+       "text": "தம்மில்",
+       "lemma": "தம்மில்",
+       "gloss": "among themselves"
       }
      ],
      "gloss": "among themselves"
@@ -1482,7 +1219,7 @@
        "gloss": "two persons"
       }
      ],
-     "gloss": "two persons"
+     "gloss": "in pairs"
     },
     {
      "surface": "ஆகி",
@@ -1493,7 +1230,7 @@
        "gloss": "having become"
       }
      ],
-     "gloss": "having become"
+     "gloss": "becoming"
     },
     {
      "surface": "அமர்",
@@ -1510,22 +1247,12 @@
      "surface": "செய்தார்",
      "parts": [
       {
-       "text": "செய்",
+       "text": "செய்தார்",
        "lemma": "செய்",
-       "gloss": "do"
-      },
-      {
-       "text": "த்",
-       "lemma": "த்",
-       "gloss": "past tense marker"
-      },
-      {
-       "text": "ஆர்",
-       "lemma": "ஆர்",
-       "gloss": "they"
+       "gloss": "they did"
       }
      ],
-     "gloss": "they did"
+     "gloss": "fought"
     }
    ]
   },
@@ -1558,7 +1285,7 @@
      "parts": [
       {
        "text": "வீரர்",
-       "lemma": "வீரன்",
+       "lemma": "வீரர்",
        "gloss": "warriors"
       }
      ],
@@ -1568,22 +1295,12 @@
      "surface": "செய்த",
      "parts": [
       {
-       "text": "செய்",
+       "text": "செய்த",
        "lemma": "செய்",
-       "gloss": "do"
-      },
-      {
-       "text": "த்",
-       "lemma": "த்",
-       "gloss": "past tense marker"
-      },
-      {
-       "text": "அ",
-       "lemma": "அ",
-       "gloss": "relative participle suffix"
+       "gloss": "done"
       }
      ],
-     "gloss": "performed"
+     "gloss": "displayed"
     },
     {
      "surface": "ஆண்மை",
@@ -1602,31 +1319,21 @@
       {
        "text": "சொல்லும்",
        "lemma": "சொல்",
-       "gloss": "speaking"
+       "gloss": "to tell"
       }
      ],
-     "gloss": "speaking"
+     "gloss": "to describe"
     },
     {
      "surface": "அளவதோ",
      "parts": [
       {
-       "text": "அளவு",
+       "text": "அளவதோ",
        "lemma": "அளவு",
-       "gloss": "limit"
-      },
-      {
-       "text": "அது",
-       "lemma": "அது",
-       "gloss": "it"
-      },
-      {
-       "text": "ஓ",
-       "lemma": "ஓ",
-       "gloss": "question marker"
+       "gloss": "limit-is-it"
       }
      ],
-     "gloss": "is it within limits?"
+     "gloss": "is it measurable?"
     }
    ]
   },
@@ -1680,22 +1387,12 @@
      "surface": "மோகரித்த",
      "parts": [
       {
-       "text": "மோகரி",
+       "text": "மோகரித்த",
        "lemma": "மோகரி",
-       "gloss": "clash"
-      },
-      {
-       "text": "த்த்",
-       "lemma": "த்த்",
-       "gloss": "past tense marker"
-      },
-      {
-       "text": "அ",
-       "lemma": "அ",
-       "gloss": "relative participle suffix"
+       "gloss": "who fought"
       }
      ],
-     "gloss": "clashed"
+     "gloss": "who fought"
     },
     {
      "surface": "தெவ்வர்தாம்",
@@ -1721,14 +1418,9 @@
      "surface": "வந்த",
      "parts": [
       {
-       "text": "வந்து",
+       "text": "வந்த",
        "lemma": "வரு",
-       "gloss": "come"
-      },
-      {
-       "text": "அ",
-       "lemma": "அ",
-       "gloss": "relative participle suffix"
+       "gloss": "which came"
       }
      ],
      "gloss": "which came"
@@ -1737,14 +1429,9 @@
      "surface": "வந்த",
      "parts": [
       {
-       "text": "வந்து",
+       "text": "வந்த",
        "lemma": "வரு",
-       "gloss": "come"
-      },
-      {
-       "text": "அ",
-       "lemma": "அ",
-       "gloss": "relative participle suffix"
+       "gloss": "which came"
       }
      ],
      "gloss": "which came"
@@ -1755,10 +1442,10 @@
       {
        "text": "வழி",
        "lemma": "வழி",
-       "gloss": "path"
+       "gloss": "way"
       }
      ],
-     "gloss": "path"
+     "gloss": "way"
     },
     {
      "surface": "மடங்க",
@@ -1766,7 +1453,7 @@
       {
        "text": "மடங்க",
        "lemma": "மடங்கு",
-       "gloss": "to retreat"
+       "gloss": "to turn back"
       }
      ],
      "gloss": "to retreat"
@@ -1807,10 +1494,10 @@
    ]
   }
  ],
- "literal": "Two and two directions having come, confronting warriors' armies / And the four having split differently, retreating as they were beaten, / Two and two and one in one bowstring release arrows discharging and discharging, he fought / He who attained the two, two, five, and two sciences. / While everyone retreated before the sharp-minded Drona, / Kuntibhoja, with countless thousands of designated chariots, / driving them to return and hastening, when he clashed with that sage, / The battlefield where they fought resembled the twilight sky, lo! / As Kuntibhoja closely pressed and bent his bow against the Guru, / The King of Madra hastened in the coming battle with his nephew. / The King of Malava, who came as the fire of great anger kindled, / hastened with the younger brother of the dark-hued Vishnu. / The sage's son hastened with Indra's son. / The Sun's son raged against the Wind's son. / Shakuni began a battle with the Southern King who excelled in archery. / As if it were the final time that destroys the entire universe hereafter, / whichever kings became pairs among themselves and fought, / is the valor performed by those respective warriors within limits to speak of? / The enemies themselves who clashed, advancing and conquering, / that army stood retreating along the very paths they came.",
- "translation": "The armies of warriors confronting from all four directions were beaten and split apart, retreating in different directions. Drona, who had mastered the forty branches of archery, fought fiercely, discharging four arrows at once in a single release of his bowstring. As everyone retreated before the sharp-minded Drona, Kuntibhoja drove forward with countless thousands of chosen chariots, hastening to clash with the sage. Lo! The battlefield where they fought resembled the crimson twilight sky. As Kuntibhoja closely pressed and bent his bow against the Guru, the King of Madra (Shalya) rushed into battle against his own nephews (Nakula and Sahadeva). The King of Malava, burning like a kindled fire of intense rage, hastened against the younger brother of the dark-hued Krishna (Satyaki). The sage's son (Ashwatthama) rushed against Indra's son (Arjuna). The Sun's son (Karna) raged against the Wind's son (Bhima). Shakuni began a duel with the Southern Pandya King, who excelled in archery. As if it were the final dissolution destroying the entire universe, various kings paired up and clashed with one another. Is it possible to describe the immense valor displayed by those respective warriors? The enemy forces, who had previously advanced with victorious pride, were forced to turn back and stand retreating along the very paths they had come.",
- "modern": "நான்கு திசைகளிலிருந்தும் வந்து எதிர்த்த வீரர்களின் சேனைகள், அடிபட்டு வெவ்வேறு திசைகளில் சிதறிப் பின்வாங்கின. வில்வித்தையின் நாற்பது கலைகளையும் கற்ற துரோணர், தன் வில் நாணிலிருந்து ஒரே சமயத்தில் நான்கு அம்புகளைத் தொடுத்து எய்து போர் புரிந்தார். கூர்மையான அறிவுடைய துரோணருக்கு முன்னால் அனைவரும் பின்வாங்கி ஓட, குந்திபோஜன் எண்ணற்ற ஆயிரக்கணக்கான தேர்களுடன் விரைந்து வந்து அந்த முனிவரோடு போரிட்டான். அவர்கள் போர் புரிந்த அந்தப் போர்க்களம் அந்தி நேரத்து வானத்தைப் போலச் சிவந்து காணப்பட்டது. குந்திபோஜன் துரோணரை நெருங்கித் தன் வில்லை வளைத்துப் போரிட்டபோது, மத்திர நாட்டு மன்னனான சல்யன் தன் மருகர்களோடு (நகுல சகாதேவர்களோடு) போரிட விரைந்தான். மிகுந்த கோபத்தீ மூள வந்த மாளவ நாட்டு மன்னன், கரிய நிறமுடைய கண்ணனின் தம்பியான சாத்தியகியோடு விரைந்து போரிட்டான். துரோணரின் மகனான அசுவத்தாமன் இந்திரனின் மகனான அருச்சுனனோடு விரைந்து போரிட்டான். சூரியனின் மகனான கர்ணன் காற்றின் மகனான வீமனோடு கோபித்துப் போரிட்டான். வில்வித்தையில் சிறந்த தென்னாட்டுக் பாண்டிய மன்னனோடு சகுனி போர் செய்யத் தொடங்கினான். இனி இந்த உலகம் முழுவதையும் அழிக்கும் ஊழிக்காலம் வந்துவிட்டது என்று சொல்லும்படி, எந்தெந்த அரசர்கள் தங்களுக்குள் இருவராக இணைந்து போரிட்டார்களோ, அந்தந்த வீரர்கள் காட்டிய வீரத்தை நம்மால் சொல்ல முடியுமோ? முதலில் வெற்றி பெற்று ஆரவாரம் செய்த பகைவர்கள், தாங்கள் வந்த வழியிலேயே பின்வாங்கி ஓடும்படி அந்தச் சேனை நின்றது.",
- "explanation": "This section comprises verses 6 to 10 of the 15th Day of War (Patiṉaintām pōrc carukkam) in Villiputtūrār's Villi Bhāratam. It depicts the fierce individual duels that broke out on the battlefield of Kurukshetra on the fifteenth day of the war. The preceptor Drona, having mastered the forty branches of archery, dominates the field, prompting Kuntibhoja to confront him with thousands of chariots. The poet compares the blood-drenched battlefield to the crimson twilight sky (anti vāṉam). The verses then systematically list the major duels: Shalya against his nephews Nakula and Sahadeva, the King of Malava against Satyaki, Ashwatthama against Arjuna, Karna against Bhima, and Shakuni against the Pandya king. The scale of the conflict is likened to the final cosmic dissolution (iṟuti kālam) that destroys the universe.",
+ "literal": "Two and two directions having come, opposing warriors' armies / two and two also differently having split, showing back, having beaten / two and two and one in a single shot arrows discharging discharging, battle he did / two, two, five, and two which became sciences he mastered / intellect sharp Drona to, everyone retreating / Kuntibhoja countless thousands designated chariots with / driving forward, again rushing, that sage with fought when / evening sky resembled, lo! battle fought battlefield / with the Guru approaching, attacking, Kuntibhoja bow as he bent / coming in battle, Madra king's his nephew with rushed / hostility increased angry fire flaring up, came Malava king / dark colored Anantasayi's younger brother with rushed / sage's son, Indra's his son with rushed / Sun's son, Wind's son with raged / bow-excelling southern king with Shakuni battle started / now the entire universe destroying final time as if / whichever whichever kings among themselves in pairs becoming battle did / those those warriors displayed valor to describe is it measurable? / advancing advancing, winning winning, who fought fiercely, the enemies / came came way to retreat stood that army",
+ "translation": "The armies of warriors coming from all four directions were split and beaten back. Drona, who had mastered the forty-two arts of warfare, discharged arrows in rapid succession, making everyone retreat. When Kuntibhoja drove forward with countless thousands of chariots and clashed with the sage, the battlefield resembled the crimson evening sky. As Kuntibhoja bent his bow and attacked the Guru, the king of Madra's nephew rushed into the fray. The king of Malava, burning like a fierce fire, clashed with Satyaki, the younger brother of the dark-hued Krishna. The sage's son Ashwatthama rushed against Indra's son Arjuna, while the Sun's son Karna raged against the Wind's son Bhima. Shakuni engaged in battle with the southern Pandya king, who excelled in archery. It seemed as if the final hour of cosmic destruction had arrived, as kings fought in pairs. Is it possible to describe the valor displayed by those warriors? The enemy forces, who had previously advanced with victories, were forced to retreat along the very paths they had come.",
+ "modern": "நான்கு திசைகளிலிருந்தும் வந்து எதிர்த்த வீரர்களின் சேனைகள் சிதறி ஓடும்படி, வில்வித்தையில் சிறந்த துரோணர் தன் அம்புகளைத் தொடர்ந்து எய்து போர் புரிந்தார். நாற்பத்திரண்டு கலைகளையும் கற்ற துரோணரின் கூர்மையான அறிவுக்கு முன்னால் அனைவரும் தோற்று ஓடினர். அப்போது குந்திபோஜன் எண்ணற்ற தேர்களுடன் வந்து அந்த முனிவரோடு போரிட்டபோது, போர்க்களம் குருதியால் சிவந்து அந்தி வானம் போல் காட்சியளித்தது. குந்திபோஜன் தன் வில்லை வளைத்துத் துரோணரைத் தாக்கியபோது, மத்திர நாட்டு மன்னனின் மருகன் அவனோடு போரிட விரைந்தான். கோபத்தீயோடு வந்த மாளவ நாட்டு மன்னன், கரிய நிறத்துக் கண்ணனின் தம்பியான சாம்பனோடு (அல்லது சாத்தியகியோடு) போரிட்டான். துரோணரின் மகன் அசுவத்தாமன் இந்திரனின் மகன் அருச்சுனனோடும், சூரியனின் மகன் கர்ணன் காற்றின் மகன் பீமனோடும் சினந்து போரிட்டனர். வில்வித்தையில் சிறந்த பாண்டிய மன்னனோடு சகுனி போர் புரிந்தான். உலகமே அழியும் ஊழிக்காலம் வந்துவிட்டது போல அரசர்கள் இருவர் இருவராக இணைந்து போரிட்டனர். அந்த வீரர்கள் காட்டிய வீரத்தை யாரால் விவரிக்க முடியும்? இதுவரை வெற்றி பெற்று முன்னேறி வந்த பகைவர்கள் அனைவரும் வந்த வழியே பின்வாங்கி ஓடினர்.",
+ "explanation": "This section comprises verses 6 to 10 of the 15th Day of War (Patiṉaintām pōrc carukkam) in Villi Bhāratam, depicting the intense clashes on the Kurukshetra battlefield. Following Drona's fierce onslaught that scatters the Pandava forces, Kuntibhoja leads a massive chariot charge against him, turning the battlefield red like the twilight sky. The narrative then details several key individual duels: the Malava king against Satyaki, Ashwatthama against Arjuna, Karna against Bhima, and Shakuni against the Pandya king. The poet uses the imagery of the cosmic destruction (Pralaya) to convey the scale and intensity of these paired combats. Ultimately, the advancing enemy forces are broken and forced to retreat along the paths they came, highlighting the shifting fortunes of the epic war.",
  "model": "gemini-3.5-flash",
  "generated": "2026-12-06"
 }

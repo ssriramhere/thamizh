@@ -60,12 +60,17 @@
      "surface": "நவில",
      "parts": [
       {
-       "text": "நவில",
+       "text": "நவில்",
        "lemma": "navil",
-       "gloss": "to speak"
+       "gloss": "to say"
+      },
+      {
+       "text": "அ",
+       "lemma": "a",
+       "gloss": "as"
       }
      ],
-     "gloss": "as spoke"
+     "gloss": "as declared"
     },
     {
      "surface": "வெஞ்",
@@ -100,11 +105,11 @@
      "parts": [
       {
        "text": "நாதன்",
-       "lemma": "nāthaṉ",
-       "gloss": "commander"
+       "lemma": "nātaṉ",
+       "gloss": "lord"
       }
      ],
-     "gloss": "commander"
+     "gloss": "lord"
     }
    ]
   },
@@ -116,10 +121,10 @@
       {
        "text": "மா",
        "lemma": "mā",
-       "gloss": "horse"
+       "gloss": "great"
       }
      ],
-     "gloss": "horse"
+     "gloss": "great"
     },
     {
      "surface": "மரு",
@@ -149,7 +154,7 @@
      "parts": [
       {
        "text": "வரூதினி",
-       "lemma": "varūtiṉi",
+       "lemma": "varūtini",
        "gloss": "army"
       }
      ],
@@ -186,12 +191,17 @@
      "surface": "அஞ்சி",
      "parts": [
       {
-       "text": "அஞ்சி",
+       "text": "அஞ்சு",
        "lemma": "añcu",
-       "gloss": "fearing"
+       "gloss": "to fear"
+      },
+      {
+       "text": "இ",
+       "lemma": "i",
+       "gloss": "having"
       }
      ],
-     "gloss": "fearing"
+     "gloss": "having feared"
     },
     {
      "surface": "வெருவெய்த",
@@ -204,7 +214,7 @@
       {
        "text": "எய்த",
        "lemma": "eyta",
-       "gloss": "to attain"
+       "gloss": "to reach"
       }
      ],
      "gloss": "to tremble with fear"
@@ -219,10 +229,10 @@
       {
        "text": "நேமி",
        "lemma": "nēmi",
-       "gloss": "wheel"
+       "gloss": "wheel/circular"
       }
      ],
-     "gloss": "wheel"
+     "gloss": "circular"
     },
     {
      "surface": "வியூகமதாக",
@@ -230,23 +240,33 @@
       {
        "text": "வியூகம்",
        "lemma": "viyūkam",
-       "gloss": "formation"
+       "gloss": "battle formation"
       },
       {
-       "text": "அதாக",
-       "lemma": "atāka",
+       "text": "அது",
+       "lemma": "atu",
+       "gloss": "that"
+      },
+      {
+       "text": "ஆக",
+       "lemma": "āka",
        "gloss": "as"
       }
      ],
-     "gloss": "as a formation"
+     "gloss": "as a battle formation"
     },
     {
      "surface": "வகுத்து",
      "parts": [
       {
-       "text": "வகுத்து",
+       "text": "வகு",
        "lemma": "vaku",
-       "gloss": "having arranged"
+       "gloss": "to arrange"
+      },
+      {
+       "text": "த்து",
+       "lemma": "ttu",
+       "gloss": "having"
       }
      ],
      "gloss": "having arranged"
@@ -268,10 +288,10 @@
       {
        "text": "நின்று",
        "lemma": "நின்று",
-       "gloss": "standing"
+       "gloss": "having stood"
       }
      ],
-     "gloss": "standing",
+     "gloss": "having stood",
      "split_unverified": true
     },
     {
@@ -280,10 +300,10 @@
       {
        "text": "போர்",
        "lemma": "pōr",
-       "gloss": "battle"
+       "gloss": "war"
       }
      ],
-     "gloss": "battle"
+     "gloss": "war"
     },
     {
      "surface": "செய்",
@@ -302,10 +322,10 @@
       {
        "text": "நிலயத்தில்",
        "lemma": "நிலயத்தில்",
-       "gloss": "in the place"
+       "gloss": "in the station"
       }
      ],
-     "gloss": "in the place",
+     "gloss": "in the station",
      "split_unverified": true
     }
    ]
@@ -329,10 +349,10 @@
       {
        "text": "வயம்",
        "lemma": "vayam",
-       "gloss": "strength"
+       "gloss": "victory/strength"
       }
      ],
-     "gloss": "strength"
+     "gloss": "victory"
     },
     {
      "surface": "புனை",
@@ -340,10 +360,10 @@
       {
        "text": "புனை",
        "lemma": "puṉai",
-       "gloss": "decorated"
+       "gloss": "adorned"
       }
      ],
-     "gloss": "decorated"
+     "gloss": "adorned"
     },
     {
      "surface": "தேரினை",
@@ -354,8 +374,13 @@
        "gloss": "chariot"
       },
       {
-       "text": "இனை",
-       "lemma": "iṉai",
+       "text": "இன்",
+       "lemma": "iṉ",
+       "gloss": "increment"
+      },
+      {
+       "text": "ஐ",
+       "lemma": "ai",
        "gloss": "accusative"
       }
      ],
@@ -366,11 +391,12 @@
      "parts": [
       {
        "text": "விட்டு",
-       "lemma": "viṭu",
+       "lemma": "விட்டு",
        "gloss": "having left"
       }
      ],
-     "gloss": "leaving"
+     "gloss": "having left",
+     "split_unverified": true
     },
     {
      "surface": "ஒரு",
@@ -381,18 +407,19 @@
        "gloss": "one"
       }
      ],
-     "gloss": "a"
+     "gloss": "one"
     },
     {
      "surface": "வெம்",
      "parts": [
       {
        "text": "வெம்",
-       "lemma": "vem",
+       "lemma": "வெம்",
        "gloss": "fierce"
       }
      ],
-     "gloss": "fierce"
+     "gloss": "fierce",
+     "split_unverified": true
     },
     {
      "surface": "போர்",
@@ -400,10 +427,10 @@
       {
        "text": "போர்",
        "lemma": "pōr",
-       "gloss": "battle"
+       "gloss": "war"
       }
      ],
-     "gloss": "battle"
+     "gloss": "war"
     },
     {
      "surface": "வேழம்",
@@ -426,10 +453,10 @@
       {
        "text": "அடிக்",
        "lemma": "அடிக்",
-       "gloss": "foot"
+       "gloss": "base"
       }
      ],
-     "gloss": "foot",
+     "gloss": "base",
      "split_unverified": true
     },
     {
@@ -448,11 +475,12 @@
      "parts": [
       {
        "text": "கனத்து",
-       "lemma": "kaṉa",
+       "lemma": "கனத்து",
        "gloss": "having become heavy"
       }
      ],
-     "gloss": "being heavy"
+     "gloss": "having become heavy",
+     "split_unverified": true
     },
     {
      "surface": "மதம்",
@@ -471,10 +499,10 @@
       {
        "text": "பொழி",
        "lemma": "poḻi",
-       "gloss": "pouring"
+       "gloss": "to shower"
       }
      ],
-     "gloss": "pouring"
+     "gloss": "showering"
     },
     {
      "surface": "ஆழியின்",
@@ -503,10 +531,10 @@
       {
        "text": "உம்",
        "lemma": "um",
-       "gloss": "also"
+       "gloss": "even"
       }
      ],
-     "gloss": "to the extent of"
+     "gloss": "even the measure"
     },
     {
      "surface": "புகரால்",
@@ -514,12 +542,12 @@
       {
        "text": "புகர்",
        "lemma": "pukar",
-       "gloss": "spots"
+       "gloss": "spots/splendor"
       },
       {
        "text": "ஆல்",
        "lemma": "āl",
-       "gloss": "by"
+       "gloss": "with"
       }
      ],
      "gloss": "with spots"
@@ -543,12 +571,17 @@
      "surface": "எய்தி",
      "parts": [
       {
-       "text": "எய்தி",
-       "lemma": "ey",
-       "gloss": "having attained"
+       "text": "எய்து",
+       "lemma": "eytu",
+       "gloss": "to attain"
+      },
+      {
+       "text": "இ",
+       "lemma": "i",
+       "gloss": "having"
       }
      ],
-     "gloss": "attaining"
+     "gloss": "having attained"
     }
    ]
   },
@@ -559,29 +592,29 @@
      "parts": [
       {
        "text": "மடிக்கினும்",
-       "lemma": "maṭi",
+       "lemma": "மடி",
        "gloss": "even if folded"
       }
      ],
-     "gloss": "even when folded"
+     "gloss": "even if folded"
     },
     {
      "surface": "மண்",
      "parts": [
       {
        "text": "மண்",
-       "lemma": "maṇ",
-       "gloss": "ground"
+       "lemma": "மண்",
+       "gloss": "earth"
       }
      ],
-     "gloss": "ground"
+     "gloss": "earth"
     },
     {
      "surface": "உறு",
      "parts": [
       {
        "text": "உறு",
-       "lemma": "uṟu",
+       "lemma": "உறு",
        "gloss": "touching"
       }
      ],
@@ -592,13 +625,13 @@
      "parts": [
       {
        "text": "கை",
-       "lemma": "kai",
+       "lemma": "கை",
        "gloss": "trunk"
       },
       {
        "text": "அது",
-       "lemma": "atu",
-       "gloss": "having"
+       "lemma": "அது",
+       "gloss": "it"
       }
      ],
      "gloss": "having a trunk"
@@ -632,13 +665,13 @@
      "parts": [
       {
        "text": "வாய்",
-       "lemma": "vāy",
+       "lemma": "வாய்",
        "gloss": "mouth"
       },
       {
        "text": "அது",
-       "lemma": "atu",
-       "gloss": "having"
+       "lemma": "அது",
+       "gloss": "it"
       }
      ],
      "gloss": "having a mouth"
@@ -648,7 +681,7 @@
      "parts": [
       {
        "text": "தேயா",
-       "lemma": "tēy",
+       "lemma": "தேய்",
        "gloss": "unwaning"
       }
      ],
@@ -659,13 +692,13 @@
      "parts": [
       {
        "text": "மதி",
-       "lemma": "mati",
+       "lemma": "மதி",
        "gloss": "moon"
       },
       {
        "text": "தன்னை",
-       "lemma": "taṉṉai",
-       "gloss": "itself"
+       "lemma": "தான்",
+       "gloss": "itself (accusative)"
       }
      ],
      "gloss": "the moon itself"
@@ -678,12 +711,17 @@
      "surface": "ஒடித்து",
      "parts": [
       {
-       "text": "ஒடித்து",
+       "text": "ஒடி",
        "lemma": "oṭi",
-       "gloss": "having broken"
+       "gloss": "to break"
+      },
+      {
+       "text": "த்து",
+       "lemma": "ttu",
+       "gloss": "having"
       }
      ],
-     "gloss": "breaking"
+     "gloss": "having broken"
     },
     {
      "surface": "இரு",
@@ -694,7 +732,7 @@
        "gloss": "two"
       }
      ],
-     "gloss": "both"
+     "gloss": "two"
     },
     {
      "surface": "பக்கமும்",
@@ -707,23 +745,28 @@
       {
        "text": "உம்",
        "lemma": "um",
-       "gloss": "also"
+       "gloss": "and"
       }
      ],
-     "gloss": "sides"
+     "gloss": "both sides"
     },
     {
      "surface": "வைத்தென",
      "parts": [
       {
-       "text": "வைத்து",
+       "text": "வை",
        "lemma": "vai",
-       "gloss": "having placed"
+       "gloss": "to place"
+      },
+      {
+       "text": "த்து",
+       "lemma": "ttu",
+       "gloss": "having"
       },
       {
        "text": "என",
        "lemma": "eṉa",
-       "gloss": "as if"
+       "gloss": "as"
       }
      ],
      "gloss": "as if placed"
@@ -734,32 +777,42 @@
       {
        "text": "மகரிகை",
        "lemma": "makarikai",
-       "gloss": "forehead plate"
+       "gloss": "tusk-shield"
       }
      ],
-     "gloss": "ornamental plates"
+     "gloss": "tusk-shield"
     },
     {
      "surface": "ஒன்றி",
      "parts": [
       {
-       "text": "ஒன்றி",
+       "text": "ஒன்று",
        "lemma": "oṉṟu",
-       "gloss": "having matched"
+       "gloss": "to unite"
+      },
+      {
+       "text": "இ",
+       "lemma": "i",
+       "gloss": "having"
       }
      ],
-     "gloss": "matching"
+     "gloss": "having united"
     },
     {
      "surface": "ஒன்றி",
      "parts": [
       {
-       "text": "ஒன்றி",
+       "text": "ஒன்று",
        "lemma": "oṉṟu",
-       "gloss": "having matched"
+       "gloss": "to unite"
+      },
+      {
+       "text": "இ",
+       "lemma": "i",
+       "gloss": "having"
       }
      ],
-     "gloss": "matching"
+     "gloss": "having united"
     }
    ]
   },
@@ -774,7 +827,7 @@
        "gloss": "enemies"
       }
      ],
-     "gloss": "enemies'"
+     "gloss": "enemies"
     },
     {
      "surface": "மெய்",
@@ -795,12 +848,17 @@
      "surface": "இடிக்கும்",
      "parts": [
       {
-       "text": "இடிக்கும்",
+       "text": "இடி",
        "lemma": "iṭi",
-       "gloss": "piercing"
+       "gloss": "to strike"
+      },
+      {
+       "text": "க்கும்",
+       "lemma": "kkum",
+       "gloss": "which"
       }
      ],
-     "gloss": "piercing"
+     "gloss": "which strikes"
     },
     {
      "surface": "மருப்பது",
@@ -813,7 +871,7 @@
       {
        "text": "அது",
        "lemma": "atu",
-       "gloss": "having"
+       "gloss": "it"
       }
      ],
      "gloss": "having tusks"
@@ -824,7 +882,7 @@
       {
        "text": "புன்னை",
        "lemma": "puṉṉai",
-       "gloss": "Punnai tree"
+       "gloss": "punnai tree"
       },
       {
        "text": "இன்",
@@ -832,7 +890,7 @@
        "gloss": "of"
       }
      ],
-     "gloss": "of the Punnai tree"
+     "gloss": "of the punnai tree"
     },
     {
      "surface": "நாள்மலர்",
@@ -840,7 +898,7 @@
       {
        "text": "நாள்",
        "lemma": "nāḷ",
-       "gloss": "fresh day"
+       "gloss": "fresh"
       },
       {
        "text": "மலர்",
@@ -854,12 +912,17 @@
      "surface": "என்னும்",
      "parts": [
       {
-       "text": "என்னும்",
+       "text": "என்",
        "lemma": "eṉ",
-       "gloss": "resembling"
+       "gloss": "to say"
+      },
+      {
+       "text": "உம்",
+       "lemma": "um",
+       "gloss": "which"
       }
      ],
-     "gloss": "resembling"
+     "gloss": "called"
     },
     {
      "surface": "சீரது",
@@ -872,10 +935,10 @@
       {
        "text": "அது",
        "lemma": "atu",
-       "gloss": "having"
+       "gloss": "it"
       }
      ],
-     "gloss": "having the excellence"
+     "gloss": "having excellence"
     }
    ]
   },
@@ -890,7 +953,7 @@
        "gloss": "two"
       }
      ],
-     "gloss": "both"
+     "gloss": "two"
     },
     {
      "surface": "கண்ணும்",
@@ -903,10 +966,10 @@
       {
        "text": "உம்",
        "lemma": "um",
-       "gloss": "also"
+       "gloss": "and"
       }
      ],
-     "gloss": "eyes"
+     "gloss": "and eyes"
     }
    ]
   },
@@ -923,10 +986,10 @@
       {
        "text": "உம்",
        "lemma": "um",
-       "gloss": "also"
+       "gloss": "and"
       }
      ],
-     "gloss": "tilaka mark"
+     "gloss": "and tilaka mark"
     },
     {
      "surface": "ஓடையும்",
@@ -934,15 +997,15 @@
       {
        "text": "ஓடை",
        "lemma": "ōṭai",
-       "gloss": "forehead plate"
+       "gloss": "frontal plate"
       },
       {
        "text": "உம்",
        "lemma": "um",
-       "gloss": "also"
+       "gloss": "and"
       }
      ],
-     "gloss": "forehead plate"
+     "gloss": "and frontal plate"
     },
     {
      "surface": "இலகுறு",
@@ -971,7 +1034,7 @@
       {
        "text": "அது",
        "lemma": "atu",
-       "gloss": "having"
+       "gloss": "it"
       }
      ],
      "gloss": "having a forehead"
@@ -982,10 +1045,10 @@
       {
        "text": "ஆலவட்டச்",
        "lemma": "ஆலவட்டச்",
-       "gloss": "large fan-like"
+       "gloss": "circular fan-like"
       }
      ],
-     "gloss": "large fan-like",
+     "gloss": "circular fan-like",
      "split_unverified": true
     },
     {
@@ -999,7 +1062,7 @@
       {
        "text": "ஆலே",
        "lemma": "ālē",
-       "gloss": "by"
+       "gloss": "with"
       }
      ],
      "gloss": "with ears"
@@ -1045,9 +1108,14 @@
      "surface": "உய்ப்பது",
      "parts": [
       {
-       "text": "உய்ப்பது",
+       "text": "உய்",
        "lemma": "uy",
-       "gloss": "sending"
+       "gloss": "to send"
+      },
+      {
+       "text": "ப்பது",
+       "lemma": "ppatu",
+       "gloss": "that which does"
       }
      ],
      "gloss": "sending"
@@ -1057,11 +1125,12 @@
      "parts": [
       {
        "text": "செம்",
-       "lemma": "cem",
+       "lemma": "செம்",
        "gloss": "red"
       }
      ],
-     "gloss": "red"
+     "gloss": "red",
+     "split_unverified": true
     },
     {
      "surface": "புகர்",
@@ -1072,7 +1141,7 @@
        "gloss": "spots"
       }
      ],
-     "gloss": "spotted"
+     "gloss": "spots"
     },
     {
      "surface": "பட்டின்",
@@ -1088,7 +1157,7 @@
        "gloss": "of"
       }
      ],
-     "gloss": "silk"
+     "gloss": "of silk"
     },
     {
      "surface": "தொழிலின்",
@@ -1096,15 +1165,15 @@
       {
        "text": "தொழில்",
        "lemma": "toḻil",
-       "gloss": "craft"
+       "gloss": "workmanship"
       },
       {
        "text": "இன்",
        "lemma": "iṉ",
-       "gloss": "of"
+       "gloss": "with"
       }
      ],
-     "gloss": "craft"
+     "gloss": "with workmanship"
     }
    ]
   },
@@ -1114,12 +1183,17 @@
      "surface": "பயில்கிற்பது",
      "parts": [
       {
-       "text": "பயில்கிற்பது",
+       "text": "பயில்",
        "lemma": "payil",
-       "gloss": "resembling"
+       "gloss": "to practice"
+      },
+      {
+       "text": "கிற்பது",
+       "lemma": "kiṟpatu",
+       "gloss": "that which is able to"
       }
      ],
-     "gloss": "resembling"
+     "gloss": "accustomed to"
     }
    ]
   },
@@ -1129,17 +1203,13 @@
      "surface": "உலகினை",
      "parts": [
       {
-       "text": "உலக",
-       "lemma": "ulaku",
-       "gloss": "world"
-      },
-      {
-       "text": "இனை",
-       "lemma": "iṉai",
-       "gloss": "accusative"
+       "text": "உலகினை",
+       "lemma": "உலகினை",
+       "gloss": "the world"
       }
      ],
-     "gloss": "the world"
+     "gloss": "the world",
+     "split_unverified": true
     },
     {
      "surface": "மேல்கொளுமவனது",
@@ -1165,7 +1235,7 @@
        "gloss": "of"
       }
      ],
-     "gloss": "of the one who conquers"
+     "gloss": "of him who rules"
     },
     {
      "surface": "எனக்",
@@ -1173,10 +1243,10 @@
       {
        "text": "எனக்",
        "lemma": "எனக்",
-       "gloss": "saying"
+       "gloss": "as if"
       }
      ],
-     "gloss": "saying",
+     "gloss": "as if",
      "split_unverified": true
     },
     {
@@ -1185,7 +1255,7 @@
       {
        "text": "களி",
        "lemma": "kaḷi",
-       "gloss": "musth"
+       "gloss": "musth/joy"
       }
      ],
      "gloss": "musth"
@@ -1194,12 +1264,17 @@
      "surface": "ஊறியதால்",
      "parts": [
       {
-       "text": "ஊறியதால்",
+       "text": "ஊறு",
        "lemma": "ūṟu",
-       "gloss": "because of overflowing"
+       "gloss": "to flow"
+      },
+      {
+       "text": "இயதால்",
+       "lemma": "iyatāl",
+       "gloss": "because of"
       }
      ],
-     "gloss": "because of overflowing"
+     "gloss": "because of flowing"
     },
     {
      "surface": "அங்குலம்",
@@ -1207,21 +1282,22 @@
       {
        "text": "அங்குலம்",
        "lemma": "aṅkulam",
-       "gloss": "finger"
+       "gloss": "finger/inch"
       }
      ],
-     "gloss": "finger-like trunk tip"
+     "gloss": "fingers"
     },
     {
      "surface": "ஒத்து",
      "parts": [
       {
        "text": "ஒத்து",
-       "lemma": "ol",
+       "lemma": "ஒத்து",
        "gloss": "resembling"
       }
      ],
-     "gloss": "resembling"
+     "gloss": "resembling",
+     "split_unverified": true
     }
    ]
   },
@@ -1231,12 +1307,17 @@
      "surface": "குலவிய",
      "parts": [
       {
-       "text": "குலவிய",
+       "text": "குலவு",
        "lemma": "kulavu",
-       "gloss": "splendid"
+       "gloss": "to shine"
+      },
+      {
+       "text": "இய",
+       "lemma": "iya",
+       "gloss": "which"
       }
      ],
-     "gloss": "splendid"
+     "gloss": "prominent"
     },
     {
      "surface": "மத்தகம்",
@@ -1244,21 +1325,22 @@
       {
        "text": "மத்தகம்",
        "lemma": "mattakam",
-       "gloss": "forehead"
+       "gloss": "temple/forehead"
       }
      ],
-     "gloss": "forehead"
+     "gloss": "temple"
     },
     {
      "surface": "ஒத்த",
      "parts": [
       {
        "text": "ஒத்த",
-       "lemma": "ol",
-       "gloss": "matching"
+       "lemma": "ஒத்த",
+       "gloss": "resembling"
       }
      ],
-     "gloss": "matching"
+     "gloss": "resembling",
+     "split_unverified": true
     },
     {
      "surface": "கழுத்தில்",
@@ -1280,23 +1362,29 @@
      "surface": "உயர்ந்தது",
      "parts": [
       {
-       "text": "உயர்ந்தது",
+       "text": "உயர்",
        "lemma": "uyar",
-       "gloss": "that which is high"
+       "gloss": "to rise"
+      },
+      {
+       "text": "ந்தது",
+       "lemma": "ntatu",
+       "gloss": "that which did"
       }
      ],
-     "gloss": "being high"
+     "gloss": "that which rose high"
     },
     {
      "surface": "அம்",
      "parts": [
       {
        "text": "அம்",
-       "lemma": "am",
+       "lemma": "அம்",
        "gloss": "beautiful"
       }
      ],
-     "gloss": "beautiful"
+     "gloss": "beautiful",
+     "split_unverified": true
     },
     {
      "surface": "பொன்",
@@ -1319,17 +1407,17 @@
       {
        "text": "குவடு",
        "lemma": "kuvaṭu",
-       "gloss": "mountain peak"
+       "gloss": "peak"
       }
      ],
-     "gloss": "mountain peak"
+     "gloss": "peak"
     },
     {
      "surface": "என்ன",
      "parts": [
       {
        "text": "என்ன",
-       "lemma": "eṉa",
+       "lemma": "eṉṉa",
        "gloss": "like"
       }
      ],
@@ -1345,10 +1433,10 @@
       {
        "text": "உரத்தினில்",
        "lemma": "உரத்தினில்",
-       "gloss": "on its chest"
+       "gloss": "in the chest"
       }
      ],
-     "gloss": "on its chest",
+     "gloss": "in the chest",
      "split_unverified": true
     },
     {
@@ -1369,7 +1457,7 @@
       {
        "text": "சுழி",
        "lemma": "cuḻi",
-       "gloss": "whorls"
+       "gloss": "whorl"
       }
      ],
      "gloss": "whorls"
@@ -1378,9 +1466,14 @@
      "surface": "உடையது",
      "parts": [
       {
-       "text": "உடையது",
+       "text": "உடை",
        "lemma": "uṭai",
        "gloss": "having"
+      },
+      {
+       "text": "அது",
+       "lemma": "atu",
+       "gloss": "it"
       }
      ],
      "gloss": "having"
@@ -1394,7 +1487,7 @@
        "gloss": "leg"
       }
      ],
-     "gloss": "leg"
+     "gloss": "legs"
     },
     {
      "surface": "வலி",
@@ -1438,12 +1531,17 @@
      "surface": "என்று",
      "parts": [
       {
-       "text": "என்று",
+       "text": "என்",
        "lemma": "eṉ",
-       "gloss": "saying"
+       "gloss": "to say"
+      },
+      {
+       "text": "று",
+       "lemma": "ṟu",
+       "gloss": "having"
       }
      ],
-     "gloss": "saying"
+     "gloss": "thus"
     },
     {
      "surface": "உரை",
@@ -1464,12 +1562,17 @@
      "surface": "செய்யும்",
      "parts": [
       {
-       "text": "செய்யும்",
+       "text": "செய்",
        "lemma": "cey",
-       "gloss": "making"
+       "gloss": "to do"
+      },
+      {
+       "text": "உம்",
+       "lemma": "um",
+       "gloss": "which"
       }
      ],
-     "gloss": "making"
+     "gloss": "doing"
     },
     {
      "surface": "தரத்தது",
@@ -1477,10 +1580,10 @@
       {
        "text": "தரத்தது",
        "lemma": "தரத்தது",
-       "gloss": "having the quality"
+       "gloss": "having the nature"
       }
      ],
-     "gloss": "having the quality",
+     "gloss": "having the nature",
      "split_unverified": true
     }
    ]
@@ -1491,14 +1594,9 @@
      "surface": "வெண்ணெய்",
      "parts": [
       {
-       "text": "வெண்",
-       "lemma": "veḷ",
-       "gloss": "white"
-      },
-      {
-       "text": "நெய்",
-       "lemma": "ney",
-       "gloss": "ghee"
+       "text": "வெண்ணெய்",
+       "lemma": "veṇṇey",
+       "gloss": "butter"
       }
      ],
      "gloss": "butter"
@@ -1532,33 +1630,36 @@
      "parts": [
       {
        "text": "தண்",
-       "lemma": "taṇ",
+       "lemma": "தண்",
        "gloss": "cool"
       }
      ],
-     "gloss": "cool"
+     "gloss": "cool",
+     "split_unverified": true
     },
     {
      "surface": "அம்",
      "parts": [
       {
        "text": "அம்",
-       "lemma": "am",
+       "lemma": "அம்",
        "gloss": "beautiful"
       }
      ],
-     "gloss": "beautiful"
+     "gloss": "beautiful",
+     "split_unverified": true
     },
     {
      "surface": "துளவன்",
      "parts": [
       {
        "text": "துளவன்",
-       "lemma": "tuḷavaṉ",
-       "gloss": "Vishnu"
+       "lemma": "துளவன்",
+       "gloss": "one with tulasi"
       }
      ],
-     "gloss": "Vishnu's"
+     "gloss": "one with tulasi",
+     "split_unverified": true
     },
     {
      "surface": "நிலை",
@@ -1576,11 +1677,12 @@
      "parts": [
       {
        "text": "ஒத்த",
-       "lemma": "ol",
+       "lemma": "ஒத்த",
        "gloss": "resembling"
       }
      ],
-     "gloss": "resembling"
+     "gloss": "resembling",
+     "split_unverified": true
     }
    ]
   },
@@ -1592,10 +1694,10 @@
       {
        "text": "திரத்தினது",
        "lemma": "திரத்தினது",
-       "gloss": "having the nature"
+       "gloss": "having strength"
       }
      ],
-     "gloss": "having the nature",
+     "gloss": "having strength",
      "split_unverified": true
     },
     {
@@ -1613,9 +1715,14 @@
      "surface": "கிடந்த",
      "parts": [
       {
-       "text": "கிடந்த",
+       "text": "கிட",
        "lemma": "kiṭa",
-       "gloss": "lying"
+       "gloss": "to lie"
+      },
+      {
+       "text": "ந்த",
+       "lemma": "nta",
+       "gloss": "which did"
       }
      ],
      "gloss": "lying"
@@ -1624,9 +1731,14 @@
      "surface": "எனும்",
      "parts": [
       {
-       "text": "எனும்",
+       "text": "என்",
        "lemma": "eṉ",
-       "gloss": "resembling"
+       "gloss": "to say"
+      },
+      {
+       "text": "உம்",
+       "lemma": "um",
+       "gloss": "which"
       }
      ],
      "gloss": "resembling"
@@ -1658,7 +1770,7 @@
       {
        "text": "அது",
        "lemma": "atu",
-       "gloss": "having"
+       "gloss": "it"
       }
      ],
      "gloss": "having feet"
@@ -1680,12 +1792,12 @@
       {
        "text": "திண்",
        "lemma": "tiṇ",
-       "gloss": "firm"
+       "gloss": "firmness"
       },
       {
        "text": "என்று",
-       "lemma": "eṉ",
-       "gloss": "saying"
+       "lemma": "eṉṟu",
+       "gloss": "thus"
       },
       {
        "text": "ஏ",
@@ -1693,7 +1805,7 @@
        "gloss": "indeed"
       }
      ],
-     "gloss": "being very firm"
+     "gloss": "firmly indeed"
     }
    ]
   },
@@ -1705,10 +1817,10 @@
       {
        "text": "உரத்தது",
        "lemma": "உரத்தது",
-       "gloss": "being strong"
+       "gloss": "having strength"
       }
      ],
-     "gloss": "being strong",
+     "gloss": "having strength",
      "split_unverified": true
     },
     {
@@ -1716,11 +1828,12 @@
      "parts": [
       {
        "text": "நல்",
-       "lemma": "nal",
+       "lemma": "நல்",
        "gloss": "good"
       }
      ],
-     "gloss": "good"
+     "gloss": "good",
+     "split_unverified": true
     },
     {
      "surface": "உதரத்தது",
@@ -1752,21 +1865,22 @@
       {
        "text": "கமுகு",
        "lemma": "kamuku",
-       "gloss": "areca-nut tree"
+       "gloss": "areca palm"
       }
      ],
-     "gloss": "areca-nut tree"
+     "gloss": "areca palm"
     },
     {
      "surface": "ஒத்தது",
      "parts": [
       {
        "text": "ஒத்தது",
-       "lemma": "ol",
+       "lemma": "ஒத்தது",
        "gloss": "resembled"
       }
      ],
-     "gloss": "resembled"
+     "gloss": "resembled",
+     "split_unverified": true
     },
     {
      "surface": "அம்ம",
@@ -1805,10 +1919,10 @@
       {
        "text": "உம்",
        "lemma": "um",
-       "gloss": "also"
+       "gloss": "and"
       }
      ],
-     "gloss": "pillars"
+     "gloss": "and pillar"
     },
     {
      "surface": "விலங்கும்",
@@ -1816,23 +1930,28 @@
       {
        "text": "விலங்கு",
        "lemma": "vilaṅku",
-       "gloss": "chains"
+       "gloss": "chain"
       },
       {
        "text": "உம்",
        "lemma": "um",
-       "gloss": "also"
+       "gloss": "and"
       }
      ],
-     "gloss": "chains"
+     "gloss": "and chains"
     },
     {
      "surface": "முறிப்பது",
      "parts": [
       {
-       "text": "முறிப்பது",
+       "text": "முறி",
        "lemma": "muṟi",
-       "gloss": "breaking"
+       "gloss": "to break"
+      },
+      {
+       "text": "ப்பது",
+       "lemma": "ppatu",
+       "gloss": "that which does"
       }
      ],
      "gloss": "breaking"
@@ -1846,7 +1965,7 @@
        "gloss": "mahout"
       }
      ],
-     "gloss": "mahout's"
+     "gloss": "mahout"
     },
     {
      "surface": "பரிக்கோல்",
@@ -1870,7 +1989,7 @@
       {
        "text": "உம்",
        "lemma": "um",
-       "gloss": "also"
+       "gloss": "all"
       }
      ],
      "gloss": "all"
@@ -1881,10 +2000,10 @@
       {
        "text": "தூரத்தே",
        "lemma": "தூரத்தே",
-       "gloss": "far away"
+       "gloss": "even from afar"
       }
      ],
-     "gloss": "far away",
+     "gloss": "even from afar",
      "split_unverified": true
     }
    ]
@@ -1896,33 +2015,40 @@
      "parts": [
       {
        "text": "காணினும்",
-       "lemma": "kāṇ",
+       "lemma": "காணினும்",
        "gloss": "even if seen"
       }
      ],
-     "gloss": "even if seen"
+     "gloss": "even if seen",
+     "split_unverified": true
     },
     {
      "surface": "நின்று",
      "parts": [
       {
        "text": "நின்று",
-       "lemma": "nil",
+       "lemma": "நின்று",
        "gloss": "having stood"
       }
      ],
-     "gloss": "standing"
+     "gloss": "having stood",
+     "split_unverified": true
     },
     {
      "surface": "கொதிப்பது",
      "parts": [
       {
-       "text": "கொதிப்பது",
+       "text": "கொதி",
        "lemma": "koti",
-       "gloss": "boiling"
+       "gloss": "to boil"
+      },
+      {
+       "text": "ப்பது",
+       "lemma": "ppatu",
+       "gloss": "that which does"
       }
      ],
-     "gloss": "boiling with rage"
+     "gloss": "boiling with anger"
     },
     {
      "surface": "தன்",
@@ -1930,17 +2056,17 @@
       {
        "text": "தன்",
        "lemma": "taṉ",
-       "gloss": "its"
+       "gloss": "its own"
       }
      ],
-     "gloss": "its"
+     "gloss": "its own"
     },
     {
      "surface": "நிழல்",
      "parts": [
       {
        "text": "நிழல்",
-       "lemma": "niṉal",
+       "lemma": "niḻal",
        "gloss": "shadow"
       }
      ],
@@ -1951,22 +2077,28 @@
      "parts": [
       {
        "text": "கண்டு",
-       "lemma": "kāṇ",
+       "lemma": "கண்டு",
        "gloss": "having seen"
       }
      ],
-     "gloss": "seeing"
+     "gloss": "having seen",
+     "split_unverified": true
     },
     {
      "surface": "சீறும்",
      "parts": [
       {
-       "text": "சீறும்",
+       "text": "சீறு",
        "lemma": "cīṟu",
-       "gloss": "raging"
+       "gloss": "to hiss/rage"
+      },
+      {
+       "text": "உம்",
+       "lemma": "um",
+       "gloss": "which"
       }
      ],
-     "gloss": "raging"
+     "gloss": "furious"
     },
     {
      "surface": "கருத்தது",
@@ -1979,10 +2111,10 @@
       {
        "text": "அது",
        "lemma": "atu",
-       "gloss": "having"
+       "gloss": "it"
       }
      ],
-     "gloss": "having a mind"
+     "gloss": "having the mind"
     }
    ]
   },
@@ -2014,12 +2146,17 @@
      "surface": "முதலிய",
      "parts": [
       {
-       "text": "முதலிய",
+       "text": "முதல்",
        "lemma": "mutal",
-       "gloss": "etcetera"
+       "gloss": "beginning"
+      },
+      {
+       "text": "இய",
+       "lemma": "iya",
+       "gloss": "etc."
       }
      ],
-     "gloss": "etcetera"
+     "gloss": "and other"
     },
     {
      "surface": "தொழில்",
@@ -2027,10 +2164,10 @@
       {
        "text": "தொழில்",
        "lemma": "toḻil",
-       "gloss": "skills"
+       "gloss": "action"
       }
      ],
-     "gloss": "skills"
+     "gloss": "actions"
     },
     {
      "surface": "ஒரு",
@@ -2041,34 +2178,31 @@
        "gloss": "one"
       }
      ],
-     "gloss": "a"
+     "gloss": "one"
     },
     {
      "surface": "நாலும்",
      "parts": [
       {
-       "text": "நாலு",
-       "lemma": "nālu",
-       "gloss": "four"
-      },
-      {
-       "text": "உம்",
-       "lemma": "um",
-       "gloss": "also"
+       "text": "நாலும்",
+       "lemma": "நாலும்",
+       "gloss": "four also"
       }
      ],
-     "gloss": "four"
+     "gloss": "four also",
+     "split_unverified": true
     },
     {
      "surface": "நிரந்தது",
      "parts": [
       {
        "text": "நிரந்தது",
-       "lemma": "nira",
-       "gloss": "perfected"
+       "lemma": "நிரந்தது",
+       "gloss": "filled with"
       }
      ],
-     "gloss": "perfected"
+     "gloss": "filled with",
+     "split_unverified": true
     },
     {
      "surface": "மேரு",
@@ -2098,10 +2232,10 @@
       {
        "text": "என்னச்",
        "lemma": "என்னச்",
-       "gloss": "as if to say"
+       "gloss": "as if"
       }
      ],
-     "gloss": "as if to say",
+     "gloss": "as if",
      "split_unverified": true
     }
    ]
@@ -2114,10 +2248,10 @@
       {
        "text": "சேண்",
        "lemma": "cēṇ",
-       "gloss": "sky"
+       "gloss": "height"
       }
      ],
-     "gloss": "sky"
+     "gloss": "height"
     },
     {
      "surface": "உயர்",
@@ -2136,10 +2270,10 @@
       {
        "text": "போதர",
        "lemma": "pōtara",
-       "gloss": "to rise"
+       "gloss": "to go/rise"
       }
      ],
-     "gloss": "rising"
+     "gloss": "to rise"
     },
     {
      "surface": "எழு",
@@ -2167,9 +2301,14 @@
      "surface": "உடையது",
      "parts": [
       {
-       "text": "உடையது",
+       "text": "உடை",
        "lemma": "uṭai",
        "gloss": "having"
+      },
+      {
+       "text": "அது",
+       "lemma": "atu",
+       "gloss": "it"
       }
      ],
      "gloss": "having"
@@ -2189,9 +2328,14 @@
      "surface": "அஞ்சும்",
      "parts": [
       {
-       "text": "அஞ்சும்",
+       "text": "அஞ்சு",
        "lemma": "añcu",
-       "gloss": "fearing"
+       "gloss": "to fear"
+      },
+      {
+       "text": "உம்",
+       "lemma": "um",
+       "gloss": "which"
       }
      ],
      "gloss": "fearing"
@@ -2205,11 +2349,12 @@
      "parts": [
       {
        "text": "அவ்",
-       "lemma": "av",
+       "lemma": "அவ்",
        "gloss": "that"
       }
      ],
-     "gloss": "that"
+     "gloss": "that",
+     "split_unverified": true
     },
     {
      "surface": "வேழம்",
@@ -2225,10 +2370,10 @@
    ]
   }
  ],
- "literal": "As the Lord of twelve names spoke, the commander of the fierce army / arranged the victorious army abounding in horses like an ocean, making enemies tremble with fear, / as a wheel formation, and in the place of fighting standing in the middle, / Bhima left his strong, decorated chariot and [mounted] a fierce war elephant. / With heavy feet and trunk, pouring musth like an ocean, with spots / attaining beauty, / having a trunk that touches the ground even when folded, having a red-colored mouth, as if the unwaning moon itself / was broken and placed on both sides, with matching ornamental forehead plates, / shattering enemies' bodies / with tusks that resemble the fresh flower of the Punnai tree, / with both eyes, / having a forehead shining with tilaka mark and forehead plate, with ears like large fans / sending wind to many directions, resembling the craft of red-spotted silk cloth, / resembling / the finger-like trunk tip overflowing with musth, as if saying 'it belongs to the one who conquers the world', / with a neck high and matching the splendid forehead, like a beautiful golden / mountain peak, / having three whorls on its chest, having leg strength of the quality that makes one say it resembles stone pillars, / having nails of the color of butter, resembling the state of Vishnu / having feet with a back like a lying tortoise, its body being very firm / and strong, having a good belly, and ah! its tail resembled a young areca-nut tree, / breaking pillars and chains, and even if seeing the mahout's goad and all far away, / standing and boiling with rage, having a mind that rages upon seeing its own shadow, / perfected in the four skills of movement like the long gait, as if to say it is equal to Mount Meru, / rising high to the sky, having a height of seven cubits, feared by enemies, / was that elephant.",
- "translation": "As the Lord of twelve names spoke, the commander of the fierce army arranged the victorious, horse-abounding forces like a vast ocean to make the enemies tremble with fear. In the midst of this wheel formation where the battle raged, Bhima left his strong, decorated chariot and mounted a fierce war elephant. This elephant, beautiful with spots, had heavy feet and a trunk that poured musth like an ocean. Even when folded, its trunk touched the ground. Its mouth was red, and its tusks, which shattered the bodies of enemies, resembled the fresh, white-and-golden flowers of the Punnai tree, looking as if the unwaning moon had been broken and placed on both sides of its face, adorned with matching forehead plates. Its forehead shone with a tilaka mark and a golden plate, and its large, fan-like ears flapped to send wind in all directions, resembling the texture of red-spotted silk. Its trunk-tip overflowed with musth, as if declaring that it belonged only to the conqueror of the world. Its neck rose high, matching its splendid forehead like a golden mountain peak. It had three auspicious hair whorls on its chest, and its legs were so strong they were compared to stone pillars. Its nails were white like butter, and its feet, resembling a lying tortoise, stood firm like the steady posture of Vishnu. Its body was robust, its belly well-formed, and its tail resembled a young areca-nut tree. It would break its tethering pillars and chains, and would boil with rage even if it saw the mahout's goad from afar. It was so fierce that it would rage even at its own shadow. Perfected in the four types of elephant gaits, it stood seven cubits high, rising toward the sky like Mount Meru, striking terror into the hearts of enemies.",
- "modern": "பன்னிரண்டு திருநாமங்களை உடைய கண்ணன் கூற, கொடிய கௌரவச் சேனையின் தலைவனான கர்ணன், குதிரைகள் நிறைந்த வெற்றிப் பொருந்திய தன் சேனையை எதிரிகள் அஞ்சி நடுங்குமாறு கடல் போலச் சக்கர வியூகமாக வகுத்தான். அவ்வியூகத்தின் நடுவே நின்று போர் செய்யும் களத்தில், வீமன் தன் வலிமையான தேரை விட்டு இறங்கி, ஒரு கொடிய போர் யானையின் மீது ஏறினான். அந்த யானை, புள்ளிகளால் அழகு பெற்று, கனத்த கால்களையும் துதிக்கையையும் கொண்டு, கடல் போல மதநீர் பொழிந்தது. மடித்தாலும் தரையைத் தொடும் நீண்ட துதிக்கையையும், சிவந்த வாயையும் கொண்டது. பகைவர்களின் உடலைத் தகர்க்கும் அதன் தந்தங்கள், புன்னை மரத்தின் புதிய மலரைப் போன்ற அழகைக் கொண்டு, தேயாத முழு நிலவை இரண்டாக உடைத்து இரு பக்கமும் வைத்தது போல விளங்கின. அதன் நெற்றியில் திலகமும் ஓடையும் பிரகாசித்தன. வட்ட விசிறி போன்ற காதுகளை அசைத்து நாலாதிசைகளிலும் காற்றை வீசியது; அது சிவந்த புள்ளிகள் கொண்ட பட்டுத் துணியின் வேலைப்பாட்டைப் போன்றிருந்தது. 'உலகை வெல்பவனுக்கே நான் சொந்தம்' என்று கூறுவது போல அதன் துதிக்கை நுனி மதநீரால் நனைந்திருந்தது. அதன் மத்தகமும் கழுத்தும் அழகிய பொன் மலைச் சிகரம் போல உயர்ந்து நின்றன. அதன் மார்பில் மூன்று சுழிகள் இருந்தன. அதன் கால்களின் வலிமை கல் தூண்களுக்கு ஒப்பானது என்று சொல்லும் தகுதி பெற்றது. வெண்ணெய் போன்ற வெண்மையான நகங்களையும், ஆமை படுத்திருப்பது போன்ற அடிப் பாதங்களையும் கொண்டு, திருமாலின் நிலை போல உறுதியாக நின்றது. அதன் உடல் வலிமையானது; வயிறு அழகானது; அதன் வால் இளங் கமுகு மரத்தைப் போன்றிருந்தது. கட்டும் தூண்களையும் சங்கிலிகளையும் உடைத்தெறியும் அந்த யானை, பாகனின் அங்குசத்தைத் தூரத்தில் கண்டாலே கோபத்தால் கொதிக்கும்; தன் நிழலைக் கண்டாலும் சினந்து பாயும் குணம் கொண்டது. சிறந்த நான்கு வகையான நடைகளையும் கற்றுத் தேர்ந்து, மேரு மலை போல வான் முட்ட ஏழு முழம் உயர்ந்து நின்ற அந்த யானையைக் கண்டு பகைவர்கள் அஞ்சினர்.",
- "explanation": "This section comes from the 'Patiṉāṟām pōrc carukkam' (The Chapter on the Sixteenth Day of War) in the fourth volume (Karna Parvam) of Villiputtūrār's Villi Bhāratam, comprising verses 6 to 10 of the second section. In the epic narrative, the sixteenth day of the Kurukshetra war has begun, and Karna, now the commander-in-chief of the Kaurava army, arranges his forces in a formidable wheel formation (Chakra Vyuha) upon Duryodhana's instructions. Seeing this massive array, Bhima, the second of the Pandavas, decides to abandon his chariot and mount a colossal, fierce war elephant to break through the enemy lines. The verses provide an extraordinarily detailed and poetic description of this war elephant, comparing its physical attributes to various natural and divine elements. Its tusks are compared to the unwaning moon split in two or fresh Punnai flowers, its ears to large fans, its legs to stone pillars, its feet to tortoises, and its tail to a young areca-nut tree. Its fierce temperament is highlighted by its rage at its own shadow and its habit of breaking chains. Key words include 'nāmam iraṇṭoṭu pattuṭai nāyakaṉ' (the Lord of twelve names, referring to Krishna), 'nēmi viyūkam' (wheel formation), 'vīmaṉ' (Bhima), 'vēḻam' (elephant), 'maruppu' (tusk), 'kaltūṇ' (stone pillar), and 'mēru' (Mount Meru).",
+ "literal": "The lord who has twelve names having declared, the commander of the fierce army / so that the enemies fear and tremble at the ocean of the great, victorious army, / having arranged a circular battle formation, standing in the middle of the station of war, / Bhima, having left his victorious, adorned chariot, a fierce war elephant / with a trunk heavy at the base, showering musth, with spots of the measure of the ocean / having attained beauty, / even if folded, having a trunk touching the earth, having a red mouth, like the undecaying moon itself / as if broken and placed on both sides, with tusk-shields united, / the bodies of enemies / striking with its tusks, which have the excellence of the fresh flower of the punnai tree, / both eyes / and a forehead shining with a tilaka mark and a frontal plate, with circular fan-like ears / sending wind to many directions, accustomed to the workmanship of red-spotted silk / practicing, / as if it belongs to him who conquers the world, because of musth flowing, resembling fingers / its prominent temple, with a neck that rose high like a beautiful golden / peak, / having three whorls on its chest, its strong legs resembling stone pillars, as described / by words, / having nails of the color of butter, resembling the state of the cool, beautiful Krishna, / having a back resembling a lying tortoise, / having feet, its body indeed firm, / having strength, having a good belly, its tail resembling a young areca palm, ah! / breaking pillars and chains, even from afar seeing the mahout's goad / standing and boiling with anger, having a mind that gets furious upon seeing its own shadow, / filled with the four actions of long gait and others, like Mount Meru, / rising seven cubits high to reach the sky, which enemies fear, / that elephant.",
+ "translation": "As the commander of the fierce army declared, and the enemies trembled with fear at the sight of the vast, victorious ocean-like army, Bhima left his victorious chariot in the midst of the circular battle formation. He mounted a fierce war elephant of immense stature. This elephant had a heavy trunk that touched the ground even when folded, a red mouth, and tusks like the crescent moon broken and placed on both sides, adorned with tusk-shields. Its tusks, which struck the bodies of enemies, were as beautiful as fresh punnai flowers. Its forehead shone with a tilaka and a frontal plate, and its fan-like ears blew wind in all directions, accustomed to the touch of red-spotted silk. Musth flowed from it like fingers, as if it belonged to the ruler of the world. Its temple was prominent, and its neck rose high like a golden peak. It had three whorls on its chest, and its legs were strong like stone pillars. Its nails were white as butter, its back resembled a lying tortoise, and its body was exceedingly firm. Its tail was like a young areca palm. It broke pillars and chains, boiled with rage even at the sight of the mahout's goad from afar, and grew furious seeing its own shadow. Possessing the four gaits, it stood seven cubits high like Mount Meru, striking terror into the hearts of enemies.",
+ "modern": "பன்னிரண்டு திருநாமங்களை உடைய கண்ணன் கூற, கொடிய சேனையின் தலைவனான கர்ணன், பகைவர்கள் அஞ்சி நடுங்கும்படி, பெரிய வெற்றி பொருந்திய சேனை ஆகிய கடலை வட்ட வடிவமான வியூகமாக வகுத்தான். அந்தப் போர்க்களத்தின் நடுவே நின்று போர் செய்யும் இடத்தில், வீமன் தன் வெற்றி பொருந்திய தேரை விட்டு நீங்கி, ஒரு கொடிய போர் யானையின் மீது ஏறினான். அந்த யானை, மடித்தாலும் நிலத்தைத் தொடும் தும்பிக்கையையும், செந்நிற வாயையும், தேயாத பிறைச் சந்திரனை ஒடித்து இரு பக்கமும் வைத்தது போன்ற தந்தங்களையும் உடையது. பகைவர் உடலைத் தாக்கும் அதன் தந்தங்கள் புன்னை மரத்தின் புதிய மலரைப் போன்ற அழகுடையவை. அதன் நெற்றியில் திலகமும் ஓடையும் விளங்கின. விசிறி போன்ற காதுகளால் பல திசைகளிலும் காற்றை வீசியது. உலகை ஆளும் மன்னனுடையது என்று சொல்லும்படி மதம் பெருகி வழிந்தது. அதன் மத்தகம் பொன் மலைச் சிகரம் போல உயர்ந்திருந்தது. மார்பில் மூன்று சுழிகளை உடையது; தூண் போன்ற கால்களையும், வெண்ணெய் போன்ற நகங்களையும், ஆமை போன்ற முதுகையும் கொண்டது. அதன் வால் இளங் கமுகு மரம் போன்றது. சங்கிலிகளையும் தூண்களையும் உடைக்கும் வலிமை கொண்டது. பாகனின் அங்குசத்தைக் கண்டாலே சினங்கொள்ளும். தன் நிழலைக் கண்டே கோபிக்கும் குணம் கொண்டது. மேரு மலை போல ஏழு முழம் உயர்ந்து, பகைவர் அஞ்சும்படி நின்ற அந்த யானையின் மீது வீமன் ஏறினான்.",
+ "explanation": "This section is from the 16th Day of War (Patiṉāṟām pōrc carukkam) in Villi Bhāratam, which details the fierce battles on the sixteenth day of the Kurukshetra war under Karna's command. The poet Villiputtūrār describes the scene where Bhima, the mighty Pandava, decides to leave his chariot and mount a colossal war elephant to charge into the circular battle formation arranged by the Kaurava commander. The verses (6-10) provide an elaborate, highly descriptive portrait of this magnificent and terrifying war elephant. The poet uses vivid, classical imagery to describe every part of the elephant—its trunk like a crescent moon, its tusks like fresh punnai flowers, its legs like stone pillars, and its back like a tortoise. The elephant's immense rage, its sensitivity to its own shadow, and its towering height of seven cubits emphasize the heroic and destructive fury of the battle, matching Bhima's own legendary strength. Key words include 'வேழம்' (elephant), 'வீமன்' (Bhima), 'வியூகம்' (battle formation), 'மருப்பு' (tusk), and 'மத்தகம்' (temple/forehead).",
  "model": "gemini-3.5-flash",
  "generated": "2026-12-06"
 }
