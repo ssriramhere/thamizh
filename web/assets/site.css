@@ -211,7 +211,7 @@ section.block { padding-top: 56px; padding-bottom: 56px; }
 .listen .bar { flex: 1 1 140px; height: 4px; border-radius: 2px; background: rgba(255,255,255,.22); }
 .listen .bar i { display: block; height: 4px; width: 0; border-radius: 2px; background: #7FBF8A; }
 .listen .time { font-size: 13px; color: #BDBDB8; font-variant-numeric: tabular-nums; }
-.voice { display: flex; align-items: center; gap: 10px; }
+.voice { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
 .voice > span { font-size: 14px; font-weight: 600; }
 .voice div { display: flex; border: 2px solid #fff; border-radius: 10px; overflow: hidden; }
 .voice button { border: 0; padding: 9px 16px; font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; background: transparent; color: #fff; }
@@ -399,3 +399,4 @@ section.block { padding-top: 56px; padding-bottom: 56px; }
 .cite:hover { border-color: #C9A23A; }
 .cite b { font-weight: 600; }
 .cards.three { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.voice.speed button { padding: 9px 12px; }

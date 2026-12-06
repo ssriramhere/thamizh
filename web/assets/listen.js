@@ -1,6 +1,11 @@
 // Recitation: a listen bar for one couplet, and "Play all" for a chapter.
 (function () {
   const VOICES = [['male', '♂ Male'], ['female', '♀ Female']];
+  const SPEEDS = [0.5, 1, 1.5, 2];
+  const speed = () => { const v = parseFloat(Th.store.get('th.speed', '1')); return SPEEDS.includes(v) ? v : 1; };
+  // The chosen speed, kept across new sources (setting src resets playbackRate to defaultPlaybackRate).
+  // The word highlighting reads audio.currentTime, which is time in the recording, so it keeps pace at any speed.
+  const rate = (audio) => { audio.defaultPlaybackRate = speed(); audio.playbackRate = speed(); audio.preservesPitch = true; };
   const voice = () => (Th.store.get('th.voice', 'male') === 'female' ? 'female' : 'male');
   const url = (n, v, base) => (base || Th.AUDIO + 'kural/') + (v || voice()) + '/' + n + '.mp3';
   const PLAY = '<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M7 5l12 7-12 7z"/></svg>';
@@ -18,6 +23,21 @@
       Th.store.set('th.voice', b.dataset.v);
       box.querySelectorAll('button').forEach((x) => x.setAttribute('aria-checked', String(x === b)));
       onChange(b.dataset.v);
+    });
+    return box;
+  }
+
+  function speedSwitch(onChange) {
+    const box = document.createElement('div');
+    box.className = 'voice speed';
+    box.innerHTML = '<span id="speed-l">Speed</span><div role="radiogroup" aria-labelledby="speed-l">' +
+      SPEEDS.map((k) => '<button type="button" role="radio" data-s="' + k + '" aria-checked="' + (k === speed()) + '">' + k + '×</button>').join('') + '</div>';
+    box.addEventListener('click', (e) => {
+      const b = e.target.closest('button[data-s]');
+      if (!b) return;
+      Th.store.set('th.speed', b.dataset.s);
+      document.querySelectorAll('.voice.speed button').forEach((x) => x.setAttribute('aria-checked', String(x.dataset.s === b.dataset.s)));
+      onChange();
     });
     return box;
   }
@@ -49,11 +69,14 @@
     const audio = new Audio();
     audio.preload = 'none';
     audio.src = url(n, null, base);
+    rate(audio);
     el.innerHTML = '<div class="listen"><button type="button" class="play" aria-label="Play recitation">' + PLAY + '</button>' +
       '<div class="bar" aria-hidden="true"><i></i></div><span class="time">0:00</span></div>' +
-      '<p class="small" style="color:#BDBDB8;margin-top:8px">AI recitation (Google Chirp 3 HD). Your choice of voice is remembered.</p>';
+      '<p class="small" style="color:#BDBDB8;margin-top:8px">AI recitation (Google Chirp 3 HD). Your choice of voice and speed is remembered.</p>';
     const row = el.querySelector('.listen'), btn = el.querySelector('.play'), fill = el.querySelector('.bar i'), time = el.querySelector('.time');
-    row.appendChild(voiceSwitch(() => { const was = !audio.paused; audio.src = url(n, null, base); if (was) audio.play(); }));
+    row.appendChild(voiceSwitch(() => { const was = !audio.paused; audio.src = url(n, null, base); rate(audio); if (was) audio.play(); }));
+    row.appendChild(speedSwitch(() => rate(audio)));
+    audio.addEventListener('play', () => rate(audio));
     btn.addEventListener('click', () => (audio.paused ? audio.play() : audio.pause()));
     audio.addEventListener('play', () => { btn.innerHTML = PAUSE; btn.setAttribute('aria-label', 'Pause recitation'); });
     audio.addEventListener('pause', () => { btn.innerHTML = PLAY; btn.setAttribute('aria-label', 'Play recitation'); });
@@ -73,11 +96,13 @@
     el.style.cssText = 'display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center';
     el.innerHTML = '<button type="button" class="btn" data-playall>' + PLAY + ' <span>Play all ' + ns.length + '</span></button>';
     const btn = el.querySelector('[data-playall]');
-    el.appendChild(voiceSwitch(() => { if (i >= 0 && !audio.paused) { audio.src = url(ns[i]); audio.play(); } }));
+    el.appendChild(voiceSwitch(() => { if (i >= 0 && !audio.paused) { audio.src = url(ns[i]); rate(audio); audio.play(); } }));
+    el.appendChild(speedSwitch(() => rate(audio)));
     const go = (k) => {
       i = k;
       if (i >= ns.length) { i = -1; mark(null); btn.lastChild.textContent = 'Play all ' + ns.length; btn.firstChild.outerHTML = PLAY; return; }
       audio.src = url(ns[i]);
+      rate(audio);
       audio.play();
       mark(ns[i]);
     };
@@ -88,9 +113,9 @@
     });
     audio.addEventListener('play', () => { btn.querySelector('svg').outerHTML = PAUSE; btn.lastChild.textContent = 'Pause'; });
     audio.addEventListener('pause', () => { if (i >= 0) { btn.querySelector('svg').outerHTML = PLAY; btn.lastChild.textContent = 'Resume'; } });
-    audio.addEventListener('ended', () => setTimeout(() => go(i + 1), 700));
+    audio.addEventListener('ended', () => setTimeout(() => go(i + 1), 700 / speed()));
     if (onTime) ticker(audio, (t) => onTime(i >= 0 ? ns[i] : null, t));
   }
 
-  window.ThListen = { bar, playAll, wrap, paint, voice, voiceSwitch };
+  window.ThListen = { bar, playAll, wrap, paint, voice, voiceSwitch, speed, speedSwitch };
 })();
