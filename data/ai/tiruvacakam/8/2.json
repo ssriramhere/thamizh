@@ -71,23 +71,44 @@
       {
        "text": "திIட்டார்",
        "lemma": "திIட்டார்",
-       "gloss": ""
+       "gloss": "well-built / polished"
       }
      ],
-     "gloss": "",
+     "gloss": "well-built / polished",
      "split_unverified": true
     },
     {
-     "surface": "மதில்புடைசூழ்",
+     "surface": "மதில்",
      "parts": [
       {
-       "text": "மதில்புடைசூழ்",
-       "lemma": "மதில்புடைசூழ்",
-       "gloss": ""
+       "text": "மதில்",
+       "lemma": "மதில்",
+       "gloss": "wall"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "wall"
+    },
+    {
+     "surface": "புடை",
+     "parts": [
+      {
+       "text": "புடை",
+       "lemma": "புடை",
+       "gloss": "side/surrounding"
+      }
+     ],
+     "gloss": "side"
+    },
+    {
+     "surface": "சூழ்",
+     "parts": [
+      {
+       "text": "சூழ்",
+       "lemma": "சூழ்",
+       "gloss": "surround"
+      }
+     ],
+     "gloss": "surrounding"
     },
     {
      "surface": "தென்னன்",
@@ -95,26 +116,33 @@
       {
        "text": "தென்னன்",
        "lemma": "தென்னன்",
-       "gloss": ""
+       "gloss": "the Southerner"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "the Southerner (Pandyan king)"
     },
     {
      "surface": "பெருந்துறையான்",
      "parts": [
       {
-       "text": "பெருந்துறையான்",
-       "lemma": "பெருந்துறையான்",
-       "gloss": ""
+       "text": "பெருமை",
+       "lemma": "பெருமை",
+       "gloss": "greatness"
+      },
+      {
+       "text": "துறை",
+       "lemma": "துறை",
+       "gloss": "ghat/port"
+      },
+      {
+       "text": "ஆன்",
+       "lemma": "ஆன்",
+       "gloss": "he"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "He of Perunturai"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -400,37 +428,54 @@
      "surface": "ஓயாதே",
      "parts": [
       {
-       "text": "ஓயாதே",
-       "lemma": "ஓயாதே",
-       "gloss": ""
+       "text": "ஓய்",
+       "lemma": "ஓய்",
+       "gloss": "cease"
+      },
+      {
+       "text": "ஆது",
+       "lemma": "ஆது",
+       "gloss": "without"
+      },
+      {
+       "text": "ஏ",
+       "lemma": "ஏ",
+       "gloss": "emphasis"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "without ceasing"
     },
     {
      "surface": "உள்குவார்",
      "parts": [
       {
-       "text": "உள்குவார்",
-       "lemma": "உள்குவார்",
-       "gloss": ""
+       "text": "உள்கு",
+       "lemma": "உள்கு",
+       "gloss": "think/meditate"
+      },
+      {
+       "text": "ஆர்",
+       "lemma": "ஆர்",
+       "gloss": "they who"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "those who meditate"
     },
     {
      "surface": "உள்ளிருக்கும்",
      "parts": [
       {
-       "text": "உள்ளிருக்கும்",
-       "lemma": "உள்ளிருக்கும்",
-       "gloss": ""
+       "text": "உள்",
+       "lemma": "உள்",
+       "gloss": "inside"
+      },
+      {
+       "text": "இருக்கும்",
+       "lemma": "இரு",
+       "gloss": "being/residing"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "who resides within"
     },
     {
      "surface": "உள்ளானைச்",
@@ -438,14 +483,13 @@
       {
        "text": "உள்ளானைச்",
        "lemma": "உள்ளானைச்",
-       "gloss": ""
+       "gloss": "Him who is within"
       }
      ],
-     "gloss": "",
+     "gloss": "Him who is within",
      "split_unverified": true
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -745,13 +789,22 @@
      "surface": "ஆயானை",
      "parts": [
       {
-       "text": "ஆயானை",
-       "lemma": "ஆயானை",
-       "gloss": ""
+       "text": "ஆய்",
+       "lemma": "ஆகு",
+       "gloss": "become"
+      },
+      {
+       "text": "ஆன்",
+       "lemma": "ஆன்",
+       "gloss": "he"
+      },
+      {
+       "text": "ஐ",
+       "lemma": "ஐ",
+       "gloss": "accusative"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "Him who became (all things)"
     },
     {
      "surface": "ஆள்வானப்",
@@ -759,38 +812,52 @@
       {
        "text": "ஆள்வானப்",
        "lemma": "ஆள்வானப்",
-       "gloss": ""
+       "gloss": "Him who rules (us)"
       }
      ],
-     "gloss": "",
+     "gloss": "Him who rules (us)",
      "split_unverified": true
     },
     {
-     "surface": "பாடுதுங்காண்",
+     "surface": "பாடுதுங்",
      "parts": [
       {
-       "text": "பாடுதுங்காண்",
-       "lemma": "பாடுதுங்காண்",
-       "gloss": ""
+       "text": "பாடுதுங்",
+       "lemma": "பாடுதுங்",
+       "gloss": "we will sing"
       }
      ],
-     "gloss": "",
+     "gloss": "we will sing",
      "split_unverified": true
+    },
+    {
+     "surface": "காண்",
+     "parts": [
+      {
+       "text": "காண்",
+       "lemma": "காண்",
+       "gloss": "behold"
+      }
+     ],
+     "gloss": "behold"
     },
     {
      "surface": "அம்மானாய்",
      "parts": [
       {
-       "text": "அம்மானாய்",
-       "lemma": "அம்மானாய்",
-       "gloss": ""
+       "text": "அம்மான்",
+       "lemma": "அம்மான்",
+       "gloss": "mother/girl"
+      },
+      {
+       "text": "ஆய்",
+       "lemma": "ஆய்",
+       "gloss": "vocative"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "O Ammanai!"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -1431,23 +1498,27 @@
       {
        "text": "பண்டைப்",
        "lemma": "பண்டைப்",
-       "gloss": ""
+       "gloss": "ancient"
       }
      ],
-     "gloss": "",
+     "gloss": "ancient",
      "split_unverified": true
     },
     {
      "surface": "பரிசே",
      "parts": [
       {
-       "text": "பரிசே",
-       "lemma": "பரிசே",
-       "gloss": ""
+       "text": "பரிசு",
+       "lemma": "பரிசு",
+       "gloss": "manner/nature"
+      },
+      {
+       "text": "ஏ",
+       "lemma": "ஏ",
+       "gloss": "emphasis"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "nature/state"
     },
     {
      "surface": "பழவடியார்க்",
@@ -1455,10 +1526,10 @@
       {
        "text": "பழவடியார்க்",
        "lemma": "பழவடியார்க்",
-       "gloss": ""
+       "gloss": "to the ancient devotees"
       }
      ],
-     "gloss": "",
+     "gloss": "to the ancient devotees",
      "split_unverified": true
     },
     {
@@ -1467,14 +1538,13 @@
       {
        "text": "கீந்தருளும்",
        "lemma": "கீந்தருளும்",
-       "gloss": ""
+       "gloss": "who graciously gave"
       }
      ],
-     "gloss": "",
+     "gloss": "who graciously gave",
      "split_unverified": true
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [

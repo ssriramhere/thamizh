@@ -442,49 +442,65 @@
      "surface": "அன்றே",
      "parts": [
       {
-       "text": "அன்றே",
-       "lemma": "அன்றே",
-       "gloss": ""
+       "text": "அன்று",
+       "lemma": "aṉṟu",
+       "gloss": "that day"
+      },
+      {
+       "text": "ஏ",
+       "lemma": "ē",
+       "gloss": "indeed"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "on that day itself"
     },
     {
      "surface": "என்றன்",
      "parts": [
       {
-       "text": "என்றன்",
-       "lemma": "என்றன்",
-       "gloss": ""
+       "text": "என்",
+       "lemma": "eṉ",
+       "gloss": "my"
+      },
+      {
+       "text": "தன்",
+       "lemma": "taṉ",
+       "gloss": "own"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "my"
     },
     {
      "surface": "ஆவியும்",
      "parts": [
       {
-       "text": "ஆவியும்",
-       "lemma": "ஆவியும்",
-       "gloss": ""
+       "text": "ஆவி",
+       "lemma": "āvi",
+       "gloss": "soul"
+      },
+      {
+       "text": "உம்",
+       "lemma": "um",
+       "gloss": "and"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "and my soul"
     },
     {
      "surface": "உடலும்",
      "parts": [
       {
-       "text": "உடலும்",
-       "lemma": "உடலும்",
-       "gloss": ""
+       "text": "உடல்",
+       "lemma": "uṭal",
+       "gloss": "body"
+      },
+      {
+       "text": "உம்",
+       "lemma": "um",
+       "gloss": "and"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "and my body"
     },
     {
      "surface": "எல்லாமுங்",
@@ -492,14 +508,13 @@
       {
        "text": "எல்லாமுங்",
        "lemma": "எல்லாமுங்",
-       "gloss": ""
+       "gloss": "all things"
       }
      ],
-     "gloss": "",
+     "gloss": "all things",
      "split_unverified": true
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -1329,10 +1344,10 @@
       {
        "text": "எண்ணா",
        "lemma": "எண்ணா",
-       "gloss": ""
+       "gloss": "without thinking"
       }
      ],
-     "gloss": "",
+     "gloss": "without thinking",
      "split_unverified": true
     },
     {
@@ -1341,62 +1356,83 @@
       {
        "text": "திரவும்",
        "lemma": "திரவும்",
-       "gloss": ""
+       "gloss": "and night"
       }
      ],
-     "gloss": "",
+     "gloss": "and night",
      "split_unverified": true
     },
     {
-     "surface": "பகலும்நான்",
+     "surface": "பகலும்",
      "parts": [
       {
-       "text": "பகலும்நான்",
-       "lemma": "பகலும்நான்",
-       "gloss": ""
+       "text": "பகல்",
+       "lemma": "pakal",
+       "gloss": "day"
+      },
+      {
+       "text": "உம்",
+       "lemma": "um",
+       "gloss": "and"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "and day"
+    },
+    {
+     "surface": "நான்",
+     "parts": [
+      {
+       "text": "நான்",
+       "lemma": "nāṉ",
+       "gloss": "I"
+      }
+     ],
+     "gloss": "I"
     },
     {
      "surface": "அவைவே",
      "parts": [
       {
-       "text": "அவைவே",
-       "lemma": "அவைவே",
-       "gloss": ""
+       "text": "அவை",
+       "lemma": "avai",
+       "gloss": "those things"
+      },
+      {
+       "text": "ஏ",
+       "lemma": "ē",
+       "gloss": "indeed"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "those very things"
     },
     {
      "surface": "எண்ணும்",
      "parts": [
       {
        "text": "எண்ணும்",
-       "lemma": "எண்ணும்",
-       "gloss": ""
+       "lemma": "eṇṇum",
+       "gloss": "thinking"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "thinking"
     },
     {
      "surface": "அதுவல்லால்",
      "parts": [
       {
-       "text": "அதுவல்லால்",
-       "lemma": "அதுவல்லால்",
-       "gloss": ""
+       "text": "அது",
+       "lemma": "atu",
+       "gloss": "that"
+      },
+      {
+       "text": "அல்லால்",
+       "lemma": "allāl",
+       "gloss": "except"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "except that"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -1819,13 +1855,17 @@
      "surface": "புகழே",
      "parts": [
       {
-       "text": "புகழே",
-       "lemma": "புகழே",
-       "gloss": ""
+       "text": "புகழ்",
+       "lemma": "புகழ்",
+       "gloss": "fame"
+      },
+      {
+       "text": "ஏ",
+       "lemma": "ஏ",
+       "gloss": "emphasis"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "indeed fame"
     },
     {
      "surface": "பெரிய",
@@ -1833,62 +1873,77 @@
       {
        "text": "பெரிய",
        "lemma": "பெரிய",
-       "gloss": ""
+       "gloss": "great"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "great"
     },
     {
-     "surface": "பதம்எனக்குப்",
+     "surface": "பதம்",
      "parts": [
       {
-       "text": "பதம்எனக்குப்",
-       "lemma": "பதம்எனக்குப்",
-       "gloss": ""
+       "text": "பதம்",
+       "lemma": "பதம்",
+       "gloss": "state"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "state"
+    },
+    {
+     "surface": "எனக்கு",
+     "parts": [
+      {
+       "text": "எனக்கு",
+       "lemma": "நான்",
+       "gloss": "to me"
+      }
+     ],
+     "gloss": "to me"
     },
     {
      "surface": "புராண",
      "parts": [
       {
        "text": "புராண",
-       "lemma": "புராண",
-       "gloss": ""
+       "lemma": "புராணம்",
+       "gloss": "ancient"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "ancient"
     },
     {
-     "surface": "நீதத்",
+     "surface": "நீதத்து",
      "parts": [
       {
-       "text": "நீதத்",
-       "lemma": "நீதத்",
-       "gloss": ""
+       "text": "நீதத்து",
+       "lemma": "நீதம்",
+       "gloss": "justice"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "of justice"
     },
     {
-     "surface": "தருளாயே",
+     "surface": "அருளாயே",
      "parts": [
       {
-       "text": "தருளாயே",
-       "lemma": "தருளாயே",
-       "gloss": ""
+       "text": "அருள்",
+       "lemma": "அருளுதல்",
+       "gloss": "grace"
+      },
+      {
+       "text": "ஆய்",
+       "lemma": "ஆய்",
+       "gloss": "you"
+      },
+      {
+       "text": "ஏ",
+       "lemma": "ஏ",
+       "gloss": "emphasis"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "may you grace"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [

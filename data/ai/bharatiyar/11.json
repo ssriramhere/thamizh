@@ -361,55 +361,67 @@
   {
    "words": [
     {
-     "surface": "விழிதுயில்",
+     "surface": "விழி",
      "parts": [
       {
-       "text": "விழிதுயில்",
-       "lemma": "விழிதுயில்",
-       "gloss": ""
+       "text": "விழி",
+       "lemma": "விழி",
+       "gloss": "eye"
       }
      ],
-     "gloss": "",
+     "gloss": "eye"
+    },
+    {
+     "surface": "துயில்கின்றனை",
+     "parts": [
+      {
+       "text": "துயில்கின்றனை",
+       "lemma": "துயில்கின்றனை",
+       "gloss": "you sleep"
+      }
+     ],
+     "gloss": "you sleep",
      "split_unverified": true
     },
     {
-     "surface": "கின்றனை",
+     "surface": "இன்னும்",
      "parts": [
       {
-       "text": "கின்றனை",
-       "lemma": "கின்றனை",
-       "gloss": ""
+       "text": "இன்னும்",
+       "lemma": "இன்னும்",
+       "gloss": "still"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "still"
     },
     {
-     "surface": "இன்னும்எம்",
+     "surface": "எம்",
      "parts": [
       {
-       "text": "இன்னும்எம்",
-       "lemma": "இன்னும்எம்",
-       "gloss": ""
+       "text": "எம்",
+       "lemma": "யாம்",
+       "gloss": "our"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "our"
     },
     {
      "surface": "தாயே",
      "parts": [
       {
-       "text": "தாயே",
-       "lemma": "தாயே",
-       "gloss": ""
+       "text": "தாய்",
+       "lemma": "தாய்",
+       "gloss": "mother"
+      },
+      {
+       "text": "ஏ",
+       "lemma": "ஏ",
+       "gloss": "vocative particle"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "O mother!"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -621,40 +633,42 @@
   {
    "words": [
     {
-     "surface": "வீதியெ",
+     "surface": "வீதி",
      "parts": [
       {
-       "text": "வீதியெ",
-       "lemma": "வீதியெ",
-       "gloss": ""
+       "text": "வீதி",
+       "lemma": "வீதி",
+       "gloss": "street"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "street"
     },
     {
-     "surface": "லாம்அணு",
+     "surface": "எலாம்",
      "parts": [
       {
-       "text": "லாம்அணு",
-       "lemma": "லாம்அணு",
-       "gloss": ""
+       "text": "எலாம்",
+       "lemma": "எல்லாம்",
+       "gloss": "all"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "all"
     },
     {
-     "surface": "குற்றனர்",
+     "surface": "அணுகுற்றனர்",
      "parts": [
       {
-       "text": "குற்றனர்",
-       "lemma": "குற்றனர்",
-       "gloss": ""
+       "text": "அணுகு",
+       "lemma": "அணுகு",
+       "gloss": "approach"
+      },
+      {
+       "text": "உற்றனர்",
+       "lemma": "உறு",
+       "gloss": "they experienced"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "they approached"
     },
     {
      "surface": "மாதர்",
@@ -662,14 +676,12 @@
       {
        "text": "மாதர்",
        "lemma": "மாதர்",
-       "gloss": ""
+       "gloss": "women"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "women"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -722,67 +734,71 @@
   {
    "words": [
     {
-     "surface": "சீர்த்திரு",
+     "surface": "சீர்",
      "parts": [
       {
-       "text": "சீர்த்திரு",
-       "lemma": "சீர்த்திரு",
-       "gloss": ""
+       "text": "சீர்",
+       "lemma": "சீர்",
+       "gloss": "excellence"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "excellent"
+    },
+    {
+     "surface": "திரு",
+     "parts": [
+      {
+       "text": "திரு",
+       "lemma": "திரு",
+       "gloss": "sacred"
+      }
+     ],
+     "gloss": "sacred"
     },
     {
      "surface": "நாமமும்",
      "parts": [
       {
-       "text": "நாமமும்",
-       "lemma": "நாமமும்",
-       "gloss": ""
+       "text": "நாமம்",
+       "lemma": "நாமம்",
+       "gloss": "name"
+      },
+      {
+       "text": "உம்",
+       "lemma": "உம்",
+       "gloss": "and"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "and the name"
     },
     {
      "surface": "ஓதி",
      "parts": [
       {
        "text": "ஓதி",
-       "lemma": "ஓதி",
-       "gloss": ""
+       "lemma": "ஓது",
+       "gloss": "chanting"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "chanting"
     },
     {
-     "surface": "நிற்",
+     "surface": "நிற்கின்றார்",
      "parts": [
       {
-       "text": "நிற்",
-       "lemma": "நிற்",
-       "gloss": ""
-      }
-     ],
-     "gloss": "",
-     "split_unverified": true
-    },
-    {
-     "surface": "கின்றார்",
-     "parts": [
+       "text": "நில்",
+       "lemma": "நில்",
+       "gloss": "stand"
+      },
       {
        "text": "கின்றார்",
-       "lemma": "கின்றார்",
-       "gloss": ""
+       "lemma": "கின்று",
+       "gloss": "present tense honorific plural suffix"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "they stand"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -1793,13 +1809,17 @@
      "surface": "மதலையர்",
      "parts": [
       {
-       "text": "மதலையர்",
-       "lemma": "மதலையர்",
-       "gloss": ""
+       "text": "மதலை",
+       "lemma": "மதலை",
+       "gloss": "child"
+      },
+      {
+       "text": "அர்",
+       "lemma": "அர்",
+       "gloss": "plural suffix"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "children"
     },
     {
      "surface": "எழுப்பவும்",
@@ -1807,38 +1827,45 @@
       {
        "text": "எழுப்பவும்",
        "lemma": "எழுப்பவும்",
-       "gloss": ""
+       "gloss": "even when waking up"
       }
      ],
-     "gloss": "",
+     "gloss": "even when waking up",
      "split_unverified": true
     },
     {
-     "surface": "தாய்துயில்",
+     "surface": "தாய்",
      "parts": [
       {
-       "text": "தாய்துயில்",
-       "lemma": "தாய்துயில்",
-       "gloss": ""
+       "text": "தாய்",
+       "lemma": "தாய்",
+       "gloss": "mother"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "mother"
     },
     {
-     "surface": "வாயோ",
+     "surface": "துயில்வாயோ",
      "parts": [
       {
-       "text": "வாயோ",
-       "lemma": "வாயோ",
-       "gloss": ""
+       "text": "துயில்",
+       "lemma": "துயில்",
+       "gloss": "sleep"
+      },
+      {
+       "text": "வாய்",
+       "lemma": "வாய்",
+       "gloss": "future second person singular suffix"
+      },
+      {
+       "text": "ஓ",
+       "lemma": "ஓ",
+       "gloss": "interrogative particle"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "will you sleep?"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [

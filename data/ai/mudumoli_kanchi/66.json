@@ -1,0 +1,100 @@
+{
+ "lines": [
+  {
+   "words": [
+    {
+     "surface": "உறு",
+     "parts": [
+      {
+       "text": "உறு",
+       "lemma": "உறு",
+       "gloss": "abundant"
+      }
+     ],
+     "gloss": "abundant"
+    },
+    {
+     "surface": "வினை",
+     "parts": [
+      {
+       "text": "வினை",
+       "lemma": "வினை",
+       "gloss": "work"
+      }
+     ],
+     "gloss": "work"
+    },
+    {
+     "surface": "காய்வோன்",
+     "parts": [
+      {
+       "text": "காய்",
+       "lemma": "காய்",
+       "gloss": "hate"
+      },
+      {
+       "text": "வ்",
+       "lemma": "வ்",
+       "gloss": "glide"
+      },
+      {
+       "text": "ஓன்",
+       "lemma": "அவன்",
+       "gloss": "he who"
+      }
+     ],
+     "gloss": "one who hates"
+    },
+    {
+     "surface": "உயர்வு",
+     "parts": [
+      {
+       "text": "உயர்",
+       "lemma": "உயர்",
+       "gloss": "rise"
+      },
+      {
+       "text": "வு",
+       "lemma": "வு",
+       "gloss": "nominalizing suffix"
+      }
+     ],
+     "gloss": "greatness"
+    },
+    {
+     "surface": "வேண்டல்",
+     "parts": [
+      {
+       "text": "வேண்டு",
+       "lemma": "வேண்டு",
+       "gloss": "desire"
+      },
+      {
+       "text": "அல்",
+       "lemma": "அல்",
+       "gloss": "verbal noun suffix"
+      }
+     ],
+     "gloss": "desiring"
+    },
+    {
+     "surface": "பொய்",
+     "parts": [
+      {
+       "text": "பொய்",
+       "lemma": "பொய்",
+       "gloss": "lie"
+      }
+     ],
+     "gloss": "a lie"
+    }
+   ]
+  }
+ ],
+ "literal": "Abundant work one who hates / greatness desiring / is a lie",
+ "translation": "It is a lie to expect greatness when one detests hard work.",
+ "modern": "முயற்சியோடு செய்ய வேண்டிய தொழிலை வெறுப்பவன், தன் வாழ்க்கையில் உயர்வை விரும்புவது பொய்யானதாகும்.",
+ "explanation": "This maxim is from the 'Ten Lies' (Poyp Pattu) chapter of Mutumoḻikkāñci, composed by Madurai Koodaloor Kizhar. The poet highlights the futility of expecting success or elevation without putting in the necessary effort. 'Uṟu viṉai' refers to the intense or essential work that one is obligated to perform. 'Kāyvōṉ' describes a person who dislikes or avoids this labor. The poem asserts that desiring ('vēṇṭal') progress or high status ('uyarvu') while shunning work is an absolute falsehood ('poy'), as true advancement is only achieved through dedicated action.",
+ "model": "gemini-3.5-flash",
+ "generated": "2026-12-06"
+}

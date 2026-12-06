@@ -1,0 +1,89 @@
+{
+ "lines": [
+  {
+   "words": [
+    {
+     "surface": "கள்",
+     "parts": [
+      {
+       "text": "கள்",
+       "lemma": "கள்",
+       "gloss": "toddy"
+      }
+     ],
+     "gloss": "toddy"
+    },
+    {
+     "surface": "உண்போன்",
+     "parts": [
+      {
+       "text": "உண்",
+       "lemma": "உண்",
+       "gloss": "consume"
+      },
+      {
+       "text": "ப்",
+       "lemma": "ப்",
+       "gloss": "future/habitual marker"
+      },
+      {
+       "text": "ஓன்",
+       "lemma": "அன்",
+       "gloss": "he who"
+      }
+     ],
+     "gloss": "he who consumes"
+    },
+    {
+     "surface": "சோர்வு",
+     "parts": [
+      {
+       "text": "சோர்",
+       "lemma": "சோர்",
+       "gloss": "falter/droop"
+      },
+      {
+       "text": "வு",
+       "lemma": "வு",
+       "gloss": "nominal suffix"
+      }
+     ],
+     "gloss": "faltering/slackness"
+    },
+    {
+     "surface": "இன்மை",
+     "parts": [
+      {
+       "text": "இல்",
+       "lemma": "இல்",
+       "gloss": "not"
+      },
+      {
+       "text": "மை",
+       "lemma": "மை",
+       "gloss": "abstract noun suffix"
+      }
+     ],
+     "gloss": "absence"
+    },
+    {
+     "surface": "பொய்",
+     "parts": [
+      {
+       "text": "பொய்",
+       "lemma": "பொய்",
+       "gloss": "lie"
+      }
+     ],
+     "gloss": "a lie"
+    }
+   ]
+  }
+ ],
+ "literal": "Toddy drinker's absence of faltering is a lie.",
+ "translation": "It is a lie that one who drinks toddy will not falter.",
+ "modern": "கள் குடிப்பவன் சோர்வு அடையாமல் இருப்பது என்பது பொய்யாகும்.",
+ "explanation": "This line is from the 'Decad of Lies' (Poyp Pattu) in Mutumoḻikkāñci, composed by Madurai Kūdalūr Kiḻār. The poet lists assertions that are fundamentally untrue to guide moral behavior. Here, he states that it is a lie to claim that a person who consumes alcohol will remain free from slackness or carelessness. Intoxication naturally impairs physical and mental control, making mistakes inevitable. Therefore, expecting a drinker to maintain perfect alertness is an illusion. This didactic maxim serves as a clear warning against the self-deception of moderate or controlled drinking.",
+ "model": "gemini-3.5-flash",
+ "generated": "2026-12-06"
+}

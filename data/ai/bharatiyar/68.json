@@ -182,23 +182,27 @@
       {
        "text": "சின்னஞ்",
        "lemma": "சின்னஞ்",
-       "gloss": ""
+       "gloss": "small"
       }
      ],
-     "gloss": "",
+     "gloss": "small",
      "split_unverified": true
     },
     {
      "surface": "சிறுகுழந்தை",
      "parts": [
       {
-       "text": "சிறுகுழந்தை",
-       "lemma": "சிறுகுழந்தை",
-       "gloss": ""
+       "text": "சிறு",
+       "lemma": "சிறு",
+       "gloss": "small"
+      },
+      {
+       "text": "குழந்தை",
+       "lemma": "குழந்தை",
+       "gloss": "child"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "small child"
     },
     {
      "surface": "யென்ற",
@@ -206,23 +210,27 @@
       {
        "text": "யென்ற",
        "lemma": "யென்ற",
-       "gloss": ""
+       "gloss": "called"
       }
      ],
-     "gloss": "",
+     "gloss": "called",
      "split_unverified": true
     },
     {
      "surface": "கருத்தோ",
      "parts": [
       {
-       "text": "கருத்தோ",
-       "lemma": "கருத்தோ",
-       "gloss": ""
+       "text": "கருத்து",
+       "lemma": "கருத்து",
+       "gloss": "thought"
+      },
+      {
+       "text": "ஓ",
+       "lemma": "ஓ",
+       "gloss": "interrogative clitic"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "is it the thought?"
     },
     {
      "surface": "இங்கு",
@@ -230,14 +238,12 @@
       {
        "text": "இங்கு",
        "lemma": "இங்கு",
-       "gloss": ""
+       "gloss": "here"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "here"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -449,35 +455,53 @@
       {
        "text": "என்ன",
        "lemma": "என்ன",
-       "gloss": ""
+       "gloss": "what"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "what"
     },
     {
      "surface": "கருத்திலடி",
      "parts": [
       {
-       "text": "கருத்திலடி",
-       "lemma": "கருத்திலடி",
-       "gloss": ""
+       "text": "கருத்து",
+       "lemma": "கருத்து",
+       "gloss": "thought"
+      },
+      {
+       "text": "இல்",
+       "lemma": "இல்",
+       "gloss": "in"
+      },
+      {
+       "text": "அடி",
+       "lemma": "அடி",
+       "gloss": "oh girl"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "in (your) mind, oh girl"
     },
     {
-     "surface": "கண்புதைக்கிறாய்",
+     "surface": "கண்",
      "parts": [
       {
-       "text": "கண்புதைக்கிறாய்",
-       "lemma": "கண்புதைக்கிறாய்",
-       "gloss": ""
+       "text": "கண்",
+       "lemma": "கண்",
+       "gloss": "eye"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "eye"
+    },
+    {
+     "surface": "புதைக்கிறாய்",
+     "parts": [
+      {
+       "text": "புதைக்கிறாய்",
+       "lemma": "புதை",
+       "gloss": "you hide"
+      }
+     ],
+     "gloss": "you hide"
     },
     {
      "surface": "எனக்",
@@ -485,14 +509,13 @@
       {
        "text": "எனக்",
        "lemma": "எனக்",
-       "gloss": ""
+       "gloss": "to me"
       }
      ],
-     "gloss": "",
+     "gloss": "to me",
      "split_unverified": true
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -571,11 +594,10 @@
       {
        "text": "கன்னி",
        "lemma": "கன்னி",
-       "gloss": ""
+       "gloss": "maid"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "maid"
     },
     {
      "surface": "வயதிலுனைக்",
@@ -583,23 +605,32 @@
       {
        "text": "வயதிலுனைக்",
        "lemma": "வயதிலுனைக்",
-       "gloss": ""
+       "gloss": "you in (your) youth"
       }
      ],
-     "gloss": "",
+     "gloss": "you in (your) youth",
      "split_unverified": true
     },
     {
      "surface": "கண்டதில்லையோ",
      "parts": [
       {
-       "text": "கண்டதில்லையோ",
-       "lemma": "கண்டதில்லையோ",
-       "gloss": ""
+       "text": "கண்டது",
+       "lemma": "காண்",
+       "gloss": "having seen"
+      },
+      {
+       "text": "இல்லை",
+       "lemma": "இல்லை",
+       "gloss": "not"
+      },
+      {
+       "text": "ஓ",
+       "lemma": "ஓ",
+       "gloss": "interrogative clitic"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "have I not seen?"
     },
     {
      "surface": "கன்னங்",
@@ -607,14 +638,13 @@
       {
        "text": "கன்னங்",
        "lemma": "கன்னங்",
-       "gloss": ""
+       "gloss": "cheek"
       }
      ],
-     "gloss": "",
+     "gloss": "cheek",
      "split_unverified": true
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -683,35 +713,54 @@
       {
        "text": "அன்னிய",
        "lemma": "அன்னிய",
-       "gloss": ""
+       "gloss": "strangeness"
       }
      ],
-     "gloss": "",
+     "gloss": "strangeness",
      "split_unverified": true
     },
     {
-     "surface": "மகாநம்முள்",
+     "surface": "மகா",
      "parts": [
       {
-       "text": "மகாநம்முள்",
-       "lemma": "மகாநம்முள்",
-       "gloss": ""
+       "text": "மகா",
+       "lemma": "மகா",
+       "gloss": "great"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "great"
+    },
+    {
+     "surface": "நம்முள்",
+     "parts": [
+      {
+       "text": "நம்",
+       "lemma": "நாம்",
+       "gloss": "our"
+      },
+      {
+       "text": "உள்",
+       "lemma": "உள்",
+       "gloss": "within"
+      }
+     ],
+     "gloss": "between us"
     },
     {
      "surface": "எண்ணுவதில்லை",
      "parts": [
       {
-       "text": "எண்ணுவதில்லை",
-       "lemma": "எண்ணுவதில்லை",
-       "gloss": ""
+       "text": "எண்ணுவது",
+       "lemma": "எண்ணு",
+       "gloss": "thinking"
+      },
+      {
+       "text": "இல்லை",
+       "lemma": "இல்லை",
+       "gloss": "not"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "do not think"
     },
     {
      "surface": "இரண்",
@@ -719,39 +768,62 @@
       {
        "text": "இரண்",
        "lemma": "இரண்",
-       "gloss": ""
+       "gloss": "two"
       }
      ],
-     "gloss": "",
+     "gloss": "two",
      "split_unverified": true
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
     {
-     "surface": "டாவிவயுமொன்",
+     "surface": "டாவிவயும்",
      "parts": [
       {
-       "text": "டாவிவயுமொன்",
-       "lemma": "டாவிவயுமொன்",
-       "gloss": ""
+       "text": "டாவிவயும்",
+       "lemma": "டாவிவயும்",
+       "gloss": "and the soul"
       }
      ],
-     "gloss": "",
+     "gloss": "and the soul",
      "split_unverified": true
     },
     {
-     "surface": "றாகுமெனக்",
+     "surface": "ஒன்",
      "parts": [
       {
-       "text": "றாகுமெனக்",
-       "lemma": "றாகுமெனக்",
-       "gloss": ""
+       "text": "ஒன்",
+       "lemma": "ஒன்",
+       "gloss": "one"
       }
      ],
-     "gloss": "",
+     "gloss": "one",
+     "split_unverified": true
+    },
+    {
+     "surface": "றாகும்",
+     "parts": [
+      {
+       "text": "றாகும்",
+       "lemma": "றாகும்",
+       "gloss": "will become"
+      }
+     ],
+     "gloss": "will become",
+     "split_unverified": true
+    },
+    {
+     "surface": "எனக்",
+     "parts": [
+      {
+       "text": "எனக்",
+       "lemma": "எனக்",
+       "gloss": "that"
+      }
+     ],
+     "gloss": "that",
      "split_unverified": true
     },
     {
@@ -760,10 +832,10 @@
       {
        "text": "கொண்ட",
        "lemma": "கொண்ட",
-       "gloss": ""
+       "gloss": "accepted"
       }
      ],
-     "gloss": "",
+     "gloss": "accepted",
      "split_unverified": true
     },
     {
@@ -772,14 +844,13 @@
       {
        "text": "தில்லையோ",
        "lemma": "தில்லையோ",
-       "gloss": ""
+       "gloss": "is it not?"
       }
      ],
-     "gloss": "",
+     "gloss": "is it not?",
      "split_unverified": true
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -1456,23 +1527,34 @@
      "parts": [
       {
        "text": "மூட்டும்",
-       "lemma": "மூட்டும்",
-       "gloss": ""
+       "lemma": "மூட்டு",
+       "gloss": "kindling"
       }
      ],
-     "gloss": "",
+     "gloss": "kindling"
+    },
+    {
+     "surface": "விறகிளை",
+     "parts": [
+      {
+       "text": "விறகிளை",
+       "lemma": "விறகிளை",
+       "gloss": "firewood"
+      }
+     ],
+     "gloss": "firewood",
      "split_unverified": true
     },
     {
-     "surface": "விறகிளையச்",
+     "surface": "யச்",
      "parts": [
       {
-       "text": "விறகிளையச்",
-       "lemma": "விறகிளையச்",
-       "gloss": ""
+       "text": "யச்",
+       "lemma": "யச்",
+       "gloss": "that"
       }
      ],
-     "gloss": "",
+     "gloss": "that",
      "split_unverified": true
     },
     {
@@ -1481,23 +1563,33 @@
       {
        "text": "சோதி",
        "lemma": "சோதி",
-       "gloss": ""
+       "gloss": "flame"
       }
      ],
-     "gloss": "",
+     "gloss": "flame"
+    },
+    {
+     "surface": "கவ்வுங்",
+     "parts": [
+      {
+       "text": "கவ்வுங்",
+       "lemma": "கவ்வுங்",
+       "gloss": "devouring"
+      }
+     ],
+     "gloss": "devouring",
      "split_unverified": true
     },
     {
-     "surface": "கவ்வுங்கால்",
+     "surface": "கால்",
      "parts": [
       {
-       "text": "கவ்வுங்கால்",
-       "lemma": "கவ்வுங்கால்",
-       "gloss": ""
+       "text": "கால்",
+       "lemma": "கால்",
+       "gloss": "when"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "when"
     },
     {
      "surface": "அவை",
@@ -1505,14 +1597,12 @@
       {
        "text": "அவை",
        "lemma": "அவை",
-       "gloss": ""
+       "gloss": "they"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "they"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -1849,34 +1939,56 @@
       {
        "text": "போற்றுமி",
        "lemma": "போற்றுமி",
-       "gloss": ""
+       "gloss": "praising"
       }
      ],
-     "gloss": "",
+     "gloss": "praising",
      "split_unverified": true
     },
     {
-     "surface": "ராமனென",
+     "surface": "ராமன்",
      "parts": [
       {
-       "text": "ராமனென",
-       "lemma": "ராமனென",
-       "gloss": ""
+       "text": "ராமன்",
+       "lemma": "ராமன்",
+       "gloss": "Rama"
       }
      ],
-     "gloss": "",
+     "gloss": "Rama",
      "split_unverified": true
     },
     {
-     "surface": "முன்புதித்தனை",
+     "surface": "என",
      "parts": [
       {
-       "text": "முன்புதித்தனை",
-       "lemma": "முன்புதித்தனை",
-       "gloss": ""
+       "text": "என",
+       "lemma": "என்",
+       "gloss": "as"
       }
      ],
-     "gloss": "",
+     "gloss": "as"
+    },
+    {
+     "surface": "முன்பு",
+     "parts": [
+      {
+       "text": "முன்பு",
+       "lemma": "முன்பு",
+       "gloss": "formerly"
+      }
+     ],
+     "gloss": "formerly"
+    },
+    {
+     "surface": "தித்தனை",
+     "parts": [
+      {
+       "text": "தித்தனை",
+       "lemma": "தித்தனை",
+       "gloss": "you appeared"
+      }
+     ],
+     "gloss": "you appeared",
      "split_unverified": true
     },
     {
@@ -1885,14 +1997,12 @@
       {
        "text": "அங்கு",
        "lemma": "அங்கு",
-       "gloss": ""
+       "gloss": "there"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "there"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -1961,10 +2071,10 @@
       {
        "text": "ஊற்றுமு",
        "lemma": "ஊற்றுமு",
-       "gloss": ""
+       "gloss": "flowing nectar (part)"
       }
      ],
-     "gloss": "",
+     "gloss": "flowing nectar (part)",
      "split_unverified": true
     },
     {
@@ -1973,10 +2083,10 @@
       {
        "text": "தென்னவொரு",
        "lemma": "தென்னவொரு",
-       "gloss": ""
+       "gloss": "like a"
       }
      ],
-     "gloss": "",
+     "gloss": "like a",
      "split_unverified": true
     },
     {
@@ -1985,10 +2095,10 @@
       {
        "text": "வேய்ங்குழல்",
        "lemma": "வேய்ங்குழல்",
-       "gloss": ""
+       "gloss": "bamboo flute"
       }
      ],
-     "gloss": "",
+     "gloss": "bamboo flute",
      "split_unverified": true
     },
     {
@@ -1997,10 +2107,10 @@
       {
        "text": "கொண்டோ",
        "lemma": "கொண்டோ",
-       "gloss": ""
+       "gloss": "one who had (part)"
       }
      ],
-     "gloss": "",
+     "gloss": "one who had (part)",
      "split_unverified": true
     },
     {
@@ -2009,10 +2119,10 @@
       {
        "text": "ன்",
        "lemma": "ன்",
-       "gloss": ""
+       "gloss": "masculine suffix"
       }
      ],
-     "gloss": "",
+     "gloss": "masculine suffix",
      "split_unverified": true
     },
     {
@@ -2021,10 +2131,10 @@
       {
        "text": "கண்ணன்",
        "lemma": "கண்ணன்",
-       "gloss": ""
+       "gloss": "Krishna"
       }
      ],
-     "gloss": "",
+     "gloss": "Krishna",
      "split_unverified": true
     }
    ],
@@ -2243,28 +2353,49 @@
   {
    "words": [
     {
-     "surface": "பின்னையொர்",
+     "surface": "பின்னை",
      "parts": [
       {
-       "text": "பின்னையொர்",
-       "lemma": "பின்னையொர்",
-       "gloss": ""
+       "text": "பின்னை",
+       "lemma": "பின்னை",
+       "gloss": "then"
       }
      ],
-     "gloss": "",
+     "gloss": "then"
+    },
+    {
+     "surface": "யொர்",
+     "parts": [
+      {
+       "text": "யொர்",
+       "lemma": "யொர்",
+       "gloss": "a"
+      }
+     ],
+     "gloss": "a",
      "split_unverified": true
     },
     {
-     "surface": "புத்தனென",
+     "surface": "புத்தன்",
      "parts": [
       {
-       "text": "புத்தனென",
-       "lemma": "புத்தனென",
-       "gloss": ""
+       "text": "புத்தன்",
+       "lemma": "புத்தன்",
+       "gloss": "Buddha"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "Buddha"
+    },
+    {
+     "surface": "என",
+     "parts": [
+      {
+       "text": "என",
+       "lemma": "என்",
+       "gloss": "as"
+      }
+     ],
+     "gloss": "as"
     },
     {
      "surface": "நான்",
@@ -2272,23 +2403,21 @@
       {
        "text": "நான்",
        "lemma": "நான்",
-       "gloss": ""
+       "gloss": "I"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "I"
     },
     {
      "surface": "வளர்ந்திட்டேன்",
      "parts": [
       {
        "text": "வளர்ந்திட்டேன்",
-       "lemma": "வளர்ந்திட்டேன்",
-       "gloss": ""
+       "lemma": "வளர்",
+       "gloss": "I grew up"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "I grew up"
     },
     {
      "surface": "ஒளிப்",
@@ -2296,14 +2425,13 @@
       {
        "text": "ஒளிப்",
        "lemma": "ஒளிப்",
-       "gloss": ""
+       "gloss": "radiant"
       }
      ],
-     "gloss": "",
+     "gloss": "radiant",
      "split_unverified": true
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [

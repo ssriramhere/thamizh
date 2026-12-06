@@ -418,72 +418,131 @@
   {
    "words": [
     {
-     "surface": "கண்ணுறங்",
+     "surface": "கண்",
      "parts": [
       {
-       "text": "கண்ணுறங்",
-       "lemma": "கண்ணுறங்",
-       "gloss": ""
+       "text": "கண்",
+       "lemma": "கண்",
+       "gloss": "eye"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "eye"
     },
     {
-     "surface": "கண்டுகொண்டின்றே",
+     "surface": "உறம்",
      "parts": [
       {
-       "text": "கண்டுகொண்டின்றே",
-       "lemma": "கண்டுகொண்டின்றே",
-       "gloss": ""
+       "text": "உறம்",
+       "lemma": "உறம்",
+       "gloss": "strength"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "strength"
+    },
+    {
+     "surface": "கண்டு",
+     "parts": [
+      {
+       "text": "கண்டு",
+       "lemma": "காண்",
+       "gloss": "having seen"
+      }
+     ],
+     "gloss": "having seen"
+    },
+    {
+     "surface": "கொண்டு",
+     "parts": [
+      {
+       "text": "கொண்டு",
+       "lemma": "கொள்",
+       "gloss": "having taken"
+      }
+     ],
+     "gloss": "having taken"
+    },
+    {
+     "surface": "இன்றே",
+     "parts": [
+      {
+       "text": "இன்றே",
+       "lemma": "இன்று",
+       "gloss": "today itself"
+      }
+     ],
+     "gloss": "today itself"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
     {
-     "surface": "இன்றெனக்",
+     "surface": "இன்று",
      "parts": [
       {
-       "text": "இன்றெனக்",
-       "lemma": "இன்றெனக்",
-       "gloss": ""
+       "text": "இன்று",
+       "lemma": "இன்று",
+       "gloss": "today"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "today"
     },
     {
-     "surface": "கருளி",
+     "surface": "எனக்கு",
      "parts": [
       {
-       "text": "கருளி",
-       "lemma": "கருளி",
-       "gloss": ""
+       "text": "எனக்கு",
+       "lemma": "நான்",
+       "gloss": "to me"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "to me"
     },
     {
-     "surface": "இருள்கடிந்துள்ளக்",
+     "surface": "அருளி",
      "parts": [
       {
-       "text": "இருள்கடிந்துள்ளக்",
-       "lemma": "இருள்கடிந்துள்ளக்",
-       "gloss": ""
+       "text": "அருளி",
+       "lemma": "அருளு",
+       "gloss": "having graced"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "having graced"
+    },
+    {
+     "surface": "இருள்",
+     "parts": [
+      {
+       "text": "இருள்",
+       "lemma": "இருள்",
+       "gloss": "darkness"
+      }
+     ],
+     "gloss": "darkness"
+    },
+    {
+     "surface": "கடிந்து",
+     "parts": [
+      {
+       "text": "கடிந்து",
+       "lemma": "கடி",
+       "gloss": "having dispelled"
+      }
+     ],
+     "gloss": "having dispelled"
+    },
+    {
+     "surface": "உள்ளக்",
+     "parts": [
+      {
+       "text": "உள்ளக்",
+       "lemma": "உள்ளம்",
+       "gloss": "mind"
+      }
+     ],
+     "gloss": "mind"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -492,24 +551,22 @@
      "parts": [
       {
        "text": "தெழுகின்ற",
-       "lemma": "தெழுகின்ற",
-       "gloss": ""
+       "lemma": "எழுகின்ற",
+       "gloss": "rising"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "rising"
     },
     {
      "surface": "ஞாயிறே",
      "parts": [
       {
        "text": "ஞாயிறே",
-       "lemma": "ஞாயிறே",
-       "gloss": ""
+       "lemma": "ஞாயிறு",
+       "gloss": "O Sun"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "O Sun"
     },
     {
      "surface": "போன்று",
@@ -517,14 +574,12 @@
       {
        "text": "போன்று",
        "lemma": "போன்று",
-       "gloss": ""
+       "gloss": "like"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "like"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -1128,39 +1183,46 @@
      "parts": [
       {
        "text": "நின்மலா",
-       "lemma": "நின்மலா",
-       "gloss": ""
+       "lemma": "நின்மலன்",
+       "gloss": "O pure one"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "O pure one"
     },
     {
-     "surface": "நின்னருள்",
+     "surface": "நின்",
      "parts": [
       {
-       "text": "நின்னருள்",
-       "lemma": "நின்னருள்",
-       "gloss": ""
+       "text": "நின்",
+       "lemma": "நீ",
+       "gloss": "your"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "your"
+    },
+    {
+     "surface": "அருள்",
+     "parts": [
+      {
+       "text": "அருள்",
+       "lemma": "அருள்",
+       "gloss": "grace"
+      }
+     ],
+     "gloss": "grace"
     },
     {
      "surface": "வெள்ளச்",
      "parts": [
       {
        "text": "வெள்ளச்",
-       "lemma": "வெள்ளச்",
-       "gloss": ""
+       "lemma": "வெள்ளம்",
+       "gloss": "flood"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "flood"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -1287,55 +1349,83 @@
   {
    "words": [
     {
-     "surface": "ஆருற",
+     "surface": "ஆர்",
      "parts": [
       {
-       "text": "ஆருற",
-       "lemma": "ஆருற",
-       "gloss": ""
+       "text": "ஆர்",
+       "lemma": "ஆர்",
+       "gloss": "who"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "who"
     },
     {
-     "surface": "வெனக்கிய",
+     "surface": "உற",
      "parts": [
       {
-       "text": "வெனக்கிய",
-       "lemma": "வெனக்கிய",
-       "gloss": ""
+       "text": "உற",
+       "lemma": "உற",
+       "gloss": "relation"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "relation"
     },
     {
-     "surface": "காரய",
+     "surface": "எனக்கு",
      "parts": [
       {
-       "text": "காரய",
-       "lemma": "காரய",
-       "gloss": ""
+       "text": "எனக்கு",
+       "lemma": "நான்",
+       "gloss": "to me"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "to me"
     },
     {
-     "surface": "லுள்ளார்",
+     "surface": "இய",
      "parts": [
       {
-       "text": "லுள்ளார்",
-       "lemma": "லுள்ளார்",
-       "gloss": ""
+       "text": "இய",
+       "lemma": "இய",
+       "gloss": "to agree"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "to agree"
+    },
+    {
+     "surface": "கார்",
+     "parts": [
+      {
+       "text": "கார்",
+       "lemma": "கார்",
+       "gloss": "darkness"
+      }
+     ],
+     "gloss": "darkness"
+    },
+    {
+     "surface": "அயல்",
+     "parts": [
+      {
+       "text": "அயல்",
+       "lemma": "அயல்",
+       "gloss": "stranger"
+      }
+     ],
+     "gloss": "stranger"
+    },
+    {
+     "surface": "உள்ளார்",
+     "parts": [
+      {
+       "text": "உள்ளார்",
+       "lemma": "உள்",
+       "gloss": "those who are"
+      }
+     ],
+     "gloss": "those who are"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -1476,40 +1566,46 @@
      "surface": "ஒருவனே",
      "parts": [
       {
-       "text": "ஒருவனே",
-       "lemma": "ஒருவனே",
-       "gloss": ""
+       "text": "ஒருவன்",
+       "lemma": "ஒருவன்",
+       "gloss": "unique one"
+      },
+      {
+       "text": "ஏ",
+       "lemma": "ஏ",
+       "gloss": "vocative"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "O unique one!"
     },
     {
-     "surface": "சொல்லுதற்",
+     "surface": "சொல்லுதற்கு",
      "parts": [
       {
-       "text": "சொல்லுதற்",
-       "lemma": "சொல்லுதற்",
-       "gloss": ""
+       "text": "சொல்லுதல்",
+       "lemma": "சொல்லுதல்",
+       "gloss": "speaking"
+      },
+      {
+       "text": "கு",
+       "lemma": "கு",
+       "gloss": "to"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "to speak"
     },
     {
-     "surface": "கரிய",
+     "surface": "அரிய",
      "parts": [
       {
-       "text": "கரிய",
-       "lemma": "கரிய",
-       "gloss": ""
+       "text": "அரிய",
+       "lemma": "அரிது",
+       "gloss": "difficult"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "difficult"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [

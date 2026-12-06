@@ -149,12 +149,11 @@
      "parts": [
       {
        "text": "வென்",
-       "lemma": "வென்",
-       "gloss": ""
+       "lemma": "வெல்",
+       "gloss": "conquer"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "conquering"
     },
     {
      "surface": "வேல்",
@@ -162,35 +161,42 @@
       {
        "text": "வேல்",
        "lemma": "வேல்",
-       "gloss": ""
+       "gloss": "spear"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "spear"
     },
     {
      "surface": "கிள்ளிக்கு",
      "parts": [
       {
-       "text": "கிள்ளிக்கு",
-       "lemma": "கிள்ளிக்கு",
-       "gloss": ""
+       "text": "கிள்ளி",
+       "lemma": "கிள்ளி",
+       "gloss": "Killi"
+      },
+      {
+       "text": "கு",
+       "lemma": "கு",
+       "gloss": "to"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "to Killi"
     },
     {
      "surface": "நாகநாடு",
      "parts": [
       {
-       "text": "நாகநாடு",
-       "lemma": "நாகநாடு",
-       "gloss": ""
+       "text": "நாக",
+       "lemma": "நாகம்",
+       "gloss": "Naga"
+      },
+      {
+       "text": "நாடு",
+       "lemma": "நாடு",
+       "gloss": "land"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "Naga land"
     },
     {
      "surface": "ஆள்வோன்",
@@ -198,14 +204,12 @@
       {
        "text": "ஆள்வோன்",
        "lemma": "ஆள்வோன்",
-       "gloss": ""
+       "gloss": "he who rules"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "he who rules"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -501,13 +505,27 @@
      "surface": "கொணர்ந்திடும்",
      "parts": [
       {
-       "text": "கொணர்ந்திடும்",
-       "lemma": "கொணர்ந்திடும்",
-       "gloss": ""
+       "text": "கொணர்",
+       "lemma": "கொணர்",
+       "gloss": "bring"
+      },
+      {
+       "text": "ந்து",
+       "lemma": "த்து",
+       "gloss": "past tense marker"
+      },
+      {
+       "text": "இடு",
+       "lemma": "இடு",
+       "gloss": "auxiliary verb"
+      },
+      {
+       "text": "உம்",
+       "lemma": "உம்",
+       "gloss": "adjectival participle suffix"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "bringing"
     },
     {
      "surface": "அந்",
@@ -515,10 +533,10 @@
       {
        "text": "அந்",
        "lemma": "அந்",
-       "gloss": ""
+       "gloss": "that"
       }
      ],
-     "gloss": "",
+     "gloss": "that",
      "split_unverified": true
     },
     {
@@ -527,11 +545,10 @@
       {
        "text": "நாள்",
        "lemma": "நாள்",
-       "gloss": ""
+       "gloss": "day"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "day"
     },
     {
      "surface": "கூர்",
@@ -539,11 +556,10 @@
       {
        "text": "கூர்",
        "lemma": "கூர்",
-       "gloss": ""
+       "gloss": "intense"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "intense"
     },
     {
      "surface": "இருள்",
@@ -551,11 +567,10 @@
       {
        "text": "இருள்",
        "lemma": "இருள்",
-       "gloss": ""
+       "gloss": "darkness"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "darkness"
     },
     {
      "surface": "யாமத்து",
@@ -563,14 +578,13 @@
       {
        "text": "யாமத்து",
        "lemma": "யாமத்து",
-       "gloss": ""
+       "gloss": "of midnight"
       }
      ],
-     "gloss": "",
+     "gloss": "of midnight",
      "split_unverified": true
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -730,25 +744,38 @@
      "surface": "அரைசற்கு",
      "parts": [
       {
-       "text": "அரைசற்கு",
-       "lemma": "அரைசற்கு",
-       "gloss": ""
+       "text": "அரைசன்",
+       "lemma": "அரைசன்",
+       "gloss": "king"
+      },
+      {
+       "text": "கு",
+       "lemma": "கு",
+       "gloss": "to"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "to the king"
     },
     {
      "surface": "உணர்த்தலும்",
      "parts": [
       {
-       "text": "உணர்த்தலும்",
-       "lemma": "உணர்த்தலும்",
-       "gloss": ""
+       "text": "உணர்த்து",
+       "lemma": "உணர்த்து",
+       "gloss": "inform"
+      },
+      {
+       "text": "அல்",
+       "lemma": "அல்",
+       "gloss": "verbal noun suffix"
+      },
+      {
+       "text": "உம்",
+       "lemma": "உம்",
+       "gloss": "as soon as"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "as soon as informing"
     },
     {
      "surface": "அவன்",
@@ -756,26 +783,28 @@
       {
        "text": "அவன்",
        "lemma": "அவன்",
-       "gloss": ""
+       "gloss": "he"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "he"
     },
     {
      "surface": "அயர்வுற்று",
      "parts": [
       {
-       "text": "அயர்வுற்று",
-       "lemma": "அயர்வுற்று",
-       "gloss": ""
+       "text": "அயர்வு",
+       "lemma": "அயர்வு",
+       "gloss": "distress"
+      },
+      {
+       "text": "உற்று",
+       "lemma": "உறு",
+       "gloss": "having experienced"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "having become distressed"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -926,12 +955,11 @@
      "parts": [
       {
        "text": "நின்",
-       "lemma": "நின்",
-       "gloss": ""
+       "lemma": "நீ",
+       "gloss": "your"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "your"
     },
     {
      "surface": "உயிர்த்",
@@ -939,10 +967,10 @@
       {
        "text": "உயிர்த்",
        "lemma": "உயிர்த்",
-       "gloss": ""
+       "gloss": "dear"
       }
      ],
-     "gloss": "",
+     "gloss": "dear",
      "split_unverified": true
     },
     {
@@ -951,11 +979,10 @@
       {
        "text": "தந்தை",
        "lemma": "தந்தை",
-       "gloss": ""
+       "gloss": "father"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "father"
     },
     {
      "surface": "நெடுங்",
@@ -963,10 +990,10 @@
       {
        "text": "நெடுங்",
        "lemma": "நெடுங்",
-       "gloss": ""
+       "gloss": "great"
       }
      ],
-     "gloss": "",
+     "gloss": "great",
      "split_unverified": true
     },
     {
@@ -975,10 +1002,10 @@
       {
        "text": "குலத்து",
        "lemma": "குலத்து",
-       "gloss": ""
+       "gloss": "of the clan"
       }
      ],
-     "gloss": "",
+     "gloss": "of the clan",
      "split_unverified": true
     },
     {
@@ -986,15 +1013,13 @@
      "parts": [
       {
        "text": "உதித்த",
-       "lemma": "உதித்த",
-       "gloss": ""
+       "lemma": "உதி",
+       "gloss": "born"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "who was born"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -1130,13 +1155,17 @@
      "surface": "பொன்னின்",
      "parts": [
       {
-       "text": "பொன்னின்",
-       "lemma": "பொன்னின்",
-       "gloss": ""
+       "text": "பொன்",
+       "lemma": "பொன்",
+       "gloss": "gold"
+      },
+      {
+       "text": "இன்",
+       "lemma": "இன்",
+       "gloss": "of"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "of gold"
     },
     {
      "surface": "ஊசி",
@@ -1144,11 +1173,10 @@
       {
        "text": "ஊசி",
        "lemma": "ஊசி",
-       "gloss": ""
+       "gloss": "needle"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "needle"
     },
     {
      "surface": "பசுங்",
@@ -1156,10 +1184,10 @@
       {
        "text": "பசுங்",
        "lemma": "பசுங்",
-       "gloss": ""
+       "gloss": "green"
       }
      ],
-     "gloss": "",
+     "gloss": "green",
      "split_unverified": true
     },
     {
@@ -1168,14 +1196,13 @@
       {
        "text": "கம்பளத்துத்",
        "lemma": "கம்பளத்துத்",
-       "gloss": ""
+       "gloss": "of the blanket"
       }
      ],
-     "gloss": "",
+     "gloss": "of the blanket",
      "split_unverified": true
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -2892,10 +2919,10 @@
       {
        "text": "அவ்",
        "lemma": "அவ்",
-       "gloss": ""
+       "gloss": "that"
       }
      ],
-     "gloss": "",
+     "gloss": "that",
      "split_unverified": true
     },
     {
@@ -2904,11 +2931,10 @@
       {
        "text": "உரு",
        "lemma": "உரு",
-       "gloss": ""
+       "gloss": "form"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "form"
     },
     {
      "surface": "என்ன",
@@ -2916,11 +2942,10 @@
       {
        "text": "என்ன",
        "lemma": "என்ன",
-       "gloss": ""
+       "gloss": "like"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "like"
     },
     {
      "surface": "ஐ",
@@ -2928,38 +2953,39 @@
       {
        "text": "ஐ",
        "lemma": "ஐ",
-       "gloss": ""
+       "gloss": "five"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "five"
     },
     {
-     "surface": "வகைச்",
+     "surface": "வகை",
      "parts": [
       {
-       "text": "வகைச்",
-       "lemma": "வகைச்",
-       "gloss": ""
+       "text": "வகை",
+       "lemma": "வகை",
+       "gloss": "kind"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "kinds of"
     },
     {
      "surface": "சமயமும்",
      "parts": [
       {
-       "text": "சமயமும்",
-       "lemma": "சமயமும்",
-       "gloss": ""
+       "text": "சமயம்",
+       "lemma": "சமயம்",
+       "gloss": "religion"
+      },
+      {
+       "text": "உம்",
+       "lemma": "உம்",
+       "gloss": "and"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "and the religions"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -3035,52 +3061,67 @@
      "surface": "அடிகள்",
      "parts": [
       {
-       "text": "அடிகள்",
-       "lemma": "அடிகள்",
-       "gloss": ""
+       "text": "அடி",
+       "lemma": "அடி",
+       "gloss": "foot"
+      },
+      {
+       "text": "கள்",
+       "lemma": "கள்",
+       "gloss": "plural suffix (honorific)"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "O revered one"
     },
     {
      "surface": "மெய்ப்பொருள்",
      "parts": [
       {
-       "text": "மெய்ப்பொருள்",
-       "lemma": "மெய்ப்பொருள்",
-       "gloss": ""
+       "text": "மெய்",
+       "lemma": "மெய்",
+       "gloss": "truth"
+      },
+      {
+       "text": "பொருள்",
+       "lemma": "பொருள்",
+       "gloss": "knowledge"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "the ultimate truth"
     },
     {
      "surface": "அருளுக",
      "parts": [
       {
-       "text": "அருளுக",
-       "lemma": "அருளுக",
-       "gloss": ""
+       "text": "அருள்",
+       "lemma": "அருள்",
+       "gloss": "grace"
+      },
+      {
+       "text": "உக",
+       "lemma": "க",
+       "gloss": "optative suffix"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "please bestow"
     },
     {
      "surface": "என்ன",
      "parts": [
       {
-       "text": "என்ன",
-       "lemma": "என்ன",
-       "gloss": ""
+       "text": "என்",
+       "lemma": "என்",
+       "gloss": "say"
+      },
+      {
+       "text": "அ",
+       "lemma": "அ",
+       "gloss": "infinitive suffix"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "thus saying"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [

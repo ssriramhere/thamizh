@@ -727,12 +727,11 @@
      "parts": [
       {
        "text": "கூவுமின்",
-       "lemma": "கூவுமின்",
-       "gloss": ""
+       "lemma": "கூவு",
+       "gloss": "call"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "call (you all)!"
     },
     {
      "surface": "தொண்டர்",
@@ -740,26 +739,28 @@
       {
        "text": "தொண்டர்",
        "lemma": "தொண்டர்",
-       "gloss": ""
+       "gloss": "devotees"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "devotees"
     },
     {
      "surface": "புறநிலாமே",
      "parts": [
       {
-       "text": "புறநிலாமே",
-       "lemma": "புறநிலாமே",
-       "gloss": ""
+       "text": "புறம்",
+       "lemma": "புறம்",
+       "gloss": "outside"
+      },
+      {
+       "text": "நிலாமே",
+       "lemma": "நிலா",
+       "gloss": "without standing"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "without standing outside"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -992,11 +993,11 @@
      "parts": [
       {
        "text": "சுந்தர",
-       "lemma": "சுந்தர",
-       "gloss": ""
+       "lemma": "சுந்தரம்",
+       "gloss": "beautiful"
       }
      ],
-     "gloss": "",
+     "gloss": "beautiful",
      "split_unverified": true
     },
     {
@@ -1004,11 +1005,11 @@
      "parts": [
       {
        "text": "நீறணந்",
-       "lemma": "நீறணந்",
-       "gloss": ""
+       "lemma": "நீறு",
+       "gloss": "having adorned with sacred ash"
       }
      ],
-     "gloss": "",
+     "gloss": "having adorned with sacred ash",
      "split_unverified": true
     },
     {
@@ -1016,11 +1017,11 @@
      "parts": [
       {
        "text": "தும்மெழுகித்",
-       "lemma": "தும்மெழுகித்",
-       "gloss": ""
+       "lemma": "உம்",
+       "gloss": "and having smeared"
       }
      ],
-     "gloss": "",
+     "gloss": "and having smeared",
      "split_unverified": true
     }
    ],
@@ -1338,11 +1339,11 @@
      "parts": [
       {
        "text": "எந்தரம்",
-       "lemma": "எந்தரம்",
-       "gloss": ""
+       "lemma": "யாம்",
+       "gloss": "our class"
       }
      ],
-     "gloss": "",
+     "gloss": "our class",
      "split_unverified": true
     },
     {
@@ -1350,11 +1351,11 @@
      "parts": [
       {
        "text": "ஆளுமை",
-       "lemma": "ஆளுமை",
-       "gloss": ""
+       "lemma": "ஆள்",
+       "gloss": "ruling mistress"
       }
      ],
-     "gloss": "",
+     "gloss": "ruling mistress",
      "split_unverified": true
     },
     {
@@ -1362,11 +1363,11 @@
      "parts": [
       {
        "text": "யாள்கொழுநற்",
-       "lemma": "யாள்கொழுநற்",
-       "gloss": ""
+       "lemma": "ஆள்",
+       "gloss": "to the husband of the mistress"
       }
      ],
-     "gloss": "",
+     "gloss": "to the husband of the mistress",
      "split_unverified": true
     }
    ],
@@ -1379,11 +1380,11 @@
      "parts": [
       {
        "text": "கேய்ந்த",
-       "lemma": "கேய்ந்த",
-       "gloss": ""
+       "lemma": "ஏய்",
+       "gloss": "fitting"
       }
      ],
-     "gloss": "",
+     "gloss": "fitting",
      "split_unverified": true
     },
     {
@@ -1391,11 +1392,11 @@
      "parts": [
       {
        "text": "பொற்சுண்ணம்",
-       "lemma": "பொற்சுண்ணம்",
-       "gloss": ""
+       "lemma": "பொன்",
+       "gloss": "golden powder"
       }
      ],
-     "gloss": "",
+     "gloss": "golden powder",
      "split_unverified": true
     },
     {
@@ -1403,11 +1404,11 @@
      "parts": [
       {
        "text": "இடித்துநாமே",
-       "lemma": "இடித்துநாமே",
-       "gloss": ""
+       "lemma": "இடி",
+       "gloss": "pounding we ourselves"
       }
      ],
-     "gloss": "",
+     "gloss": "pounding we ourselves",
      "split_unverified": true
     }
    ],
@@ -1573,39 +1574,46 @@
      "parts": [
       {
        "text": "நின்று",
-       "lemma": "நின்று",
-       "gloss": ""
+       "lemma": "நில்",
+       "gloss": "having stood"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "having stood"
     },
     {
      "surface": "நிலாவுக",
      "parts": [
       {
        "text": "நிலாவுக",
-       "lemma": "நிலாவுக",
-       "gloss": ""
+       "lemma": "நிலாவு",
+       "gloss": "may endure"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "may they endure"
     },
     {
-     "surface": "என்றுவாழ்த்தித்",
+     "surface": "என்று",
      "parts": [
       {
-       "text": "என்றுவாழ்த்தித்",
-       "lemma": "என்றுவாழ்த்தித்",
-       "gloss": ""
+       "text": "என்று",
+       "lemma": "என்",
+       "gloss": "thus"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "thus"
+    },
+    {
+     "surface": "வாழ்த்தி",
+     "parts": [
+      {
+       "text": "வாழ்த்தி",
+       "lemma": "வாழ்த்து",
+       "gloss": "having praised"
+      }
+     ],
+     "gloss": "having praised"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -1955,11 +1963,11 @@
      "parts": [
       {
        "text": "நறுமுது",
-       "lemma": "நறுமுது",
-       "gloss": ""
+       "lemma": "நறு",
+       "gloss": "fragrant and ancient"
       }
      ],
-     "gloss": "",
+     "gloss": "fragrant and ancient",
      "split_unverified": true
     },
     {
@@ -1967,11 +1975,11 @@
      "parts": [
       {
        "text": "தேவர்கணங்கெளெல்லாம்",
-       "lemma": "தேவர்கணங்கெளெல்லாம்",
-       "gloss": ""
+       "lemma": "தேவர்",
+       "gloss": "all the groups of gods"
       }
      ],
-     "gloss": "",
+     "gloss": "all the groups of gods",
      "split_unverified": true
     }
    ],
@@ -1980,55 +1988,66 @@
   {
    "words": [
     {
-     "surface": "நம்மிற்பின்",
+     "surface": "நம்மின்",
      "parts": [
       {
-       "text": "நம்மிற்பின்",
-       "lemma": "நம்மிற்பின்",
-       "gloss": ""
+       "text": "நம்",
+       "lemma": "நாம்",
+       "gloss": "our"
+      },
+      {
+       "text": "இன்",
+       "lemma": "இன்",
+       "gloss": "than"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "than us"
     },
     {
-     "surface": "பல்லதெடுக்க",
+     "surface": "பின்பு",
      "parts": [
       {
-       "text": "பல்லதெடுக்க",
-       "lemma": "பல்லதெடுக்க",
-       "gloss": ""
+       "text": "பின்பு",
+       "lemma": "பின்பு",
+       "gloss": "after"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "after"
     },
     {
-     "surface": "வொட்டோ",
+     "surface": "அல்லது",
      "parts": [
       {
-       "text": "வொட்டோ",
-       "lemma": "வொட்டோ",
-       "gloss": ""
+       "text": "அல்லது",
+       "lemma": "அல்லது",
+       "gloss": "except"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "except"
     },
     {
-     "surface": "ம்",
+     "surface": "எடுக்க",
      "parts": [
       {
-       "text": "ம்",
-       "lemma": "ம்",
-       "gloss": ""
+       "text": "எடுக்க",
+       "lemma": "எடு",
+       "gloss": "to take"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "to take"
+    },
+    {
+     "surface": "ஒட்டோம்",
+     "parts": [
+      {
+       "text": "ஒட்டோம்",
+       "lemma": "ஒட்டு",
+       "gloss": "we will not allow"
+      }
+     ],
+     "gloss": "we will not allow"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -2149,11 +2168,11 @@
      "parts": [
       {
        "text": "முறுவற்செவ்",
-       "lemma": "முறுவற்செவ்",
-       "gloss": ""
+       "lemma": "முறுவல்",
+       "gloss": "smiling red"
       }
      ],
-     "gloss": "",
+     "gloss": "smiling red",
      "split_unverified": true
     },
     {
@@ -2161,11 +2180,11 @@
      "parts": [
       {
        "text": "வாயினீர்",
-       "lemma": "வாயினீர்",
-       "gloss": ""
+       "lemma": "வாய்",
+       "gloss": "you of the mouth"
       }
      ],
-     "gloss": "",
+     "gloss": "you of the mouth",
      "split_unverified": true
     },
     {
@@ -2173,11 +2192,11 @@
      "parts": [
       {
        "text": "முக்கணப்பற்",
-       "lemma": "முக்கணப்பற்",
-       "gloss": ""
+       "lemma": "முக்கண்",
+       "gloss": "to the three-eyed Lord"
       }
      ],
-     "gloss": "",
+     "gloss": "to the three-eyed Lord",
      "split_unverified": true
     }
    ],
@@ -2190,11 +2209,11 @@
      "parts": [
       {
        "text": "காடப்பொற்சுண்ணம்",
-       "lemma": "காடப்பொற்சுண்ணம்",
-       "gloss": ""
+       "lemma": "ஆடு",
+       "gloss": "golden powder to bathe"
       }
      ],
-     "gloss": "",
+     "gloss": "golden powder to bathe",
      "split_unverified": true
     },
     {
@@ -2202,11 +2221,11 @@
      "parts": [
       {
        "text": "இடித்துநாமே",
-       "lemma": "இடித்துநாமே",
-       "gloss": ""
+       "lemma": "இடி",
+       "gloss": "pounding we ourselves"
       }
      ],
-     "gloss": "",
+     "gloss": "pounding we ourselves",
      "split_unverified": true
     }
    ],

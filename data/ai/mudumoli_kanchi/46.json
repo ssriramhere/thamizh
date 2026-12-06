@@ -1,0 +1,74 @@
+{
+ "lines": [
+  {
+   "words": [
+    {
+     "surface": "தேராமல்",
+     "parts": [
+      {
+       "text": "தேர்",
+       "lemma": "தேர்",
+       "gloss": "examine"
+      },
+      {
+       "text": "ஆமல்",
+       "lemma": "ஆமல்",
+       "gloss": "without"
+      }
+     ],
+     "gloss": "without examining"
+    },
+    {
+     "surface": "கற்றது",
+     "parts": [
+      {
+       "text": "கல்",
+       "lemma": "கல்",
+       "gloss": "learn"
+      },
+      {
+       "text": "ற்",
+       "lemma": "ற்",
+       "gloss": "past tense marker"
+      },
+      {
+       "text": "அது",
+       "lemma": "அது",
+       "gloss": "that which"
+      }
+     ],
+     "gloss": "that which was learned"
+    },
+    {
+     "surface": "கல்வி",
+     "parts": [
+      {
+       "text": "கல்வி",
+       "lemma": "கல்வி",
+       "gloss": "learning"
+      }
+     ],
+     "gloss": "learning"
+    },
+    {
+     "surface": "அன்று",
+     "parts": [
+      {
+       "text": "அன்று",
+       "lemma": "அன்று",
+       "gloss": "is not"
+      }
+     ],
+     "gloss": "is not",
+     "split_unverified": true
+    }
+   ]
+  }
+ ],
+ "literal": "Without examining, that which was learned, learning, is not.",
+ "translation": "Learning without deep reflection and examination is not true education.",
+ "modern": "ஆராய்ந்து பார்க்காமல் கற்றுக் கொண்டது உண்மையான கல்வி ஆகாது.",
+ "explanation": "This line is from the 'Alla Pattu' (The Ten of 'Is Not') chapter of Mutumoḻikkāñci, composed by Madurai Kūdalūr Kiḻār. The poet emphasizes that mere rote learning or acquiring information without critical analysis and deep reflection does not constitute true education. The key word 'tērāmal' means without investigating, examining, or deliberating. True learning requires the student to ponder, question, and understand the core principles of what is taught. Thus, unexamined knowledge is dismissed as being of no real value.",
+ "model": "gemini-3.5-flash",
+ "generated": "2026-12-06"
+}

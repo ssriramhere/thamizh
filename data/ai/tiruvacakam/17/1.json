@@ -381,52 +381,57 @@
      "surface": "கண்ணீர்",
      "parts": [
       {
-       "text": "கண்ணீர்",
-       "lemma": "கண்ணீர்",
-       "gloss": ""
+       "text": "கண்",
+       "lemma": "கண்",
+       "gloss": "eye"
+      },
+      {
+       "text": "நீர்",
+       "lemma": "நீர்",
+       "gloss": "water"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "tears"
     },
     {
      "surface": "தருவரால்",
      "parts": [
       {
-       "text": "தருவரால்",
-       "lemma": "தருவரால்",
-       "gloss": ""
+       "text": "தருவர்",
+       "lemma": "தரு",
+       "gloss": "give-they"
+      },
+      {
+       "text": "ஆல்",
+       "lemma": "ஆல்",
+       "gloss": "indeed"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "they will indeed give"
     },
     {
      "surface": "அன்னே",
      "parts": [
       {
        "text": "அன்னே",
-       "lemma": "அன்னே",
-       "gloss": ""
+       "lemma": "அன்னை",
+       "gloss": "mother (vocative)"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "O mother"
     },
     {
      "surface": "என்னும்",
      "parts": [
       {
        "text": "என்னும்",
-       "lemma": "என்னும்",
-       "gloss": ""
+       "lemma": "என்",
+       "gloss": "say-she"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "she says"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -532,28 +537,31 @@
   {
    "words": [
     {
-     "surface": "சித்தத்",
+     "surface": "சித்தத்து",
      "parts": [
       {
-       "text": "சித்தத்",
-       "lemma": "சித்தத்",
-       "gloss": ""
+       "text": "சித்தத்து",
+       "lemma": "சித்தம்",
+       "gloss": "mind"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "in the mind"
     },
     {
-     "surface": "திருப்பவர்",
+     "surface": "இருப்பவர்",
      "parts": [
       {
-       "text": "திருப்பவர்",
-       "lemma": "திருப்பவர்",
-       "gloss": ""
+       "text": "இரு",
+       "lemma": "இரு",
+       "gloss": "be"
+      },
+      {
+       "text": "ப்பவர்",
+       "lemma": "பவர்",
+       "gloss": "he-who"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "he who resides"
     },
     {
      "surface": "தென்னன்",
@@ -561,11 +569,10 @@
       {
        "text": "தென்னன்",
        "lemma": "தென்னன்",
-       "gloss": ""
+       "gloss": "southern-one"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "the southern king"
     },
     {
      "surface": "பெரும்துறை",
@@ -573,14 +580,13 @@
       {
        "text": "பெரும்துறை",
        "lemma": "பெரும்துறை",
-       "gloss": ""
+       "gloss": "Perunturai"
       }
      ],
-     "gloss": "",
+     "gloss": "Perunturai",
      "split_unverified": true
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -797,11 +803,10 @@
       {
        "text": "வேடம்",
        "lemma": "வேடம்",
-       "gloss": ""
+       "gloss": "guise"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "guise"
     },
     {
      "surface": "இருந்தவா",
@@ -809,38 +814,57 @@
       {
        "text": "இருந்தவா",
        "lemma": "இருந்தவா",
-       "gloss": ""
+       "gloss": "the way it was"
       }
      ],
-     "gloss": "",
+     "gloss": "the way it was",
      "split_unverified": true
     },
     {
-     "surface": "கண்டுகண்",
+     "surface": "கண்டு",
      "parts": [
       {
-       "text": "கண்டுகண்",
-       "lemma": "கண்டுகண்",
-       "gloss": ""
+       "text": "கண்டு",
+       "lemma": "காண்",
+       "gloss": "having seen"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "having seen"
     },
     {
-     "surface": "டென்னுள்ளம்",
+     "surface": "கண்டு",
      "parts": [
       {
-       "text": "டென்னுள்ளம்",
-       "lemma": "டென்னுள்ளம்",
-       "gloss": ""
+       "text": "கண்டு",
+       "lemma": "காண்",
+       "gloss": "having seen"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "having seen"
+    },
+    {
+     "surface": "என்",
+     "parts": [
+      {
+       "text": "என்",
+       "lemma": "என்",
+       "gloss": "my"
+      }
+     ],
+     "gloss": "my"
+    },
+    {
+     "surface": "உள்ளம்",
+     "parts": [
+      {
+       "text": "உள்ளம்",
+       "lemma": "உள்ளம்",
+       "gloss": "heart"
+      }
+     ],
+     "gloss": "heart"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [

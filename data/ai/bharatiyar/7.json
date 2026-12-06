@@ -106,10 +106,10 @@
       {
        "text": "மறந்த",
        "lemma": "மறந்த",
-       "gloss": ""
+       "gloss": "forgotten"
       }
      ],
-     "gloss": "",
+     "gloss": "forgotten",
      "split_unverified": true
     },
     {
@@ -117,11 +117,11 @@
      "parts": [
       {
        "text": "விர்ந்த்",
-       "lemma": "விர்ந்த்",
-       "gloss": ""
+       "lemma": "தவிர்ந்து",
+       "gloss": "having desisted"
       }
      ],
-     "gloss": "",
+     "gloss": "having desisted",
      "split_unverified": true
     },
     {
@@ -130,10 +130,10 @@
       {
        "text": "நாடர்",
        "lemma": "நாடர்",
-       "gloss": ""
+       "gloss": "people of the land"
       }
      ],
-     "gloss": "",
+     "gloss": "people of the land",
      "split_unverified": true
     },
     {
@@ -142,10 +142,10 @@
       {
        "text": "வந்து",
        "lemma": "வந்து",
-       "gloss": ""
+       "gloss": "having come"
       }
      ],
-     "gloss": "",
+     "gloss": "having come",
      "split_unverified": true
     }
    ],
@@ -614,50 +614,45 @@
       {
        "text": "மாறு",
        "lemma": "மாறு",
-       "gloss": ""
+       "gloss": "hostility"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "hostility"
     },
     {
      "surface": "கொண்டு",
      "parts": [
       {
        "text": "கொண்டு",
-       "lemma": "கொண்டு",
-       "gloss": ""
+       "lemma": "கொள்",
+       "gloss": "having taken"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "having taken"
     },
     {
      "surface": "கல்லி",
      "parts": [
       {
        "text": "கல்லி",
-       "lemma": "கல்லி",
-       "gloss": ""
+       "lemma": "கல்வி",
+       "gloss": "learning"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "learning"
     },
     {
      "surface": "தேய",
      "parts": [
       {
        "text": "தேய",
-       "lemma": "தேய",
-       "gloss": ""
+       "lemma": "தேய்",
+       "gloss": "to decay"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "to decay"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -666,39 +661,45 @@
      "parts": [
       {
        "text": "வண்ணி",
-       "lemma": "வண்ணி",
-       "gloss": ""
+       "lemma": "வண்மை",
+       "gloss": "generosity"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "generosity"
     },
     {
      "surface": "தீர்ந்த",
      "parts": [
       {
        "text": "தீர்ந்த",
-       "lemma": "தீர்ந்த",
-       "gloss": ""
+       "lemma": "தீர்",
+       "gloss": "having ended"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "having ended"
     },
     {
      "surface": "நாளினும்",
      "parts": [
       {
-       "text": "நாளினும்",
-       "lemma": "நாளினும்",
-       "gloss": ""
+       "text": "நாள்",
+       "lemma": "நாள்",
+       "gloss": "day"
+      },
+      {
+       "text": "இன்",
+       "lemma": "இன்",
+       "gloss": "oblique case marker"
+      },
+      {
+       "text": "உம்",
+       "lemma": "உம்",
+       "gloss": "even"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "even on the day"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -1856,43 +1857,55 @@
   {
    "words": [
     {
-     "surface": "விதம்பெறும்பல்",
+     "surface": "விதம்",
      "parts": [
       {
-       "text": "விதம்பெறும்பல்",
-       "lemma": "விதம்பெறும்பல்",
-       "gloss": ""
+       "text": "விதம்",
+       "lemma": "விதம்",
+       "gloss": "variety"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "variety"
     },
     {
-     "surface": "நாடி",
+     "surface": "பெறும்",
      "parts": [
       {
-       "text": "நாடி",
-       "lemma": "நாடி",
-       "gloss": ""
+       "text": "பெறும்",
+       "lemma": "பெறு",
+       "gloss": "obtaining"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "obtaining"
     },
     {
-     "surface": "னர்க்கு",
+     "surface": "பல்",
      "parts": [
       {
-       "text": "னர்க்கு",
-       "lemma": "னர்க்கு",
-       "gloss": ""
+       "text": "பல்",
+       "lemma": "பல",
+       "gloss": "many"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "many"
+    },
+    {
+     "surface": "நாடினர்க்கு",
+     "parts": [
+      {
+       "text": "நாடு",
+       "lemma": "நாடு",
+       "gloss": "country"
+      },
+      {
+       "text": "இனர்க்கு",
+       "lemma": "இனர்",
+       "gloss": "to the people of"
+      }
+     ],
+     "gloss": "to the people of the countries"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [

@@ -175,23 +175,26 @@
       {
        "text": "அடிபடு",
        "lemma": "அடிபடு",
-       "gloss": ""
+       "gloss": "be beaten"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "beaten"
     },
     {
      "surface": "பொருளின்",
      "parts": [
       {
-       "text": "பொருளின்",
-       "lemma": "பொருளின்",
-       "gloss": ""
+       "text": "பொருள்",
+       "lemma": "பொருள்",
+       "gloss": "substance"
+      },
+      {
+       "text": "இன்",
+       "lemma": "இன்",
+       "gloss": "of"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "of the substance"
     },
     {
      "surface": "அடிபடு",
@@ -199,10 +202,10 @@
       {
        "text": "அடிபடு",
        "lemma": "அடிபடு",
-       "gloss": ""
+       "gloss": "striking"
       }
      ],
-     "gloss": "",
+     "gloss": "striking",
      "split_unverified": true
     },
     {
@@ -211,10 +214,10 @@
       {
        "text": "மொலியிற்",
        "lemma": "மொலியிற்",
-       "gloss": ""
+       "gloss": "of the sound"
       }
      ],
-     "gloss": "",
+     "gloss": "of the sound",
      "split_unverified": true
     },
     {
@@ -223,10 +226,10 @@
       {
        "text": "கூடக்",
        "lemma": "கூடக்",
-       "gloss": ""
+       "gloss": "together"
       }
      ],
-     "gloss": "",
+     "gloss": "together",
      "split_unverified": true
     },
     {
@@ -235,14 +238,13 @@
       {
        "text": "களித்",
        "lemma": "களித்",
-       "gloss": ""
+       "gloss": "rejoicing"
       }
      ],
-     "gloss": "",
+     "gloss": "rejoicing",
      "split_unverified": true
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -251,11 +253,11 @@
      "parts": [
       {
        "text": "தாடுங்",
-       "lemma": "தாடுங்",
-       "gloss": ""
+       "lemma": "ஆடும்",
+       "gloss": "dancing"
       }
      ],
-     "gloss": "",
+     "gloss": "dancing",
      "split_unverified": true
     },
     {
@@ -263,11 +265,11 @@
      "parts": [
       {
        "text": "காளீ",
-       "lemma": "காளீ",
-       "gloss": ""
+       "lemma": "காளி",
+       "gloss": "O Kali"
       }
      ],
-     "gloss": "",
+     "gloss": "O Kali",
      "split_unverified": true
     },
     {
@@ -275,11 +277,11 @@
      "parts": [
       {
        "text": "சாமுண்",
-       "lemma": "சாமுண்",
-       "gloss": ""
+       "lemma": "சாமுண்டி",
+       "gloss": "Chamundi (part 1)"
       }
      ],
-     "gloss": "",
+     "gloss": "Chamundi (part 1)",
      "split_unverified": true
     },
     {
@@ -287,11 +289,11 @@
      "parts": [
       {
        "text": "டீ",
-       "lemma": "டீ",
-       "gloss": ""
+       "lemma": "சாமுண்டி",
+       "gloss": "Chamundi (part 2)"
       }
      ],
-     "gloss": "",
+     "gloss": "Chamundi (part 2)",
      "split_unverified": true
     },
     {
@@ -299,11 +301,11 @@
      "parts": [
       {
        "text": "கங்",
-       "lemma": "கங்",
-       "gloss": ""
+       "lemma": "கங்காளி",
+       "gloss": "Kangaali (part 1)"
       }
      ],
-     "gloss": "",
+     "gloss": "Kangaali (part 1)",
      "split_unverified": true
     },
     {
@@ -311,11 +313,11 @@
      "parts": [
       {
        "text": "காளீ",
-       "lemma": "காளீ",
-       "gloss": ""
+       "lemma": "கங்காளி",
+       "gloss": "O Kangaali (part 2)"
       }
      ],
-     "gloss": "",
+     "gloss": "O Kangaali (part 2)",
      "split_unverified": true
     }
    ],
@@ -987,25 +989,33 @@
      "surface": "ஊழாம்",
      "parts": [
       {
-       "text": "ஊழாம்",
-       "lemma": "ஊழாம்",
-       "gloss": ""
+       "text": "ஊழ்",
+       "lemma": "ஊழ்",
+       "gloss": "end of world-era"
+      },
+      {
+       "text": "ஆம்",
+       "lemma": "ஆகு",
+       "gloss": "which is"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "of the end of the world-era"
     },
     {
      "surface": "பேய்தான்",
      "parts": [
       {
-       "text": "பேய்தான்",
-       "lemma": "பேய்தான்",
-       "gloss": ""
+       "text": "பேய்",
+       "lemma": "பேய்",
+       "gloss": "ghost"
+      },
+      {
+       "text": "தான்",
+       "lemma": "தான்",
+       "gloss": "indeed"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "indeed the ghost"
     },
     {
      "surface": "ஓஹோஹோ",
@@ -1013,11 +1023,10 @@
       {
        "text": "ஓஹோஹோ",
        "lemma": "ஓஹோஹோ",
-       "gloss": ""
+       "gloss": "laughter sound 'oh-ho-ho'"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "laughter sound 'oh-ho-ho'"
     },
     {
      "surface": "வென்",
@@ -1025,10 +1034,10 @@
       {
        "text": "வென்",
        "lemma": "வென்",
-       "gloss": ""
+       "gloss": "saying"
       }
      ],
-     "gloss": "",
+     "gloss": "saying",
      "split_unverified": true
     },
     {
@@ -1037,10 +1046,10 @@
       {
        "text": "றலைய",
        "lemma": "றலைய",
-       "gloss": ""
+       "gloss": "to wander"
       }
      ],
-     "gloss": "",
+     "gloss": "to wander",
      "split_unverified": true
     },
     {
@@ -1049,14 +1058,13 @@
       {
        "text": "வெறித்",
        "lemma": "வெறித்",
-       "gloss": ""
+       "gloss": "having become frenzied"
       }
      ],
-     "gloss": "",
+     "gloss": "having become frenzied",
      "split_unverified": true
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -1066,23 +1074,27 @@
       {
        "text": "துறுமித்",
        "lemma": "துறுமித்",
-       "gloss": ""
+       "gloss": "roaring"
       }
      ],
-     "gloss": "",
+     "gloss": "roaring",
      "split_unverified": true
     },
     {
      "surface": "திரிவாய்",
      "parts": [
       {
-       "text": "திரிவாய்",
-       "lemma": "திரிவாய்",
-       "gloss": ""
+       "text": "திரி",
+       "lemma": "திரி",
+       "gloss": "wander"
+      },
+      {
+       "text": "வாய்",
+       "lemma": "வாய்",
+       "gloss": "you will"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "you will wander"
     },
     {
      "surface": "செருவெங்",
@@ -1090,38 +1102,45 @@
       {
        "text": "செருவெங்",
        "lemma": "செருவெங்",
-       "gloss": ""
+       "gloss": "fierce battle"
       }
      ],
-     "gloss": "",
+     "gloss": "fierce battle",
      "split_unverified": true
     },
     {
      "surface": "கூத்தே",
      "parts": [
       {
-       "text": "கூத்தே",
-       "lemma": "கூத்தே",
-       "gloss": ""
+       "text": "கூத்து",
+       "lemma": "கூத்து",
+       "gloss": "dance"
+      },
+      {
+       "text": "ஏ",
+       "lemma": "ஏ",
+       "gloss": "indeed"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "the dance indeed"
     },
     {
      "surface": "புரிவாய்",
      "parts": [
       {
-       "text": "புரிவாய்",
-       "lemma": "புரிவாய்",
-       "gloss": ""
+       "text": "புரி",
+       "lemma": "புரி",
+       "gloss": "perform"
+      },
+      {
+       "text": "வாய்",
+       "lemma": "வாய்",
+       "gloss": "you will"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "you will perform"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [

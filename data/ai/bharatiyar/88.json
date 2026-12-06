@@ -333,55 +333,66 @@
   {
    "words": [
     {
-     "surface": "எண்ண",
+     "surface": "எண்ணரும்",
      "parts": [
       {
-       "text": "எண்ண",
-       "lemma": "எண்ண",
-       "gloss": ""
+       "text": "எண்",
+       "lemma": "எண்",
+       "gloss": "count"
+      },
+      {
+       "text": "அரும்",
+       "lemma": "அரிய",
+       "gloss": "rare"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "countless"
     },
     {
-     "surface": "ரும்புகழ்க்",
+     "surface": "புகழ்",
      "parts": [
       {
-       "text": "ரும்புகழ்க்",
-       "lemma": "ரும்புகழ்க்",
-       "gloss": ""
+       "text": "புகழ்",
+       "lemma": "புகழ்",
+       "gloss": "fame"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "fame"
     },
     {
-     "surface": "கீதையெனச்",
+     "surface": "கீதை",
      "parts": [
       {
-       "text": "கீதையெனச்",
-       "lemma": "கீதையெனச்",
-       "gloss": ""
+       "text": "கீதை",
+       "lemma": "கீதை",
+       "gloss": "Gita"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "Gita"
+    },
+    {
+     "surface": "என",
+     "parts": [
+      {
+       "text": "என",
+       "lemma": "என",
+       "gloss": "as"
+      }
+     ],
+     "gloss": "called"
     },
     {
      "surface": "சொலும்",
      "parts": [
       {
        "text": "சொலும்",
-       "lemma": "சொலும்",
-       "gloss": ""
+       "lemma": "சொல்",
+       "gloss": "which says"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "which is spoken of"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -1307,28 +1318,27 @@
   {
    "words": [
     {
-     "surface": "மைய",
+     "surface": "மையறும்",
      "parts": [
       {
-       "text": "மைய",
-       "lemma": "மைய",
-       "gloss": ""
+       "text": "மையறும்",
+       "lemma": "மையறும்",
+       "gloss": "blemishless"
       }
      ],
-     "gloss": "",
+     "gloss": "blemishless",
      "split_unverified": true
     },
     {
-     "surface": "றும்புகழ்",
+     "surface": "புகழ்",
      "parts": [
       {
-       "text": "றும்புகழ்",
-       "lemma": "றும்புகழ்",
-       "gloss": ""
+       "text": "புகழ்",
+       "lemma": "புகழ்",
+       "gloss": "fame"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "fame"
     },
     {
      "surface": "வாழ்க்கை",
@@ -1336,26 +1346,39 @@
       {
        "text": "வாழ்க்கை",
        "lemma": "வாழ்க்கை",
-       "gloss": ""
+       "gloss": "life"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "life"
     },
     {
-     "surface": "பெறற்கெனச்",
+     "surface": "பெறற்கு",
      "parts": [
       {
-       "text": "பெறற்கெனச்",
-       "lemma": "பெறற்கெனச்",
-       "gloss": ""
+       "text": "பெறல்",
+       "lemma": "பெறல்",
+       "gloss": "obtaining"
+      },
+      {
+       "text": "கு",
+       "lemma": "கு",
+       "gloss": "to"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "to obtain"
+    },
+    {
+     "surface": "என",
+     "parts": [
+      {
+       "text": "என",
+       "lemma": "என",
+       "gloss": "as"
+      }
+     ],
+     "gloss": "so as to"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -1364,36 +1387,49 @@
      "parts": [
       {
        "text": "செய்யும்",
-       "lemma": "செய்யும்",
-       "gloss": ""
+       "lemma": "செய்",
+       "gloss": "doing"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "doing"
     },
     {
-     "surface": "செய்கையி",
+     "surface": "செய்கையின்",
      "parts": [
       {
-       "text": "செய்கையி",
-       "lemma": "செய்கையி",
-       "gloss": ""
+       "text": "செய்கை",
+       "lemma": "செய்கை",
+       "gloss": "action"
+      },
+      {
+       "text": "இன்",
+       "lemma": "இன்",
+       "gloss": "in"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "in the actions"
     },
     {
-     "surface": "னின்னருள்",
+     "surface": "நின்",
      "parts": [
       {
-       "text": "னின்னருள்",
-       "lemma": "னின்னருள்",
-       "gloss": ""
+       "text": "நின்",
+       "lemma": "நீ",
+       "gloss": "your"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "your"
+    },
+    {
+     "surface": "அருள்",
+     "parts": [
+      {
+       "text": "அருள்",
+       "lemma": "அருள்",
+       "gloss": "grace"
+      }
+     ],
+     "gloss": "grace"
     },
     {
      "surface": "சேர்ப்பையால்",
@@ -1401,14 +1437,13 @@
       {
        "text": "சேர்ப்பையால்",
        "lemma": "சேர்ப்பையால்",
-       "gloss": ""
+       "gloss": "may you bestow"
       }
      ],
-     "gloss": "",
+     "gloss": "may you bestow",
      "split_unverified": true
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [

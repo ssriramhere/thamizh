@@ -1048,55 +1048,71 @@
   {
    "words": [
     {
-     "surface": "ஆயவற்",
+     "surface": "ஆயவற்று",
      "parts": [
       {
-       "text": "ஆயவற்",
-       "lemma": "ஆயவற்",
-       "gloss": ""
+       "text": "ஆய",
+       "lemma": "ஆய",
+       "gloss": "those"
+      },
+      {
+       "text": "அற்று",
+       "lemma": "அவை",
+       "gloss": "things"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "those things"
     },
     {
-     "surface": "றென்னஞ்",
+     "surface": "என்",
      "parts": [
       {
-       "text": "றென்னஞ்",
-       "lemma": "றென்னஞ்",
-       "gloss": ""
+       "text": "என்",
+       "lemma": "என்",
+       "gloss": "my"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "my"
     },
     {
-     "surface": "சியற்கையின்",
+     "surface": "நஞ்சு",
      "parts": [
       {
-       "text": "சியற்கையின்",
-       "lemma": "சியற்கையின்",
-       "gloss": ""
+       "text": "நஞ்சு",
+       "lemma": "நெஞ்சு",
+       "gloss": "heart"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "heart/mind"
+    },
+    {
+     "surface": "இயற்கையின்",
+     "parts": [
+      {
+       "text": "இயற்கை",
+       "lemma": "இயற்கை",
+       "gloss": "nature"
+      },
+      {
+       "text": "இன்",
+       "lemma": "இன்",
+       "gloss": "by"
+      }
+     ],
+     "gloss": "by nature"
     },
     {
      "surface": "எய்தும்",
      "parts": [
       {
        "text": "எய்தும்",
-       "lemma": "எய்தும்",
-       "gloss": ""
+       "lemma": "எய்து",
+       "gloss": "attaining"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "attaining"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -4987,55 +5003,72 @@
   {
    "words": [
     {
-     "surface": "எங்கள்நாட்",
+     "surface": "எங்கள்",
      "parts": [
       {
-       "text": "எங்கள்நாட்",
-       "lemma": "எங்கள்நாட்",
-       "gloss": ""
+       "text": "எங்கள்",
+       "lemma": "நாங்கள்",
+       "gloss": "our"
       }
      ],
-     "gloss": "",
+     "gloss": "our"
+    },
+    {
+     "surface": "நாட்டு",
+     "parts": [
+      {
+       "text": "நாட்டு",
+       "lemma": "நாட்டு",
+       "gloss": "of the country"
+      }
+     ],
+     "gloss": "of the country",
      "split_unverified": true
     },
     {
-     "surface": "டொருமை",
+     "surface": "ஒருமை",
      "parts": [
       {
-       "text": "டொருமை",
-       "lemma": "டொருமை",
-       "gloss": ""
+       "text": "ஒருமை",
+       "lemma": "ஒருமை",
+       "gloss": "unity"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "unity"
     },
     {
-     "surface": "என்னொடுங்",
+     "surface": "என்னொடும்",
      "parts": [
       {
-       "text": "என்னொடுங்",
-       "lemma": "என்னொடுங்",
-       "gloss": ""
+       "text": "என்",
+       "lemma": "நான்",
+       "gloss": "me"
+      },
+      {
+       "text": "ஒடு",
+       "lemma": "ஒடு",
+       "gloss": "with"
+      },
+      {
+       "text": "உம்",
+       "lemma": "உம்",
+       "gloss": "also"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "with me also"
     },
     {
      "surface": "குறிக்கும்",
      "parts": [
       {
        "text": "குறிக்கும்",
-       "lemma": "குறிக்கும்",
-       "gloss": ""
+       "lemma": "குறி",
+       "gloss": "which signifies"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "signifying"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -5368,13 +5401,17 @@
      "surface": "இன்றும்",
      "parts": [
       {
-       "text": "இன்றும்",
-       "lemma": "இன்றும்",
-       "gloss": ""
+       "text": "இன்று",
+       "lemma": "இன்று",
+       "gloss": "today"
+      },
+      {
+       "text": "உம்",
+       "lemma": "உம்",
+       "gloss": "also"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "today also"
     },
     {
      "surface": "எந்நாளும்",
@@ -5382,38 +5419,46 @@
       {
        "text": "எந்நாளும்",
        "lemma": "எந்நாளும்",
-       "gloss": ""
+       "gloss": "always"
       }
      ],
-     "gloss": "",
+     "gloss": "always",
      "split_unverified": true
     },
     {
-     "surface": "இவைசெயத்",
+     "surface": "இவை",
      "parts": [
       {
-       "text": "இவைசெயத்",
-       "lemma": "இவைசெயத்",
-       "gloss": ""
+       "text": "இவை",
+       "lemma": "இவை",
+       "gloss": "these"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "these"
+    },
+    {
+     "surface": "செய",
+     "parts": [
+      {
+       "text": "செய",
+       "lemma": "செய்",
+       "gloss": "to do"
+      }
+     ],
+     "gloss": "to do"
     },
     {
      "surface": "தவறேன்",
      "parts": [
       {
        "text": "தவறேன்",
-       "lemma": "தவறேன்",
-       "gloss": ""
+       "lemma": "தவறு",
+       "gloss": "I will not fail"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "I will not fail"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [

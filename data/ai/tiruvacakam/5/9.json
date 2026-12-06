@@ -493,55 +493,81 @@
   {
    "words": [
     {
-     "surface": "கண்டுங்",
+     "surface": "கண்டும்",
      "parts": [
       {
-       "text": "கண்டுங்",
-       "lemma": "கண்டுங்",
-       "gloss": ""
+       "text": "கண்டு",
+       "lemma": "காண்",
+       "gloss": "having seen"
+      },
+      {
+       "text": "உம்",
+       "lemma": "உம்",
+       "gloss": "even"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "even having seen"
     },
     {
      "surface": "கண்டிலேன்",
      "parts": [
       {
-       "text": "கண்டிலேன்",
-       "lemma": "கண்டிலேன்",
-       "gloss": ""
+       "text": "கண்டு",
+       "lemma": "காண்",
+       "gloss": "having seen"
+      },
+      {
+       "text": "இல்",
+       "lemma": "இல்",
+       "gloss": "not"
+      },
+      {
+       "text": "ஏன்",
+       "lemma": "ஏன்",
+       "gloss": "I"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "I did not see"
     },
     {
-     "surface": "என்னகண்",
+     "surface": "என்ன",
      "parts": [
       {
-       "text": "என்னகண்",
-       "lemma": "என்னகண்",
-       "gloss": ""
+       "text": "என்ன",
+       "lemma": "என்ன",
+       "gloss": "what"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "what"
+    },
+    {
+     "surface": "கண்",
+     "parts": [
+      {
+       "text": "கண்",
+       "lemma": "கண்",
+       "gloss": "eye"
+      }
+     ],
+     "gloss": "eye"
     },
     {
      "surface": "மாயமே",
      "parts": [
       {
-       "text": "மாயமே",
-       "lemma": "மாயமே",
-       "gloss": ""
+       "text": "மாயம்",
+       "lemma": "மாயம்",
+       "gloss": "illusion"
+      },
+      {
+       "text": "ஏ",
+       "lemma": "ஏ",
+       "gloss": "indeed"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "indeed the illusion"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -731,55 +757,71 @@
   {
    "words": [
     {
-     "surface": "கால",
+     "surface": "காலமே",
      "parts": [
       {
-       "text": "கால",
-       "lemma": "கால",
-       "gloss": ""
+       "text": "காலம்",
+       "lemma": "காலம்",
+       "gloss": "time"
+      },
+      {
+       "text": "ஏ",
+       "lemma": "ஏ",
+       "gloss": "indeed"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "oh time indeed"
     },
     {
-     "surface": "மேயுளை",
+     "surface": "உளை",
      "parts": [
       {
-       "text": "மேயுளை",
-       "lemma": "மேயுளை",
-       "gloss": ""
+       "text": "உளை",
+       "lemma": "உள்",
+       "gloss": "you exist"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "you exist"
     },
     {
-     "surface": "யென்றுகொல்",
+     "surface": "என்று",
      "parts": [
       {
-       "text": "யென்றுகொல்",
-       "lemma": "யென்றுகொல்",
-       "gloss": ""
+       "text": "என்று",
+       "lemma": "என்",
+       "gloss": "saying"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "saying"
+    },
+    {
+     "surface": "கொல்",
+     "parts": [
+      {
+       "text": "கொல்",
+       "lemma": "கொல்",
+       "gloss": "particle of doubt"
+      }
+     ],
+     "gloss": "whether"
     },
     {
      "surface": "காண்பதே",
      "parts": [
       {
-       "text": "காண்பதே",
-       "lemma": "காண்பதே",
-       "gloss": ""
+       "text": "காண்பது",
+       "lemma": "காண்",
+       "gloss": "seeing"
+      },
+      {
+       "text": "ஏ",
+       "lemma": "ஏ",
+       "gloss": "indeed"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "indeed seeing"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -862,11 +904,11 @@
      "parts": [
       {
        "text": "வாணி",
-       "lemma": "வாணி",
-       "gloss": ""
+       "lemma": "வாள்",
+       "gloss": "brightness"
       }
      ],
-     "gloss": "",
+     "gloss": "brightness",
      "split_unverified": true
     },
     {
@@ -874,11 +916,11 @@
      "parts": [
       {
        "text": "லாப்",
-       "lemma": "லாப்",
-       "gloss": ""
+       "lemma": "நிலா",
+       "gloss": "light"
       }
      ],
-     "gloss": "",
+     "gloss": "light",
      "split_unverified": true
     },
     {
@@ -886,11 +928,11 @@
      "parts": [
       {
        "text": "பொரு",
-       "lemma": "பொரு",
-       "gloss": ""
+       "lemma": "பொருள்",
+       "gloss": "substance"
       }
      ],
-     "gloss": "",
+     "gloss": "substance",
      "split_unverified": true
     },
     {
@@ -898,11 +940,11 @@
      "parts": [
       {
        "text": "ளேயிங்கொர்",
-       "lemma": "ளேயிங்கொர்",
-       "gloss": ""
+       "lemma": "பொருளே இங்கு ஓர்",
+       "gloss": "O substance! Here a"
       }
      ],
-     "gloss": "",
+     "gloss": "O substance! Here a",
      "split_unverified": true
     },
     {
@@ -910,11 +952,11 @@
      "parts": [
       {
        "text": "பார்ப்பெனப்",
-       "lemma": "பார்ப்பெனப்",
-       "gloss": ""
+       "lemma": "பார்ப்பு என",
+       "gloss": "like a fledgling"
       }
      ],
-     "gloss": "",
+     "gloss": "like a fledgling",
      "split_unverified": true
     }
    ],
@@ -992,40 +1034,37 @@
   {
    "words": [
     {
-     "surface": "பூணு",
+     "surface": "பூணும்",
      "parts": [
       {
-       "text": "பூணு",
-       "lemma": "பூணு",
-       "gloss": ""
+       "text": "பூணும்",
+       "lemma": "பூண்",
+       "gloss": "binding"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "binding"
     },
     {
-     "surface": "மாற்றி",
+     "surface": "மாற்று",
      "parts": [
       {
-       "text": "மாற்றி",
-       "lemma": "மாற்றி",
-       "gloss": ""
+       "text": "மாற்று",
+       "lemma": "மாற்று",
+       "gloss": "changing"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "changing"
     },
     {
-     "surface": "யேன்",
+     "surface": "இயேன்",
      "parts": [
       {
-       "text": "யேன்",
-       "lemma": "யேன்",
-       "gloss": ""
+       "text": "இயேன்",
+       "lemma": "இயல்",
+       "gloss": "I am unable"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "I am unable"
     },
     {
      "surface": "புலன்",
@@ -1033,26 +1072,28 @@
       {
        "text": "புலன்",
        "lemma": "புலன்",
-       "gloss": ""
+       "gloss": "senses"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "senses"
     },
     {
      "surface": "போற்றியே",
      "parts": [
       {
-       "text": "போற்றியே",
-       "lemma": "போற்றியே",
-       "gloss": ""
+       "text": "போற்றி",
+       "lemma": "போற்று",
+       "gloss": "cherishing"
+      },
+      {
+       "text": "ஏ",
+       "lemma": "ஏ",
+       "gloss": "indeed"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "indeed cherishing"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -1189,10 +1230,10 @@
       {
        "text": "ஏற்று",
        "lemma": "ஏற்று",
-       "gloss": ""
+       "gloss": "accepting"
       }
      ],
-     "gloss": "",
+     "gloss": "accepting",
      "split_unverified": true
     },
     {
@@ -1200,11 +1241,11 @@
      "parts": [
       {
        "text": "வந்தெதிர்",
-       "lemma": "வந்தெதிர்",
-       "gloss": ""
+       "lemma": "வந்து எதிர்",
+       "gloss": "coming in front"
       }
      ],
-     "gloss": "",
+     "gloss": "coming in front",
      "split_unverified": true
     },
     {
@@ -1212,11 +1253,11 @@
      "parts": [
       {
        "text": "தாமரைத்",
-       "lemma": "தாமரைத்",
-       "gloss": ""
+       "lemma": "தாமரை",
+       "gloss": "lotus"
       }
      ],
-     "gloss": "",
+     "gloss": "lotus",
      "split_unverified": true
     },
     {
@@ -1224,11 +1265,11 @@
      "parts": [
       {
        "text": "தாளுறுங்",
-       "lemma": "தாளுறுங்",
-       "gloss": ""
+       "lemma": "தாள் உறும்",
+       "gloss": "reaching the feet"
       }
      ],
-     "gloss": "",
+     "gloss": "reaching the feet",
      "split_unverified": true
     }
    ],
@@ -1237,55 +1278,77 @@
   {
    "words": [
     {
-     "surface": "கூற்ற",
+     "surface": "கூற்றம்",
      "parts": [
       {
-       "text": "கூற்ற",
-       "lemma": "கூற்ற",
-       "gloss": ""
+       "text": "கூற்றம்",
+       "lemma": "கூற்றம்",
+       "gloss": "Yama"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "Yama"
     },
     {
-     "surface": "மன்னதொர்",
+     "surface": "அன்னது",
      "parts": [
       {
-       "text": "மன்னதொர்",
-       "lemma": "மன்னதொர்",
-       "gloss": ""
+       "text": "அன்னது",
+       "lemma": "அன்னது",
+       "gloss": "like that"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "like that"
     },
     {
-     "surface": "கொள்கையென்",
+     "surface": "ஒர்",
      "parts": [
       {
-       "text": "கொள்கையென்",
-       "lemma": "கொள்கையென்",
-       "gloss": ""
+       "text": "ஒர்",
+       "lemma": "ஒரு",
+       "gloss": "one"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "one"
+    },
+    {
+     "surface": "கொள்கை",
+     "parts": [
+      {
+       "text": "கொள்கை",
+       "lemma": "கொள்",
+       "gloss": "state"
+      }
+     ],
+     "gloss": "state"
+    },
+    {
+     "surface": "என்",
+     "parts": [
+      {
+       "text": "என்",
+       "lemma": "என்",
+       "gloss": "my"
+      }
+     ],
+     "gloss": "my"
     },
     {
      "surface": "கொள்கையே",
      "parts": [
       {
-       "text": "கொள்கையே",
-       "lemma": "கொள்கையே",
-       "gloss": ""
+       "text": "கொள்கை",
+       "lemma": "கொள்",
+       "gloss": "state"
+      },
+      {
+       "text": "ஏ",
+       "lemma": "ஏ",
+       "gloss": "indeed"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "indeed the state"
     }
-   ],
-   "as_printed": true
+   ]
   }
  ],
  "literal": "Like a two-handed elephant, being, my mind's / essence I did not see, what was seen was only misery! / 'Come!' thus you commanded, to the celestials / O Unique One! I am unable, I am able only to eat. / 'There is one bright reality,' to all those who realize / woman, man, hermaphrodite, thus to be known you are not easy. / To me, the devotee, as it is, coming you appeared. / Even after seeing, I did not see, what an illusion of my eye! / That which is unknown even to the higher celestials, / O beautiful form! O Dancer who ruled over me! / Earth, sky, these that come and go, / O Time! when indeed shall I see you? / O Supreme who can be seen, transcending the eyes, / O heavenly light Reality! here like a chick / I, the wretched one, leaving this deceitful body, / how to clasp you I do not know, cherishing the senses. / Saying 'Praise!' and always rolling on the ground and praising, standing, / with abundant strength of love, I do not call you. / Accepting and coming before, the lotus feet reaching, / like death is that attitude, my attitude indeed.",

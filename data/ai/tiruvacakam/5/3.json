@@ -352,11 +352,10 @@
       {
        "text": "யான்",
        "lemma": "யான்",
-       "gloss": ""
+       "gloss": "I"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "I"
     },
     {
      "surface": "ஏதும்",
@@ -364,11 +363,10 @@
       {
        "text": "ஏதும்",
        "lemma": "ஏதும்",
-       "gloss": ""
+       "gloss": "at all"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "at all"
     },
     {
      "surface": "பிறப்பு",
@@ -376,23 +374,26 @@
       {
        "text": "பிறப்பு",
        "lemma": "பிறப்பு",
-       "gloss": ""
+       "gloss": "birth"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "birth"
     },
     {
      "surface": "அஞ்சேன்",
      "parts": [
       {
-       "text": "அஞ்சேன்",
-       "lemma": "அஞ்சேன்",
-       "gloss": ""
+       "text": "அஞ்சு",
+       "lemma": "அஞ்சு",
+       "gloss": "fear"
+      },
+      {
+       "text": "ஏன்",
+       "lemma": "ஏன்",
+       "gloss": "I (negative)"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "I do not fear"
     },
     {
      "surface": "இறப்பு",
@@ -400,35 +401,42 @@
       {
        "text": "இறப்பு",
        "lemma": "இறப்பு",
-       "gloss": ""
+       "gloss": "death"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "death"
     },
     {
      "surface": "அதனுக்கு",
      "parts": [
       {
-       "text": "அதனுக்கு",
-       "lemma": "அதனுக்கு",
-       "gloss": ""
+       "text": "அது",
+       "lemma": "அது",
+       "gloss": "that"
+      },
+      {
+       "text": "அன்",
+       "lemma": "அன்",
+       "gloss": "inflectional increment"
+      },
+      {
+       "text": "உக்கு",
+       "lemma": "உக்கு",
+       "gloss": "to"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "to that"
     },
     {
      "surface": "என",
      "parts": [
       {
        "text": "என",
-       "lemma": "என",
-       "gloss": ""
+       "lemma": "என்",
+       "gloss": "what"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "what"
     },
     {
      "surface": "கடவேன்",
@@ -436,14 +444,12 @@
       {
        "text": "கடவேன்",
        "lemma": "கடவேன்",
-       "gloss": ""
+       "gloss": "I am bound"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "I am bound"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
@@ -984,25 +990,33 @@
      "surface": "வருந்துவன்",
      "parts": [
       {
-       "text": "வருந்துவன்",
-       "lemma": "வருந்துவன்",
-       "gloss": ""
+       "text": "வருந்து",
+       "lemma": "வருந்து",
+       "gloss": "suffer"
+      },
+      {
+       "text": "வன்",
+       "lemma": "அன்",
+       "gloss": "I (future)"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "I will suffer"
     },
     {
      "surface": "அத்தமியேன்",
      "parts": [
       {
-       "text": "அத்தமியேன்",
-       "lemma": "அத்தமியேன்",
-       "gloss": ""
+       "text": "அ",
+       "lemma": "அ",
+       "gloss": "that"
+      },
+      {
+       "text": "தமியேன்",
+       "lemma": "தமியேன்",
+       "gloss": "lonely me"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "that lonely me"
     },
     {
      "surface": "மற்று",
@@ -1010,38 +1024,60 @@
       {
        "text": "மற்று",
        "lemma": "மற்று",
-       "gloss": ""
+       "gloss": "other"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "other"
     },
     {
-     "surface": "என்னேநான்",
+     "surface": "என்னே",
      "parts": [
       {
-       "text": "என்னேநான்",
-       "lemma": "என்னேநான்",
-       "gloss": ""
+       "text": "என்",
+       "lemma": "என்",
+       "gloss": "what"
+      },
+      {
+       "text": "ஏ",
+       "lemma": "ஏ",
+       "gloss": "emphasis"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "what indeed!"
+    },
+    {
+     "surface": "நான்",
+     "parts": [
+      {
+       "text": "நான்",
+       "lemma": "நான்",
+       "gloss": "I"
+      }
+     ],
+     "gloss": "I"
     },
     {
      "surface": "ஆமாறே",
      "parts": [
       {
-       "text": "ஆமாறே",
-       "lemma": "ஆமாறே",
-       "gloss": ""
+       "text": "ஆம்",
+       "lemma": "ஆகு",
+       "gloss": "becoming"
+      },
+      {
+       "text": "ஆறு",
+       "lemma": "ஆறு",
+       "gloss": "way"
+      },
+      {
+       "text": "ஏ",
+       "lemma": "ஏ",
+       "gloss": "emphasis"
       }
      ],
-     "gloss": "",
-     "split_unverified": true
+     "gloss": "the way of becoming"
     }
-   ],
-   "as_printed": true
+   ]
   },
   {
    "words": [
