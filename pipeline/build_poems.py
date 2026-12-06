@@ -52,9 +52,6 @@ def speaker_en(sp: str) -> str | None:
     return None
 
 
-from word_times import word_times  # noqa: E402
-
-
 def gloss_sync(lines: list[str], ai_lines: list[dict]) -> list[list[list[str]]]:
     """For each printed word (in recitation order, gaps skipped), the AI words it holds,
     as [surface, gloss] pairs. Printed groups and separated words are matched by letters."""
@@ -172,7 +169,6 @@ def build_long(text: str = "pattuppattu") -> None:
                 from timing_fix import smooth
                 rec["timing"] = {v: smooth(ws, t[v]) for v in ("male", "female")}
                 if ai and len(ai.get("lines", [])) == len(u["lines"]):
-                    rec["wt"] = word_times(u["lines"], [[w.get("surface", "") for w in l.get("words", [])] for l in ai["lines"]], rec["timing"])
                     rec["sync"] = gloss_sync(u["lines"], ai["lines"])
             (out / f"{u['n']}.json").write_text(json.dumps(rec, ensure_ascii=False, separators=(",", ":")))
         rows.append({"n": p["n"], "first": p["title_ta"], "title": L["en"][p["n"]], "poet": col.get("poet_tr", ""),
@@ -228,7 +224,6 @@ def main() -> None:
                 ws = [w for l in p["lines"] for w in l.split() if w != "…"]
                 rec["timing"] = {v: smooth(ws, t[v]) for v in ("male", "female")}
                 if ai and len(ai.get("lines", [])) == len(p["lines"]):
-                    rec["wt"] = word_times(p["lines"], [[w.get("surface", "") for w in l.get("words", [])] for l in ai["lines"]], rec["timing"])
                     rec["sync"] = gloss_sync(p["lines"], ai["lines"])
             (out / f"{p['n']}.json").write_text(json.dumps(rec, ensure_ascii=False, separators=(",", ":")))
             rows.append({"n": p["n"], "first": p["lines"][0], "poet": col.get("poet_tr", ""), "tinai": p.get("tinai", ""),

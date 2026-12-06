@@ -117,7 +117,7 @@
     if (onTime) ticker(audio, (t) => onTime(i >= 0 ? ns[i] : null, t));
   }
 
-  // ---- short sounds: one letter, one word, or the words one by one
+  // ---- one letter's sound
   // Letters come from the Letters page's recordings: v<i> vowels (12 is ஃ), c<k>-m consonants alone,
   // g<k>_<i> consonant + vowel. Grantha letters have no recording yet and stay silent.
   const LV = ['அ', 'ஆ', 'இ', 'ஈ', 'உ', 'ஊ', 'எ', 'ஏ', 'ஐ', 'ஒ', 'ஓ', 'ஔ'];
@@ -130,17 +130,10 @@
     return L.v ? (vi >= 0 ? 'g' + ci + '_' + vi : null) : 'c' + ci + '-m';
   }
   const short = new Audio();
-  let stopAt = null, seq = null, lit = null;
+  let lit = null;
   const light = (el) => { if (lit) lit.classList.remove('sounding'); lit = el || null; if (lit) lit.classList.add('sounding'); };
-  short.addEventListener('ended', () => { if (!seq) light(null); });
-  const watch = () => {
-    if (short.paused) return;
-    if (stopAt != null && short.currentTime >= stopAt) { short.pause(); stopAt = null; if (seq) seq(); else light(null); return; }
-    requestAnimationFrame(watch);
-  };
-  short.addEventListener('play', watch);
-  let run = 0;
-  function stopShort() { run += 1; seq = null; stopAt = null; short.pause(); light(null); }
+  short.addEventListener('ended', () => light(null));
+  function stopShort() { short.pause(); light(null); }
   function letter(L, el) {
     const f = letterFile(L);
     if (!f) return false;
@@ -151,37 +144,7 @@
     short.play().catch(() => light(null));
     return true;
   }
-  // One stretch of a recording: [s, e] in seconds, padded a little so the word isn't clipped.
-  function clip(src, s, e, el, then) {
-    const go = () => {
-      short.currentTime = Math.max(0, s - 0.06);
-      stopAt = e + 0.08;
-      rate(short);
-      light(el);
-      short.play().catch(() => light(null));
-    };
-    stopAt = null; short.pause();
-    seq = then || null;
-    if (short.src !== src) { short.src = src; short.addEventListener('loadedmetadata', go, { once: true }); short.load(); } else go();
-  }
-  function word(src, span, el) { stopShort(); if (span) clip(src, span[0], span[1], el); }
-  // Every word in turn, with a pause between that shortens as the speed goes up. onWord(i) marks the one playing.
-  function words(src, spans, els, done) {
-    stopShort();
-    const me = run;
-    let i = -1;
-    const next = () => {
-      if (me !== run) return;
-      i += 1;
-      if (i >= spans.length) { seq = null; light(null); if (done) done(); return; }
-      if (i === 0) { clip(src, spans[0][0], spans[0][1], els[0], next); return; }
-      light(null);
-      setTimeout(() => { if (me === run) clip(src, spans[i][0], spans[i][1], els[i], next); }, 450 / speed());
-    };
-    next();
-    return () => { if (me === run) { stopShort(); if (done) done(); } };
-  }
   const src = (n, base, v) => url(n, v, base);
 
-  window.ThListen = { letter, letterFile, word, words, stopShort, src,  bar, playAll, wrap, paint, voice, voiceSwitch, speed, speedSwitch };
+  window.ThListen = { letter, letterFile, stopShort, src,  bar, playAll, wrap, paint, voice, voiceSwitch, speed, speedSwitch };
 })();

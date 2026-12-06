@@ -401,12 +401,6 @@ section.block { padding-top: 56px; padding-bottom: 56px; }
 .cards.three { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
 .voice.speed button { padding: 9px 12px; }
 .sounding { box-shadow: 0 0 0 3px var(--ochre) !important; background: #FFF3D6 !important; color: var(--ink) !important; }
-.word { position: relative; }
-.word .say { position: absolute; top: 10px; right: 8px; border: 0; background: none; cursor: pointer; padding: 2px; color: var(--muted); line-height: 0; }
-.word:has(.say) .ta { padding-right: 24px; }
-.word .say:hover, .word .say:focus-visible { color: var(--ink); }
-.wordsbar { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
-.wordsbar .btn { padding: 8px 14px; font-size: 14px; }
 .stepnav { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid var(--line); padding-top: 12px; margin-top: 4px; font-size: 14px; font-weight: 600; }
 .stepnav a, .stepnav button { color: #1F5F8B; text-decoration: none; background: none; border: 0; font: inherit; cursor: pointer; padding: 0; }
 .layer.dark .stepnav { border-color: rgba(255,255,255,.18); }
