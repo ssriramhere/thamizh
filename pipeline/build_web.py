@@ -56,6 +56,8 @@ def couplet(k: dict) -> dict:
         from timing_fix import smooth
         _w = k["text"].split()
         rec["timing"] = {v: smooth(_w, t[v]) for v in ("male", "female") if t.get(v)}
+        from word_times import word_times
+        rec["wt"] = word_times(lines, [[w["ta"] for w in line] for line in rec["reading"]["lines"]], rec["timing"])
     ai = AI / f"{k['n']}.json"
     if ai.exists():
         rec["ai"] = json.loads(ai.read_text())

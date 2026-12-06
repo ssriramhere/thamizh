@@ -53,9 +53,26 @@
     Th.store.set('th.layer', k);
     renderLayers();
   }
+  // The step bar stays at the top while you scroll: a step opens if it isn't shown yet, and the page goes to it.
+  function goTo(k) {
+    if (k > layer) setLayer(k);
+    const sec = document.querySelector('[data-layer="' + k + '"]');
+    if (sec) sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
   document.getElementById('layers').addEventListener('click', (e) => {
     const b = e.target.closest('button[data-k]');
-    if (b) setLayer(parseInt(b.getAttribute('data-k'), 10));
+    if (b) goTo(parseInt(b.getAttribute('data-k'), 10));
+  });
+  // Back and forward at the end of every step.
+  document.querySelectorAll('[data-layer]').forEach((sec) => {
+    const k = parseInt(sec.getAttribute('data-layer'), 10);
+    const nav = document.createElement('nav');
+    nav.className = 'stepnav';
+    nav.setAttribute('aria-label', 'Steps');
+    nav.innerHTML = (k > 1 ? '<button type="button" data-go="' + (k - 1) + '">← ' + (k - 1) + ' · ' + LAYERS[k - 2] + '</button>' : '<span></span>') +
+      (k < 6 ? '<button type="button" data-go="' + (k + 1) + '">' + (k + 1) + ' · ' + LAYERS[k] + ' →</button>' : '');
+    nav.addEventListener('click', (e) => { const b = e.target.closest('[data-go]'); if (b) goTo(parseInt(b.dataset.go, 10)); });
+    sec.appendChild(nav);
   });
   document.getElementById('presets').addEventListener('click', (e) => {
     const b = e.target.closest('button[data-k]');
@@ -118,6 +135,7 @@
     if (!b) return;
     selected = b.getAttribute('data-id');
     markSelected();
+    if (window.ThListen) ThListen.letter(letterIndex[selected], b);
   });
 
   let reviewed = { t: {}, w: {} };
@@ -139,14 +157,40 @@
       if (g && g.parts && g.parts.length > 1) {
         parts = '<span class="small muted" lang="ta" style="font-family:var(--ta-ui)">' + g.parts.map((p) => esc(p.text)).join(' + ') + '</span>';
       }
-      return '<div class="word" data-wi="' + wi + '"><span class="ta" lang="ta">' + esc(w.ta) + '</span><span class="tr">' + esc(w.tr) + '</span>' + parts +
+      const say = k.wt && window.ThListen ? '<button type="button" class="say" data-say="' + wi + '" aria-label="Hear ' + esc(w.tr) + '"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg></button>' : '';
+      return '<div class="word" data-wi="' + wi + '"><span class="ta" lang="ta">' + esc(w.ta) + '</span>' + say + '<span class="tr">' + esc(w.tr) + '</span>' + parts +
         '<span>' + (g ? esc(g.gloss) : '<span class="pending">Gloss being prepared</span>') + '</span>' +
         (g && g.by ? '<span class="reviewed">Reviewed · suggested by ' + esc(g.by) + '</span>' : '') +
         '<button type="button" class="fix" data-wi="' + wi + '">Suggest a fix</button></div>';
     }).join('') + '<div id="wordform" style="flex:1 1 100%"></div>';
+    wordAudio(k);
     document.getElementById('modern').innerHTML = ai.modern
       ? '<div style="border-top:1px solid var(--rule);padding-top:14px;display:flex;flex-direction:column;gap:6px"><p class="small muted" style="font-weight:600">In today\'s Tamil (AI rendering)</p><p class="ta-ui" lang="ta" style="font-size:18px;line-height:1.6">' + esc(ai.modern) + '</p></div>'
       : '';
+  }
+
+  // Hear a word, or all of them one by one: stretches of the couplet's recitation (see pipeline/word_times.py).
+  let stopWords = null;
+  function wordAudio(k) {
+    const box = document.getElementById('wplaybox');
+    if (!k.wt || !window.ThListen) { box.innerHTML = ''; return; }
+    const spans = () => k.wt[ThListen.voice()] || k.wt.male;
+    const PLAYW = '▶ Play word by word', STOPW = '■ Stop';
+    box.innerHTML = '<button type="button" class="btn" id="wplay">' + PLAYW + '</button>';
+    const btn = document.getElementById('wplay');
+    btn.onclick = () => {
+      if (stopWords) { stopWords(); return; }
+      const cards = [...document.querySelectorAll('#words .word')];
+      btn.textContent = STOPW;
+      stopWords = ThListen.words(ThListen.src(k.n), spans(), cards, () => { stopWords = null; btn.textContent = PLAYW; });
+    };
+    document.getElementById('words').onclick = (e) => {
+      const b = e.target.closest('.say');
+      if (!b) return;
+      if (stopWords) stopWords();
+      const wi = parseInt(b.dataset.say, 10);
+      ThListen.word(ThListen.src(k.n), spans()[wi], b.closest('.word'));
+    };
   }
 
   // ---- suggestions (open a pull request on GitHub; see api/suggest.js)

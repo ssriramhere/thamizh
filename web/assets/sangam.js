@@ -163,12 +163,48 @@
       ['Words', 'Meter · ' + (T.meter || 'āciriyappā'), 'In today\'s Tamil', 'Explanation'].map((l, i) => '<button type="button" role="tab" id="tab' + i + '" aria-controls="pane' + i + '" aria-selected="' + (i === 0) + '">' + l + '</button>').join('') + '</div>' +
       '<div class="layer">' + [words(p), meter(p), modern(p), explain(p)].map((h, i) => '<div role="tabpanel" id="pane' + i + '" aria-labelledby="tab' + i + '"' + (i ? ' hidden' : '') + '>' + h + '</div>').join('') + '</div>';
     if (ai.translation && !rvt) Th.approve(document.getElementById('approve'), slug + '-' + n);
-    document.querySelector('.tabs').addEventListener('click', (e) => {
-      const b = e.target.closest('[role=tab]');
-      if (!b) return;
+    const TABS = ['Words', 'Meter', 'In today\'s Tamil', 'Explanation'];
+    const show = (b) => {
       document.querySelectorAll('.tabs [role=tab]').forEach((x) => x.setAttribute('aria-selected', String(x === b)));
       document.querySelectorAll('[role=tabpanel]').forEach((x) => { x.hidden = x.id !== b.getAttribute('aria-controls'); });
+    };
+    document.querySelector('.tabs').addEventListener('click', (e) => {
+      const b = e.target.closest('[role=tab]');
+      if (b) show(b);
     });
+    // The tab bar stays at the top while you scroll; each tab ends with the tabs before and after it.
+    document.querySelectorAll('[role=tabpanel]').forEach((pane, i) => {
+      const nav = document.createElement('nav');
+      nav.className = 'stepnav';
+      nav.setAttribute('aria-label', 'Tabs');
+      nav.innerHTML = (i > 0 ? '<button type="button" data-go="' + (i - 1) + '">← ' + TABS[i - 1] + '</button>' : '<span></span>') +
+        (i < 3 ? '<button type="button" data-go="' + (i + 1) + '">' + TABS[i + 1] + ' →</button>' : '');
+      nav.addEventListener('click', (e) => {
+        const b = e.target.closest('[data-go]');
+        if (!b) return;
+        show(document.getElementById('tab' + b.dataset.go));
+        document.querySelector('.tabs').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+      pane.appendChild(nav);
+    });
+    if (p.wt && window.ThListen) {
+      const src = ThListen.src(n, Th.AUDIO + slug + '/');
+      const spans = () => p.wt[ThListen.voice()] || p.wt.male;
+      const btn = document.getElementById('wplay');
+      let stop = null;
+      if (btn) btn.onclick = () => {
+        if (stop) { stop(); return; }
+        const cards = [...document.querySelectorAll('#pane0 .word[data-fi]')];
+        btn.textContent = '■ Stop';
+        stop = ThListen.words(src, spans(), cards, () => { stop = null; btn.textContent = '▶ Play word by word'; });
+      };
+      document.getElementById('pane0').addEventListener('click', (e) => {
+        const b = e.target.closest('.say');
+        if (!b) return;
+        if (stop) stop();
+        ThListen.word(src, spans()[parseInt(b.dataset.fi, 10)], b.closest('.word'));
+      });
+    }
     document.getElementById('side').innerHTML = side(slug, T, p);
     if (p.timing && window.ThListen) {
       const box = document.getElementById('recited');
@@ -207,14 +243,19 @@
   function words(p) {
     const ai = p.ai;
     if (!ai || !ai.lines) return '<p class="pending">Word splits and glosses are being prepared.</p>';
-    return ai.lines.map((ln, i) => {
+    let fi = 0;
+    const SAY = '<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>';
+    const audio = p.wt && window.ThListen;
+    return (audio ? '<div class="wordsbar" style="margin-bottom:12px"><span class="small muted">Tap a word to hear it, or hear them all in turn.</span><button type="button" class="btn" id="wplay">▶ Play word by word</button></div>' : '') +
+      ai.lines.map((ln, i) => {
       const trs = (p.tr[i] || '').split(' ');
       const tr = trs.length === ln.words.length ? trs : [];
       return '<div style="margin-bottom:14px"><p class="small muted" style="font-weight:600;margin-bottom:6px">Line ' + (i + (p.start || 1)) +
         (ln.as_printed ? ' · kept as printed; the word separation did not check out' : '') + '</p><div class="words">' +
         ln.words.map((w0, j) => {
           const w = wordInfo(p, i, j);
-          return '<div class="word"><span class="ta" lang="ta">' + esc(w.surface) + '</span>' + (tr[j] ? '<span class="tr">' + esc(tr[j]) + '</span>' : '') +
+          const say = audio && w0.surface !== '…' ? '<button type="button" class="say" data-fi="' + (fi++) + '" aria-label="Hear this word">' + SAY + '</button>' : '';
+          return '<div class="word"' + (say ? ' data-fi="' + (fi - 1) + '"' : '') + '><span class="ta" lang="ta">' + esc(w.surface) + '</span>' + say + (tr[j] ? '<span class="tr">' + esc(tr[j]) + '</span>' : '') +
             (w.parts && w.parts.length > 1 ? '<span class="small muted" lang="ta" style="font-family:var(--ta-ui)">' + w.parts.map((x) => esc(x.text)).join(' + ') + '</span>' : '') +
             '<span>' + (w.gloss ? esc(w.gloss) : '<span class="muted">—</span>') + '</span>' +
             (w.by ? '<span class="reviewed">Reviewed · suggested by ' + esc(w.by) + '</span>' : '') +
