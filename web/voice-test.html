@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Voice test: Tamil voices on the Tirukkuṟaḷ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Noto+Serif+Tamil:wght@400;600&display=swap">
+<style>
+:root { --paper: #faf9f5; --ink: #161616; --muted: #5d5d58; --rule: #dddcd6; --accent: #8a3b12; --soft: #f1ede4; --hl: #c98a00; --bad: #b3261e }
+@media (prefers-color-scheme: dark) { :root { --paper: #121212; --ink: #ecebe6; --muted: #a8a69e; --rule: #33322e; --accent: #f0a070; --soft: #24221e; --hl: #f0b840; --bad: #ff8a80 } }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.5 Inter, system-ui, sans-serif }
+main { max-width: 900px; margin: 0 auto; padding: 20px 16px 60px }
+h1 { font-size: 1.4rem; margin: 0 0 4px }
+h2 { font-size: 1.05rem; margin: 28px 0 6px }
+.mut { color: var(--muted); font-size: .9rem }
+.bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 16px 0; position: sticky; top: 0; background: var(--paper); padding: 8px 0; border-bottom: 1px solid var(--rule); z-index: 1 }
+select, button { font: inherit; font-size: .9rem; min-height: 36px; border: 1px solid var(--rule); border-radius: 8px; background: transparent; color: var(--ink); padding: 0 10px; cursor: pointer }
+button.go { border-color: var(--accent); color: var(--accent); font-weight: 600 }
+button:disabled { opacity: .45; cursor: default }
+button.on { background: var(--soft); border-color: var(--accent) }
+#status { font-size: .9rem; color: var(--muted); min-height: 1.5em }
+#status.bad { color: var(--bad) }
+.item { padding: 14px 0; border-bottom: 1px solid var(--rule) }
+.item .id { font-size: .8rem; color: var(--muted); font-weight: 600 }
+.ta { font-family: "Noto Serif Tamil", serif; font-size: 1.2rem; line-height: 1.75 }
+.tr { font-size: .85rem; color: var(--muted) }
+.btns { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px }
+.btns span { font-size: .75rem; color: var(--muted); align-self: center; margin: 0 2px 0 8px }
+.btns span:first-child { margin-left: 0 }
+.ph { font-family: ui-monospace, monospace; font-size: .75rem; color: var(--muted); margin-top: 6px; word-break: break-word }
+.st { font-size: .75rem; color: var(--muted); margin-top: 4px }
+.playing .w { color: var(--muted) }
+.playing .w.said { color: var(--ink) }
+.playing .w.say { color: var(--ink); background: color-mix(in srgb, var(--hl) 24%, transparent); box-shadow: inset 0 -3px 0 var(--hl); border-radius: 5px }
+table { border-collapse: collapse; font-size: .85rem; margin-top: 8px; width: 100% }
+th, td { padding: 5px 10px 5px 0; text-align: left; border-bottom: 1px solid var(--rule); vertical-align: top }
+th { font-weight: 600; color: var(--muted) }
+.credits p { font-size: .85rem; margin: 6px 0 }
+a { color: var(--accent) }
+</style>
+</head>
+<body>
+<main>
+  <h1>Voice test: Tamil voices on the Tirukkuṟaḷ</h1>
+  <p class="mut">Three voices on the same eight couplets, to compare by ear. Piper is made here, in your browser: the first use of each Piper voice downloads it once (about 61 MB, plus about 30 MB, once, for the eSpeak NG phonemizer and ONNX Runtime), and the browser keeps it. Kuyil and Chirp were made ahead of time and play as audio files. Every voice highlights each word as it is spoken. Not linked from the site.</p>
+
+  <div class="bar">
+    <label>Voice <select id="voice">
+      <option value="piper:female">Piper · Rasa female (in browser)</option>
+      <option value="piper:male">Piper · Rasa male (in browser)</option>
+      <option value="kuyil:female">Kuyil 5M · female</option>
+      <option value="kuyil:male">Kuyil 5M · male</option>
+      <option value="chirp:female">Chirp 3 HD · Aoede (site today)</option>
+      <option value="chirp:male">Chirp 3 HD · Orus (site today)</option>
+    </select></label>
+    <button id="all" class="go" type="button">▶ Play all</button>
+    <button id="stop" type="button" disabled>Stop</button>
+  </div>
+  <div id="status">Loading…</div>
+
+  <h2>Timing</h2>
+  <div style="overflow-x:auto"><table id="stats"><thead><tr><th>Voice</th><th>Where it is made</th><th>Setup</th><th>Wait before first couplet</th><th>Speech made</th><th>Time to make it</th><th>× real time</th></tr></thead><tbody></tbody></table></div>
+  <p class="mut">Piper rows fill in as you play. Setup counts the downloads (or reading them from this browser's storage) and starting the model. The wait before the first couplet is the time to make it once the voice is ready; in Play all, each next couplet is made while the current one plays. Kuyil's figures are from rendering these files in Python on one CPU thread of a cloud machine, so they are a guide to its speed, not a browser measurement.</p>
+
+  <h2>Couplets</h2>
+  <div id="items"></div>
+
+  <h2>Credits</h2>
+  <div class="credits">
+    <p><b>Piper Tamil voices:</b> <a href="https://huggingface.co/tinisoft/piper-ta_IN-rasa_female-medium">piper-ta_IN-rasa_female-medium</a> and <a href="https://huggingface.co/tinisoft/piper-ta_IN-rasa_male-medium">piper-ta_IN-rasa_male-medium</a> by tinisoft, CC BY 4.0, trained on <a href="https://huggingface.co/datasets/ai4bharat/Rasa">AI4Bharat's Rasa</a> dataset: Praveen Srinivasa Varadhan, Ashwin Sankar, Giri Raju and Mitesh M. Khapra, “Rasa: Building Expressive Speech Synthesis Systems for Indian Languages in Low-resource Settings,” Proc. INTERSPEECH 2024 (<a href="https://arxiv.org/abs/2407.14056">arXiv:2407.14056</a>). Change made here: this page adds one output to each model's graph in your browser, the frames given to each phoneme, to time the words; the weights are unchanged. Phonemes by <a href="https://github.com/espeak-ng/espeak-ng">eSpeak NG</a> (GPL-3.0) through <a href="https://www.npmjs.com/package/@diffusionstudio/piper-wasm">@diffusionstudio/piper-wasm</a>; model run by <a href="https://onnxruntime.ai/">ONNX Runtime Web</a> (MIT).</p>
+    <p><b>Kuyil 5M (குயில்):</b> <a href="https://huggingface.co/zhagaramlabs/kuyil-5m">Zhagaram Labs</a>, 2026. Weights CC BY 4.0, code Apache-2.0. Trained on IndicTTS Tamil (IIT Madras), via the SPRINGLab/IndicTTS_Tamil mirror (CC BY 4.0); COPYRIGHT 2016 TTS Consortium, TDIL, Meity represented by Hema A Murthy & S Umesh, Department of Computer Science and Engineering and Electrical Engineering, IIT Madras. Vocoder: PiVo-1.4M's FARGAN (Apache 2.0; FARGAN-derived material under the Xiph/Opus BSD licence). The two voices are synthetic speech modelled on two real speakers in the IndicTTS database.</p>
+    <p><b>Chirp 3 HD:</b> Google Cloud Text-to-Speech, voices ta-IN-Chirp3-HD-Aoede and ta-IN-Chirp3-HD-Orus, as the Kuṟaḷ pages use them today.</p>
+    <p><b>Text:</b> the Tirukkuṟaḷ as on Thamizh.ai's Kuṟaḷ pages; the grantha check is two lines of Bhāratiyār from Thamizh.ai's Bhāratiyār pages.</p>
+  </div>
+</main>
+<script src="/voice-test/piper.js"></script>
+<script>
+(async () => {
+  const $ = id => document.getElementById(id), status = (t, bad) => { $("status").textContent = t; $("status").className = bad ? "bad" : ""; };
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const NAMES = { "piper:female": "Piper · Rasa female", "piper:male": "Piper · Rasa male", "kuyil:female": "Kuyil 5M · female", "kuyil:male": "Kuyil 5M · male", "chirp:female": "Chirp 3 HD · Aoede", "chirp:male": "Chirp 3 HD · Orus" };
+  let items, kuyil;
+  try {
+    [items, kuyil] = await Promise.all([fetch("/voice-test/items.json").then(r => r.json()).then(d => d.items), fetch("/voice-test/kuyil/kuyil.json").then(r => r.json())]);
+  } catch (e) { status("Could not load the test data.", true); return; }
+  const words = it => it.lines.flatMap(l => l.split(/\s+/));
+  const text = it => it.lines.join(". ") + ".";
+
+  $("items").innerHTML = items.map((it, i) => {
+    let k = 0;
+    const lines = it.lines.map(l => l.split(/\s+/).map(w => `<span class="w" data-j="${k++}">${esc(w)}</span>`).join(" ")).join("<br>");
+    const b = (eng, label) => ["female", "male"].map(v => `<button type="button" data-i="${i}" data-v="${eng}:${v}">${v === "female" ? "♀" : "♂"} ${label}</button>`).join("");
+    return `<div class="item" data-i="${i}"><div class="id">${esc(it.id)}</div><div class="ta" lang="ta">${lines}</div><div class="tr">${it.tr.map(esc).join("<br>")}</div>
+      <div class="btns"><span>Piper</span>${b("piper", "")}<span>Kuyil</span>${b("kuyil", "")}<span>Chirp</span>${b("chirp", "")}</div>
+      <div class="ph" hidden></div><div class="st"></div></div>`;
+  }).join("");
+
+  // ---- timing table ----
+  const stats = {};
+  Object.keys(NAMES).forEach(k => stats[k] = { setup: null, first: null, made: 0, work: 0, n: 0 });
+  // Kuyil, from the Python render.
+  ["female", "male"].forEach(v => { const s = stats["kuyil:" + v]; s.setup = kuyil.setup_s; items.forEach((_, i) => { const r = kuyil.items[`${i}-${v}`]; s.made += r.len; s.work += r.work; s.n++; }); s.first = kuyil.items[`0-${v}`].work; });
+  function table() {
+    const f = x => x == null ? "—" : `${x.toFixed(2)} s`;
+    $("stats").tBodies[0].innerHTML = Object.keys(NAMES).map(k => {
+      const s = stats[k], eng = k.split(":")[0];
+      const where = eng === "piper" ? "Your browser, one thread" : eng === "kuyil" ? "Python, one CPU thread (ahead of time)" : "Google Cloud (ahead of time)";
+      if (eng === "chirp") return `<tr><td>${NAMES[k]}</td><td>${where}</td><td colspan="5" class="mut">Not measured: the site plays files Google made ahead of time.</td></tr>`;
+      return `<tr><td>${NAMES[k]}</td><td>${where}</td><td>${f(s.setup)}${s.cached ? " (voice already in this browser)" : ""}</td><td>${f(s.first)}</td><td>${s.made ? s.made.toFixed(1) + " s" : "—"}${s.n ? ` (${s.n} passages)` : ""}</td><td>${s.work ? s.work.toFixed(1) + " s" : "—"}</td><td>${s.work ? (s.made / s.work).toFixed(1) + "×" : "—"}</td></tr>`;
+    }).join("");
+  }
+  table();
+
+  // ---- making speech ----
+  async function setupPiper(v) {
+    const s = stats["piper:" + v];
+    if (s.setup != null) return;
+    s.cached = await PiperTa.isCached(v);
+    const tok = run, say = t => { if (tok === run) status(t); };
+    const t0 = performance.now();
+    say(s.cached ? `Starting Piper ${v} (already in this browser)…` : `Downloading Piper ${v} (once)…`);
+    await PiperTa.load(v, (got, total) => say(`Downloading Piper ${v} (once): ${(got / 1048576).toFixed(0)} of ${(total / 1048576).toFixed(0)} MB`));
+    s.setup = (performance.now() - t0) / 1000; table();
+  }
+  async function make(key, i) {
+    const [eng, v] = key.split(":"), it = items[i];
+    if (eng === "piper") {
+      await setupPiper(v);
+      const t = performance.now(), r = await PiperTa.speak(text(it), v, words(it).length), work = (performance.now() - t) / 1000;
+      const s = stats[key]; s.made += r.len; s.work += work; s.n++; table();
+      return { kind: "pcm", ...r, work };
+    }
+    if (eng === "kuyil") { const r = kuyil.items[`${i}-${v}`]; return { kind: "file", src: `/voice-test/kuyil/${i}-${v}.mp3`, times: r.times.map((s, j) => [j, s[0], s[1]]), work: r.work, len: r.len }; }
+    const src = it.chirp ? it.chirp[v] : `/voice-test/chirp-${i}-${v}.mp3`;
+    const times = it.chirp_times ? it.chirp_times[v].map((s, j) => [j, s[0], s[1]]) : [];
+    return { kind: "file", src, times };
+  }
+
+  // ---- playing, with the word being said highlighted ----
+  let run = 0, ctx = null, audioEl = null;
+  function highlight(el, times, t, len) {
+    const now = times.filter(w => w[1] <= t).pop(), end = t >= len;
+    el.querySelectorAll(".w").forEach((w, j) => {
+      const x = times.find(q => q[0] === j), say = !!now && now[0] === j && !end;
+      w.classList.toggle("say", say); w.classList.toggle("said", !!x && !say && (x[2] <= t || end));
+    });
+  }
+  function play(r, el, token) {
+    return new Promise(res => {
+      el.classList.add("playing"); el.scrollIntoView({ block: "center", behavior: "smooth" });
+      const done = () => { el.classList.remove("playing"); el.querySelectorAll(".w").forEach(w => w.classList.remove("say", "said")); res(); };
+      if (r.kind === "pcm") {
+        ctx = ctx || new AudioContext();
+        const b = ctx.createBuffer(1, r.audio.length, PiperTa.SR); b.copyToChannel(r.audio, 0);
+        const src = ctx.createBufferSource(); src.buffer = b; src.connect(ctx.destination);
+        const start = ctx.currentTime + 0.05; src.start(start);
+        const tick = () => { if (token !== run) { try { src.stop(); } catch (e) {} return done(); }
+          const t = ctx.currentTime - start; highlight(el, r.times, t, r.len); if (t < r.len + 0.3) requestAnimationFrame(tick); else done(); };
+        tick();
+      } else {
+        audioEl = new Audio(r.src);
+        audioEl.onerror = () => { el.querySelector(".st").textContent = "Could not play this file."; done(); };
+        audioEl.play().catch(() => {});
+        const a = audioEl, tick = () => { if (token !== run) { a.pause(); return done(); }
+          highlight(el, r.times, a.currentTime, a.duration || 1e9); if (!a.ended) requestAnimationFrame(tick); else done(); };
+        tick();
+      }
+    });
+  }
+  function note(el, key, r) {
+    const st = el.querySelector(".st"), [eng] = key.split(":");
+    st.textContent = `${NAMES[key]}: ` + (r.kind === "pcm" ? `made in ${r.work.toFixed(2)} s for ${r.len.toFixed(1)} s of speech` : eng === "kuyil" ? `made in ${r.work.toFixed(2)} s for ${r.len.toFixed(1)} s of speech (Python)` : "file made by Google Cloud") + (r.times.length ? "" : ", no word times");
+    if (r.phonemes) { const ph = el.querySelector(".ph"); ph.hidden = false; ph.textContent = "eSpeak NG phonemes: " + r.phonemes; }
+  }
+  function stop() { run++; $("stop").disabled = true; document.querySelectorAll("button.on").forEach(b => b.classList.remove("on")); }
+
+  async function playOne(key, i, btn) {
+    stop(); const token = run; $("stop").disabled = false; btn && btn.classList.add("on");
+    try {
+      const r = await make(key, i);
+      if (token !== run) return;
+      const s = stats[key]; if (key.startsWith("piper") && s.first == null) { s.first = r.work; table(); }
+      const el = document.querySelector(`.item[data-i="${i}"]`); note(el, key, r);
+      status(`Playing ${items[i].id} · ${NAMES[key]}`);
+      await play(r, el, token);
+      if (token === run) { status("Done."); stop(); }
+    } catch (e) { status("Could not play: " + e.message, true); stop(); }
+  }
+  async function playAll(key) {
+    stop(); const token = run; $("stop").disabled = false; $("all").classList.add("on");
+    try {
+      let next = make(key, 0);
+      for (let i = 0; i < items.length && token === run; i++) {
+        const r = await next; if (token !== run) break;
+        const s = stats[key]; if (key.startsWith("piper") && s.first == null) { s.first = r.work; table(); }
+        if (i + 1 < items.length) next = make(key, i + 1);
+        const el = document.querySelector(`.item[data-i="${i}"]`); note(el, key, r);
+        status(`Playing ${items[i].id} · ${NAMES[key]}`);
+        await play(r, el, token);
+      }
+      if (token === run) { status("Done."); stop(); }
+    } catch (e) { status("Could not play: " + e.message, true); stop(); }
+  }
+
+  $("items").onclick = e => { const b = e.target.closest("button[data-v]"); if (b) playOne(b.dataset.v, +b.dataset.i, b); };
+  $("all").onclick = () => playAll($("voice").value);
+  $("stop").onclick = () => { stop(); status("Stopped."); };
+  status("Ready. Tap a voice under any couplet, or choose a voice and Play all. Piper downloads on its first use.");
+})();
+</script>
+</body>
+</html>
