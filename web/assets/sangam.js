@@ -69,6 +69,10 @@
       about: 'Māṇikkavācakar\'s hymns to Śiva: fifty-one patikams in many meters, from the long āciriyam of Civapurāṇam to the morning songs of Tiruvempāvai and Tiruppaḷḷiyeḻucci. Each patikam is read here a few verses at a time.' },
     villibharatam: { title: 'Villi Bhāratam', ta: 'வில்லி பாரதம்', kind: 'epic', long: true, epic: true, part: 'sarukkam', col: 'Length',
       about: 'Villiputtūrār\'s Tamil Mahābhārata, in viruttam verses: from the Kuru line to the eighteenth day of the war, in forty-six sarukkams after a preface (pāyiram). Each sarukkam is read here five verses at a time.' },
+    tiruppavai: { title: 'Tiruppāvai', ta: 'திருப்பாவை', kind: 'neeti', kk: true, group: 'Nālāyira Divya Prabandham · Āṇṭāḷ', meter: 'kalippā', col: 'Length',
+      about: 'Āṇṭāḷ\'s thirty songs of the Mārkaḻi vow: the girls of the cowherd village wake one another before dawn to bathe and go to Kṛṣṇa. Pāsurams 474–503 of the Nālāyira Divya Prabandham, one to a page.' },
+    tiruvempavai: { title: 'Tiruvempāvai', ta: 'திருவெம்பாவை', kind: 'neeti', kk: true, group: 'Tiruvācakam, patikam 7 · Māṇikkavācakar', meter: 'kalippā', col: 'Length',
+      about: 'Māṇikkavācakar\'s twenty songs of the Mārkaḻi vow, sung at Tiruvaṇṇāmalai: girls wake one another before dawn to bathe and praise Śiva. The seventh patikam of Tiruvācakam, one verse to a page.' },
     bharatiyar: { title: 'Bhāratiyār', ta: 'பாரதியார் பாடல்கள்', kind: 'songs', meter: 'song', col: 'Length',
       about: 'A hundred songs of Subramania Bharati (1882–1921): his songs of the nation, Kaṇṇaṉ pāṭṭu, and devotional songs. Modern Tamil, made to be sung; his works were made public property in 1949.' },
     cilappatikaram: { title: 'Cilappatikāram', ta: 'சிலப்பதிகாரம்', kind: 'epic', long: true, epic: true, col: 'Length',
@@ -106,6 +110,8 @@
     manimekalai: 'Tamil text: Project Madurai etext of Maṇimēkalai (pmuni0141). © Project Madurai.',
     tiruvacakam: 'Tamil text: Project Madurai etexts of Tiruvācakam (pmuni0003_01, pmuni0003_02). © Project Madurai.',
     villibharatam: 'Tamil text: Tamil Virtual Academy (tamilvu.org) digital library, Villi Bhāratam.',
+    tiruppavai: 'Tamil text: Project Madurai etext of the Nālāyira Divya Prabandham (pmuni0005_02). © Project Madurai.',
+    tiruvempavai: 'Tamil text: Project Madurai etexts of Tiruvācakam (pmuni0003_01). © Project Madurai.',
     bharatiyar: 'Tamil text: Project Madurai etexts of Bharati\'s songs (pmuni0012_01, pmuni0012_02, pmuni0049). © Project Madurai.',
     cilappatikaram: 'Tamil text: Project Madurai etexts of Cilappatikāram (pmuni0046, pmuni0111_01, pmuni0111_02). © Project Madurai.',
     pattuppattu: 'Tamil text: Project Madurai etexts of the ten poems. Etext preparation: staff and students of K.A.P. Viswanatham Higher Secondary School, Tiruchirappalli. Proofreading: Ms. Sarala Sandirasegarane, Kanpur. Web version: Dr. K. Kalyanasundaram, Lausanne. Mullaippāṭṭu from U. Vē. Cāminātaiyar\'s edition (pmuni0488), from a scan provided by the Digital Library of India. © Project Madurai.',
@@ -113,7 +119,7 @@
   };
   const credit = (slug, p) => (p && p.source)
     ? '<p class="pm-credit">' + Th.esc(p.source.note) + ' <a href="/sources#' + p.source.code + '">Full credits</a></p>'
-    : '<p class="pm-credit">' + CREDIT[slug] + ' <a href="/sources#' + ({ kuruntokai: 'pm0110', purananuru: 'pm0057', narrinai: 'pm0296', ainkurunuru: 'tvu', akananuru: 'tvu', patirruppattu: 'pmuni0038', kalittokai: 'pmuni0221', paripatal: 'pmuni0087', pattuppattu: 'pattuppattu', cilappatikaram: 'cilappatikaram', manimekalai: 'manimekalai', tiruvacakam: 'tiruvacakam', villibharatam: 'tvu', bharatiyar: 'bharatiyar', naladiyar: 'tvu', nanmanikkatikai: 'tvu', inna_narpatu: 'tvu', iniyavai_narpatu: 'tvu', kar_narpatu: 'tvu', kalavali_narpatu: 'tvu', aintinai_aimpatu: 'tvu', aintinai_elupatu: 'tvu', tinaimoli_aimpatu: 'tvu', tinaimalai: 'tvu', kainnilai: 'tvu', tirikatukam: 'tvu', acarakkovai: 'tvu', palamoli: 'tvu', sirupanchamulam: 'tvu', mudumoli_kanchi: 'tvu', elati: 'tvu' })[slug] + '">Full credits</a></p>';
+    : '<p class="pm-credit">' + CREDIT[slug] + ' <a href="/sources#' + ({ kuruntokai: 'pm0110', purananuru: 'pm0057', narrinai: 'pm0296', ainkurunuru: 'tvu', akananuru: 'tvu', patirruppattu: 'pmuni0038', kalittokai: 'pmuni0221', paripatal: 'pmuni0087', pattuppattu: 'pattuppattu', cilappatikaram: 'cilappatikaram', manimekalai: 'manimekalai', tiruvacakam: 'tiruvacakam', villibharatam: 'tvu', bharatiyar: 'bharatiyar', tiruppavai: 'tiruppavai', tiruvempavai: 'tiruvacakam', naladiyar: 'tvu', nanmanikkatikai: 'tvu', inna_narpatu: 'tvu', iniyavai_narpatu: 'tvu', kar_narpatu: 'tvu', kalavali_narpatu: 'tvu', aintinai_aimpatu: 'tvu', aintinai_elupatu: 'tvu', tinaimoli_aimpatu: 'tvu', tinaimalai: 'tvu', kainnilai: 'tvu', tirikatukam: 'tvu', acarakkovai: 'tvu', palamoli: 'tvu', sirupanchamulam: 'tvu', mudumoli_kanchi: 'tvu', elati: 'tvu' })[slug] + '">Full credits</a></p>';
   const esc = (s) => Th.esc(s == null ? '' : String(s));
   // a chip citing the Tolkāppiyam: chapter (iyal, 1–27) and sūtra, as /grammar numbers them
   const IYAL = { 19: 'Akattiṇaiyiyal', 20: 'Puṟattiṇaiyiyal', 26: 'Ceyyuḷiyal' };
@@ -458,7 +464,7 @@
       const ch = c.chapter && !/^\d/.test(c.chapter) ? c.chapter : '';
       return '<section class="card tinai-card">' +
         '<p class="eyebrow">' + (ch ? 'Chapter' : T.title) + '</p><p lang="ta" style="font-size:26px;font-weight:700">' + esc(ch || T.ta) + '</p>' +
-        '<p class="muted">Patiṉeṇkīḻkkaṇakku, the eighteen shorter works</p>' +
+        '<p class="muted">' + (T.group || 'Patiṉeṇkīḻkkaṇakku, the eighteen shorter works') + '</p>' +
         '<dl class="facts">' + r.map(([k, v]) => '<div><dt>' + k + '</dt><dd>' + v + '</dd></div>').join('') + '</dl>' +
         credit(slug, p) + '<div style="margin-top:6px"><a href="/anthology?t=' + slug + '">All of ' + esc(T.title) + ' →</a></div></section>';
     }

@@ -38,6 +38,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from import_tvu_lib import WORKS as _KK  # noqa: E402
 TITLES.update({k: v[1] for k, v in _KK.items()})
 TITLES["bharatiyar"] = "Subramania Bharati's songs"
+TITLES["tiruppavai"] = "Tiruppāvai of Āṇṭāḷ, a Mārkaḻi vow song; verse"
+TITLES["tiruvempavai"] = "Tiruvempāvai of Māṇikkavācakar (Tiruvācakam, patikam 7), a Mārkaḻi vow song; verse"
 GAP = "…"
 
 WORD = {

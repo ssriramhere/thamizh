@@ -42,6 +42,8 @@ const TEXTS = {
   mudumoli_kanchi: { title: "Mutumoḻikkāñci", max: 100, url: poem("mudumoli_kanchi") },
   elati: { title: "Elāti", max: 81, url: poem("elati") },
   bharatiyar: { title: "Bhāratiyār", max: 100, url: poem("bharatiyar") },
+  tiruppavai: { title: "Tiruppāvai", max: 30, url: poem("tiruppavai") },
+  tiruvempavai: { title: "Tiruvempāvai", max: 20, url: poem("tiruvempavai") },
   kuruntokai: { title: "Kuṟuntokai", max: 401, url: poem("kuruntokai") },
   narrinai: { title: "Naṟṟiṇai", max: 400, url: poem("narrinai") },
   ainkurunuru: { title: "Aiṅkuṟunūṟu", max: 500, url: poem("ainkurunuru") },

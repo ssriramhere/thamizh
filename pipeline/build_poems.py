@@ -37,6 +37,10 @@ TEXTS = {
     "kalittokai": {"title": "Kalittokai", "ta": "கலித்தொகை", "printed_feet": False, "meter": "kali"},
     "paripatal": {"title": "Paripāṭal", "ta": "பரிபாடல்", "printed_feet": False, "meter": "pari"},
 }
+TEXTS["tiruppavai"] = {"title": "Tiruppāvai", "ta": "திருப்பாவை", "printed_feet": False, "meter": "named",
+                      "meter_label": "eight-line verses in kalippā rhythm; the etext names no meter"}
+TEXTS["tiruvempavai"] = {"title": "Tiruvempāvai", "ta": "திருவெம்பாவை", "printed_feet": False, "meter": "named",
+                        "meter_label": "koccakak kalippā in veṇṭaḷai, as the etext's note names it (வெண்டளையான் வந்த இயற்றவிணை கொச்சகக் கலிப்பா)"}
 TEXTS["bharatiyar"] = {"title": "Bhāratiyār", "ta": "பாரதியார் பாடல்கள்", "printed_feet": False, "meter": "song"}
 # Patiṉeṇkīḻkkaṇakku: the eighteen shorter works, in veṇpā (pipeline/import_tvu_lib.py)
 sys.path.insert(0, str(ROOT / "pipeline"))
@@ -218,6 +222,7 @@ def main() -> None:
             scan = (scan_venpa(p["lines"]) if meta.get("meter") == "venpa" else
                     {"meter": "kuṟaḷ veṇceṉtuṟai, one-line sayings", "ok": True, "checks": [], "lines": []} if meta.get("meter") == "kanchi" else
                     {"meter": "song (icaip pāṭal), sung to a tune rather than scanned by feet", "ok": True, "checks": [], "lines": []} if meta.get("meter") == "song" else
+                    {"meter": meta.get("meter_label", ""), "ok": True, "checks": [], "lines": []} if meta.get("meter") == "named" else
                     scan_kali(p["lines"]) if meta.get("meter") == "kali" else
                     scan_paripatal(p["lines"]) if meta.get("meter") == "pari" else scan_akaval(p["lines"], meta["printed_feet"]))
             scan.pop("stats", None)
@@ -248,7 +253,7 @@ def main() -> None:
                          "tinai_ta": p.get("tinai_ta", ""), "speaker": col.get("speaker_en") or translit(p.get("speaker_ta", "")) or "",
                          "turai": cap(translit(first_text(p.get("turai_ta")))) if p.get("turai_ta") else
                                   cap(translit(p["subject_ta"])) if p.get("subject_ta") else
-                                  f"{len(p['lines'])} lines" if slug in _KK or slug == "bharatiyar" else "",
+                                  f"{len(p['lines'])} lines" if slug in _KK or slug in ("bharatiyar", "tiruppavai", "tiruvempavai") else "",
                          "lines": len(p["lines"]), "meter": scan["meter"], "ai": bool(ai),
                          **({"chapter": p["chapter"]} if p.get("chapter") and not re.match(r"\d", p["chapter"]) else {}),
                          "reel": reel_fit.fits(p["lines"], (ai or {}).get("translation"), rec.get("timing"))})
