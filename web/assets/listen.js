@@ -184,6 +184,6 @@
   }
 
   // Word recordings go live when every word has been recorded (pipeline/tts_words.py).
-  const wordsReady = false;
+  const wordsReady = true;
   window.ThListen = { wordsReady, letter, letterFile, stopShort, src, sayWord, sayWords,  bar, playAll, wrap, paint, voice, voiceSwitch, speed, speedSwitch };
 })();
