@@ -10,6 +10,7 @@
       ['/learn', 'Learn'],
       ['/library', 'Library'],
       ['/grammar', 'Grammar'],
+      ['/explore', 'Explore'],
       ['/today', 'Today\'s verses'],
     ];
     el.innerHTML =

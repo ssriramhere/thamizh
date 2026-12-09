@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who wrote the Saṅgam poems · Thamizh.ai</title>
+<link rel="canonical" href="https://thamizh.ai/explore/poets">
+<meta name="description" content="The poets of the eight Saṅgam anthologies, by poems, anthologies and landscapes, from the colophons.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Thamizh.ai">
+<meta property="og:title" content="Who wrote the Saṅgam poems · Thamizh.ai">
+<meta property="og:description" content="The poets of the eight Saṅgam anthologies, by poems, anthologies and landscapes, from the colophons.">
+<meta property="og:url" content="https://thamizh.ai/explore/poets">
+<meta property="og:image" content="https://thamizh.ai/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Serif+Tamil:wght@400;600;700&family=Catamaran:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/explore.css">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<div data-site-header data-crumbs="&lt;a href=&quot;/explore&quot;&gt;Explore&lt;/a&gt; › &lt;strong&gt;Poets&lt;/strong&gt;"></div>
+<main class="wrap" style="padding-top:44px;padding-bottom:64px">
+  <p class="eyebrow"><a href="/explore">Explore</a> · Poets</p>
+  <h1 style="font-size:clamp(30px,4.2vw,42px)">Who wrote the Saṅgam poems</h1>
+  <p class="lead" id="lead" style="margin:12px 0 0;max-width:780px">The poets named in the colophons of the eight anthologies.</p>
+  <div class="x-tiles" id="tiles"></div>
+
+  <section class="x-sec" id="poet" hidden></section>
+
+  <section class="x-sec">
+    <h2>The poets with the most poems</h2>
+    <p>Each bar is one poet's poems across the eight anthologies, with the landscape they wrote most in. Select a name to see their poems.</p>
+    <div class="x-bars" id="bars"></div>
+    <p class="x-note">Aiṅkuṟunūṟu gives a hundred poems each to five poets, one tiṇai apiece: Ōrampōkiyār marutam, Ammūvaṉār neytal, Kapilar kuṟiñci, Ōtalāntaiyār pālai and Pēyaṉār mullai. Their pairing of poet and landscape is partly the anthology's design. Poets who were not given one landscape, such as Paraṇar, show how a poet ranged.</p>
+  </section>
+
+  <section class="x-sec">
+    <h2>Poets named after their own lines</h2>
+    <p>Some poets are known only by a striking phrase from their poem, the colophon naming them after it. These are the names that appear, minus the honorific ending, inside a poem by the same poet.</p>
+    <div class="x-chips" id="named"></div>
+  </section>
+
+  <section class="x-sec">
+    <h2>Every named poet</h2>
+    <input class="x-search" id="q" type="search" placeholder="Kapilar, பரணர், Auvai" aria-label="Find a poet">
+    <div class="x-scroll"><table class="x-table" id="all"><thead><tr><th>Poet</th><th class="n">Poems</th><th>Anthologies</th><th>Tiṇais</th></tr></thead><tbody></tbody></table></div>
+    <p class="x-note">Names are as the colophons give them; the same name in two books is counted as one poet, and spelling variants are not merged here. Kalittokai's poets come from a later verse that assigns one poet to each of its five sections.</p>
+  </section>
+</main>
+<div data-site-footer></div>
+<script src="/assets/site.js"></script>
+<script>
+const esc = (s) => String(s == null ? '' : s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const load = (f) => fetch('/data/explore/' + f + '.json').then((r) => r.json());
+const fmt = (n) => Number(n).toLocaleString('en-IN');
+const TCLS = { 'kuṟiñci': 't-kurinci', 'mullai': 't-mullai', 'marutam': 't-marutam', 'neytal': 't-neytal', 'pālai': 't-palai' };
+const poemLink = (t, n, titles) => '<a href="/poem?t=' + t + '&amp;n=' + n + '">' + esc(titles ? titles[t] + ' ' + n : n) + '</a>';
+</script>
+
+<script>
+(async () => {
+  const d = await load('poets'), T = d.titles, P = d.poets;
+  const byName = new Map(P.map((p) => [p.tr, p]));
+  document.getElementById('lead').textContent = d.half + ' of ' + fmt(P.length) + ' named poets wrote half of the ' + fmt(d.attributed) + ' poems whose colophon names a poet (of ' + fmt(d.total) + ' in the eight anthologies).';
+  document.getElementById('tiles').innerHTML = [[fmt(P.length), 'named poets'], [fmt(d.multi), 'in two or more anthologies'], [d.half, 'poets wrote half the poems'], [fmt(P.filter((p) => p.n === 1).length), 'known by a single poem']]
+    .map(([a, b]) => '<div class="x-tile"><b>' + a + '</b><span>' + b + '</span></div>').join('');
+  const tin = (p) => p.tinai.slice(0, 3).map(([t, n]) => '<span class="' + (TCLS[t] || '') + '">' + esc(t) + ' ' + n + '</span>').join(', ');
+  const href = (p) => '?p=' + encodeURIComponent(p.tr) + '#poet';
+  const max = P[0].n;
+  document.getElementById('bars').innerHTML = P.slice(0, 25).map((p) => '<div class="x-bar"><a href="' + href(p) + '">' + esc(p.tr) + '</a><i style="width:' + (100 * p.n / max).toFixed(1) + '%"></i><span>' + p.n + (p.tinai[0] ? ' · <span class="' + (TCLS[p.tinai[0][0]] || '') + '">' + esc(p.tinai[0][0]) + ' ' + p.tinai[0][1] + '</span>' : '') + '</span></div>').join('');
+  document.getElementById('named').innerHTML = P.filter((p) => p.named_by_poem.length).map((p) => '<a href="' + href(p) + '"><span lang="ta">' + esc(p.ta) + '</span> · ' + esc(p.tr) + '</a>').join('');
+  const body = document.querySelector('#all tbody');
+  const rows = (list) => list.map((p) => '<tr><td><a href="' + href(p) + '">' + esc(p.tr) + '</a><br><span class="small muted" lang="ta">' + esc(p.ta) + '</span></td><td class="n">' + p.n + '</td><td>' + p.books.map(([t, n]) => esc(T[t]) + ' ' + n).join(', ') + '</td><td>' + tin(p) + '</td></tr>').join('');
+  body.innerHTML = rows(P.slice(0, 60)) + (P.length > 60 ? '<tr><td colspan="4" class="muted small">Search to see all ' + fmt(P.length) + ' poets.</td></tr>' : '');
+  document.getElementById('q').addEventListener('input', (e) => {
+    const q = e.target.value.trim().toLowerCase().normalize('NFC');
+    if (!q) { body.innerHTML = rows(P.slice(0, 60)); return; }
+    const plain = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+    const hit = P.filter((p) => plain(p.tr).includes(plain(q)) || (p.ta || '').includes(q));
+    body.innerHTML = rows(hit) || '<tr><td colspan="4" class="muted">No poet by that name.</td></tr>';
+  });
+  // One poet
+  const name = new URLSearchParams(location.search).get('p'), p = name && byName.get(name);
+  if (p) {
+    const box = document.getElementById('poet'); box.hidden = false;
+    const books = {}; p.poems.forEach(([t, n]) => (books[t] = books[t] || []).push(n));
+    box.innerHTML = '<div class="x-panel"><h3>' + esc(p.tr) + ' <span lang="ta" class="muted" style="font-weight:400">' + esc(p.ta) + '</span></h3>' +
+      '<p class="muted" style="margin:0 0 8px">' + p.n + ' poem' + (p.n === 1 ? '' : 's') + (p.tinai.length ? ' · ' + tin(p) : '') +
+      (p.speaker.length ? ' · speakers: ' + p.speaker.map(([s, n]) => esc(s) + ' ' + n).join(', ') : '') + '</p>' +
+      Object.entries(books).map(([t, ns]) => '<p style="margin:8px 0 2px;font-weight:600">' + esc(T[t]) + '</p><div class="x-chips">' + ns.map((n) => poemLink(t, n)).join('') + '</div>').join('') +
+      (p.meter.length ? '<p class="small muted" style="margin-top:10px">Meters: ' + p.meter.map(([m, n]) => esc(m) + ' ' + n).join(', ') + ' · <a href="/yappu#meters">about the meters</a></p>' : '') + '</div>';
+    Th.meta && Th.meta(p.tr + ': ' + p.n + ' Saṅgam poems by anthology and tiṇai.');
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explore: what the Library shows · Thamizh.ai</title>
+<link rel="canonical" href="https://thamizh.ai/explore">
+<meta name="description" content="Counts across every poem on Thamizh.ai: poets, landscapes, speakers, the people the poems name, and the feet of Tamil verse.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Thamizh.ai">
+<meta property="og:title" content="Explore: what the Library shows · Thamizh.ai">
+<meta property="og:description" content="Counts across every poem on Thamizh.ai: poets, landscapes, speakers, the people the poems name, and the feet of Tamil verse.">
+<meta property="og:url" content="https://thamizh.ai/explore">
+<meta property="og:image" content="https://thamizh.ai/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Serif+Tamil:wght@400;600;700&family=Catamaran:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/explore.css">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<div data-site-header data-crumbs="&lt;strong&gt;Explore&lt;/strong&gt;"></div>
+<main class="wrap" style="padding-top:44px;padding-bottom:64px">
+  <p class="eyebrow">Explore</p>
+  <h1 style="font-size:clamp(32px,4.5vw,46px)">What the Library shows</h1>
+  <p class="lead" style="margin:14px 0 30px;max-width:760px">Counts across every poem on Thamizh.ai: who wrote the Saṅgam poems, what each landscape is made of, who speaks, who is named, and how the verse is measured. Each page says where its numbers come from.</p>
+  <div class="cards three" id="cards">
+    <a class="card" href="/explore/poets"><span class="small muted" style="font-weight:600">Poets</span><h3>Who wrote the Saṅgam poems</h3><span class="muted" data-f="poets"></span></a>
+    <a class="card" href="/explore/tinai"><span class="small muted" style="font-weight:600">Tiṇai</span><h3>What each landscape is made of</h3><span class="muted" data-f="tinai"></span></a>
+    <a class="card" href="/explore/speakers"><span class="small muted" style="font-weight:600">Who speaks</span><h3>The voices of the love poems</h3><span class="muted" data-f="speakers"></span></a>
+    <a class="card" href="/explore/people"><span class="small muted" style="font-weight:600">People</span><h3>Who meets whom in Eṭṭuttokai</h3><span class="muted" data-f="people"></span></a>
+    <a class="card" href="/explore/meter"><span class="small muted" style="font-weight:600">Meter</span><h3>The feet (சீர் · cīr) of Tamil verse</h3><span class="muted" data-f="meter"></span></a>
+    <a class="card" href="/yappu"><span class="small muted" style="font-weight:600">The rules</span><h3>How Tamil verse is measured</h3><span class="muted">Nēr and nirai, the feet, linkage and the four meters, worked on the first Kuṟaḷ.</span></a>
+  </div>
+  <p class="x-note" style="margin-top:28px">Poets, speakers and tiṇais come from each poem's colophon in the etexts; people from the colophons and the verses; feet and meters from the site's own scanner.</p>
+</main>
+<div data-site-footer></div>
+<script src="/assets/site.js"></script>
+<script>
+const esc = (s) => String(s == null ? '' : s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const load = (f) => fetch('/data/explore/' + f + '.json').then((r) => r.json());
+const fmt = (n) => Number(n).toLocaleString('en-IN');
+const TCLS = { 'kuṟiñci': 't-kurinci', 'mullai': 't-mullai', 'marutam': 't-marutam', 'neytal': 't-neytal', 'pālai': 't-palai' };
+const poemLink = (t, n, titles) => '<a href="/poem?t=' + t + '&amp;n=' + n + '">' + esc(titles ? titles[t] + ' ' + n : n) + '</a>';
+</script>
+
+<script>
+(async () => {
+  const set = (k, t) => { const e = document.querySelector('[data-f="' + k + '"]'); if (e) e.textContent = t; };
+  try {
+    const [s, ti, sp, pe, me] = await Promise.all(['summary', 'tinai', 'speakers', 'people', 'meter'].map(load));
+    set('poets', s.half + ' of ' + fmt(s.poets) + ' named poets wrote half of the ' + fmt(s.attributed) + ' attributed poems in the eight anthologies.');
+    const pun = ti.rows.find((r) => r.label.startsWith('puṉṉai'));
+    if (pun) set('tinai', 'The puṉṉai tree is named in ' + Math.round(pun.share['neytal']) + '% of neytal poems and in ' + Math.round(pun.share['kuṟiñci']) + '% of kuṟiñci poems.');
+    const pal = sp.grid['pālai'], top = Object.entries(pal).sort((a, b) => b[1] - a[1])[0];
+    set('speakers', 'In pālai, the landscape of separation, the speaker is most often ' + top[0] + ' (' + top[1] + ' poems).');
+    const multi = pe.personas.length, kap = pe.personas.find((p) => p.name === 'Kapilar');
+    set('people', fmt(multi) + ' poets, chiefs and outsiders are named in two or more of the eight books' + (kap ? '; Kapilar in ' + Object.keys(kap.in).length + '.' : '.'));
+    const f = me.feet['Eṭṭuttokai'], two = f.shares.filter(([k]) => ['tēmā', 'puḷimā', 'karuviḷam', 'kūviḷam'].includes(k)).reduce((a, [, n]) => a + n, 0);
+    set('meter', 'Four two-unit feet make ' + Math.round(100 * two / f.total) + '% of the ' + fmt(f.total) + ' feet in Eṭṭuttokai.');
+  } catch (e) { /* the cards read without the figures */ }
+})();
+</script>
+</body>
+</html>

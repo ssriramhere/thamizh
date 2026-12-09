@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The voices of the love poems · Thamizh.ai</title>
+<link rel="canonical" href="https://thamizh.ai/explore/speakers">
+<meta name="description" content="Who speaks in each landscape of the Saṅgam love poems: heroine, hero, friend, foster-mother, courtesan.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Thamizh.ai">
+<meta property="og:title" content="The voices of the love poems · Thamizh.ai">
+<meta property="og:description" content="Who speaks in each landscape of the Saṅgam love poems: heroine, hero, friend, foster-mother, courtesan.">
+<meta property="og:url" content="https://thamizh.ai/explore/speakers">
+<meta property="og:image" content="https://thamizh.ai/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Serif+Tamil:wght@400;600;700&family=Catamaran:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/explore.css">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<div data-site-header data-crumbs="&lt;a href=&quot;/explore&quot;&gt;Explore&lt;/a&gt; › &lt;strong&gt;Who speaks&lt;/strong&gt;"></div>
+<main class="wrap" style="padding-top:44px;padding-bottom:64px">
+  <p class="eyebrow"><a href="/explore">Explore</a> · Who speaks</p>
+  <h1 style="font-size:clamp(30px,4.2vw,42px)">The voices of the love poems</h1>
+  <p class="lead" style="margin:12px 0 0;max-width:780px">Every akam poem is spoken by someone in the story: the heroine, the hero, her friend, the foster-mother, the courtesan. The colophons name the speaker; here is who speaks in each landscape.</p>
+
+  <section class="x-sec">
+    <h2>Speaker by landscape</h2>
+    <p id="base"></p>
+    <div class="x-scroll"><table class="x-table" id="grid"></table></div>
+    <p class="x-note" id="find"></p>
+  </section>
+
+  <section class="x-sec">
+    <h2>Where the speaker is named</h2>
+    <p>Not every edition's colophons name the speaker in a form the site reads. These counts come from the poems that do, so the table speaks mostly for these books:</p>
+    <div class="x-bars" id="books"></div>
+  </section>
+</main>
+<div data-site-footer></div>
+<script src="/assets/site.js"></script>
+<script>
+const esc = (s) => String(s == null ? '' : s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const load = (f) => fetch('/data/explore/' + f + '.json').then((r) => r.json());
+const fmt = (n) => Number(n).toLocaleString('en-IN');
+const TCLS = { 'kuṟiñci': 't-kurinci', 'mullai': 't-mullai', 'marutam': 't-marutam', 'neytal': 't-neytal', 'pālai': 't-palai' };
+const poemLink = (t, n, titles) => '<a href="/poem?t=' + t + '&amp;n=' + n + '">' + esc(titles ? titles[t] + ' ' + n : n) + '</a>';
+</script>
+
+<script>
+(async () => {
+  const d = await load('speakers'), F = d.tinai, S = d.speakers, G = d.grid, T = d.titles;
+  document.getElementById('base').textContent = 'From the ' + fmt(d.tagged) + ' poems whose colophon names the speaker. The largest number in each landscape is in bold.';
+  let html = '<thead><tr><th></th>' + S.map((s) => '<th class="n">' + esc(s.replace(/^the /, '')) + '</th>').join('') + '<th class="n">all</th></tr></thead><tbody>';
+  F.forEach((t) => {
+    const row = G[t] || {}, mx = Math.max(...S.map((s) => row[s] || 0)), all = S.reduce((a, s) => a + (row[s] || 0), 0);
+    html += '<tr><td class="' + TCLS[t] + '" style="font-weight:700">' + esc(t) + '</td>' + S.map((s) => '<td class="n">' + ((row[s] || 0) === mx && mx ? '<b>' + mx + '</b>' : (row[s] || 0)) + '</td>').join('') + '<td class="n muted">' + all + '</td></tr>';
+  });
+  document.getElementById('grid').innerHTML = html + '</tbody>';
+  const sh = (t, s) => { const row = G[t] || {}, all = Object.values(row).reduce((a, b) => a + b, 0); return all ? Math.round(100 * (row[s] || 0) / all) : 0; };
+  const cour = F.map((t) => [t, (G[t] || {})['the courtesan'] || 0]), courAll = cour.reduce((a, [, n]) => a + n, 0);
+  document.getElementById('find').innerHTML = 'The hero speaks ' + sh('pālai', 'the hero') + '% of the pālai poems, the landscape of separation, and ' + sh('marutam', 'the hero') + '% of marutam. The courtesan speaks ' + ((G['marutam'] || {})['the courtesan'] || 0) + ' of her ' + courAll + ' poems in marutam, the landscape of the husband\'s infidelity. The friend leads in kuṟiñci, where she arranges the secret meetings.';
+  const mx = d.by_book[0][1];
+  document.getElementById('books').innerHTML = d.by_book.map(([t, n]) => '<div class="x-bar"><a href="/anthology?t=' + t + '">' + esc(T[t]) + '</a><i style="width:' + (100 * n / mx).toFixed(1) + '%"></i><span>' + n + ' poems</span></div>').join('');
+})();
+</script>
+</body>
+</html>

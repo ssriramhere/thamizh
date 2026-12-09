@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What each landscape is made of · Thamizh.ai</title>
+<link rel="canonical" href="https://thamizh.ai/explore/tinai">
+<meta name="description" content="How often the poems of each tiṇai name its flowers, beasts and gods, set against Tolkāppiyam.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Thamizh.ai">
+<meta property="og:title" content="What each landscape is made of · Thamizh.ai">
+<meta property="og:description" content="How often the poems of each tiṇai name its flowers, beasts and gods, set against Tolkāppiyam.">
+<meta property="og:url" content="https://thamizh.ai/explore/tinai">
+<meta property="og:image" content="https://thamizh.ai/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Serif+Tamil:wght@400;600;700&family=Catamaran:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/explore.css">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<div data-site-header data-crumbs="&lt;a href=&quot;/explore&quot;&gt;Explore&lt;/a&gt; › &lt;strong&gt;Tiṇai&lt;/strong&gt;"></div>
+<main class="wrap" style="padding-top:44px;padding-bottom:64px">
+  <p class="eyebrow"><a href="/explore">Explore</a> · Tiṇai</p>
+  <h1 style="font-size:clamp(30px,4.2vw,42px)">What each landscape is made of</h1>
+  <p class="lead" style="margin:12px 0 0;max-width:780px">Tolkāppiyam gives each love poem a landscape, with its own god, season and native things. Here is how often the poems of each landscape name a flower, a beast or a god.</p>
+
+  <section class="x-sec">
+    <h2>The grammar and the poems</h2>
+    <p>Tolkāppiyam ties four landscapes to their gods (<a href="/grammar?i=19#s5">Akattiṇaiyiyal 5</a>: Māyōṉ for mullai, Cēyōṉ for kuṟiñci, Vēntaṉ for marutam, Varuṇaṉ for neytal) and to their seasons and hours (<a href="/grammar?i=19#s6">6</a> onward). For the native things, the karu, it gives only the kinds: god, food, beast, tree, bird, drum, work and lute (<a href="/grammar?i=19#s20">20</a>). Which flower or bird belongs to which land is filled in by the commentators and, first of all, by the poems themselves.</p>
+    <p>Each cell is the share of that landscape's poems that name the thing at least once. The shaded cell is the landscape the tradition gives it. Select a number to see the poems.</p>
+    <p class="x-note" id="base"></p>
+    <div class="x-scroll"><table class="x-table" id="grid"></table></div>
+    <div id="list"></div>
+  </section>
+
+  <section class="x-sec">
+    <h2>How the counts are made</h2>
+    <p class="x-note">A word is counted when its written form appears in the poem, so inflected forms (யானைக், யானையின்) count, and so do compounds that contain it. Words that begin with a vowel are left out, because joining changes their first letter in the printed text (அவுணர் is printed றவுணர்). Some words have more than one sense: vēṅkai is a tree and a name for the tiger; kāṉam is forest and also the dry tract crossed in pālai. Murukaṉ stands for Cēyōṉ of sūtra 5, since cēy is also an ordinary word. The poems are the akam poems of Naṟṟiṇai, Kuṟuntokai, Aiṅkuṟunūṟu, Akanāṉūṟu and Kalittokai whose colophon names one of the five landscapes.</p>
+  </section>
+</main>
+<div data-site-footer></div>
+<script src="/assets/site.js"></script>
+<script>
+const esc = (s) => String(s == null ? '' : s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const load = (f) => fetch('/data/explore/' + f + '.json').then((r) => r.json());
+const fmt = (n) => Number(n).toLocaleString('en-IN');
+const TCLS = { 'kuṟiñci': 't-kurinci', 'mullai': 't-mullai', 'marutam': 't-marutam', 'neytal': 't-neytal', 'pālai': 't-palai' };
+const poemLink = (t, n, titles) => '<a href="/poem?t=' + t + '&amp;n=' + n + '">' + esc(titles ? titles[t] + ' ' + n : n) + '</a>';
+</script>
+
+<script>
+(async () => {
+  const d = await load('tinai'), T = d.titles, F = d.tinai;
+  document.getElementById('base').textContent = 'Poems in each landscape: ' + F.map((t) => t + ' ' + fmt(d.poems[t])).join(', ') + '.';
+  let html = '<thead><tr><th></th>' + F.map((t) => '<th class="n ' + TCLS[t] + '">' + esc(t) + '</th>').join('') + '</tr></thead><tbody>', g = '';
+  d.rows.forEach((r, i) => {
+    if (r.group !== g) { g = r.group; html += '<tr><td colspan="6" style="font-weight:700;padding-top:16px">' + esc(g) + '</td></tr>'; }
+    html += '<tr><td>' + esc(r.label) + ' <span class="small muted" lang="ta">' + esc(r.stem) + '</span></td>' + F.map((t) =>
+      '<td class="n' + (t === r.home ? ' home' : '') + '">' + (r.n[t] ? '<button type="button" class="cell" data-i="' + i + '" data-t="' + t + '">' + r.share[t].toFixed(r.share[t] < 10 ? 1 : 0) + '%</button>' : '0') + '</td>').join('') + '</tr>';
+  });
+  document.getElementById('grid').innerHTML = html + '</tbody>';
+  document.getElementById('grid').addEventListener('click', (e) => {
+    const b = e.target.closest('button.cell'); if (!b) return;
+    const r = d.rows[+b.dataset.i], t = b.dataset.t, ps = r.poems[t];
+    document.getElementById('list').innerHTML = '<div class="x-panel"><h3>' + esc(r.label) + ' in ' + esc(t) + ' poems</h3><p class="muted" style="margin:0 0 6px">' + r.n[t] + ' poem' + (r.n[t] === 1 ? '' : 's') + (r.n[t] > ps.length ? ', the first ' + ps.length + ' shown' : '') + '</p><div class="x-chips">' + ps.map(([s, n]) => poemLink(s, n, T)).join('') + '</div></div>';
+    document.getElementById('list').scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The feet of Tamil verse · Thamizh.ai</title>
+<link rel="canonical" href="https://thamizh.ai/explore/meter">
+<meta name="description" content="Which feet each kind of Tamil verse is built from, how they link, and which poems do not fit the rules.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Thamizh.ai">
+<meta property="og:title" content="The feet of Tamil verse · Thamizh.ai">
+<meta property="og:description" content="Which feet each kind of Tamil verse is built from, how they link, and which poems do not fit the rules.">
+<meta property="og:url" content="https://thamizh.ai/explore/meter">
+<meta property="og:image" content="https://thamizh.ai/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Serif+Tamil:wght@400;600;700&family=Catamaran:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/explore.css">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<div data-site-header data-crumbs="&lt;a href=&quot;/explore&quot;&gt;Explore&lt;/a&gt; › &lt;strong&gt;Meter&lt;/strong&gt;"></div>
+<main class="wrap" style="padding-top:44px;padding-bottom:64px">
+  <p class="eyebrow"><a href="/explore">Explore</a> · Meter</p>
+  <h1 style="font-size:clamp(30px,4.2vw,42px)">The feet (சீர் · cīr) of Tamil verse</h1>
+  <p class="lead" style="margin:12px 0 0;max-width:780px">Every verse on Thamizh.ai is scanned by the same rules. These are the counts across the Library: which feet each kind of verse is built from, how the feet are linked, and which poems do not fit the rules. The rules themselves are on <a href="/yappu">Yāppu</a>.</p>
+
+  <section class="x-sec">
+    <h2>Feet by kind of verse</h2>
+    <p>The Saṅgam anthologies are built almost wholly of two-unit feet; the veṇpā works, the Kuṟaḷ among them, lean on three-unit kāy feet and end every verse on a one-unit foot.</p>
+    <div id="feet"></div>
+  </section>
+
+  <section class="x-sec">
+    <h2>The eight anthologies, one by one</h2>
+    <p>The meter each poem scans as, and how its feet are linked. Āciriyappā favours āciriyattaḷai; Kalittokai and Paripāṭal lean on veṇṭaḷai, and Kalittokai has the most kalittaḷai, its own linkage.</p>
+    <div class="x-scroll"><table class="x-table" id="works"></table></div>
+  </section>
+
+  <section class="x-sec">
+    <h2>Poems that do not fit</h2>
+    <p>Poems where the scanner finds a rule unmet. Some are scribal or editorial, some are the poet's freedom, and some are the later rules meeting older verse; each opens its Meter tab's poem.</p>
+    <div id="fails"></div>
+  </section>
+</main>
+<div data-site-footer></div>
+<script src="/assets/site.js"></script>
+<script>
+const esc = (s) => String(s == null ? '' : s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const load = (f) => fetch('/data/explore/' + f + '.json').then((r) => r.json());
+const fmt = (n) => Number(n).toLocaleString('en-IN');
+const TCLS = { 'kuṟiñci': 't-kurinci', 'mullai': 't-mullai', 'marutam': 't-marutam', 'neytal': 't-neytal', 'pālai': 't-palai' };
+const poemLink = (t, n, titles) => '<a href="/poem?t=' + t + '&amp;n=' + n + '">' + esc(titles ? titles[t] + ' ' + n : n) + '</a>';
+</script>
+
+<script>
+(async () => {
+  const d = await load('meter');
+  const show = ['Eṭṭuttokai', 'Pattuppāṭṭu', 'Tirukkuṟaḷ', 'Patiṉeṇkīḻkkaṇakku (other 17)'];
+  document.getElementById('feet').innerHTML = show.filter((g) => d.feet[g]).map((g) => {
+    const f = d.feet[g], top = f.shares.filter(([k]) => k !== 'other').slice(0, 6);
+    return '<div class="x-bars"><p style="font-weight:700;margin:18px 0 4px">' + esc(g) + ' <span class="small muted" style="font-weight:400">· ' + fmt(f.total) + ' feet</span></p>' +
+      top.map(([k, n]) => { const p = 100 * n / f.total; return '<div class="x-bar"><a href="/yappu#feet">' + esc(k) + '</a><i style="width:' + p.toFixed(1) + '%"></i><span>' + p.toFixed(1) + '%</span></div>'; }).join('') + '</div>';
+  }).join('');
+  const L = ['āciriyattaḷai', 'veṇṭaḷai', 'kalittaḷai'];
+  let h = '<thead><tr><th>Anthology</th><th class="n">Poems</th><th>Meters</th>' + L.map((l) => '<th class="n">' + l + '</th>').join('') + '<th class="n">Not fitting</th></tr></thead><tbody>';
+  d.works.forEach((w) => {
+    const lt = w.links.reduce((a, [, n]) => a + n, 0), get = (l) => (w.links.find(([k]) => k === l) || [0, 0])[1];
+    h += '<tr><td><a href="/anthology?t=' + w.slug + '">' + esc(w.title) + '</a></td><td class="n">' + w.poems + '</td><td>' + w.meters.slice(0, 3).map(([m, n]) => esc(m) + ' ' + n).join('<br>') + '</td>' +
+      L.map((l) => '<td class="n">' + (lt ? (100 * get(l) / lt).toFixed(0) + '%' : '—') + '</td>').join('') + '<td class="n">' + w.fails.length + '</td></tr>';
+  });
+  document.getElementById('works').innerHTML = h + '</tbody>';
+  document.getElementById('fails').innerHTML = d.works.filter((w) => w.fails.length).map((w) => '<p style="margin:14px 0 4px;font-weight:700">' + esc(w.title) + ' <span class="small muted" style="font-weight:400">· ' + w.fails.length + '</span></p><div class="x-chips">' +
+    w.fails.map(([n, s, bad]) => '<a href="/poem?t=' + w.slug + '&amp;n=' + n + '" title="' + esc(bad.join(', ')) + '">' + n + ' <span class="muted">' + esc(bad.join(', ')) + '</span></a>').join('') + '</div>').join('');
+})();
+</script>
+</body>
+</html>
