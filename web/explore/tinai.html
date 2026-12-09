@@ -38,7 +38,7 @@
 
   <section class="x-sec">
     <h2>How the counts are made</h2>
-    <p class="x-note">A word is counted when its written form appears in the poem, so inflected forms (யானைக், யானையின்) count, and so do compounds that contain it. Words that begin with a vowel are left out, because joining changes their first letter in the printed text (அவுணர் is printed றவுணர்). Some words have more than one sense: vēṅkai is a tree and a name for the tiger; kāṉam is forest and also the dry tract crossed in pālai. Murukaṉ stands for Cēyōṉ of sūtra 5, since cēy is also an ordinary word. The poems are the akam poems of Naṟṟiṇai, Kuṟuntokai, Aiṅkuṟunūṟu, Akanāṉūṟu and Kalittokai whose colophon names one of the five landscapes.</p>
+    <p class="x-note">A word is counted when its written form appears in the poem, so inflected forms (யானைக், யானையின்) count, and so do compounds that contain it. Words that begin with a vowel are left out, because joining changes their first letter in the printed text (அவுணர் is printed றவுணர்). Some words have more than one sense: vēṅkai is a tree and a name for the tiger; kāṉam is forest and also the dry tract crossed in pālai. Murukaṉ stands for Cēyōṉ of sūtra 5, since cēy is also an ordinary word. Three words are matched by their stem so that every inflected form counts: முருக for முருகன், மாயோ for மாயோன், காந்த for காந்தள். The poems are the akam poems of Naṟṟiṇai, Kuṟuntokai, Aiṅkuṟunūṟu, Akanāṉūṟu and Kalittokai whose colophon names one of the five landscapes.</p>
   </section>
 </main>
 <div data-site-footer></div>
@@ -58,7 +58,7 @@ const poemLink = (t, n, titles) => '<a href="/poem?t=' + t + '&amp;n=' + n + '">
   let html = '<thead><tr><th></th>' + F.map((t) => '<th class="n ' + TCLS[t] + '">' + esc(t) + '</th>').join('') + '</tr></thead><tbody>', g = '';
   d.rows.forEach((r, i) => {
     if (r.group !== g) { g = r.group; html += '<tr><td colspan="6" style="font-weight:700;padding-top:16px">' + esc(g) + '</td></tr>'; }
-    html += '<tr><td>' + esc(r.label) + ' <span class="small muted" lang="ta">' + esc(r.stem) + '</span></td>' + F.map((t) =>
+    html += '<tr><td>' + esc(r.label) + ' <span class="small muted" lang="ta">' + esc(r.ta || r.stem) + '</span></td>' + F.map((t) =>
       '<td class="n' + (t === r.home ? ' home' : '') + '">' + (r.n[t] ? '<button type="button" class="cell" data-i="' + i + '" data-t="' + t + '">' + r.share[t].toFixed(r.share[t] < 10 ? 1 : 0) + '%</button>' : '0') + '</td>').join('') + '</tr>';
   });
   document.getElementById('grid').innerHTML = html + '</tbody>';

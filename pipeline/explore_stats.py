@@ -112,8 +112,8 @@ dump("speakers", {"tinai": FIVE, "speakers": speakers, "grid": {ti: dict(g) for 
 # Words matched by their written form in the joined text. Words that begin with a vowel are left out:
 # joining changes their first letter (அவுணர் is printed றவுணர்), so a plain match would miss them.
 THINGS = [
-    ("Deities named in Tolkāppiyam's sūtra 5", [("Murukaṉ", "முருக", "kuṟiñci"), ("Māyōṉ", "மாயோ", "mullai")]),
-    ("Flowers and trees", [("kāntaḷ (glory lily)", "காந்த", "kuṟiñci"), ("vēṅkai (kino tree; also a name for the tiger)", "வேங்கை", "kuṟiñci"),
+    ("Deities named in Tolkāppiyam's sūtra 5", [("Murukaṉ", "முருக", "kuṟiñci", "முருகன்"), ("Māyōṉ", "மாயோ", "mullai", "மாயோன்")]),
+    ("Flowers and trees", [("kāntaḷ (glory lily)", "காந்த", "kuṟiñci", "காந்தள்"), ("vēṅkai (kino tree; also a name for the tiger)", "வேங்கை", "kuṟiñci"),
                            ("mullai (jasmine)", "முல்லை", "mullai"), ("koṉṟai (laburnum)", "கொன்றை", "mullai"),
                            ("tāmarai (lotus)", "தாமரை", "marutam"), ("vañci (a river creeper)", "வஞ்சி", "marutam"),
                            ("neytal (water lily)", "நெய்தல்", "neytal"), ("puṉṉai (mast-wood tree)", "புன்னை", "neytal"),
@@ -133,13 +133,15 @@ for t in AKAM:
         tot[ti] += 1
         s = " ".join(d["lines"])
         for _, items in THINGS:
-            for label, stem, _ in items:
+            for item in items:
+                label, stem = item[:2]
                 if stem in s:
                     hits[label][ti].append([t, d["n"]])
 rows = []
 for group, items in THINGS:
-    for label, stem, home in items:
-        rows.append({"group": group, "label": label, "stem": stem, "home": home,
+    for item in items:
+        label, stem, home = item[:3]
+        rows.append({"group": group, "label": label, "stem": stem, "ta": item[3] if len(item) > 3 else stem, "home": home,
                      "share": {ti: round(100 * len(hits[label][ti]) / tot[ti], 1) for ti in FIVE},
                      "n": {ti: len(hits[label][ti]) for ti in FIVE},
                      "poems": {ti: hits[label][ti][:40] for ti in FIVE}})
