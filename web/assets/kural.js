@@ -293,7 +293,7 @@
         const linkHtml = link ? '<span class="link' + (link.name === 'veṇṭaḷai' ? '' : ' bad') + '" title="linkage">' + esc(link.name) + (link.name === 'veṇṭaḷai' ? ' ✓' : '') + '</span>' : '';
         return linkHtml + '<div class="foot"><span class="ta" lang="ta">' + esc(f.text) + '</span><span class="tr">' + esc(f.tr) + '</span>' +
           '<div class="acai">' + f.acai.map((a) => '<span class="' + (a.kind === 'nēr' ? 'ner' : 'nirai') + '" title="' + esc(a.kind) + '">' + esc(a.tr) + '</span>').join('') + '</div>' +
-          '<span class="name">' + esc(f.foot) + '</span>' +
+          '<a class="name" href="/yappu#feet" style="color:inherit">' + esc(f.foot) + '</a>' +
           '<span class="small muted">' + esc(f.acai.map((a) => a.kind).join(' + ')) + (f.final_u ? ' (+ shortened u)' : '') + '</span></div>';
       }).join('') + '</div>';
     }).join('');

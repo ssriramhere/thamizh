@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yāppu: how Tamil verse is measured · Thamizh.ai</title>
+<link rel="canonical" href="https://thamizh.ai/yappu">
+<meta name="description" content="Tamil scansion step by step: letters, nēr and nirai, the feet (tēmā, puḷimā, karuviḷam, kūviḷam), linkage, rhyme, and the four meters, worked on the first Kuṟaḷ.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Thamizh.ai">
+<meta property="og:title" content="Yāppu: how Tamil verse is measured · Thamizh.ai">
+<meta property="og:description" content="Letters, nēr and nirai, feet, linkage, rhyme and the four meters, worked on the first Kuṟaḷ.">
+<meta property="og:url" content="https://thamizh.ai/yappu">
+<meta property="og:image" content="https://thamizh.ai/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Serif+Tamil:wght@400;600;700&family=Catamaran:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+.y-sec { margin: 44px 0 0; scroll-margin-top: 80px }
+.y-sec h2 { font-size: clamp(22px, 3vw, 28px); margin: 4px 0 10px }
+.y-sec p { max-width: 760px; line-height: 1.65 }
+.y-step { font-size: 13px; font-weight: 700; color: var(--muted); letter-spacing: .02em }
+.ladder { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 18px }
+.ladder a { text-decoration: none; color: inherit; border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; background: #fff; text-align: center }
+.ladder a b { display: block; font-size: 15px }
+.ladder a span { font-size: 12px; color: var(--muted) }
+.ladder i { color: var(--muted); font-style: normal }
+.ytable { border-collapse: collapse; width: 100%; max-width: 820px; font-size: 15px; margin-top: 12px }
+.ytable th, .ytable td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top }
+.ytable th { font-size: 13px; color: var(--muted); font-weight: 600 }
+.chipn, .chipr { display: inline-block; font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 5px; border: 1.5px solid var(--ink) }
+.chipn { background: var(--ink); color: #fff }
+.chipr { background: #fff; color: var(--ink) }
+.wordrow { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 }
+.wordrow button { font: inherit; font-family: var(--ta); font-size: 18px; border: 1px solid var(--line); background: #fff; border-radius: 10px; padding: 6px 12px; cursor: pointer }
+.wordrow button.playing { border-color: var(--ink) }
+.bars { max-width: 820px; margin-top: 12px }
+.bars .row { display: grid; grid-template-columns: 220px 1fr 56px; gap: 10px; align-items: center; font-size: 14px; margin: 4px 0 }
+.bars .bar { height: 12px; background: var(--ink); border-radius: 0 4px 4px 0; opacity: .8 }
+.mcards { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; margin-top: 14px }
+.mcard { border: 1px solid var(--line); border-radius: 14px; padding: 16px; background: #fff; scroll-margin-top: 80px }
+.mcard h3 { margin: 0 0 6px; font-size: 18px }
+.mcard ul { margin: 6px 0 0; padding-left: 18px; font-size: 14px; line-height: 1.55 }
+.mcard .on { font-size: 13px; margin-top: 10px; color: var(--muted) }
+.mcard .on a { font-weight: 600 }
+@media (max-width: 640px) { .bars .row { grid-template-columns: 120px 1fr 48px } }
+</style>
+</head>
+<body>
+<div data-site-header data-crumbs="<a href=&quot;/learn&quot;>Learn</a> › <strong>Yāppu</strong>"></div>
+<main class="wrap" style="padding-top:48px;padding-bottom:64px">
+  <p class="y-step">யாப்பு · YĀPPU</p>
+  <h1 style="font-size:clamp(32px,4.5vw,46px)">How Tamil verse is measured</h1>
+  <p class="lead" style="margin:14px 0 0;max-width:760px">Every verse on Thamizh.ai is scanned by the same rules, from letters up to the meter. Each step below is worked on the first Kuṟaḷ, as the site's scanner reads it.</p>
+  <nav class="ladder" aria-label="Steps">
+    <a href="#letters"><b>eḻuttu</b><span>letters</span></a><i>→</i>
+    <a href="#acai"><b>acai</b><span>nēr · nirai</span></a><i>→</i>
+    <a href="#feet"><b>cīr</b><span>feet</span></a><i>→</i>
+    <a href="#talai"><b>taḷai</b><span>linkage</span></a><i>→</i>
+    <a href="#lines"><b>aṭi</b><span>lines</span></a><i>→</i>
+    <a href="#totai"><b>toṭai</b><span>mōṉai · etukai</span></a><i>→</i>
+    <a href="#meters"><b>pā</b><span>the meter</span></a>
+  </nav>
+
+  <section class="y-sec" id="letters">
+    <p class="y-step">1 · EḺUTTU</p>
+    <h2>Short, long and bare</h2>
+    <p>Meter counts three kinds of letter: a short letter (kuṟil: <span lang="ta">அ, க, கி</span>), a long letter (neṭil: <span lang="ta">ஆ, கா, கீ, ஐ</span>), and a bare consonant (oṟṟu: <span lang="ta">க், ன்</span>). A bare consonant never makes a unit by itself; it rides on the letter before it.</p>
+    <p>Meter runs on the verse as it is chanted, with the words joined. Printed editions split the words for reading, so the scanner first joins them again. <span lang="ta">எழுத்து</span> after <span lang="ta">முதல</span> is scanned as <span lang="ta">வெழுத்து</span>, and <span lang="ta">உலகு</span> after <span lang="ta">முதற்றே</span> as <span lang="ta">யுலகு</span>.</p>
+    <p class="small muted">The letters and their sounds are on the <a href="/letters">Letters</a> page.</p>
+  </section>
+
+  <section class="y-sec" id="acai">
+    <p class="y-step">2 · ACAI</p>
+    <h2>Two units: nēr and nirai</h2>
+    <p><span class="chipn">nēr</span> is one letter, short or long, with any bare consonants after it: <span lang="ta">மா, தி, வன்</span>. <span class="chipr">nirai</span> is a short letter followed directly by a second letter, short or long, with any bare consonants after them: <span lang="ta">அக, முத, வெழுத்</span>. The words themselves follow the rule: <i>nēr</i> is one unit of nēr, <i>nirai</i> one unit of nirai.</p>
+    <p>The first Kuṟaḷ, in units and feet:</p>
+    <div class="feet" id="k1feet"><p class="small muted">Loading the scan…</p></div>
+    <p class="small muted" style="margin-top:10px">Tap a word to hear it:</p>
+    <div class="wordrow" id="k1words"></div>
+  </section>
+
+  <section class="y-sec" id="feet">
+    <p class="y-step">3 · CĪR</p>
+    <h2>Feet, named by words of the same shape</h2>
+    <p>A foot is two or three units. Each foot's name is itself a word of that shape: <i>tē·mā</i> is nēr nēr, <i>puḷi·mā</i> is nirai nēr. Learn the four two-unit names and the rest follow: add <i>-kāy</i> for a third unit of nēr, <i>-kaṉi</i> for a third unit of nirai.</p>
+    <table class="ytable">
+      <thead><tr><th>Units</th><th>Shape</th><th>Name</th><th>Kind</th></tr></thead>
+      <tbody>
+        <tr id="tema"><td>2</td><td><span class="chipn">nēr</span> <span class="chipn">nēr</span></td><td><b>tēmā</b></td><td rowspan="2">māccīr, ending in nēr</td></tr>
+        <tr id="pulima"><td>2</td><td><span class="chipr">nirai</span> <span class="chipn">nēr</span></td><td><b>puḷimā</b></td></tr>
+        <tr id="karuvilam"><td>2</td><td><span class="chipr">nirai</span> <span class="chipr">nirai</span></td><td><b>karuviḷam</b></td><td rowspan="2">viḷaccīr, ending in nirai</td></tr>
+        <tr id="kuvilam"><td>2</td><td><span class="chipn">nēr</span> <span class="chipr">nirai</span></td><td><b>kūviḷam</b></td></tr>
+        <tr id="kay"><td>3</td><td>any two + <span class="chipn">nēr</span></td><td><b>tēmāṅkāy, puḷimāṅkāy, karuviḷaṅkāy, kūviḷaṅkāy</b></td><td>kāy, also called veṇcīr</td></tr>
+        <tr id="kani"><td>3</td><td>any two + <span class="chipr">nirai</span></td><td><b>tēmāṅkaṉi, puḷimāṅkaṉi, karuviḷaṅkaṉi, kūviḷaṅkaṉi</b></td><td>kaṉi, also called vañcicīr</td></tr>
+        <tr id="one"><td>1</td><td><span class="chipn">nēr</span> or <span class="chipr">nirai</span></td><td><b>nāḷ, malar</b>; <b>kācu, piṟappu</b> when a final short <i>u</i> follows</td><td>only as the last foot of a veṇpā</td></tr>
+      </tbody>
+    </table>
+    <p style="margin-top:22px">Which feet each kind of verse uses, counted over every scanned verse on the site:</p>
+    <div id="footbars"></div>
+    <p class="small muted">The Saṅgam anthologies are built almost wholly of two-unit feet; the veṇpā works lean on kāy feet and end every verse on a one-unit foot.</p>
+  </section>
+
+  <section class="y-sec" id="talai">
+    <p class="y-step">4 · TAḶAI</p>
+    <h2>How one foot meets the next</h2>
+    <p>Linkage looks at how a foot ends against the first unit of the next foot. Each meter has its own.</p>
+    <table class="ytable">
+      <thead><tr><th>Foot ends in</th><th>Next foot starts with nēr</th><th>Next foot starts with nirai</th></tr></thead>
+      <tbody>
+        <tr><td>mā (nēr)</td><td>āciriyattaḷai (nēr oṉṟu)</td><td>veṇṭaḷai (iyaṟcīr)</td></tr>
+        <tr><td>viḷam (nirai)</td><td>veṇṭaḷai (iyaṟcīr)</td><td>āciriyattaḷai (nirai oṉṟu)</td></tr>
+        <tr><td>kāy</td><td>veṇṭaḷai (veṇcīr)</td><td>kalittaḷai</td></tr>
+        <tr><td>kaṉi</td><td>oṉṟā vañcittaḷai</td><td>oṉṟiya vañcittaḷai</td></tr>
+      </tbody>
+    </table>
+    <p id="k1links" style="margin-top:12px"></p>
+  </section>
+
+  <section class="y-sec" id="lines">
+    <p class="y-step">5 · AṬI</p>
+    <h2>Lines, counted in feet</h2>
+    <table class="ytable">
+      <thead><tr><th>Feet</th><th>Name</th></tr></thead>
+      <tbody>
+        <tr><td>2</td><td>kuṟaḷaṭi</td></tr>
+        <tr><td>3</td><td>cintaṭi</td></tr>
+        <tr><td>4</td><td>aḷavaṭi (the usual line)</td></tr>
+        <tr><td>5</td><td>neṭilaṭi</td></tr>
+        <tr><td>6 or more</td><td>kaḻineṭilaṭi</td></tr>
+      </tbody>
+    </table>
+    <p style="margin-top:12px">The first Kuṟaḷ is an aḷavaṭi followed by a cintaṭi: four feet, then three.</p>
+  </section>
+
+  <section class="y-sec" id="totai">
+    <p class="y-step">6 · TOṬAI</p>
+    <h2>Sound that ties the lines</h2>
+    <p><b>Mōṉai</b>: words that begin with the same letter, or a kindred one, within a line: <span lang="ta">அகர … ஆதி</span>. <b>Etukai</b>: lines whose second letter matches: <span lang="ta">அகர</span> and <span lang="ta">பகவன்</span>, both on <span lang="ta">க</span>. Verse pages list the mōṉai and etukai the scanner finds.</p>
+  </section>
+
+  <section class="y-sec" id="meters">
+    <p class="y-step">7 · PĀ</p>
+    <h2>The four meters, and where to hear them</h2>
+    <p>Classical Tamil names four meters, each with its own feet, linkage and sound (ōcai). Counts are the verses on Thamizh.ai that scan in each form; each link opens a work written in it.</p>
+    <div class="mcards">
+      <div class="mcard" id="venpa">
+        <h3>Veṇpā <span lang="ta" class="muted" style="font-weight:400">வெண்பா</span></h3>
+        <ul>
+          <li>Two-unit feet and kāy feet only.</li>
+          <li>Veṇṭaḷai at every join.</li>
+          <li>Ends on a one-unit foot: nāḷ, malar, kācu or piṟappu.</li>
+          <li><b>Kuṟaḷ veṇpā</b>: two lines, 4 + 3 feet. <b>Cintiyal</b>: three lines. <b>Four-line</b> (nēricai or iṉṉicai): 4, 4, 4, 3. <b>Paḵṟoṭai</b>: five to twelve lines.</li>
+        </ul>
+        <p class="on" data-meters="kuṟaḷ veṇpā|veṇpā of four lines (aḷavaṭi veṇpā)|cintiyal veṇpā|paḵṟoṭai veṇpā"></p>
+        <p class="on"><a href="/kural?n=1">Tirukkuṟaḷ</a> · <a href="/anthology?t=naladiyar">Nālaṭiyār</a> · <a href="/anthology?t=acarakkovai">Ācārakkōvai</a></p>
+      </div>
+      <div class="mcard" id="aciriyappa">
+        <h3>Āciriyappā <span lang="ta" class="muted" style="font-weight:400">ஆசிரியப்பா</span></h3>
+        <ul>
+          <li>Mostly two-unit feet, with a kāy foot now and then.</li>
+          <li>Mostly āciriyattaḷai; other linkages mix in.</li>
+          <li>Lines of four feet; the Saṅgam poems usually close on <i>ē</i>.</li>
+          <li><b>Nēricai</b>: the second-last line has three feet. <b>Nilaimaṇṭilam</b>: every line has four. <b>Iṇaikkuṟaḷ</b>: shorter lines of two or three feet in the middle.</li>
+        </ul>
+        <p class="on" data-meters="nēricai āciriyappā|nilaimaṇṭila āciriyappā|iṇaikkuṟaḷ āciriyappā|āciriyappā"></p>
+        <p class="on"><a href="/anthology?t=kuruntokai">Kuṟuntokai</a> · <a href="/anthology?t=akananuru">Akanāṉūṟu</a> · <a href="/anthology?t=purananuru">Puṟanāṉūṟu</a></p>
+      </div>
+      <div class="mcard" id="kalippa">
+        <h3>Kalippā <span lang="ta" class="muted" style="font-weight:400">கலிப்பா</span></h3>
+        <ul>
+          <li>Kāy feet are common; kaṉi feet are avoided.</li>
+          <li>Kalittaḷai, a kāy foot before a foot that begins with nirai, is its own linkage.</li>
+          <li>Built in parts: an opening (taravu), shorter stanzas (tāḻicai), a link word (taṉiccol) and a close (curitakam).</li>
+        </ul>
+        <p class="on" data-meters="kalippā"></p>
+        <p class="on"><a href="/anthology?t=kalittokai">Kalittokai</a></p>
+      </div>
+      <div class="mcard" id="vancippa">
+        <h3>Vañcippā <span lang="ta" class="muted" style="font-weight:400">வஞ்சிப்பா</span></h3>
+        <ul>
+          <li>Short lines of two or three feet.</li>
+          <li>Mostly three-unit kaṉi feet, joined by vañcittaḷai.</li>
+          <li>Closes with a link word and lines of āciriyappā.</li>
+        </ul>
+        <p class="on" data-meters="āciriyappā with vañci passages|āciriyappā with vañci lines" data-lead="poems on Thamizh.ai carry vañci lines inside an āciriyappā"></p>
+        <p class="on">Passages in <a href="/anthology?t=pattuppattu">Pattuppāṭṭu</a> (Paṭṭiṉappālai, Maturaikkāñci) and a few <a href="/anthology?t=purananuru">Puṟanāṉūṟu</a> poems</p>
+      </div>
+    </div>
+    <p class="small muted" style="margin-top:14px">Later poetry adds kindred forms (pāviṉam) built on these four: tāḻicai, tuṟai and viruttam. Villi Bhāratam is in viruttam; Bhāratiyār's songs are set to tunes.</p>
+  </section>
+
+  <section class="y-sec" id="about">
+    <p class="y-step">ABOUT THESE RULES</p>
+    <h2>Whose rules, and how they are applied</h2>
+    <p>The rules here are the ones the site's scanner applies, so this page and every verse's Meter tab agree. They follow the later grammars, Yāpparuṅkalam and Yāpparuṅkalakkārikai, which most teaching uses. Tolkāppiyam, the older grammar and the one by which the Saṅgam poems are best analysed, also counts two further units, nērpu and niraipu, and some of its terms differ. Where a Saṅgam poem fits Tolkāppiyam better than the later rules, its Meter tab may show a check as unmet.</p>
+    <p>The scanner is deterministic: it applies these rules and nothing else. AI is used on the site to translate and explain, never to scan.</p>
+  </section>
+</main>
+<div data-site-footer></div>
+<script src="/assets/site.js"></script>
+<script src="/assets/listen.js"></script>
+<script>
+(async () => {
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  // The first Kuṟaḷ, from the same scan the Kuṟaḷ page shows.
+  try {
+    const d = await (await fetch('/data/kural/1.json')).json();
+    const k = d.kurals.find((x) => x.n === 1), s = k.scan;
+    document.getElementById('k1feet').innerHTML = s.lines.map((line) => '<div class="feet-line">' + line.map((f) =>
+      '<div class="foot"><span class="ta" lang="ta">' + esc(f.text) + '</span><span class="tr">' + esc(f.tr) + '</span>' +
+      '<div class="acai">' + f.acai.map((a) => '<span class="' + (a.kind === 'nēr' ? 'ner' : 'nirai') + '" title="' + esc(a.kind) + '">' + esc(a.tr) + '</span>').join('') + '</div>' +
+      '<span class="name">' + esc(f.foot) + '</span><span class="small muted">' + esc(f.acai.map((a) => a.kind).join(' + ')) + '</span></div>').join('') + '</div>').join('');
+    const words = k.lines.join(' ').split(/\s+/);
+    const row = document.getElementById('k1words');
+    row.innerHTML = words.map((w) => '<button type="button" lang="ta">' + esc(w) + '</button>').join('');
+    row.addEventListener('click', (e) => {
+      const b = e.target.closest('button'); if (!b || !window.ThListen) return;
+      row.querySelectorAll('button').forEach((x) => x.classList.remove('playing'));
+      b.classList.add('playing'); window.ThListen.sayWord(b.textContent, b);
+    });
+    const names = [...new Set(s.links.map((l) => l.name))];
+    document.getElementById('k1links').textContent = 'In the first Kuṟaḷ, all ' + s.links.length + ' joins are ' + names.join(', ') + ', as a veṇpā requires.';
+  } catch (e) {
+    document.getElementById('k1feet').innerHTML = '<p class="small muted">The worked example could not load. <a href="/kural?n=1">See it on the Kuṟaḷ page.</a></p>';
+  }
+  // Counts from the scans of every verse on the site.
+  try {
+    const st = await (await fetch('/data/yappu_stats.json')).json();
+    const show = ['Eṭṭuttokai', 'Pattuppāṭṭu', 'Tirukkuṟaḷ', 'Patiṉeṇkīḻkkaṇakku (other 17)'];
+    document.getElementById('footbars').innerHTML = show.filter((g) => st.feet[g]).map((g) => {
+      const f = st.feet[g], top = f.shares.filter(([k]) => k !== 'other').slice(0, 6);
+      return '<div class="bars"><p style="font-weight:700;margin:16px 0 4px">' + esc(g) + ' <span class="small muted" style="font-weight:400">· ' + f.total.toLocaleString('en-IN') + ' feet</span></p>' +
+        top.map(([k, n]) => { const p = 100 * n / f.total; return '<div class="row"><span>' + esc(k) + '</span><div class="bar" style="width:' + p.toFixed(1) + '%"></div><span>' + p.toFixed(1) + '%</span></div>'; }).join('') + '</div>';
+    }).join('');
+    document.querySelectorAll('[data-meters]').forEach((el) => {
+      const parts = el.dataset.meters.split('|').map((m) => [m, st.meters[m]]).filter(([, v]) => v);
+      const total = parts.reduce((a, [, v]) => a + v.total, 0);
+      if (total) el.textContent = total.toLocaleString('en-IN') + ' ' + (el.dataset.lead || 'verses on Thamizh.ai scan in this meter') + (parts.length > 1 ? ': ' + parts.map(([m, v]) => (m === 'āciriyappā' ? 'other āciriyappā' : m.replace(/ \(.*\)/, '')) + ' ' + v.total.toLocaleString('en-IN')).join(', ') : '') + '.';
+    });
+  } catch (e) { /* the page reads without the counts */ }
+})();
+</script>
+</body>
+</html>

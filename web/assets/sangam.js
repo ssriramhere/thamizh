@@ -422,12 +422,23 @@
     if (e.target.id === 'tbtn') translationForm();
   });
 
+  // Where each meter is explained on the yāppu page.
+  function yappuAnchor(m) {
+    m = (m || '').toLowerCase();
+    if (m.includes('veṇpā') || m.includes('veṇceṉtuṟai')) return 'venpa';
+    if (m.includes('vañci')) return 'vancippa';
+    if (m.includes('kali')) return 'kalippa';
+    if (m.includes('āciriyappā')) return 'aciriyappa';
+    return 'meters';
+  }
+
   function meter(p) {
     const s = p.scan;
-    return '<p style="font-size:18px;font-weight:700">' + esc(s.meter[0].toUpperCase() + s.meter.slice(1)) + '</p>' + meterCite(p) +
+    return '<p style="font-size:18px;font-weight:700">' + esc(s.meter[0].toUpperCase() + s.meter.slice(1)) +
+      ' <a class="small" style="font-weight:600" href="/yappu#' + yappuAnchor(s.meter) + '">How this meter works</a></p>' + meterCite(p) +
       '<ul class="checks">' + s.checks.map((c) => '<li><span aria-hidden="true">' + (c.ok ? '✓' : '·') + '</span> <b>' + esc(c.name) + ':</b> ' + esc(c.detail) + '</li>').join('') + '</ul>' +
       '<div style="display:flex;flex-direction:column;gap:8px;margin-top:10px">' + s.lines.map((ln, i) => '<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:baseline"><span class="small muted" style="width:52px">Line ' + (i + (p.start || 1)) + '</span>' +
-        ln.map((f) => '<span class="foot"><span lang="ta">' + esc(f.text) + '</span><span class="small muted">' + esc(f.foot) + '</span></span>').join('') + '</div>').join('') + '</div>' +
+        ln.map((f) => '<span class="foot"><span lang="ta">' + esc(f.text) + '</span><a class="small muted" href="/yappu#feet">' + esc(f.foot) + '</a></span>').join('') + '</div>').join('') + '</div>' +
       (p.poem && p.text === 'pattuppattu' ? '<p class="small muted" style="margin-top:12px">The checks above are for the whole poem; the lines are this section\'s.</p>' : '') +
       (p.text !== 'kuruntokai' ? '<p class="small muted" style="margin-top:12px">This text is printed word by word, so the division into feet is the scanner\'s best fit.</p>' : '');
   }
