@@ -31,9 +31,16 @@
 .ytable { border-collapse: collapse; width: 100%; max-width: 820px; font-size: 15px; margin-top: 12px }
 .ytable th, .ytable td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top }
 .ytable th { font-size: 13px; color: var(--muted); font-weight: 600 }
-.chipn, .chipr { display: inline-block; font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 5px; border: 1.5px solid var(--ink) }
-.chipn { background: var(--ink); color: #fff }
-.chipr { background: #fff; color: var(--ink) }
+:root { --ner-bg: #dceafa; --ner-ink: #0c447c; --nirai-bg: #fde4d2; --nirai-ink: #8a3b12 }
+.chipn, .chipr { display: inline-block; font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 5px }
+.chipn, #acai .acai .ner { background: var(--ner-bg); color: var(--ner-ink); border-color: var(--ner-bg) }
+.chipr, #acai .acai .nirai { background: var(--nirai-bg); color: var(--nirai-ink); border-color: var(--nirai-bg) }
+#acai .acai span { font-family: var(--ta); font-size: 16px; padding: 3px 4px }
+.uline { font-family: var(--ta); font-size: 24px; line-height: 2.1; margin: 6px 0 }
+.uline .u { padding: 2px 3px; border-radius: 5px; margin-right: 2px }
+.uline .u.ner { background: var(--ner-bg); color: var(--ner-ink) }
+.uline .u.nirai { background: var(--nirai-bg); color: var(--nirai-ink) }
+.uline .gap { display: inline-block; width: 14px }
 .wordrow { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 }
 .wordrow button { font: inherit; font-family: var(--ta); font-size: 18px; border: 1px solid var(--line); background: #fff; border-radius: 10px; padding: 6px 12px; cursor: pointer }
 .wordrow button.playing { border-color: var(--ink) }
@@ -77,7 +84,9 @@
     <p class="y-step">2 · ACAI</p>
     <h2>Two units: nēr and nirai</h2>
     <p><span class="chipn">nēr</span> is one letter, short or long, with any bare consonants after it: <span lang="ta">மா, தி, வன்</span>. <span class="chipr">nirai</span> is a short letter followed directly by a second letter, short or long, with any bare consonants after them: <span lang="ta">அக, முத, வெழுத்</span>. The words themselves follow the rule: <i>nēr</i> is one unit of nēr, <i>nirai</i> one unit of nirai.</p>
-    <p>The first Kuṟaḷ, in units and feet:</p>
+    <p>The first Kuṟaḷ, every unit marked: <span class="chipn">nēr</span> <span class="chipr">nirai</span></p>
+    <div id="k1units"></div>
+    <p style="margin-top:14px">The same units grouped into feet:</p>
     <div class="feet" id="k1feet"><p class="small muted">Loading the scan…</p></div>
     <p class="small muted" style="margin-top:10px">Tap a word to hear it:</p>
     <div class="wordrow" id="k1words"></div>
@@ -212,8 +221,10 @@
     const k = d.kurals.find((x) => x.n === 1), s = k.scan;
     document.getElementById('k1feet').innerHTML = s.lines.map((line) => '<div class="feet-line">' + line.map((f) =>
       '<div class="foot"><span class="ta" lang="ta">' + esc(f.text) + '</span><span class="tr">' + esc(f.tr) + '</span>' +
-      '<div class="acai">' + f.acai.map((a) => '<span class="' + (a.kind === 'nēr' ? 'ner' : 'nirai') + '" title="' + esc(a.kind) + '">' + esc(a.tr) + '</span>').join('') + '</div>' +
+      '<div class="acai">' + f.acai.map((a) => '<span lang="ta" class="' + (a.kind === 'nēr' ? 'ner' : 'nirai') + '" title="' + esc(a.kind + ' · ' + a.tr) + '">' + esc(a.text) + '</span>').join('') + '</div>' +
       '<span class="name">' + esc(f.foot) + '</span><span class="small muted">' + esc(f.acai.map((a) => a.kind).join(' + ')) + '</span></div>').join('') + '</div>').join('');
+    document.getElementById('k1units').innerHTML = s.lines.map((line) => '<div class="uline" lang="ta">' + line.map((f) =>
+      f.acai.map((a) => '<span class="u ' + (a.kind === 'nēr' ? 'ner' : 'nirai') + '" title="' + esc(a.kind + ' · ' + a.tr) + '">' + esc(a.text) + '</span>').join('')).join('<span class="gap"></span>') + '</div>').join('');
     const words = k.lines.join(' ').split(/\s+/);
     const row = document.getElementById('k1words');
     row.innerHTML = words.map((w) => '<button type="button" lang="ta">' + esc(w) + '</button>').join('');
