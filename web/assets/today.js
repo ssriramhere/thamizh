@@ -85,7 +85,7 @@
   // Today's reel on /today: one reel a day, in the voice the reader has chosen.
   async function reel(el) {
     let r;
-    try { r = (await Th.json('/data/reels.json')).days[String(day())]; } catch (e) { return; }
+    try { r = (await (await fetch('/data/reels.json', { cache: 'no-cache' })).json()).days[String(day())]; } catch (e) { return; }
     if (!r) return;
     const href = r.text === 'kural' ? '/kural?n=' + r.n : '/poem?t=' + r.text + '&n=' + r.n;
     const file = (v) => '/reels/' + r.text + '-' + r.n + '-' + v + '.mp4';
